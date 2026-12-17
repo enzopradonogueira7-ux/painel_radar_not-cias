@@ -139,26 +139,17 @@ def countries(text: str) -> list[str]:
 
 
 # ------------------------------------------------------------------ mercado
-# Cotacoes com atraso de ~15 min. Fonte: grafico publico do Yahoo Finance (nao oficial) e AwesomeAPI
-# para moedas em reais. Se uma fonte falhar, o indicador some da faixa sem derrubar o resto.
+# Cotacoes com atraso de ~15 min. Fonte: grafico publico do Yahoo Finance (nao oficial). Se uma fonte falhar, o indicador some da faixa sem derrubar o resto.
 YAHOO = [
+    ("BRL=X", "Dólar", "R$"), ("EURBRL=X", "Euro", "R$"), ("BTC-USD", "Bitcoin", "US$"),
     ("^BVSP", "Ibovespa", "pts"), ("^GSPC", "S&P 500", "pts"), ("^STOXX50E", "Euro Stoxx 50", "pts"),
     ("^N225", "Nikkei", "pts"), ("BZ=F", "Petróleo Brent", "US$"), ("GC=F", "Ouro", "US$"),
     ("^TNX", "Juro EUA 10a", "%"), ("TIO=F", "Minério de ferro", "US$"),
 ]
-AWESOME = [("USD-BRL", "Dólar", "R$"), ("EUR-BRL", "Euro", "R$"), ("BTC-BRL", "Bitcoin", "R$")]
 
 
 def write_markets(path: Path, fetch) -> None:
     quotes = []
-    try:
-        data = json.loads(fetch("https://economia.awesomeapi.com.br/json/last/" + ",".join(c for c, _, _ in AWESOME)))
-        for code, name, unit in AWESOME:
-            q = data.get(code.replace("-", ""))
-            if q:
-                quotes.append({"name": name, "unit": unit, "price": float(q["bid"]), "change": float(q["pctChange"])})
-    except Exception as e:
-        print("  mercado: moedas indisponiveis:", str(e)[:120])
     for sym, name, unit in YAHOO:
         try:
             url = "https://query1.finance.yahoo.com/v8/finance/chart/" + urllib.parse.quote(sym) + "?range=5d&interval=1d"
