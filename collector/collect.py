@@ -357,7 +357,14 @@ def main() -> int:
     for it in load_previous():
         seen[it["url"]] = it
     for it in raw:
-        if it["url"] in seen:
+        old = seen.get(it["url"])
+        if old is not None:
+            # completa materias antigas com campos que vieram em versoes novas do coletor
+            if not old.get("image") and it.get("image"):
+                old["image"] = it["image"]
+            if "countries" not in old:
+                t = " ".join(filter(None, [old["title"], old.get("titleEn"), old.get("summary")]))
+                old["countries"], old["tone"] = extras.countries(t), extras.tone(t)
             continue
         it = enrich(it, translate)
         seen[it["url"]] = it
