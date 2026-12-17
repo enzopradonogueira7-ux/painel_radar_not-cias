@@ -18,6 +18,7 @@ import email.utils
 import hashlib
 import html
 import json
+import os
 import re
 import sys
 import time
@@ -33,6 +34,7 @@ SOURCES = ROOT / "collector" / "sources.json"
 OUT = ROOT / "docs" / "data" / "feed.json"
 KEEP_HOURS = 48
 MAX_ITEMS = 1500
+DEADLINE = 240  # segundos para todas as fontes responderem
 UA = "Mozilla/5.0 (compatible; PersonalNewsFeed/1.0)"
 NOW = datetime.now(timezone.utc)
 
@@ -112,7 +114,7 @@ def tag(text: str, table: dict[str, re.Pattern]) -> list[str]:
 
 
 # ---------------------------------------------------------------- coleta
-def fetch(url: str, timeout: int = 20) -> bytes:
+def fetch(url: str, timeout: int = 15) -> bytes:
     req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "*/*"})
     with urllib.request.urlopen(req, timeout=timeout) as r:
         return r.read()
@@ -293,26 +295,28 @@ def main() -> int:
         out = []
         for i, s in enumerate(cfg.get("gdelt", [])):
             if i:
-                time.sleep(6)
-            for attempt in range(2):  # uma nova tentativa, pois o GDELT oscila
-                try:
-                    out.extend(collect_gdelt(s))
-                    break
-                except Exception as e:
-                    if attempt:
-                        errors.append({"source": s["name"], "error": str(e)[:200]})
-                    else:
-                        time.sleep(15)
+                time.sleep(10)
+            try:
+                out.extend(collect_gdelt(s))
+            except Exception as e:
+                errors.append({"source": s["name"], "error": str(e)[:200]})
         return out
 
-    with cf.ThreadPoolExecutor(max_workers=8) as pool:
-        futs = {pool.submit(collect_rss, s): s["name"] for s in cfg["rss"]}
-        futs[pool.submit(gdelt_all)] = "GDELT"
-        for fut in cf.as_completed(futs):
+    # Prazo total: uma fonte que trava nao segura a coleta inteira.
+    pool = cf.ThreadPoolExecutor(max_workers=8)
+    futs = {pool.submit(collect_rss, s): s["name"] for s in cfg["rss"]}
+    futs[pool.submit(gdelt_all)] = "GDELT"
+    try:
+        for fut in cf.as_completed(futs, timeout=DEADLINE):
             try:
                 raw.extend(fut.result())
             except Exception as e:  # uma fonte fora do ar nao derruba o resto
                 errors.append({"source": futs[fut], "error": str(e)[:200]})
+    except cf.TimeoutError:
+        for fut, name in futs.items():
+            if not fut.done():
+                errors.append({"source": name, "error": f"sem resposta em {DEADLINE} s"})
+    pool.shutdown(wait=False, cancel_futures=True)
 
     translate = TRANSLATE
     cutoff = NOW - timedelta(hours=KEEP_HOURS)
@@ -345,4 +349,6 @@ def main() -> int:
 
 
 if __name__ == "__main__":
-    sys.exit(main())
+    code = main()
+    sys.stdout.flush()
+    os._exit(code)  # encerra mesmo se alguma conexao travada ainda estiver aberta

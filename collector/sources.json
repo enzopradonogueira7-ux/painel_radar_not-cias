@@ -353,24 +353,6 @@
    "topics": []
   },
   {
-   "name": "CNN Brasil - Economia",
-   "url": "https://www.cnnbrasil.com.br/economia/feed/",
-   "region": "BR",
-   "lang": "pt",
-   "topics": [
-    "economia"
-   ]
-  },
-  {
-   "name": "CNN Brasil - Politica",
-   "url": "https://www.cnnbrasil.com.br/politica/feed/",
-   "region": "BR",
-   "lang": "pt",
-   "topics": [
-    "politica"
-   ]
-  },
-  {
    "name": "Financial Times",
    "url": "https://www.ft.com/rss/home",
    "region": "GLOBAL",
@@ -461,15 +443,6 @@
    ]
   },
   {
-   "name": "UOL Economia",
-   "url": "https://rss.uol.com.br/feed/economia.xml",
-   "region": "BR",
-   "lang": "pt",
-   "topics": [
-    "economia"
-   ]
-  },
-  {
    "name": "Corriere della Sera",
    "url": "https://xml2.corriereobjects.it/rss/homepage.xml",
    "region": "EUROPE",
@@ -485,6 +458,16 @@
   }
  ],
  "gdelt": [
+  {
+   "name": "Reuters (via GDELT)",
+   "query": "domain:reuters.com",
+   "region": "GLOBAL"
+  },
+  {
+   "name": "AP (via GDELT)",
+   "query": "domain:apnews.com",
+   "region": "GLOBAL"
+  },
   {
    "name": "GDELT - Brasil",
    "query": "(sourcecountry:brazil OR brazil OR brasil) (economy OR politics OR market OR government)",
@@ -514,16 +497,6 @@
    "name": "GDELT - Japao",
    "query": "(japan OR tokyo) (economy OR \"bank of japan\" OR military OR government)",
    "region": "JP"
-  },
-  {
-   "name": "Reuters (via GDELT)",
-   "query": "domain:reuters.com",
-   "region": "GLOBAL"
-  },
-  {
-   "name": "AP (via GDELT)",
-   "query": "domain:apnews.com",
-   "region": "GLOBAL"
   }
  ]
 }
