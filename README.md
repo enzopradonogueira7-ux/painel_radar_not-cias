@@ -12,3 +12,18 @@ computador e pode ser instalado na tela inicial.
 
 Rodar localmente: `python collector/collect.py` e abra `docs/` com um servidor estático
 (`python -m http.server -d docs`).
+
+## Funcionalidades do app
+
+Destaques do momento, fotos, prévia com linha do tempo e comparação entre países, modo compacto,
+tema claro/escuro e tamanho de letra, seções por tema, colunas por região, mapa de calor, assuntos
+em alta, agenda (`docs/events.json`), faixa de mercado (`data/markets.json`), seguir assuntos,
+salvar e pastas com anotações, esconder histórias e silenciar veículos, "mais/menos como esta",
+modos de leitura, busca avançada, novas desde a última visita, puxar para atualizar e ouvir as
+manchetes. Tudo roda no navegador; as preferências ficam no próprio aparelho.
+
+## Alertas no celular
+
+Instale o app gratuito **ntfy** (Android ou iPhone), escolha um nome de canal difícil de adivinhar,
+assine esse canal no app e coloque o mesmo nome em `collector/alerts.json` (`topic`). O robô avisa
+quando uma história aparece em muitos veículos ou cita um dos `terms`.

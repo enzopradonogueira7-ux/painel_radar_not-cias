@@ -1,0 +1,8 @@
+{
+  "_comment": "Alertas no celular pelo app gratis ntfy. topic: nome do canal (deixe vazio para desligar). terms: assuntos que geram aviso. minSources: quantos veiculos diferentes precisam contar a mesma historia para ela virar 'destaque'. regions: regioes que contam para destaque.",
+  "topic": "",
+  "terms": ["Selic", "Copom", "Petrobras", "Federal Reserve", "BCE", "ECB", "Taiwan"],
+  "minSources": 5,
+  "regions": ["BR", "US", "EU"],
+  "maxPerRun": 3
+}

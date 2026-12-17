@@ -29,6 +29,9 @@ import xml.etree.ElementTree as ET
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import extras  # noqa: E402
+
 ROOT = Path(__file__).resolve().parent.parent
 SOURCES = ROOT / "collector" / "sources.json"
 OUT = ROOT / "docs" / "data" / "feed.json"
@@ -157,11 +160,13 @@ def parse_feed(data: bytes) -> list[dict]:
             link = (link_el.text or link_el.get("href") or "").strip()
         if not link and f.get("guid") is not None:
             link = (f["guid"].text or "").strip()
-        summary = ""
+        summary, raw_html = "", ""
         for k in ("description", "summary", "content", "encoded"):
             if f.get(k) is not None and (f[k].text or "").strip():
-                summary = strip_html(f[k].text)[:400]
+                raw_html = f[k].text
+                summary = strip_html(raw_html)[:400]
                 break
+        image = find_image(el, raw_html)
         date = None
         for k in ("pubdate", "published", "updated", "date"):
             if f.get(k) is not None:
@@ -169,8 +174,32 @@ def parse_feed(data: bytes) -> list[dict]:
                 if date:
                     break
         if title and link.startswith("http"):
-            out.append({"title": title, "url": link, "summary": summary, "date": date})
+            out.append({"title": title, "url": link, "summary": summary, "date": date, "image": image})
     return out
+
+
+IMG_RE = re.compile(r"""<img[^>]+src=["'](https://[^"']+)""", re.I)
+
+
+def find_image(el, raw_html: str) -> str | None:
+    """Foto da materia: media:thumbnail, media:content, enclosure ou primeira <img> do texto."""
+    best, best_w = None, -1
+    for c in el.iter():
+        name = local(c.tag)
+        url = c.get("url") or ""
+        if not url.startswith("https://"):
+            continue
+        if name == "thumbnail" or (name == "content" and (c.get("medium") == "image" or "image" in (c.get("type") or "")
+                                                          or re.search(r"\.(jpe?g|png|webp)(\?|$)", url, re.I))):
+            w = int(c.get("width") or 0)
+            if w > best_w:
+                best, best_w = url, w
+        elif name == "enclosure" and "image" in (c.get("type") or ""):
+            best = best or url
+    if not best and raw_html:
+        m = IMG_RE.search(raw_html)
+        best = m.group(1) if m else None
+    return best
 
 
 def collect_rss(src: dict) -> list[dict]:
@@ -203,7 +232,9 @@ def collect_gdelt(src: dict) -> list[dict]:
         lang = GDELT_LANG.get(a.get("language", ""), "other")
         if lang not in ("en", "pt") and TRANSLATE is None:
             continue
+        img = a.get("socialimage") or None
         items.append({"title": a.get("title", "").strip(), "url": a.get("url", ""), "summary": "",
+                      "image": img if img and img.startswith("https://") else None,
                       "date": parse_date(a.get("seendate")), "source": a.get("domain", "GDELT"),
                       "srcRegion": src["region"], "lang": lang, "srcTopics": [], "via": "gdelt"})
     return items
@@ -271,6 +302,8 @@ def enrich(it: dict, translate) -> dict:
     if not regions and it["srcRegion"] != "GLOBAL":
         regions = [it["srcRegion"]]
     it["regions"] = regions
+    it["tone"] = extras.tone(text)
+    it["countries"] = extras.countries(text)
     d = it["date"] or NOW
     it["date"] = min(d, NOW).astimezone(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
     it["id"] = hashlib.sha1(it["url"].encode()).hexdigest()[:12]
@@ -333,6 +366,9 @@ def main() -> int:
     items = items[:MAX_ITEMS]
     for i in items:
         i.setdefault("titleEn", None)
+        i.setdefault("image", None)
+        i.setdefault("tone", 0)
+        i.setdefault("countries", [])
     cluster(items)
 
     OUT.parent.mkdir(parents=True, exist_ok=True)
@@ -342,6 +378,8 @@ def main() -> int:
         "errors": errors,
         "items": items,
     }, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+    extras.write_markets(OUT.parent / "markets.json", fetch)
+    extras.send_alerts(items, ROOT / "collector" / "alerts.json", OUT.parent / "alerted.json", fetch_previous=True)
     print(f"{len(items)} materias, {len(raw)} lidas agora, {len(errors)} fontes com erro")
     for e in errors:
         print(f"  erro: {e['source']}: {e['error']}")

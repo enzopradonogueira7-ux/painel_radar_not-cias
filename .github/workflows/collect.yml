@@ -31,7 +31,10 @@ jobs:
       - id: pages
         uses: actions/configure-pages@v5
       - name: Baixar o feed anterior (mantém o histórico de 48 h)
-        run: curl -sfL "${{ steps.pages.outputs.base_url }}/data/feed.json" -o docs/data/feed.json || rm -f docs/data/feed.json
+        run: |
+          mkdir -p docs/data
+          curl -sfL "${{ steps.pages.outputs.base_url }}/data/feed.json" -o docs/data/feed.json || rm -f docs/data/feed.json
+          curl -sfL "${{ steps.pages.outputs.base_url }}/data/alerted.json" -o docs/data/alerted.json || rm -f docs/data/alerted.json
       - name: Coletar
         timeout-minutes: 5
         run: python collector/collect.py

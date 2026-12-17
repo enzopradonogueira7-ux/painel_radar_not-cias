@@ -1,0 +1,29 @@
+{
+  "_comment": "Agenda de eventos. Datas oficiais conferidas em 17/12/2026. type: bc (banco central), politica, cupula, dados.",
+  "events": [
+    {"date": "2027-01-27", "title": "Copom: decisão da Selic", "region": "BR", "type": "bc", "url": "https://www.bcb.gov.br/publicacoes/atascopom"},
+    {"date": "2027-01-27", "title": "Fed (FOMC): decisão de juros", "region": "US", "type": "bc", "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"},
+    {"date": "2027-02-04", "title": "BCE: decisão de juros", "region": "EU", "type": "bc", "url": "https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html"},
+    {"date": "2027-03-17", "title": "Copom: decisão da Selic", "region": "BR", "type": "bc", "url": "https://www.bcb.gov.br/publicacoes/atascopom"},
+    {"date": "2027-03-17", "title": "Fed (FOMC): decisão de juros", "region": "US", "type": "bc", "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"},
+    {"date": "2027-03-18", "title": "BCE: decisão de juros", "region": "EU", "type": "bc", "url": "https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html"},
+    {"date": "2027-04-28", "title": "Copom: decisão da Selic", "region": "BR", "type": "bc", "url": "https://www.bcb.gov.br/publicacoes/atascopom"},
+    {"date": "2027-04-28", "title": "Fed (FOMC): decisão de juros", "region": "US", "type": "bc", "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"},
+    {"date": "2027-04-29", "title": "BCE: decisão de juros", "region": "EU", "type": "bc", "url": "https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html"},
+    {"date": "2027-06-09", "title": "Fed (FOMC): decisão de juros", "region": "US", "type": "bc", "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"},
+    {"date": "2027-06-10", "title": "BCE: decisão de juros", "region": "EU", "type": "bc", "url": "https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html"},
+    {"date": "2027-06-16", "title": "Copom: decisão da Selic", "region": "BR", "type": "bc", "url": "https://www.bcb.gov.br/publicacoes/atascopom"},
+    {"date": "2027-07-22", "title": "BCE: decisão de juros", "region": "EU", "type": "bc", "url": "https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html"},
+    {"date": "2027-07-28", "title": "Fed (FOMC): decisão de juros", "region": "US", "type": "bc", "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"},
+    {"date": "2027-08-04", "title": "Copom: decisão da Selic", "region": "BR", "type": "bc", "url": "https://www.bcb.gov.br/publicacoes/atascopom"},
+    {"date": "2027-09-09", "title": "BCE: decisão de juros", "region": "EU", "type": "bc", "url": "https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html"},
+    {"date": "2027-09-15", "title": "Fed (FOMC): decisão de juros", "region": "US", "type": "bc", "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"},
+    {"date": "2027-09-22", "title": "Copom: decisão da Selic", "region": "BR", "type": "bc", "url": "https://www.bcb.gov.br/publicacoes/atascopom"},
+    {"date": "2027-10-27", "title": "Copom: decisão da Selic", "region": "BR", "type": "bc", "url": "https://www.bcb.gov.br/publicacoes/atascopom"},
+    {"date": "2027-10-27", "title": "Fed (FOMC): reunião de estratégia, sem decisão", "region": "US", "type": "bc", "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"},
+    {"date": "2027-10-28", "title": "BCE: decisão de juros", "region": "EU", "type": "bc", "url": "https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html"},
+    {"date": "2027-11-17", "title": "Fed (FOMC): decisão de juros", "region": "US", "type": "bc", "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"},
+    {"date": "2027-12-08", "title": "Copom: decisão da Selic", "region": "BR", "type": "bc", "url": "https://www.bcb.gov.br/publicacoes/atascopom"},
+    {"date": "2027-12-16", "title": "BCE: decisão de juros", "region": "EU", "type": "bc", "url": "https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html"}
+  ]
+}

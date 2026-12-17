@@ -4,40 +4,87 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Radar de Notícias</title>
-<meta name="claude:search" content="Feed de notícias personalizado que junta manchetes de jornais do Brasil, EUA, Europa e Ásia. A pessoa filtra por tema e região, busca por palavra e ajusta pesos nas configurações; histórias iguais de vários veículos aparecem agrupadas. Lista de cartões em tema claro ou escuro, parecida com um agregador como o Google Notícias.">
-
-<meta name="theme-color" content="#0f172a">
+<meta name="theme-color" content="#0b1433">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="icon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="icon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@700;800&family=Red+Hat+Text:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <header class="top">
-  <div class="bar">
+  <div class="brand">
+    <img src="icon.svg" alt="" width="30" height="30">
     <h1>Radar</h1>
-    <nav class="tabs" role="tablist">
-      <button role="tab" data-view="foryou" aria-selected="true">Para você</button>
-      <button role="tab" data-view="latest" aria-selected="false">Mais recentes</button>
-    </nav>
-    <button id="openSettings" class="icon-btn" aria-label="Configurações">⚙︎</button>
+    <button id="modeBtn" class="mode" aria-haspopup="menu">Meu feed ▾</button>
+    <span class="grow"></span>
+    <button id="searchBtn" class="ib" aria-label="Buscar" title="Buscar">⌕</button>
+    <button id="listenBtn" class="ib" aria-label="Ouvir as manchetes" title="Ouvir as manchetes">🔊</button>
+    <button id="densityBtn" class="ib" aria-label="Alternar modo compacto" title="Compacto ou confortável">☰</button>
+    <button id="settingsBtn" class="ib" aria-label="Configurações" title="Configurações">⚙</button>
   </div>
-  <div class="filters">
-    <input id="search" type="search" placeholder="Buscar…" autocomplete="off">
-    <div id="topicChips" class="chips" aria-label="Temas"></div>
-    <div id="regionChips" class="chips" aria-label="Regiões"></div>
+  <div id="ticker" class="ticker" aria-label="Mercado" hidden><div class="track"></div></div>
+  <nav id="tabs" class="tabs" role="tablist">
+    <button data-view="foryou">Para você</button>
+    <button data-view="latest">Recentes</button>
+    <button data-view="sections">Seções</button>
+    <button data-view="regions">Regiões</button>
+    <button data-view="panorama">Panorama</button>
+    <button data-view="saved">Salvas</button>
+  </nav>
+  <div id="follows" class="row chips" aria-label="Assuntos que você segue"></div>
+  <div id="searchPanel" class="search" hidden>
+    <input id="q" type="search" placeholder='Buscar… use "aspas" para frase exata' autocomplete="off">
+    <div class="row">
+      <select id="qPeriod" aria-label="Período"><option value="">Qualquer hora</option><option value="1">Última hora</option><option value="6">6 horas</option><option value="24">24 horas</option></select>
+      <select id="qSource" aria-label="Veículo"><option value="">Todos os veículos</option></select>
+      <select id="qLang" aria-label="Idioma"><option value="">Todos os idiomas</option><option value="pt">Português</option><option value="en">Inglês</option><option value="other">Outros</option></select>
+    </div>
   </div>
+  <div class="row chips filters"><div id="topicChips" class="chips"></div><div id="regionChips" class="chips"></div></div>
 </header>
 
-<main>
-  <p id="status" class="status"></p>
-  <ol id="feed" class="feed"></ol>
-  <button id="more" class="more" hidden>Mostrar mais</button>
-</main>
+<div id="ptr" class="ptr" aria-hidden="true">⟳</div>
+<button id="newPill" class="newpill" hidden></button>
+<main id="view" aria-live="polite"></main>
+
+<div id="menu" class="menu" role="menu" hidden></div>
+<div id="toast" class="toast" role="status" hidden></div>
+
+<div id="player" class="player" hidden>
+  <button id="pPrev" aria-label="Anterior">⏮</button>
+  <button id="pPlay" aria-label="Pausar">⏸</button>
+  <button id="pNext" aria-label="Próxima">⏭</button>
+  <span id="pTitle" class="ptitle"></span>
+  <button id="pSpeed">1x</button>
+  <button id="pClose" aria-label="Fechar player">✕</button>
+</div>
+
+<dialog id="sheet" class="sheet"><div id="sheetBody"></div></dialog>
+
+<dialog id="folderDlg" class="small">
+  <form method="dialog">
+    <h2>Salvar em pasta</h2>
+    <label>Pasta <select id="folderSel"></select></label>
+    <label>Ou crie uma nova <input id="folderNew" type="text" placeholder="ex.: Eleições 2026"></label>
+    <label>Sua anotação <textarea id="folderNote" rows="3" placeholder="Opcional"></textarea></label>
+    <div class="actions"><button value="cancel">Cancelar</button><button value="ok" class="primary">Salvar</button></div>
+  </form>
+</dialog>
+
+<dialog id="onboard" class="small">
+  <form method="dialog" id="obForm"></form>
+</dialog>
 
 <dialog id="settings">
   <form method="dialog">
     <h2>Configurações</h2>
+    <section>
+      <h3>Aparência</h3>
+      <div class="seg" id="themeSeg"><button type="button" data-v="light">Claro</button><button type="button" data-v="dark">Escuro</button><button type="button" data-v="auto">Automático</button></div>
+      <div class="seg" id="fontSeg"><button type="button" data-v="0.92">A−</button><button type="button" data-v="1">A</button><button type="button" data-v="1.12">A+</button></div>
+    </section>
     <section>
       <h3>Peso de cada região</h3>
       <div id="regionWeights" class="weights"></div>
@@ -54,8 +101,17 @@
     </section>
     <section>
       <h3>Veículos</h3>
-      <p class="hint">Desmarque para esconder um veículo.</p>
+      <p class="hint">Desmarque para esconder um veículo. Silenciados por tempo aparecem com a data de volta.</p>
       <div id="sourceToggles" class="toggles sources"></div>
+    </section>
+    <section>
+      <h3>O que o Radar aprendeu</h3>
+      <p class="hint" id="learnInfo"></p>
+      <button type="button" id="learnReset">Esquecer o que aprendi</button>
+    </section>
+    <section>
+      <h3>Alertas no celular</h3>
+      <p class="hint" id="alertInfo">Os alertas chegam pelo app gratuito ntfy (Android e iPhone). Peça ao Claude para ligar e ele configura o canal e os assuntos.</p>
     </section>
     <div class="actions">
       <button value="reset" id="resetPrefs" class="ghost">Restaurar padrão</button>

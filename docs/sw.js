@@ -1,5 +1,5 @@
-// Guarda o app para abrir offline; o feed é buscado na rede primeiro e cai na cópia salva se não houver conexão.
-const CACHE = "radar-v1";
+// Guarda o app para abrir offline. Dados (feed, mercado, agenda) vêm da rede primeiro e caem na cópia salva sem conexão.
+const CACHE = "radar-v2";
 const SHELL = ["./", "index.html", "style.css", "app.js", "manifest.webmanifest", "icon.svg"];
 
 self.addEventListener("install", (e) => {
@@ -12,14 +12,18 @@ self.addEventListener("activate", (e) => {
 });
 self.addEventListener("fetch", (e) => {
   const url = new URL(e.request.url);
-  if (url.origin !== location.origin) return;
-  if (url.pathname.endsWith("/data/feed.json")) {
+  if (e.request.method !== "GET" || url.origin !== location.origin) return;
+  if (url.pathname.endsWith(".json")) {
+    const key = url.pathname;
     e.respondWith(fetch(e.request).then((r) => {
-      const copy = r.clone();
-      caches.open(CACHE).then((c) => c.put("data/feed.json", copy));
+      if (r.ok) { const copy = r.clone(); caches.open(CACHE).then((c) => c.put(key, copy)); }
       return r;
-    }).catch(() => caches.match("data/feed.json")));
+    }).catch(() => caches.match(key)));
     return;
   }
-  e.respondWith(caches.match(e.request).then((hit) => hit || fetch(e.request)));
+  // app: rede primeiro (para pegar versões novas), cópia salva se offline
+  e.respondWith(fetch(e.request).then((r) => {
+    if (r.ok) { const copy = r.clone(); caches.open(CACHE).then((c) => c.put(e.request, copy)); }
+    return r;
+  }).catch(() => caches.match(e.request, { ignoreSearch: true })));
 });

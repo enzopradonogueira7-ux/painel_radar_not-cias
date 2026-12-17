@@ -1,187 +1,714 @@
 "use strict";
+/* Radar de Notícias: app web sem build. Lê data/feed.json (gerado pelo robô a cada 15 min),
+   data/markets.json (cotações) e events.json (agenda). Preferências ficam no aparelho (localStorage). */
 
+// ------------------------------------------------------------------ constantes
 const TOPICS = { financas: "Finanças", economia: "Economia", politica: "Política", geopolitica: "Geopolítica",
                  tecnologia: "Tecnologia", ciencia: "Ciência" };
-const REGIONS = { BR: "🇧🇷 Brasil", US: "🇺🇸 EUA", EU: "🇪🇺 UE", EUROPE: "Europa", CN: "🇨🇳 China",
-                  RU: "🇷🇺 Rússia", JP: "🇯🇵 Japão" };
+const REGIONS = { BR: "Brasil", US: "EUA", EU: "União Europeia", EUROPE: "Europa", CN: "China", RU: "Rússia", JP: "Japão" };
+const FLAGS = { BR: "🇧🇷", US: "🇺🇸", EU: "🇪🇺", EUROPE: "🌍", CN: "🇨🇳", RU: "🇷🇺", JP: "🇯🇵" };
+const MODES = {
+  custom: { label: "Meu feed", icon: "★" },
+  market: { label: "Mercado de manhã", icon: "☀", topics: ["financas", "economia"], weights: { BR: 1, US: 0.95, EU: 0.7 } },
+  geo: { label: "Geopolítica", icon: "🌐", topics: ["geopolitica", "politica"], weights: { CN: 0.8, RU: 0.8, EUROPE: 0.7, JP: 0.6 } },
+  tech: { label: "Tecnologia e ciência", icon: "⚛", topics: ["tecnologia", "ciencia"] },
+  weekend: { label: "Fim de semana", icon: "☕", decay: 36 },
+};
 const DEFAULTS = {
   regionWeights: { BR: 1.0, US: 0.85, EU: 0.7, EUROPE: 0.45, CN: 0.45, RU: 0.45, JP: 0.45 },
   otherRegionWeight: 0.2,
   topics: Object.keys(TOPICS),
-  boost: "",
-  mute: "",
-  hiddenSources: [],
+  boost: "", mute: "",
+  mutedSources: {},      // nome -> 0 (sempre) ou data em ms até quando fica silenciado
+  hiddenClusters: {},    // id da história -> data em ms
+  follows: [],
+  learn: { sources: {}, topics: {} },
+  mode: "custom", theme: "auto", fontScale: 1, density: "comfy",
+  onboarded: false,
 };
 const PAGE = 40;
+const DAY = 864e5;
+const STOP = new Set(("a o e de da do das dos em no na nos nas um uma para por com que se ao à é sobre após diz the of and to in on for at by with from as is are was be after over its it this that how why what new says say said will has have more than into amid about who his her their our your not but can could may would out up us mais como seu sua seus suas pelo pela entre sem ser são foi está pode novo nova").split(" "));
+
+// ------------------------------------------------------------------ estado
+const store = {
+  get(k, d) { try { const v = JSON.parse(localStorage.getItem(k)); return v ?? d; } catch { return d; } },
+  set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch {} },
+};
+let prefs = loadPrefs();
+let saved = store.get("saved", []);          // [{item, group:[...], folder, note, savedAt}]
+let folders = store.get("folders", []);
+let readIds = new Set(store.get("read", []));
+const prevVisit = store.get("lastVisit", 0);
+let data = { items: [] }, markets = null, events = [];
+let view = "foryou", follow = null, filterTopic = null, filterRegion = null, filterCountry = null;
+let shown = PAGE, savedFolder = null, renderedIds = new Set();
 const $ = (s) => document.querySelector(s);
 
-let prefs = loadPrefs();
-let data = { items: [] };
-let view = "foryou";
-let filterTopic = null, filterRegion = null, query = "", shown = PAGE;
-
 function loadPrefs() {
-  try { return { ...structuredClone(DEFAULTS), ...JSON.parse(localStorage.getItem("prefs") || "{}") }; }
-  catch { return structuredClone(DEFAULTS); }
+  const p = { ...structuredClone(DEFAULTS), ...store.get("prefs", {}) };
+  if (Array.isArray(p.hiddenSources)) { // versão anterior
+    p.hiddenSources.forEach((s) => (p.mutedSources[s] = 0));
+    delete p.hiddenSources;
+  }
+  p.learn = { sources: {}, topics: {}, ...(p.learn || {}) };
+  return p;
 }
-function savePrefs() { localStorage.setItem("prefs", JSON.stringify(prefs)); }
+const savePrefs = () => store.set("prefs", prefs);
 
+// ------------------------------------------------------------------ utilidades
+const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+const safeUrl = (u) => (/^https:\/\//i.test(u || "") ? u : null);
 const fold = (s) => (s || "").toLowerCase().normalize("NFKD").replace(/[\u0300-\u036f]/g, "");
 const words = (s) => s.split(",").map((w) => fold(w.trim())).filter(Boolean);
-const sourceKey = (it) => (it.via === "gdelt" ? "GDELT (outros sites)" : it.source);
-const text = (it) => fold([it.title, it.titleEn, it.summary].join(" "));
-
-function ageHours(it) { return (Date.now() - Date.parse(it.date)) / 36e5; }
-function timeAgo(it) {
-  const h = ageHours(it);
+const textOf = (it) => fold([it.title, it.titleEn, it.summary].join(" "));
+const sourceKey = (it) => (it.via === "gdelt" ? "Outros sites (GDELT)" : it.source.split(" - ")[0]);
+const ageH = (it) => (Date.now() - Date.parse(it.date)) / 36e5;
+function timeAgo(d) {
+  const h = (Date.now() - Date.parse(d)) / 36e5;
   if (h < 1) return `${Math.max(1, Math.round(h * 60))} min`;
   if (h < 24) return `${Math.round(h)} h`;
   return `${Math.round(h / 24)} d`;
 }
+const hhmm = (d) => new Date(d).toLocaleString("pt-BR", { day: "2-digit", month: "2-digit", hour: "2-digit", minute: "2-digit" });
+const titleOf = (it) => (it.titleEn && it.titleEn !== it.title ? it.titleEn : it.title);
+const hasTerm = (t, term) => new RegExp(`(^|[^a-z0-9])${fold(term).replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}([^a-z0-9]|$)`).test(t);
 
-// Nota de relevância: região × tema × palavras-chave × repercussão × recência.
-function score(it, clusterSize) {
-  const rw = it.regions.length
-    ? Math.max(...it.regions.map((r) => prefs.regionWeights[r] ?? prefs.otherRegionWeight))
-    : prefs.otherRegionWeight;
-  const tw = it.topics.some((t) => prefs.topics.includes(t)) ? 1 : 0.3;
-  const boosts = words(prefs.boost).filter((w) => text(it).includes(w)).length;
-  const reach = 1 + Math.log2(clusterSize);
-  const fresh = Math.exp(-ageHours(it) / 14);
-  return rw * tw * (1 + 0.6 * boosts) * reach * fresh;
+function toast(msg, undo) {
+  const t = $("#toast");
+  t.innerHTML = `<span>${esc(msg)}</span>${undo ? '<button type="button">Desfazer</button>' : ""}`;
+  t.hidden = false;
+  if (undo) t.querySelector("button").onclick = () => { undo(); t.hidden = true; };
+  clearTimeout(toast.t);
+  toast.t = setTimeout(() => (t.hidden = true), 5000);
 }
 
-function visible(it) {
-  if (prefs.hiddenSources.includes(sourceKey(it))) return false;
-  const t = text(it);
-  if (words(prefs.mute).some((w) => t.includes(w))) return false;
-  if (filterTopic && !it.topics.includes(filterTopic)) return false;
-  if (filterRegion && !it.regions.includes(filterRegion)) return false;
-  if (query && !t.includes(fold(query))) return false;
+// ------------------------------------------------------------------ ranking
+function activeTopics() { return MODES[prefs.mode]?.topics || prefs.topics; }
+function regionWeight(r) {
+  const m = MODES[prefs.mode]?.weights || {};
+  return Math.max(prefs.regionWeights[r] ?? prefs.otherRegionWeight, m[r] ?? 0);
+}
+function score(it, size) {
+  const rw = it.regions.length ? Math.max(...it.regions.map(regionWeight)) : prefs.otherRegionWeight;
+  const tw = it.topics.some((t) => activeTopics().includes(t)) ? 1 : 0.3;
+  const t = textOf(it);
+  const boosts = words(prefs.boost).filter((w) => hasTerm(t, w)).length + prefs.follows.filter((f) => hasTerm(t, f)).length;
+  const learned = 1 + (prefs.learn.sources[sourceKey(it)] || 0) + it.topics.reduce((a, k) => a + (prefs.learn.topics[k] || 0), 0) / 2;
+  const reach = 1 + Math.log2(size);
+  const fresh = Math.exp(-ageH(it) / (MODES[prefs.mode]?.decay || 14));
+  return rw * tw * (1 + 0.6 * boosts) * Math.max(0.2, learned) * reach * fresh;
+}
+
+function isMuted(it) {
+  const m = prefs.mutedSources[sourceKey(it)];
+  return m === 0 || (m && m > Date.now());
+}
+
+// filtros da busca avançada: "frase exata" e palavras soltas (todas precisam aparecer)
+function parseQuery(q) {
+  const phrases = [...q.matchAll(/"([^"]+)"/g)].map((m) => fold(m[1]));
+  const rest = q.replace(/"[^"]*"/g, " ").split(/\s+/).map(fold).filter(Boolean);
+  return { phrases, rest, all: [...phrases, ...rest] };
+}
+function searchActive() { return !$("#searchPanel").hidden && ($("#q").value.trim() || $("#qPeriod").value || $("#qSource").value || $("#qLang").value); }
+function matchesSearch(it) {
+  const q = parseQuery($("#q").value.trim()), t = textOf(it);
+  if (!q.phrases.every((p) => t.includes(p)) || !q.rest.every((w) => t.includes(w))) return false;
+  const p = +$("#qPeriod").value; if (p && ageH(it) > p) return false;
+  const s = $("#qSource").value; if (s && sourceKey(it) !== s) return false;
+  const l = $("#qLang").value; if (l && (l === "other" ? ["pt", "en"].includes(it.lang) : it.lang !== l)) return false;
   return true;
 }
 
-// Agrupa por história; a matéria principal é a de veículo com maior peso de região, depois a mais recente.
-function buildGroups() {
-  const items = data.items.filter(visible);
-  const groups = new Map();
-  for (const it of items) {
-    const g = groups.get(it.cluster) || [];
-    g.push(it);
-    groups.set(it.cluster, g);
-  }
-  const list = [...groups.values()].map((g) => {
-    g.sort((a, b) => (b.via === "rss") - (a.via === "rss") || Date.parse(b.date) - Date.parse(a.date));
-    const lead = g[0];
-    const best = Math.max(...g.map((it) => score(it, g.length)));
-    const newest = Math.max(...g.map((it) => Date.parse(it.date)));
-    return { lead, rest: g.slice(1), score: best, newest };
+function visible(it) {
+  if (isMuted(it)) return false;
+  const h = prefs.hiddenClusters[it.cluster]; if (h && h > Date.now()) return false;
+  const t = textOf(it);
+  if (words(prefs.mute).some((w) => hasTerm(t, w))) return false;
+  if (filterTopic && !it.topics.includes(filterTopic)) return false;
+  if (filterRegion && !it.regions.includes(filterRegion)) return false;
+  if (filterCountry && !(it.countries || []).includes(filterCountry.id)) return false;
+  if (follow && !hasTerm(t, follow)) return false;
+  if (searchActive() && !matchesSearch(it)) return false;
+  return true;
+}
+
+// agrupa por história; a principal é de RSS, com foto se der, depois a mais recente
+function groups(items = data.items.filter(visible)) {
+  const map = new Map();
+  for (const it of items) (map.get(it.cluster) || map.set(it.cluster, []).get(it.cluster)).push(it);
+  return [...map.values()].map((g) => {
+    g.sort((a, b) => (b.via === "rss") - (a.via === "rss") || !!b.image - !!a.image || Date.parse(b.date) - Date.parse(a.date));
+    const srcs = new Set(g.map((i) => i.source));
+    return { id: g[0].cluster, lead: g[0], items: g, size: srcs.size, score: Math.max(...g.map((i) => score(i, srcs.size))),
+             newest: Math.max(...g.map((i) => Date.parse(i.date))) };
   });
-  list.sort(view === "foryou" ? (a, b) => b.score - a.score : (a, b) => b.newest - a.newest);
-  return list;
 }
+const byScore = (a, b) => b.score - a.score;
+const byTime = (a, b) => b.newest - a.newest;
 
-function el(tag, attrs = {}, ...kids) {
-  const n = document.createElement(tag);
-  for (const [k, v] of Object.entries(attrs)) {
-    if (k === "class") n.className = v; else if (k.startsWith("on")) n.addEventListener(k.slice(2), v);
-    else n.setAttribute(k, v);
+// ------------------------------------------------------------------ cartões
+function toneBar(v) {
+  const pct = Math.round(((v || 0) + 1) * 50);
+  const color = v > 0.2 ? "var(--green)" : v < -0.2 ? "var(--red)" : "var(--mut)";
+  return `<span class="tone" title="Tom estimado: ${v > 0.2 ? "positivo" : v < -0.2 ? "negativo" : "neutro"}"><i style="left:calc(${pct}% - 5px);background:${color}"></i></span>`;
+}
+function highlight(s) {
+  const terms = searchActive() ? parseQuery($("#q").value.trim()).all : [];
+  let out = esc(s);
+  for (const t of terms) {
+    if (t.length < 2) continue;
+    const src = fold(s); const idx = []; let i = src.indexOf(t);
+    while (i !== -1 && idx.length < 5) { idx.push(i); i = src.indexOf(t, i + t.length); }
+    if (!idx.length) continue;
+    let r = "", last = 0;
+    for (const j of idx) { r += esc(s.slice(last, j)) + "<mark>" + esc(s.slice(j, j + t.length)) + "</mark>"; last = j + t.length; }
+    out = r + esc(s.slice(last));
+    break; // destaca o primeiro termo encontrado
   }
-  for (const k of kids.flat()) if (k != null && k !== false) n.append(k);
-  return n;
+  return out;
+}
+const isSaved = (id) => saved.some((s) => s.group[0].cluster === id);
+const isNew = (g) => prevVisit && g.newest > prevVisit;
+
+function card(g, opts = {}) {
+  const it = g.lead, img = safeUrl(it.image), tr = it.titleEn && it.titleEn !== it.title;
+  const regs = it.regions.filter((r) => REGIONS[r]).slice(0, 2).map((r) => `<span class="tag">${FLAGS[r]} ${REGIONS[r]}</span>`).join("");
+  const tops = it.topics.filter((t) => TOPICS[t]).slice(0, 2).map((t) => `<span class="tag">${TOPICS[t]}</span>`).join("");
+  return `<article class="card ${readIds.has(g.id) ? "read" : ""} ${img ? "has-thumb" : ""}" data-g="${esc(g.id)}">
+    <h3><a href="${esc(safeUrl(it.url) || "#")}" target="_blank" rel="noopener">${highlight(titleOf(it))}</a></h3>
+    ${tr ? `<div class="orig">Original (${esc(it.lang)}): ${esc(it.title)}</div>` : ""}
+    ${it.summary ? `<p class="sum">${highlight(it.summary)}</p>` : ""}
+    ${img ? `<img class="thumb" src="${esc(img)}" alt="" loading="lazy" referrerpolicy="no-referrer">` : ""}
+    <div class="meta">${isNew(g) && !opts.noNew ? '<span class="badge">Nova</span>' : ""}<span class="src">${esc(it.source)}</span><span>${timeAgo(it.date)}</span>${regs}${tops}${toneBar(it.tone)}${g.size > 1 ? `<span class="more">+${g.size - 1} ${g.size > 2 ? "veículos" : "veículo"}</span>` : ""}</div>
+    ${opts.note ? `<div class="note">${esc(opts.note)}</div>` : ""}
+    <div class="acts"><button type="button" data-act="save" aria-pressed="${isSaved(g.id)}" aria-label="Salvar" title="Salvar">${isSaved(g.id) ? "★" : "☆"}</button><button type="button" data-act="menu" aria-label="Mais opções" title="Mais opções">⋯</button></div>
+  </article>`;
 }
 
-function card({ lead, rest }) {
-  const translated = lead.titleEn && lead.titleEn !== lead.title;
-  const link = (it, label) => el("a", { href: it.url, target: "_blank", rel: "noopener" }, label);
-  return el("li", { class: "card" },
-    el("a", { class: "title", href: lead.url, target: "_blank", rel: "noopener" }, translated ? lead.titleEn : lead.title),
-    translated ? el("div", { class: "orig" }, `Original (${lead.lang}): ${lead.title}`) : null,
-    lead.summary ? el("p", { class: "summary" }, lead.summary) : null,
-    el("div", { class: "meta" },
-      el("span", { class: "src" }, lead.source),
-      el("span", {}, timeAgo(lead)),
-      ...lead.regions.filter((r) => REGIONS[r]).slice(0, 3).map((r) => el("span", { class: "tag" }, REGIONS[r])),
-      ...lead.topics.filter((t) => TOPICS[t]).slice(0, 3).map((t) => el("span", { class: "tag" }, TOPICS[t]))),
-    rest.length ? el("details", { class: "also" },
-      el("summary", {}, `+${rest.length} ${rest.length > 1 ? "veículos" : "veículo"} sobre esta história`),
-      el("ul", {}, rest.map((it) => el("li", {}, link(it, it.titleEn || it.title), ` · ${it.source}, ${timeAgo(it)}`))))
-      : null);
+// ------------------------------------------------------------------ telas
+let current = []; // grupos desenhados, para o player e a prévia
+const byId = new Map();
+function register(list) { list.forEach((g) => byId.set(g.id, g)); return list; }
+
+function statusLine(n) {
+  const gen = data.generated ? hhmm(data.generated) : "—";
+  const fresh = prevVisit ? groups().filter((g) => g.newest > prevVisit).length : 0;
+  const chips = [filterCountry && `País: ${filterCountry.name}`, follow && `Seguindo: ${follow}`, searchActive() && "Busca ativa"].filter(Boolean);
+  return `<div class="status"><span><b>${n}</b> histórias</span><span>atualizado ${gen}</span>${fresh ? `<span><b>${fresh}</b> novas desde sua última visita</span>` : ""}${chips.map((c) => `<span class="tag">${esc(c)} <button type="button" data-clear="1" aria-label="Limpar filtro" style="border:0;background:none">✕</button></span>`).join("")}${data.errors?.length ? `<span>${data.errors.length} fontes fora do ar agora</span>` : ""}</div>`;
+}
+
+function listWithDivider(list) {
+  let out = "", divided = false;
+  for (const g of list) {
+    if (view === "latest" && prevVisit && !divided && g.newest <= prevVisit && out) {
+      out += '<div class="divider">Você parou aqui</div>'; divided = true;
+    }
+    out += card(g);
+  }
+  return out;
+}
+
+function hero(list) {
+  const picks = list.slice(0, 15).sort((a, b) => !!safeUrl(b.lead.image) - !!safeUrl(a.lead.image) || b.score - a.score).slice(0, 5);
+  if (!picks.length) return { html: "", ids: new Set() };
+  const html = `<section class="hero" aria-label="Destaques do momento">
+    <div class="rail" id="rail">${picks.map((g, i) => {
+      const img = safeUrl(g.lead.image);
+      return `<div class="slide" data-g="${esc(g.id)}" data-i="${i}">${img ? `<img src="${esc(img)}" alt="" referrerpolicy="no-referrer">` : ""}
+      <div class="shade"><div class="kicker">DESTAQUE ${i + 1} DE ${picks.length}${g.size > 1 ? ` · ${g.size} veículos` : ""}</div>
+      <h3>${esc(titleOf(g.lead))}</h3><div class="meta"><span class="src">${esc(g.lead.source)}</span><span>${timeAgo(g.lead.date)}</span></div></div></div>`;
+    }).join("")}</div>
+    <div class="nav"><button type="button" id="hPrev" aria-label="Destaque anterior">‹</button><div class="dots">${picks.map((_, i) => `<i class="${i ? "" : "on"}"></i>`).join("")}</div><button type="button" id="hNext" aria-label="Próximo destaque">›</button></div></section>`;
+  return { html, ids: new Set(picks.map((g) => g.id)) };
+}
+function wireHero() {
+  const rail = $("#rail"); if (!rail) return;
+  const slides = [...rail.children], dots = [...document.querySelectorAll(".hero .dots i")];
+  const at = () => Math.round(rail.scrollLeft / (slides[0].offsetWidth + 12));
+  const go = (d) => slides[Math.max(0, Math.min(slides.length - 1, at() + d))].scrollIntoView({ behavior: "smooth", block: "nearest", inline: "start" });
+  $("#hPrev").onclick = () => go(-1); $("#hNext").onclick = () => go(1);
+  rail.addEventListener("scroll", () => dots.forEach((d, i) => d.classList.toggle("on", i === at())), { passive: true });
+  rail.tabIndex = 0;
+  rail.addEventListener("keydown", (e) => { if (e.key === "ArrowLeft") go(-1); if (e.key === "ArrowRight") go(1); });
 }
 
 function render() {
-  const groups = buildGroups();
-  const feed = $("#feed");
-  feed.replaceChildren(...groups.slice(0, shown).map(card));
-  $("#more").hidden = groups.length <= shown;
-  const gen = data.generated ? new Date(data.generated).toLocaleString("pt-BR", { dateStyle: "short", timeStyle: "short" }) : "—";
-  $("#status").textContent = `${groups.length} histórias · atualizado em ${gen}` +
-    (data.errors?.length ? ` · ${data.errors.length} fontes fora do ar` : "");
+  byId.clear();
+  const main = $("#view");
+  document.querySelectorAll("#tabs button").forEach((b) => b.setAttribute("aria-selected", String(b.dataset.view === view && !follow)));
+  renderFollows();
+  if (view === "saved" && !follow && !searchActive()) return renderSaved(main);
+  if (view === "panorama" && !follow && !searchActive()) return renderPanorama(main);
+  const all = register(groups());
+  if (view === "sections" && !follow && !searchActive()) return renderSections(main, all);
+  if (view === "regions" && !follow && !searchActive()) return renderRegions(main, all);
+
+  const list = all.sort(view === "latest" || follow || searchActive() ? byTime : byScore);
+  let html = statusLine(list.length), rest = list;
+  if (view === "foryou" && !follow && !searchActive() && !filterCountry) {
+    const h = hero(list); html += h.html; rest = list.filter((g) => !h.ids.has(g.id));
+  }
+  current = list;
+  html += `<div class="feed">${listWithDivider(rest.slice(0, shown))}</div>`;
+  if (rest.length > shown) html += '<p style="text-align:center"><button type="button" class="btn" id="moreBtn">Mostrar mais</button></p>';
+  if (!list.length) html += '<p class="empty">Nada por aqui com esses filtros.</p>';
+  main.innerHTML = html;
+  renderedIds = new Set(list.map((g) => g.id));
+  wireHero();
+  $("#moreBtn")?.addEventListener("click", () => { shown += PAGE; render(); });
 }
 
-function chips(container, entries, get, set) {
-  container.replaceChildren(...Object.entries(entries).map(([k, label]) =>
-    el("button", { "aria-pressed": String(get() === k), onclick: () => { set(get() === k ? null : k); shown = PAGE; renderChips(); render(); } }, label)));
-}
-function renderChips() {
-  chips($("#topicChips"), TOPICS, () => filterTopic, (v) => (filterTopic = v));
-  chips($("#regionChips"), REGIONS, () => filterRegion, (v) => (filterRegion = v));
+function renderSections(main, all) {
+  const used = new Set(); let html = statusLine(all.length);
+  const order = Object.keys(TOPICS).sort((a, b) => activeTopics().includes(b) - activeTopics().includes(a));
+  current = [];
+  for (const t of order) {
+    const list = all.filter((g) => g.lead.topics.includes(t) && !used.has(g.id)).sort(byScore).slice(0, 4);
+    if (!list.length) continue;
+    list.forEach((g) => used.add(g.id)); current.push(...list);
+    const [lead, ...others] = list, img = safeUrl(lead.lead.image);
+    html += `<h2 class="sec">${TOPICS[t]}</h2><div class="section">
+      <div class="lead" data-g="${esc(lead.id)}">${img ? `<img src="${esc(img)}" alt="" loading="lazy" referrerpolicy="no-referrer">` : ""}
+        <div class="in"><h3>${esc(titleOf(lead.lead))}</h3>${lead.lead.summary ? `<p class="hint">${esc(lead.lead.summary)}</p>` : ""}
+        <div class="meta" style="padding:0"><span class="src">${esc(lead.lead.source)}</span><span>${timeAgo(lead.lead.date)}</span>${lead.size > 1 ? `<span class="more">+${lead.size - 1} veículos</span>` : ""}</div></div></div>
+      ${others.map((g) => card(g)).join("")}</div>`;
+  }
+  main.innerHTML = html;
 }
 
-function openSettings() {
-  $("#regionWeights").replaceChildren(...Object.entries(REGIONS).flatMap(([k, label]) => {
-    const out = el("output", {}, String(prefs.regionWeights[k]));
-    const input = el("input", { type: "range", min: "0", max: "1", step: "0.05", value: String(prefs.regionWeights[k]),
-      "data-region": k, oninput: (e) => (out.textContent = e.target.value) });
-    return [el("label", {}, label), input, out];
+function renderRegions(main, all) {
+  current = [];
+  main.innerHTML = statusLine(all.length) + `<div class="cols">${Object.keys(REGIONS).map((r) => {
+    const list = all.filter((g) => g.lead.regions.includes(r)).sort(byScore).slice(0, 8);
+    current.push(...list);
+    return `<section class="col"><h2>${FLAGS[r]} ${REGIONS[r]}</h2><div class="feed">${list.map((g) => card(g)).join("") || '<p class="empty">Sem histórias agora.</p>'}</div></section>`;
+  }).join("")}</div>`;
+}
+
+function renderSaved(main) {
+  const list = saved.filter((s) => !savedFolder || s.folder === savedFolder).sort((a, b) => b.savedAt - a.savedAt);
+  const gs = list.map((s) => ({ id: s.group[0].cluster, lead: s.group[0], items: s.group, size: new Set(s.group.map((i) => i.source)).size, score: 0, newest: Date.parse(s.group[0].date), note: s.note }));
+  register(gs); current = gs;
+  main.innerHTML = `<h2 class="sec">Salvas <small>${saved.length} matérias, disponíveis sem internet</small></h2>
+    <div class="folders"><button type="button" data-folder="" aria-pressed="${!savedFolder}">Todas</button>${folders.map((f) => `<button type="button" data-folder="${esc(f)}" aria-pressed="${savedFolder === f}">📁 ${esc(f)} (${saved.filter((s) => s.folder === f).length})</button>`).join("")}<button type="button" id="newFolder">+ Nova pasta</button></div>
+    <div class="feed">${gs.map((g) => card(g, { note: g.note, noNew: true })).join("") || '<p class="empty">Toque na ☆ de uma matéria para guardá-la aqui.</p>'}</div>`;
+  main.querySelectorAll("[data-folder]").forEach((b) => (b.onclick = () => { savedFolder = b.dataset.folder || null; render(); }));
+  $("#newFolder").onclick = () => {
+    const box = document.createElement("div");
+    box.className = "row"; box.innerHTML = '<input id="nf" type="text" placeholder="Nome da pasta" style="padding:8px;border-radius:10px;border:1px solid var(--line);font-size:16px"><button type="button" class="btn" id="nfOk">Criar</button>';
+    $("#newFolder").replaceWith(box); $("#nf").focus();
+    $("#nfOk").onclick = () => { const n = $("#nf").value.trim(); if (n && !folders.includes(n)) { folders.push(n); store.set("folders", folders); } render(); };
+  };
+}
+
+// ------------------------------------------------------------------ panorama: mapa, em alta, agenda
+function trending() {
+  const now = Date.now(), recent = new Map(), base = new Map();
+  for (const it of data.items.filter((i) => !isMuted(i))) {
+    const h = (now - Date.parse(it.date)) / 36e5;
+    const toks = new Set(fold(titleOf(it)).match(/[a-z][a-z0-9-]{3,}/g) || []);
+    for (const w of toks) { if (STOP.has(w)) continue; (h <= 6 ? recent : base).set(w, ((h <= 6 ? recent : base).get(w) || 0) + 1); }
+  }
+  return [...recent].filter(([, c]) => c >= 3).map(([w, c]) => ({ w, c, r: (c / 6 + 0.1) / ((base.get(w) || 0) / 42 + 0.1) }))
+    .sort((a, b) => b.r * Math.log(b.c + 1) - a.r * Math.log(a.c + 1)).slice(0, 10);
+}
+
+function renderPanorama(main) {
+  const tr = trending(), max = Math.max(1, ...tr.map((t) => t.r));
+  const today = new Date(); today.setHours(0, 0, 0, 0);
+  const upcoming = events.filter((e) => new Date(e.date + "T12:00:00") >= today).slice(0, 8);
+  const week = [...Array(7)].map((_, i) => new Date(today.getTime() + i * DAY));
+  const key = (d) => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
+  main.innerHTML = `<div class="pano">
+    <section class="box"><h2>Onde estão as notícias</h2><p class="hint">Países citados nas matérias das últimas 48 horas. Toque num país para ver as histórias dele.</p>
+      <svg id="map" role="img" aria-label="Mapa-múndi com o volume de notícias por país"></svg>
+      <div class="scale"><span>poucas</span><i></i><span>muitas</span></div><p class="hint" id="mapMsg"></p></section>
+    <div style="display:grid;gap:16px">
+      <section class="box"><h2>Assuntos em alta</h2><p class="hint">Palavras que mais cresceram nas últimas 6 horas. Toque para buscar.</p>
+        <div class="trend">${tr.map((t) => `<button type="button" data-term="${esc(t.w)}"><span>${esc(t.w)}</span><span class="b" style="width:${Math.max(6, (t.r / max) * 100)}%"></span><span class="x">${t.c}×</span></button>`).join("") || '<p class="hint">Ainda sem dados suficientes.</p>'}</div></section>
+      <section class="box"><h2>Agenda</h2><p class="hint">Decisões de juros e eventos que movem seus temas.</p>
+        <div class="week">${week.map((d) => `<div class="${d.getTime() === today.getTime() ? "today" : ""}">${d.toLocaleDateString("pt-BR", { weekday: "short" })}<br><b>${d.getDate()}</b>${events.filter((e) => e.date === key(d)).map((e) => `<i class="dot-${esc(e.region)}" title="${esc(e.title)}"></i>`).join("")}</div>`).join("")}</div>
+        ${upcoming.map((e) => `<div class="ev"><b>${new Date(e.date + "T12:00:00").toLocaleDateString("pt-BR", { day: "2-digit", month: "short" })}</b><div>${FLAGS[e.region] || ""} ${safeUrl(e.url) ? `<a href="${esc(e.url)}" target="_blank" rel="noopener">${esc(e.title)}</a>` : esc(e.title)}</div></div>`).join("") || '<p class="hint">Sem eventos próximos na agenda.</p>'}
+      </section>
+    </div></div>`;
+  main.querySelectorAll("[data-term]").forEach((b) => (b.onclick = () => openSearch(b.dataset.term)));
+  drawMap();
+}
+
+let mapLibs = null;
+function loadScript(src) { return new Promise((ok, fail) => { const s = document.createElement("script"); s.src = src; s.onload = ok; s.onerror = fail; document.head.append(s); }); }
+async function drawMap() {
+  const svg = $("#map"); if (!svg) return;
+  try {
+    if (!mapLibs) {
+      $("#mapMsg").textContent = "Carregando o mapa…";
+      await loadScript("https://cdn.jsdelivr.net/npm/d3@7.9.0/dist/d3.min.js");
+      await loadScript("https://cdn.jsdelivr.net/npm/topojson-client@3.1.0/dist/topojson-client.min.js");
+      const topo = await (await fetch("https://cdn.jsdelivr.net/npm/world-atlas@2.0.2/countries-110m.json")).json();
+      mapLibs = topojson.feature(topo, topo.objects.countries).features.filter((f) => f.id !== "010");
+    }
+    $("#mapMsg").textContent = "";
+    const counts = {};
+    for (const it of data.items) if (!isMuted(it)) for (const c of it.countries || []) counts[c] = (counts[c] || 0) + 1;
+    const max = Math.max(1, ...Object.values(counts));
+    const color = d3.scaleSequentialLog([1, max], d3.interpolateRgbBasis(["#dfe7ff", "#3b4fd8", "#e8452c"]));
+    const w = svg.clientWidth || 600, h = w / 2;
+    const proj = d3.geoEqualEarth().fitSize([w, h], { type: "FeatureCollection", features: mapLibs });
+    const path = d3.geoPath(proj);
+    svg.setAttribute("viewBox", `0 0 ${w} ${h}`);
+    svg.innerHTML = mapLibs.map((f) => {
+      const id = String(f.id).padStart(3, "0"), n = counts[id] || 0;
+      return `<path d="${path(f)}" data-id="${id}" data-name="${esc(f.properties.name)}" fill="${n ? color(n) : "var(--chip)"}"><title>${esc(f.properties.name)}: ${n} matérias</title></path>`;
+    }).join("");
+    svg.querySelectorAll("path").forEach((p) => (p.onclick = () => {
+      if (!counts[p.dataset.id]) return;
+      filterCountry = { id: p.dataset.id, name: p.dataset.name }; view = "foryou"; shown = PAGE; render(); scrollTo(0, 0);
+    }));
+  } catch {
+    $("#mapMsg").textContent = "Não consegui carregar o mapa agora (precisa de internet).";
+  }
+}
+
+// ------------------------------------------------------------------ seguir assuntos
+function renderFollows() {
+  const el = $("#follows");
+  const counts = prefs.follows.map((f) => data.items.filter((it) => !isMuted(it) && hasTerm(textOf(it), f) && Date.parse(it.date) > prevVisit).length);
+  el.innerHTML = prefs.follows.map((f, i) => `<button type="button" data-follow="${esc(f)}" aria-pressed="${follow === f}">${esc(f)}${counts[i] ? `<span class="n">${counts[i]}</span>` : ""}</button>`).join("")
+    + `<button type="button" id="addFollow">+ Seguir assunto</button>`;
+  el.querySelectorAll("[data-follow]").forEach((b) => (b.onclick = () => { follow = follow === b.dataset.follow ? null : b.dataset.follow; shown = PAGE; render(); }));
+  el.querySelector("#addFollow").onclick = () => {
+    el.querySelector("#addFollow").outerHTML = '<input id="fIn" type="text" placeholder="ex.: Petrobras" style="border-radius:999px;border:0;padding:6px 12px;font-size:16px;width:12rem">';
+    const i = $("#fIn"); i.focus();
+    const done = () => { const v = i.value.trim(); if (v && !prefs.follows.includes(v)) { prefs.follows.push(v); savePrefs(); follow = v; } render(); };
+    i.addEventListener("keydown", (e) => { if (e.key === "Enter") done(); if (e.key === "Escape") render(); });
+    i.addEventListener("blur", done);
+  };
+}
+
+// ------------------------------------------------------------------ prévia
+function openPreview(id) {
+  const g = byId.get(id); if (!g) return;
+  markRead(id);
+  const it = g.lead, img = safeUrl(it.image);
+  const regions = {};
+  for (const i of g.items) for (const r of (i.regions.length ? i.regions : ["OUTRA"])) (regions[r] = regions[r] || []).push(i);
+  const timeline = [...g.items].sort((a, b) => Date.parse(a.date) - Date.parse(b.date));
+  $("#sheetBody").innerHTML = `<button type="button" class="close" id="sheetClose" aria-label="Fechar">✕</button>
+    ${img ? `<img class="big" src="${esc(img)}" alt="" referrerpolicy="no-referrer">` : ""}
+    <div class="in"><div class="meta" style="padding:0"><span class="src">${esc(it.source)}</span><span>${hhmm(it.date)}</span>${toneBar(it.tone)}</div>
+    <h2>${esc(titleOf(it))}</h2>${it.titleEn && it.titleEn !== it.title ? `<p class="hint">Original: ${esc(it.title)}</p>` : ""}
+    ${it.summary ? `<p>${esc(it.summary)}</p>` : '<p class="hint">Este veículo não mandou resumo.</p>'}
+    <div class="btns">${safeUrl(it.url) ? `<a class="btn primary" href="${esc(it.url)}" target="_blank" rel="noopener">Ler no site ↗</a>` : ""}
+      <button type="button" class="btn" data-sheet="save">${isSaved(id) ? "★ Salva" : "☆ Salvar"}</button>
+      <button type="button" class="btn" data-sheet="folder">📁 Pasta e nota</button>
+      <button type="button" class="btn" data-sheet="listen">🔊 Ouvir</button></div>
+    ${g.items.length > 1 ? `<h3>Como cada região contou</h3><div class="cmp">${Object.entries(regions).map(([r, list]) => `<div class="rg"><b>${FLAGS[r] || "🌐"} ${REGIONS[r] || "Outras"}</b><div>${list.map((i) => `<a href="${esc(safeUrl(i.url) || "#")}" target="_blank" rel="noopener">${esc(titleOf(i))} <small>${esc(i.source)} ${toneBar(i.tone)}</small></a>`).join("")}</div></div>`).join("")}</div>
+    <h3>Linha do tempo</h3><ol class="tl">${timeline.map((i) => `<li><time>${hhmm(i.date)} · ${esc(i.source)}</time><a href="${esc(safeUrl(i.url) || "#")}" target="_blank" rel="noopener">${esc(titleOf(i))}</a></li>`).join("")}</ol>` : '<p class="hint">Só este veículo publicou esta história até agora.</p>'}
+    </div>`;
+  const dlg = $("#sheet"); if (!dlg.open) dlg.showModal();
+  $("#sheetClose").onclick = () => dlg.close();
+  dlg.querySelectorAll("[data-sheet]").forEach((b) => (b.onclick = () => {
+    const a = b.dataset.sheet;
+    if (a === "save") { toggleSave(id); openPreview(id); }
+    if (a === "folder") openFolder(id);
+    if (a === "listen") speakList([g], 0);
   }));
-  $("#topicToggles").replaceChildren(...Object.entries(TOPICS).map(([k, label]) =>
-    el("label", {}, Object.assign(el("input", { type: "checkbox", "data-topic": k }), { checked: prefs.topics.includes(k) }), " ", label)));
-  const sources = [...new Set(data.items.map(sourceKey))].sort();
-  $("#sourceToggles").replaceChildren(...sources.map((s) =>
-    el("label", {}, Object.assign(el("input", { type: "checkbox", "data-source": s }), { checked: !prefs.hiddenSources.includes(s) }), " ", s)));
-  $("#boost").value = prefs.boost;
-  $("#mute").value = prefs.mute;
+}
+$("#sheet").addEventListener("click", (e) => { if (e.target === $("#sheet")) $("#sheet").close(); });
+
+function markRead(id) {
+  readIds.add(id);
+  store.set("read", [...readIds].slice(-3000));
+}
+
+// ------------------------------------------------------------------ salvar e pastas
+function toggleSave(id) {
+  const i = saved.findIndex((s) => s.group[0].cluster === id);
+  if (i >= 0) { const [old] = saved.splice(i, 1); store.set("saved", saved); toast("Removida das salvas", () => { saved.push(old); store.set("saved", saved); render(); }); }
+  else { const g = byId.get(id); if (!g) return; saved.push({ group: g.items.slice(0, 12), folder: null, note: "", savedAt: Date.now() }); store.set("saved", saved); toast("Salva para ler depois"); }
+  render();
+}
+function openFolder(id) {
+  if (!isSaved(id)) toggleSave(id);
+  const s = saved.find((x) => x.group[0].cluster === id);
+  $("#folderSel").innerHTML = '<option value="">Sem pasta</option>' + folders.map((f) => `<option ${s.folder === f ? "selected" : ""}>${esc(f)}</option>`).join("");
+  $("#folderNew").value = ""; $("#folderNote").value = s.note || "";
+  const dlg = $("#folderDlg");
+  dlg.onclose = () => {
+    if (dlg.returnValue !== "ok") return;
+    const nf = $("#folderNew").value.trim();
+    if (nf && !folders.includes(nf)) { folders.push(nf); store.set("folders", folders); }
+    s.folder = nf || $("#folderSel").value || null; s.note = $("#folderNote").value.trim();
+    store.set("saved", saved); toast(s.folder ? `Guardada em ${s.folder}` : "Anotação salva"); render();
+  };
+  dlg.showModal();
+}
+
+// ------------------------------------------------------------------ menu ⋯ (mais/menos, esconder, silenciar)
+function learn(g, delta) {
+  const L = prefs.learn, src = sourceKey(g.lead);
+  const clamp = (v) => Math.max(-0.6, Math.min(0.6, v));
+  L.sources[src] = clamp((L.sources[src] || 0) + delta);
+  for (const t of g.lead.topics) L.topics[t] = clamp((L.topics[t] || 0) + delta / 2);
+  savePrefs();
+}
+function hideStory(g) {
+  prefs.hiddenClusters[g.id] = Date.now() + 3 * DAY; savePrefs(); render();
+  toast("História escondida", () => { delete prefs.hiddenClusters[g.id]; savePrefs(); render(); });
+}
+function muteSource(g, ms) {
+  const s = sourceKey(g.lead), before = prefs.mutedSources[s];
+  prefs.mutedSources[s] = ms ? Date.now() + ms : 0; savePrefs(); render();
+  toast(`${s} silenciado${ms ? ` por ${ms === DAY ? "24 horas" : "7 dias"}` : ""}`, () => { if (before === undefined) delete prefs.mutedSources[s]; else prefs.mutedSources[s] = before; savePrefs(); render(); });
+}
+function openMenu(btn, g) {
+  const m = $("#menu"), src = sourceKey(g.lead);
+  m.innerHTML = `<button type="button" data-m="more">👍 Mais como esta</button><button type="button" data-m="less">👎 Menos como esta</button><hr>
+    <button type="button" data-m="hide">Esconder esta história</button>
+    <button type="button" data-m="m1">Silenciar ${esc(src)} por 24 h</button><button type="button" data-m="m7">Silenciar ${esc(src)} por 7 dias</button><button type="button" data-m="m0">Silenciar ${esc(src)} sempre</button><hr>
+    <button type="button" data-m="folder">📁 Salvar em pasta…</button><button type="button" data-m="listen">🔊 Ouvir</button>`;
+  m.hidden = false;
+  const r = btn.getBoundingClientRect();
+  m.style.top = Math.min(innerHeight - m.offsetHeight - 10, r.bottom + 4) + "px";
+  m.style.left = Math.max(10, Math.min(innerWidth - m.offsetWidth - 10, r.right - m.offsetWidth)) + "px";
+  m.querySelector("button").focus();
+  m.onclick = (e) => {
+    const a = e.target.closest("[data-m]")?.dataset.m; if (!a) return;
+    m.hidden = true;
+    if (a === "more") { learn(g, 0.15); toast("Vou mostrar mais histórias assim"); render(); }
+    if (a === "less") { learn(g, -0.15); toast("Vou mostrar menos histórias assim", () => { learn(g, 0.15); render(); }); render(); }
+    if (a === "hide") hideStory(g);
+    if (a === "m1") muteSource(g, DAY); if (a === "m7") muteSource(g, 7 * DAY); if (a === "m0") muteSource(g, 0);
+    if (a === "folder") openFolder(g.id);
+    if (a === "listen") speakList([g], 0);
+  };
+}
+document.addEventListener("click", (e) => { if (!$("#menu").hidden && !e.target.closest("#menu") && !e.target.closest('[data-act="menu"]')) $("#menu").hidden = true; });
+document.addEventListener("keydown", (e) => { if (e.key === "Escape") $("#menu").hidden = true; });
+
+// cliques nos cartões
+$("#view").addEventListener("click", (e) => {
+  if (e.target.closest("[data-clear]")) { filterCountry = null; follow = null; closeSearch(); render(); return; }
+  const host = e.target.closest("[data-g]"); if (!host) return;
+  const id = host.dataset.g, g = byId.get(id);
+  const act = e.target.closest("[data-act]")?.dataset.act;
+  if (act === "save") return toggleSave(id);
+  if (act === "menu") return openMenu(e.target.closest("button"), g);
+  if (e.target.closest("a") && (e.ctrlKey || e.metaKey || e.button === 1)) { markRead(id); return; }
+  e.preventDefault();
+  openPreview(id);
+});
+// deslizar o cartão para a esquerda esconde a história
+let sw = null;
+$("#view").addEventListener("touchstart", (e) => { const c = e.target.closest(".card"); if (c) sw = { c, x: e.touches[0].clientX, y: e.touches[0].clientY }; }, { passive: true });
+$("#view").addEventListener("touchmove", (e) => {
+  if (!sw) return; const dx = e.touches[0].clientX - sw.x, dy = Math.abs(e.touches[0].clientY - sw.y);
+  if (dy > 30) { sw.c.style.transform = ""; sw = null; return; }
+  if (dx < -10) sw.c.style.transform = `translateX(${dx}px)`;
+}, { passive: true });
+$("#view").addEventListener("touchend", (e) => {
+  if (!sw) return; const dx = e.changedTouches[0].clientX - sw.x, c = sw.c; sw = null;
+  if (dx < -110 && byId.get(c.dataset.g)) hideStory(byId.get(c.dataset.g)); else c.style.transform = "";
+});
+
+// ------------------------------------------------------------------ ouvir
+const synth = window.speechSynthesis;
+let queue = [], qi = 0, rate = 1, playing = false;
+function speakList(list, i) {
+  if (!synth) return toast("Este navegador não lê em voz alta.");
+  queue = list; qi = i; playing = true; $("#player").hidden = false; speak();
+}
+function speak() {
+  synth.cancel();
+  const g = queue[qi]; if (!g) return stopPlayer();
+  const it = g.lead, u = new SpeechSynthesisUtterance(`${titleOf(it)}. ${it.summary || ""}. Fonte: ${it.source}.`);
+  u.lang = it.lang === "pt" ? "pt-BR" : "en-US"; u.rate = rate;
+  u.onend = () => { if (playing) { qi++; speak(); } };
+  $("#pTitle").textContent = `${qi + 1}/${queue.length} · ${titleOf(it)}`;
+  $("#pPlay").textContent = "⏸";
+  synth.speak(u);
+}
+function stopPlayer() { playing = false; synth?.cancel(); $("#player").hidden = true; }
+$("#pPlay").onclick = () => {
+  if (synth.speaking && !synth.paused) { synth.pause(); $("#pPlay").textContent = "▶"; }
+  else if (synth.paused) { synth.resume(); $("#pPlay").textContent = "⏸"; } else speak();
+};
+$("#pNext").onclick = () => { qi = Math.min(queue.length - 1, qi + 1); speak(); };
+$("#pPrev").onclick = () => { qi = Math.max(0, qi - 1); speak(); };
+$("#pSpeed").onclick = () => { rate = rate >= 2 ? 1 : rate === 1 ? 1.25 : rate === 1.25 ? 1.5 : 2; $("#pSpeed").textContent = `${String(rate).replace(".", ",")}x`; speak(); };
+$("#pClose").onclick = stopPlayer;
+$("#listenBtn").onclick = () => (playing ? stopPlayer() : speakList((current.length ? current : groups().sort(byScore)).slice(0, 20), 0));
+
+// ------------------------------------------------------------------ busca
+function openSearch(term) {
+  $("#searchPanel").hidden = false; $("#searchBtn").setAttribute("aria-pressed", "true");
+  if (term !== undefined) $("#q").value = term;
+  $("#q").focus(); shown = PAGE; render();
+}
+function closeSearch() {
+  $("#searchPanel").hidden = true; $("#searchBtn").setAttribute("aria-pressed", "false");
+  $("#q").value = ""; $("#qPeriod").value = ""; $("#qSource").value = ""; $("#qLang").value = "";
+}
+$("#searchBtn").onclick = () => { if ($("#searchPanel").hidden) openSearch(); else { closeSearch(); render(); } };
+let qt;
+["#q", "#qPeriod", "#qSource", "#qLang"].forEach((s) => $(s).addEventListener("input", () => { clearTimeout(qt); qt = setTimeout(() => { shown = PAGE; render(); }, 200); }));
+function fillSources() {
+  const cur = $("#qSource").value;
+  const list = [...new Set(data.items.map(sourceKey))].sort();
+  $("#qSource").innerHTML = '<option value="">Todos os veículos</option>' + list.map((s) => `<option ${s === cur ? "selected" : ""}>${esc(s)}</option>`).join("");
+}
+
+// ------------------------------------------------------------------ filtros, abas, modos, aparência
+function chips() {
+  const mk = (box, entries, get, set) => {
+    box.innerHTML = Object.entries(entries).map(([k, label]) => `<button type="button" data-k="${k}" aria-pressed="${get() === k}">${label}</button>`).join("");
+    box.querySelectorAll("button").forEach((b) => (b.onclick = () => { set(get() === b.dataset.k ? null : b.dataset.k); shown = PAGE; chips(); render(); }));
+  };
+  mk($("#topicChips"), TOPICS, () => filterTopic, (v) => (filterTopic = v));
+  mk($("#regionChips"), Object.fromEntries(Object.entries(REGIONS).map(([k, v]) => [k, `${FLAGS[k]} ${v}`])), () => filterRegion, (v) => (filterRegion = v));
+}
+document.querySelectorAll("#tabs button").forEach((b) => (b.onclick = () => { view = b.dataset.view; follow = null; shown = PAGE; render(); scrollTo(0, 0); }));
+$("#modeBtn").onclick = (e) => {
+  const m = $("#menu");
+  m.innerHTML = Object.entries(MODES).map(([k, v]) => `<button type="button" data-mode="${k}">${v.icon} ${v.label}${prefs.mode === k ? " ✓" : ""}</button>`).join("");
+  m.hidden = false; const r = e.target.getBoundingClientRect();
+  m.style.top = r.bottom + 6 + "px"; m.style.left = Math.max(10, r.left) + "px";
+  m.onclick = (ev) => { const k = ev.target.closest("[data-mode]")?.dataset.mode; if (!k) return; prefs.mode = k; savePrefs(); m.hidden = true; applyLook(); render(); };
+};
+function applyLook() {
+  const root = document.documentElement;
+  if (prefs.theme === "auto") delete root.dataset.theme; else root.dataset.theme = prefs.theme;
+  root.style.setProperty("--fs", prefs.fontScale);
+  document.body.classList.toggle("compact", prefs.density === "compact");
+  $("#densityBtn").setAttribute("aria-pressed", String(prefs.density === "compact"));
+  $("#modeBtn").textContent = `${MODES[prefs.mode].icon} ${MODES[prefs.mode].label} ▾`;
+  document.querySelector('meta[name="theme-color"]').content = "#0b1433";
+}
+$("#densityBtn").onclick = () => { prefs.density = prefs.density === "compact" ? "comfy" : "compact"; savePrefs(); applyLook(); };
+
+// ------------------------------------------------------------------ configurações
+function openSettings() {
+  const seg = (id, val) => document.querySelectorAll(`#${id} button`).forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.v === String(val))));
+  seg("themeSeg", prefs.theme); seg("fontSeg", prefs.fontScale);
+  document.querySelectorAll("#themeSeg button").forEach((b) => (b.onclick = () => { prefs.theme = b.dataset.v; applyLook(); seg("themeSeg", prefs.theme); }));
+  document.querySelectorAll("#fontSeg button").forEach((b) => (b.onclick = () => { prefs.fontScale = +b.dataset.v; applyLook(); seg("fontSeg", prefs.fontScale); }));
+  $("#regionWeights").innerHTML = Object.entries(REGIONS).map(([k, label]) => `<label for="w-${k}">${FLAGS[k]} ${label}</label><input id="w-${k}" type="range" min="0" max="1" step="0.05" value="${prefs.regionWeights[k]}" data-region="${k}"><output>${prefs.regionWeights[k]}</output>`).join("");
+  $("#regionWeights").oninput = (e) => { if (e.target.dataset.region) e.target.nextElementSibling.textContent = e.target.value; };
+  $("#topicToggles").innerHTML = Object.entries(TOPICS).map(([k, l]) => `<label><input type="checkbox" data-topic="${k}" ${prefs.topics.includes(k) ? "checked" : ""}> ${l}</label>`).join("");
+  const sources = [...new Set(data.items.map(sourceKey).concat(Object.keys(prefs.mutedSources)))].sort();
+  $("#sourceToggles").innerHTML = sources.map((s) => {
+    const m = prefs.mutedSources[s], until = m ? ` (volta ${new Date(m).toLocaleDateString("pt-BR")})` : "";
+    return `<label><input type="checkbox" data-source="${esc(s)}" ${m === 0 || (m && m > Date.now()) ? "" : "checked"}> ${esc(s)}${m > Date.now() ? until : ""}</label>`;
+  }).join("");
+  $("#boost").value = prefs.boost; $("#mute").value = prefs.mute;
+  const L = prefs.learn, fav = Object.entries(L.sources).filter(([, v]) => v > 0).map(([k]) => k), less = Object.entries(L.sources).filter(([, v]) => v < 0).map(([k]) => k);
+  $("#learnInfo").textContent = fav.length || less.length ? `Prefere: ${fav.join(", ") || "nada ainda"}. Menos: ${less.join(", ") || "nada ainda"}.` : "Use 👍 e 👎 no menu ⋯ das matérias para ensinar o ranking.";
+  $("#learnReset").onclick = () => { prefs.learn = { sources: {}, topics: {} }; savePrefs(); $("#learnInfo").textContent = "Esqueci tudo o que tinha aprendido."; };
   $("#settings").showModal();
 }
-
 $("#settings").addEventListener("close", () => {
   const rv = $("#settings").returnValue;
-  if (rv === "reset") prefs = structuredClone(DEFAULTS);
+  if (rv === "reset") { const keep = { follows: prefs.follows, onboarded: true }; prefs = { ...structuredClone(DEFAULTS), ...keep }; }
   else if (rv === "ok") {
     document.querySelectorAll("[data-region]").forEach((i) => (prefs.regionWeights[i.dataset.region] = +i.value));
     prefs.topics = [...document.querySelectorAll("[data-topic]:checked")].map((i) => i.dataset.topic);
-    prefs.hiddenSources = [...document.querySelectorAll("[data-source]")].filter((i) => !i.checked).map((i) => i.dataset.source);
-    prefs.boost = $("#boost").value;
-    prefs.mute = $("#mute").value;
-  } else return;
-  savePrefs();
-  render();
-});
-
-async function load() {
-  try {
-    const r = await fetch(`data/feed.json?t=${Date.now()}`, { cache: "no-store" });
-    data = await r.json();
-  } catch (e) {
-    if (!data.items.length) $("#status").textContent = "Sem conexão e sem cópia salva do feed.";
-    return;
+    document.querySelectorAll("[data-source]").forEach((i) => {
+      const s = i.dataset.source, m = prefs.mutedSources[s];
+      if (i.checked) delete prefs.mutedSources[s]; else if (!(m > Date.now())) prefs.mutedSources[s] = 0;
+    });
+    prefs.boost = $("#boost").value; prefs.mute = $("#mute").value;
   }
-  render();
+  savePrefs(); applyLook(); render();
+});
+$("#settingsBtn").onclick = openSettings;
+
+// ------------------------------------------------------------------ primeira configuração
+function onboarding() {
+  const f = $("#obForm"); let step = 0;
+  const follows = new Set(prefs.follows);
+  const suggestions = ["Selic", "Petrobras", "Federal Reserve", "BCE", "Taiwan", "Ucrânia", "Inteligência artificial", "Eleições"];
+  const draw = () => {
+    const steps = `<div class="ob-steps">${[0, 1, 2].map((i) => `<i class="${i <= step ? "on" : ""}"></i>`).join("")}</div>`;
+    if (step === 0) f.innerHTML = `${steps}<h2>Bem-vindo ao Radar</h2><p class="hint">Quais temas você quer acompanhar?</p><div class="big-chips">${Object.entries(TOPICS).map(([k, l]) => `<label><input type="checkbox" data-ob-topic="${k}" ${prefs.topics.includes(k) ? "checked" : ""}> ${l}</label>`).join("")}</div>`;
+    if (step === 1) f.innerHTML = `${steps}<h2>Quanto pesa cada região?</h2><p class="hint">Mais à direita, mais espaço no seu feed.</p><div class="weights">${Object.entries(REGIONS).map(([k, l]) => `<label for="ob-${k}">${FLAGS[k]} ${l}</label><input id="ob-${k}" type="range" min="0" max="1" step="0.05" value="${prefs.regionWeights[k]}" data-ob-region="${k}"><output>${prefs.regionWeights[k]}</output>`).join("")}</div>`;
+    if (step === 2) f.innerHTML = `${steps}<h2>Quer seguir algum assunto?</h2><p class="hint">Cada um vira uma aba com o número de novidades. Dá para mudar depois.</p><div class="big-chips">${suggestions.map((s) => `<label><input type="checkbox" data-ob-follow="${esc(s)}" ${follows.has(s) ? "checked" : ""}> ${esc(s)}</label>`).join("")}</div>`;
+    f.innerHTML += `<div class="actions"><button type="button" id="obBack" ${step ? "" : "hidden"}>Voltar</button><button type="button" class="primary" id="obNext">${step === 2 ? "Começar" : "Continuar"}</button></div>`;
+    f.oninput = (e) => { if (e.target.dataset.obRegion) e.target.nextElementSibling.textContent = e.target.value; };
+    $("#obBack").onclick = () => { collect(); step--; draw(); };
+    $("#obNext").onclick = () => { collect(); if (step < 2) { step++; draw(); } else finish(); };
+  };
+  const collect = () => {
+    if (step === 0) { const t = [...f.querySelectorAll("[data-ob-topic]:checked")].map((i) => i.dataset.obTopic); prefs.topics = t.length ? t : Object.keys(TOPICS); }
+    if (step === 1) f.querySelectorAll("[data-ob-region]").forEach((i) => (prefs.regionWeights[i.dataset.obRegion] = +i.value));
+    if (step === 2) { follows.clear(); f.querySelectorAll("[data-ob-follow]:checked").forEach((i) => follows.add(i.dataset.obFollow)); }
+  };
+  const finish = () => { prefs.follows = [...follows]; prefs.onboarded = true; savePrefs(); $("#onboard").close(); render(); };
+  $("#onboard").addEventListener("cancel", () => { prefs.onboarded = true; savePrefs(); });
+  draw(); $("#onboard").showModal();
 }
 
-document.querySelectorAll(".tabs button").forEach((b) => b.addEventListener("click", () => {
-  view = b.dataset.view; shown = PAGE;
-  document.querySelectorAll(".tabs button").forEach((x) => x.setAttribute("aria-selected", String(x === b)));
-  render();
-}));
-$("#openSettings").addEventListener("click", openSettings);
-$("#more").addEventListener("click", () => { shown += PAGE; render(); });
-let t;
-$("#search").addEventListener("input", (e) => { clearTimeout(t); t = setTimeout(() => { query = e.target.value.trim(); shown = PAGE; render(); }, 200); });
-document.addEventListener("visibilitychange", () => { if (!document.hidden) load(); });
-setInterval(load, 10 * 60 * 1000);
+// ------------------------------------------------------------------ faixa de mercado
+function renderTicker() {
+  const q = markets?.quotes; const el = $("#ticker");
+  if (!q?.length) { el.hidden = true; return; }
+  const fmt = (x) => x.price.toLocaleString("pt-BR", { maximumFractionDigits: x.price > 1000 ? 0 : 2 });
+  const one = q.map((x) => `<span><b>${esc(x.name)}</b> ${x.unit === "R$" || x.unit === "US$" ? esc(x.unit) + " " : ""}${fmt(x)}${x.unit === "%" ? "%" : ""} <span class="${x.change >= 0 ? "up" : "down"}">${x.change >= 0 ? "▲" : "▼"} ${Math.abs(x.change).toLocaleString("pt-BR", { maximumFractionDigits: 2 })}%</span></span>`).join("");
+  el.querySelector(".track").innerHTML = one + one;
+  el.title = `Cotações com atraso de cerca de 15 min · ${markets.generated ? hhmm(markets.generated) : ""}`;
+  el.hidden = false;
+}
+
+// ------------------------------------------------------------------ carregar e atualizar
+async function getJSON(url) { const r = await fetch(`${url}?t=${Date.now()}`, { cache: "no-store" }); if (!r.ok) throw new Error(r.status); return r.json(); }
+async function load(manual = false) {
+  try {
+    const fresh = await getJSON("data/feed.json");
+    const before = renderedIds;
+    data = fresh; fillSources();
+    if (!manual && before.size && document.querySelector(".card")) {
+      const n = groups().filter((g) => !before.has(g.id)).length;
+      if (n) { const p = $("#newPill"); p.textContent = `↑ ${n} ${n > 1 ? "novas" : "nova"}`; p.hidden = false; return; }
+    }
+    render();
+  } catch { if (!data.items.length) $("#view").innerHTML = '<p class="empty">Sem conexão e sem cópia salva do feed.</p>'; }
+}
+$("#newPill").onclick = () => { $("#newPill").hidden = true; render(); scrollTo({ top: 0, behavior: "smooth" }); };
+async function loadExtras() {
+  try { markets = await getJSON("data/markets.json"); renderTicker(); } catch {}
+  try { events = (await getJSON("events.json")).events.sort((a, b) => a.date.localeCompare(b.date)); } catch {}
+}
+
+// puxar para atualizar
+let pull = null;
+addEventListener("touchstart", (e) => { if (scrollY <= 0 && !e.target.closest(".top,.rail,dialog")) pull = { y: e.touches[0].clientY, d: 0 }; }, { passive: true });
+addEventListener("touchmove", (e) => { if (!pull) return; pull.d = e.touches[0].clientY - pull.y; $("#ptr").classList.toggle("show", pull.d > 70); }, { passive: true });
+addEventListener("touchend", async () => {
+  if (!pull) return; const go = pull.d > 70; pull = null;
+  if (!go) return $("#ptr").classList.remove("show");
+  $("#ptr").classList.add("spin"); $("#newPill").hidden = true;
+  await Promise.all([load(true), loadExtras()]);
+  $("#ptr").classList.remove("spin", "show"); toast("Feed atualizado");
+});
+
+// o topo encolhe ao rolar para baixo e volta ao rolar para cima
+let lastY = 0;
+addEventListener("scroll", () => {
+  const y = scrollY, top = $(".top");
+  if (y > 160 && y > lastY + 6) top.classList.add("collapsed");
+  else if (y < lastY - 6 || y < 80) top.classList.remove("collapsed");
+  lastY = y;
+}, { passive: true });
+
+// última visita: grava ao sair, para a próxima vez saber o que é novo
+const stamp = () => store.set("lastVisit", Date.now());
+addEventListener("pagehide", stamp);
+document.addEventListener("visibilitychange", () => { if (document.hidden) stamp(); else { load(); loadExtras(); } });
+setInterval(() => { load(); loadExtras(); }, 5 * 60 * 1000);
+document.addEventListener("error", (e) => { if (e.target.tagName === "IMG") e.target.remove(); }, true);
 
 if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js").catch(() => {});
-renderChips();
-load();
+applyLook(); chips();
+load().then(() => { if (!prefs.onboarded) onboarding(); });
+loadExtras();
