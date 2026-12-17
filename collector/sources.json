@@ -1,0 +1,529 @@
+{
+ "_comment": "Fontes RSS. region: BR, US, EU, EUROPE, CN, RU, JP, GLOBAL. lang: pt, en ou outro (outros sao traduzidos para ingles). topics: dica de tema da secao do feed. Lista conforme a selecao do Enzo em 2026-12-17.",
+ "rss": [
+  {
+   "name": "Folha - Mercado",
+   "url": "https://feeds.folha.uol.com.br/mercado/rss091.xml",
+   "region": "BR",
+   "lang": "pt",
+   "topics": [
+    "economia",
+    "financas"
+   ]
+  },
+  {
+   "name": "Folha - Poder",
+   "url": "https://feeds.folha.uol.com.br/poder/rss091.xml",
+   "region": "BR",
+   "lang": "pt",
+   "topics": [
+    "politica"
+   ]
+  },
+  {
+   "name": "Folha - Mundo",
+   "url": "https://feeds.folha.uol.com.br/mundo/rss091.xml",
+   "region": "GLOBAL",
+   "lang": "pt",
+   "topics": [
+    "geopolitica"
+   ]
+  },
+  {
+   "name": "Folha - Ciencia",
+   "url": "https://feeds.folha.uol.com.br/ciencia/rss091.xml",
+   "region": "BR",
+   "lang": "pt",
+   "topics": [
+    "ciencia"
+   ]
+  },
+  {
+   "name": "Folha - Tec",
+   "url": "https://feeds.folha.uol.com.br/tec/rss091.xml",
+   "region": "BR",
+   "lang": "pt",
+   "topics": [
+    "tecnologia"
+   ]
+  },
+  {
+   "name": "G1 - Economia",
+   "url": "https://g1.globo.com/rss/g1/economia/",
+   "region": "BR",
+   "lang": "pt",
+   "topics": [
+    "economia"
+   ]
+  },
+  {
+   "name": "G1 - Politica",
+   "url": "https://g1.globo.com/rss/g1/politica/",
+   "region": "BR",
+   "lang": "pt",
+   "topics": [
+    "politica"
+   ]
+  },
+  {
+   "name": "InfoMoney",
+   "url": "https://www.infomoney.com.br/feed/",
+   "region": "BR",
+   "lang": "pt",
+   "topics": [
+    "financas"
+   ]
+  },
+  {
+   "name": "NYT - Business",
+   "url": "https://rss.nytimes.com/services/xml/rss/nyt/Business.xml",
+   "region": "US",
+   "lang": "en",
+   "topics": [
+    "economia",
+    "financas"
+   ]
+  },
+  {
+   "name": "NYT - Politics",
+   "url": "https://rss.nytimes.com/services/xml/rss/nyt/Politics.xml",
+   "region": "US",
+   "lang": "en",
+   "topics": [
+    "politica"
+   ]
+  },
+  {
+   "name": "NYT - World",
+   "url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
+   "region": "GLOBAL",
+   "lang": "en",
+   "topics": [
+    "geopolitica"
+   ]
+  },
+  {
+   "name": "NYT - Technology",
+   "url": "https://rss.nytimes.com/services/xml/rss/nyt/Technology.xml",
+   "region": "US",
+   "lang": "en",
+   "topics": [
+    "tecnologia"
+   ]
+  },
+  {
+   "name": "NYT - Science",
+   "url": "https://rss.nytimes.com/services/xml/rss/nyt/Science.xml",
+   "region": "US",
+   "lang": "en",
+   "topics": [
+    "ciencia"
+   ]
+  },
+  {
+   "name": "CNBC - Economy",
+   "url": "https://www.cnbc.com/id/20910258/device/rss/rss.html",
+   "region": "US",
+   "lang": "en",
+   "topics": [
+    "economia"
+   ]
+  },
+  {
+   "name": "CNBC - Finance",
+   "url": "https://www.cnbc.com/id/10000664/device/rss/rss.html",
+   "region": "US",
+   "lang": "en",
+   "topics": [
+    "financas"
+   ]
+  },
+  {
+   "name": "WSJ - Markets",
+   "url": "https://feeds.content.dowjones.io/public/rss/RSSMarketsMain",
+   "region": "US",
+   "lang": "en",
+   "topics": [
+    "financas"
+   ]
+  },
+  {
+   "name": "Politico",
+   "url": "https://rss.politico.com/politics-news.xml",
+   "region": "US",
+   "lang": "en",
+   "topics": [
+    "politica"
+   ]
+  },
+  {
+   "name": "Euronews",
+   "url": "https://www.euronews.com/rss",
+   "region": "EU",
+   "lang": "en",
+   "topics": []
+  },
+  {
+   "name": "DW",
+   "url": "https://rss.dw.com/rdf/rss-en-all",
+   "region": "EUROPE",
+   "lang": "en",
+   "topics": []
+  },
+  {
+   "name": "Le Monde (EN)",
+   "url": "https://www.lemonde.fr/en/rss/une.xml",
+   "region": "EUROPE",
+   "lang": "en",
+   "topics": []
+  },
+  {
+   "name": "Guardian - World",
+   "url": "https://www.theguardian.com/world/rss",
+   "region": "GLOBAL",
+   "lang": "en",
+   "topics": [
+    "geopolitica"
+   ]
+  },
+  {
+   "name": "Guardian - Business",
+   "url": "https://www.theguardian.com/uk/business/rss",
+   "region": "EUROPE",
+   "lang": "en",
+   "topics": [
+    "economia"
+   ]
+  },
+  {
+   "name": "BBC - Business",
+   "url": "https://feeds.bbci.co.uk/news/business/rss.xml",
+   "region": "EUROPE",
+   "lang": "en",
+   "topics": [
+    "economia"
+   ]
+  },
+  {
+   "name": "BBC - World",
+   "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+   "region": "GLOBAL",
+   "lang": "en",
+   "topics": [
+    "geopolitica"
+   ]
+  },
+  {
+   "name": "SCMP - China",
+   "url": "https://www.scmp.com/rss/4/feed",
+   "region": "CN",
+   "lang": "en",
+   "topics": []
+  },
+  {
+   "name": "SCMP - Economy",
+   "url": "https://www.scmp.com/rss/12/feed",
+   "region": "CN",
+   "lang": "en",
+   "topics": [
+    "economia"
+   ]
+  },
+  {
+   "name": "Meduza (EN)",
+   "url": "https://meduza.io/rss/en/all",
+   "region": "RU",
+   "lang": "en",
+   "topics": []
+  },
+  {
+   "name": "Moscow Times",
+   "url": "https://www.themoscowtimes.com/rss/news",
+   "region": "RU",
+   "lang": "en",
+   "topics": []
+  },
+  {
+   "name": "TASS (EN)",
+   "url": "https://tass.com/rss/v2.xml",
+   "region": "RU",
+   "lang": "en",
+   "topics": []
+  },
+  {
+   "name": "Japan Times",
+   "url": "https://www.japantimes.co.jp/feed/",
+   "region": "JP",
+   "lang": "en",
+   "topics": []
+  },
+  {
+   "name": "Al Jazeera",
+   "url": "https://www.aljazeera.com/xml/rss/all.xml",
+   "region": "GLOBAL",
+   "lang": "en",
+   "topics": [
+    "geopolitica"
+   ]
+  },
+  {
+   "name": "Nature",
+   "url": "https://www.nature.com/nature.rss",
+   "region": "GLOBAL",
+   "lang": "en",
+   "topics": [
+    "ciencia"
+   ]
+  },
+  {
+   "name": "Bloomberg - Markets",
+   "url": "https://feeds.bloomberg.com/markets/news.rss",
+   "region": "US",
+   "lang": "en",
+   "topics": [
+    "financas"
+   ]
+  },
+  {
+   "name": "Bloomberg - Economics",
+   "url": "https://feeds.bloomberg.com/economics/news.rss",
+   "region": "GLOBAL",
+   "lang": "en",
+   "topics": [
+    "economia"
+   ]
+  },
+  {
+   "name": "Bloomberg - Politics",
+   "url": "https://feeds.bloomberg.com/politics/news.rss",
+   "region": "US",
+   "lang": "en",
+   "topics": [
+    "politica"
+   ]
+  },
+  {
+   "name": "Bloomberg - Technology",
+   "url": "https://feeds.bloomberg.com/technology/news.rss",
+   "region": "US",
+   "lang": "en",
+   "topics": [
+    "tecnologia"
+   ]
+  },
+  {
+   "name": "Washington Post - Politics",
+   "url": "https://feeds.washingtonpost.com/rss/politics",
+   "region": "US",
+   "lang": "en",
+   "topics": [
+    "politica"
+   ]
+  },
+  {
+   "name": "Washington Post - World",
+   "url": "https://feeds.washingtonpost.com/rss/world",
+   "region": "GLOBAL",
+   "lang": "en",
+   "topics": [
+    "geopolitica"
+   ]
+  },
+  {
+   "name": "Washington Post - Business",
+   "url": "https://feeds.washingtonpost.com/rss/business",
+   "region": "US",
+   "lang": "en",
+   "topics": [
+    "economia"
+   ]
+  },
+  {
+   "name": "Axios",
+   "url": "https://api.axios.com/feed/",
+   "region": "US",
+   "lang": "en",
+   "topics": []
+  },
+  {
+   "name": "CNN Brasil",
+   "url": "https://www.cnnbrasil.com.br/feed/",
+   "region": "BR",
+   "lang": "pt",
+   "topics": []
+  },
+  {
+   "name": "CNN Brasil - Economia",
+   "url": "https://www.cnnbrasil.com.br/economia/feed/",
+   "region": "BR",
+   "lang": "pt",
+   "topics": [
+    "economia"
+   ]
+  },
+  {
+   "name": "CNN Brasil - Politica",
+   "url": "https://www.cnnbrasil.com.br/politica/feed/",
+   "region": "BR",
+   "lang": "pt",
+   "topics": [
+    "politica"
+   ]
+  },
+  {
+   "name": "Financial Times",
+   "url": "https://www.ft.com/rss/home",
+   "region": "GLOBAL",
+   "lang": "en",
+   "topics": [
+    "economia"
+   ]
+  },
+  {
+   "name": "Financial Times - World",
+   "url": "https://www.ft.com/world?format=rss",
+   "region": "GLOBAL",
+   "lang": "en",
+   "topics": [
+    "geopolitica"
+   ]
+  },
+  {
+   "name": "The Economist - Finance & Economics",
+   "url": "https://www.economist.com/finance-and-economics/rss.xml",
+   "region": "GLOBAL",
+   "lang": "en",
+   "topics": [
+    "economia"
+   ]
+  },
+  {
+   "name": "The Economist - International",
+   "url": "https://www.economist.com/international/rss.xml",
+   "region": "GLOBAL",
+   "lang": "en",
+   "topics": [
+    "geopolitica"
+   ]
+  },
+  {
+   "name": "The Economist - Business",
+   "url": "https://www.economist.com/business/rss.xml",
+   "region": "GLOBAL",
+   "lang": "en",
+   "topics": [
+    "economia"
+   ]
+  },
+  {
+   "name": "Defense News",
+   "url": "https://www.defensenews.com/arc/outboundfeeds/rss/?outputType=xml",
+   "region": "GLOBAL",
+   "lang": "en",
+   "topics": [
+    "geopolitica"
+   ]
+  },
+  {
+   "name": "Foreign Affairs",
+   "url": "https://www.foreignaffairs.com/rss.xml",
+   "region": "GLOBAL",
+   "lang": "en",
+   "topics": [
+    "geopolitica"
+   ]
+  },
+  {
+   "name": "Foreign Policy",
+   "url": "https://foreignpolicy.com/feed/",
+   "region": "GLOBAL",
+   "lang": "en",
+   "topics": [
+    "geopolitica"
+   ]
+  },
+  {
+   "name": "The Hill",
+   "url": "https://thehill.com/feed/",
+   "region": "US",
+   "lang": "en",
+   "topics": [
+    "politica"
+   ]
+  },
+  {
+   "name": "Exame",
+   "url": "https://exame.com/feed/",
+   "region": "BR",
+   "lang": "pt",
+   "topics": [
+    "economia"
+   ]
+  },
+  {
+   "name": "UOL Economia",
+   "url": "https://rss.uol.com.br/feed/economia.xml",
+   "region": "BR",
+   "lang": "pt",
+   "topics": [
+    "economia"
+   ]
+  },
+  {
+   "name": "Corriere della Sera",
+   "url": "https://xml2.corriereobjects.it/rss/homepage.xml",
+   "region": "EUROPE",
+   "lang": "it",
+   "topics": []
+  },
+  {
+   "name": "Global Times",
+   "url": "https://www.globaltimes.cn/rss/outbrain.xml",
+   "region": "CN",
+   "lang": "en",
+   "topics": []
+  }
+ ],
+ "gdelt": [
+  {
+   "name": "GDELT - Brasil",
+   "query": "(sourcecountry:brazil OR brazil OR brasil) (economy OR politics OR market OR government)",
+   "region": "BR"
+  },
+  {
+   "name": "GDELT - EUA",
+   "query": "sourcecountry:us (economy OR \"federal reserve\" OR congress OR \"white house\" OR markets)",
+   "region": "US"
+  },
+  {
+   "name": "GDELT - UE",
+   "query": "(\"european union\" OR \"european commission\" OR ecb OR eurozone)",
+   "region": "EU"
+  },
+  {
+   "name": "GDELT - China",
+   "query": "(china OR beijing) (economy OR military OR trade OR taiwan)",
+   "region": "CN"
+  },
+  {
+   "name": "GDELT - Russia",
+   "query": "(russia OR kremlin) (military OR sanctions OR economy OR ukraine)",
+   "region": "RU"
+  },
+  {
+   "name": "GDELT - Japao",
+   "query": "(japan OR tokyo) (economy OR \"bank of japan\" OR military OR government)",
+   "region": "JP"
+  },
+  {
+   "name": "Reuters (via GDELT)",
+   "query": "domain:reuters.com",
+   "region": "GLOBAL"
+  },
+  {
+   "name": "AP (via GDELT)",
+   "query": "domain:apnews.com",
+   "region": "GLOBAL"
+  }
+ ]
+}

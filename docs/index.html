@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Radar de Notícias</title>
+<meta name="claude:search" content="Feed de notícias personalizado que junta manchetes de jornais do Brasil, EUA, Europa e Ásia. A pessoa filtra por tema e região, busca por palavra e ajusta pesos nas configurações; histórias iguais de vários veículos aparecem agrupadas. Lista de cartões em tema claro ou escuro, parecida com um agregador como o Google Notícias.">
+
+<meta name="theme-color" content="#0f172a">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icon.svg">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="bar">
+    <h1>Radar</h1>
+    <nav class="tabs" role="tablist">
+      <button role="tab" data-view="foryou" aria-selected="true">Para você</button>
+      <button role="tab" data-view="latest" aria-selected="false">Mais recentes</button>
+    </nav>
+    <button id="openSettings" class="icon-btn" aria-label="Configurações">⚙︎</button>
+  </div>
+  <div class="filters">
+    <input id="search" type="search" placeholder="Buscar…" autocomplete="off">
+    <div id="topicChips" class="chips" aria-label="Temas"></div>
+    <div id="regionChips" class="chips" aria-label="Regiões"></div>
+  </div>
+</header>
+
+<main>
+  <p id="status" class="status"></p>
+  <ol id="feed" class="feed"></ol>
+  <button id="more" class="more" hidden>Mostrar mais</button>
+</main>
+
+<dialog id="settings">
+  <form method="dialog">
+    <h2>Configurações</h2>
+    <section>
+      <h3>Peso de cada região</h3>
+      <div id="regionWeights" class="weights"></div>
+    </section>
+    <section>
+      <h3>Temas que você acompanha</h3>
+      <div id="topicToggles" class="toggles"></div>
+    </section>
+    <section>
+      <h3>Palavras que sobem no ranking</h3>
+      <input id="boost" type="text" placeholder="ex.: Petrobras, Fed, Selic, Taiwan">
+      <h3>Palavras que escondem a matéria</h3>
+      <input id="mute" type="text" placeholder="ex.: futebol, celebridade">
+    </section>
+    <section>
+      <h3>Veículos</h3>
+      <p class="hint">Desmarque para esconder um veículo.</p>
+      <div id="sourceToggles" class="toggles sources"></div>
+    </section>
+    <div class="actions">
+      <button value="reset" id="resetPrefs" class="ghost">Restaurar padrão</button>
+      <button value="ok" class="primary">Salvar</button>
+    </div>
+  </form>
+</dialog>
+
+<script src="app.js"></script>
+</body>
+</html>
