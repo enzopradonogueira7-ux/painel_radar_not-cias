@@ -33,7 +33,7 @@ export async function loadLayer(id, opts = {}) {
   const prov = PROVIDERS[def.data.provider || "arquivo-estatico"];
   const p = (async () => {
     try {
-      const file = def.data.provider && def.data.provider !== "arquivo-estatico" ? await prov.fetch() : await prov.fetchUrl(def.data.url);
+      const file = def.data.provider && def.data.provider !== "arquivo-estatico" ? await prov.fetch({ layer: id, url: def.data.url }) : await prov.fetchUrl(def.data.url);
       return put(id, file);
     } catch (e) {
       const entry = { file: { schema: 1, layer: id, updated: "", sources: [], items: [] }, byId: new Map(), error: String(/** @type {any} */ (e)?.message || e) };

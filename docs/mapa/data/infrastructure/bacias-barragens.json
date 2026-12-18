@@ -2,12 +2,623 @@
  "schema": 1,
  "layer": "bacias-barragens",
  "updated": "2026-12-18",
- "note": "Dados entram na Fase 4.",
+ "note": "Bacias hidrográficas compartilhadas com disputa e grandes barragens estratégicas. Contornos de bacias são aproximados.",
  "sources": [
   {
-   "name": "Lista base curada de fontes abertas (Fase 1 do Radar)",
+   "name": "Global Energy Monitor (rastreadores de dutos, usinas e GNL)",
+   "url": "https://globalenergymonitor.org/",
+   "checked": "2026-06"
+  },
+  {
+   "name": "International Crisis Group e Council on Foreign Relations",
+   "url": "https://www.crisisgroup.org/",
    "checked": "2026-06"
   }
  ],
- "items": []
+ "items": [
+  {
+   "id": "bar-gerd",
+   "name": "Grande Barragem do Renascimento Etíope (GERD)",
+   "description": "Maior hidrelétrica da África, no Nilo Azul, inaugurada em setembro de 2025.",
+   "relevance": "O Egito, que depende do Nilo para 90% da água, considera a barragem ameaça existencial.",
+   "countries": [
+    "ETH",
+    "SDN",
+    "EGY"
+   ],
+   "confidence": "confirmado",
+   "sources": [
+    {
+     "name": "Global Energy Monitor (rastreadores de dutos, usinas e GNL)",
+     "url": "https://globalenergymonitor.org/",
+     "checked": "2026-06"
+    },
+    {
+     "name": "International Crisis Group e Council on Foreign Relations",
+     "url": "https://www.crisisgroup.org/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "kind": "barragem",
+   "position": [
+    35.09,
+    11.21
+   ],
+   "riparians": [
+    "ETH",
+    "SDN",
+    "EGY"
+   ],
+   "dispute": "GERD: Etiópia x Egito e Sudão",
+   "capacityMw": 5150
+  },
+  {
+   "id": "bar-medog",
+   "name": "Hidrelétrica de Medog (Yarlung Tsangpo)",
+   "description": "Projeto chinês de até 60 GW no Tibete, iniciado em julho de 2025.",
+   "relevance": "Seria a maior usina do mundo, rio acima da Índia; Nova Délhi teme controle chinês da água.",
+   "countries": [
+    "CHN",
+    "IND",
+    "BGD"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Global Energy Monitor (rastreadores de dutos, usinas e GNL)",
+     "url": "https://globalenergymonitor.org/",
+     "checked": "2026-06"
+    },
+    {
+     "name": "International Crisis Group e Council on Foreign Relations",
+     "url": "https://www.crisisgroup.org/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "kind": "barragem",
+   "position": [
+    95.0,
+    29.5
+   ],
+   "riparians": [
+    "CHN",
+    "IND",
+    "BGD"
+   ],
+   "dispute": "China x Índia e Bangladesh (rio Brahmaputra)",
+   "capacityMw": 60000,
+   "status": "em construção"
+  },
+  {
+   "id": "bar-kakhovka",
+   "name": "Barragem de Kakhovka",
+   "description": "Barragem no rio Dnipro destruída em junho de 2023, sob controle russo.",
+   "relevance": "Causou inundações enormes e esvaziou o reservatório que resfriava a usina de Zaporizhzhia.",
+   "countries": [
+    "UKR",
+    "RUS"
+   ],
+   "confidence": "confirmado",
+   "sources": [
+    {
+     "name": "Global Energy Monitor (rastreadores de dutos, usinas e GNL)",
+     "url": "https://globalenergymonitor.org/",
+     "checked": "2026-06"
+    },
+    {
+     "name": "International Crisis Group e Council on Foreign Relations",
+     "url": "https://www.crisisgroup.org/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "kind": "barragem",
+   "position": [
+    33.37,
+    46.78
+   ],
+   "riparians": [
+    "UKR",
+    "RUS"
+   ],
+   "dispute": "Destruída durante a guerra Rússia-Ucrânia",
+   "status": "destruída/danificada"
+  },
+  {
+   "id": "bar-ataturk",
+   "name": "Barragem Atatürk",
+   "description": "Maior barragem da Turquia, no rio Eufrates.",
+   "relevance": "As barragens turcas reduzem a vazão para Síria e Iraque, já em crise hídrica.",
+   "countries": [
+    "TUR",
+    "SYR",
+    "IRQ"
+   ],
+   "confidence": "confirmado",
+   "sources": [
+    {
+     "name": "Global Energy Monitor (rastreadores de dutos, usinas e GNL)",
+     "url": "https://globalenergymonitor.org/",
+     "checked": "2026-06"
+    },
+    {
+     "name": "International Crisis Group e Council on Foreign Relations",
+     "url": "https://www.crisisgroup.org/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "kind": "barragem",
+   "position": [
+    38.32,
+    37.48
+   ],
+   "riparians": [
+    "TUR",
+    "SYR",
+    "IRQ"
+   ],
+   "dispute": "Turquia x Síria e Iraque (Eufrates)",
+   "capacityMw": 2400
+  },
+  {
+   "id": "bar-xayaburi",
+   "name": "Barragem de Xayaburi (Mekong)",
+   "description": "Hidrelétrica no Mekong, no Laos.",
+   "relevance": "As barragens chinesas e laosianas mudam o regime do rio de que dependem 60 milhões de pessoas.",
+   "countries": [
+    "LAO",
+    "THA",
+    "KHM",
+    "VNM"
+   ],
+   "confidence": "confirmado",
+   "sources": [
+    {
+     "name": "Global Energy Monitor (rastreadores de dutos, usinas e GNL)",
+     "url": "https://globalenergymonitor.org/",
+     "checked": "2026-06"
+    },
+    {
+     "name": "International Crisis Group e Council on Foreign Relations",
+     "url": "https://www.crisisgroup.org/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "kind": "barragem",
+   "position": [
+    101.82,
+    19.25
+   ],
+   "riparians": [
+    "LAO",
+    "THA",
+    "KHM",
+    "VNM"
+   ],
+   "dispute": "Barragens no Mekong x pesca e agricultura rio abaixo",
+   "capacityMw": 1285
+  },
+  {
+   "id": "bar-rogun",
+   "name": "Barragem de Rogun",
+   "description": "Barragem em construção que será a mais alta do mundo (335 m).",
+   "relevance": "Uzbequistão teme menos água para a irrigação do algodão.",
+   "countries": [
+    "TJK",
+    "UZB",
+    "TKM"
+   ],
+   "confidence": "confirmado",
+   "sources": [
+    {
+     "name": "Global Energy Monitor (rastreadores de dutos, usinas e GNL)",
+     "url": "https://globalenergymonitor.org/",
+     "checked": "2026-06"
+    },
+    {
+     "name": "International Crisis Group e Council on Foreign Relations",
+     "url": "https://www.crisisgroup.org/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "kind": "barragem",
+   "position": [
+    69.78,
+    38.7
+   ],
+   "riparians": [
+    "TJK",
+    "UZB",
+    "TKM"
+   ],
+   "dispute": "Tajiquistão x Uzbequistão (rio Amu Darya)",
+   "capacityMw": 3600,
+   "status": "em construção"
+  },
+  {
+   "id": "bacia-indus",
+   "name": "Bacia do Indo",
+   "description": "Rios que nascem na Índia e na Caxemira e irrigam o Paquistão.",
+   "relevance": "A Índia suspendeu o Tratado das Águas do Indo (1960) em abril de 2025, após o ataque de Pahalgam; o Paquistão diz que cortar a água seria ato de guerra.",
+   "countries": [
+    "IND",
+    "PAK",
+    "CHN",
+    "AFG"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "International Crisis Group e Council on Foreign Relations",
+     "url": "https://www.crisisgroup.org/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "kind": "bacia-compartilhada",
+   "polygons": [
+    [
+     [
+      [
+       66.5,
+       24.0
+      ],
+      [
+       68,
+       29
+      ],
+      [
+       71,
+       34.5
+      ],
+      [
+       74,
+       37
+      ],
+      [
+       80,
+       35.5
+      ],
+      [
+       79,
+       32
+      ],
+      [
+       76,
+       30.5
+      ],
+      [
+       72.5,
+       26.5
+      ],
+      [
+       69,
+       23.5
+      ],
+      [
+       66.5,
+       24.0
+      ]
+     ]
+    ]
+   ],
+   "riparians": [
+    "IND",
+    "PAK",
+    "CHN",
+    "AFG"
+   ],
+   "dispute": "Tratado das Águas do Indo suspenso pela Índia"
+  },
+  {
+   "id": "bacia-nilo",
+   "name": "Bacia do Nilo",
+   "description": "Bacia compartilhada por 11 países.",
+   "relevance": "O Egito defende os tratados coloniais que lhe davam a maior parte da água; os países a montante querem mudar.",
+   "countries": [
+    "EGY",
+    "SDN",
+    "SSD",
+    "ETH",
+    "UGA",
+    "KEN",
+    "TZA",
+    "RWA",
+    "BDI",
+    "COD"
+   ],
+   "confidence": "estimado",
+   "sources": [
+    {
+     "name": "International Crisis Group e Council on Foreign Relations",
+     "url": "https://www.crisisgroup.org/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "kind": "bacia-compartilhada",
+   "polygons": [
+    [
+     [
+      [
+       31.0,
+       31.5
+      ],
+      [
+       33.5,
+       30
+      ],
+      [
+       34,
+       22
+      ],
+      [
+       37,
+       16
+      ],
+      [
+       39,
+       12
+      ],
+      [
+       38,
+       7
+      ],
+      [
+       36,
+       3
+      ],
+      [
+       34.5,
+       -1
+      ],
+      [
+       33,
+       -3.5
+      ],
+      [
+       29.5,
+       -4
+      ],
+      [
+       29,
+       0
+      ],
+      [
+       27,
+       4
+      ],
+      [
+       24,
+       9
+      ],
+      [
+       24,
+       15
+      ],
+      [
+       25.5,
+       22
+      ],
+      [
+       28,
+       27
+      ],
+      [
+       29.5,
+       31
+      ],
+      [
+       31.0,
+       31.5
+      ]
+     ]
+    ]
+   ],
+   "riparians": [
+    "EGY",
+    "SDN",
+    "SSD",
+    "ETH",
+    "UGA",
+    "KEN",
+    "TZA",
+    "RWA",
+    "BDI",
+    "COD"
+   ],
+   "dispute": "Divisão das águas do Nilo (GERD)"
+  },
+  {
+   "id": "bacia-mekong",
+   "name": "Bacia do Mekong",
+   "description": "Rio que nasce no Tibete e chega ao Vietnã.",
+   "relevance": "As 11 barragens chinesas no curso alto controlam a vazão em épocas de seca.",
+   "countries": [
+    "CHN",
+    "MMR",
+    "LAO",
+    "THA",
+    "KHM",
+    "VNM"
+   ],
+   "confidence": "estimado",
+   "sources": [
+    {
+     "name": "International Crisis Group e Council on Foreign Relations",
+     "url": "https://www.crisisgroup.org/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "kind": "bacia-compartilhada",
+   "polygons": [
+    [
+     [
+      [
+       105.5,
+       9
+      ],
+      [
+       107,
+       11.5
+      ],
+      [
+       108,
+       15.5
+      ],
+      [
+       106,
+       18.5
+      ],
+      [
+       104,
+       21
+      ],
+      [
+       101.5,
+       23
+      ],
+      [
+       100,
+       27
+      ],
+      [
+       99,
+       31
+      ],
+      [
+       97.5,
+       33
+      ],
+      [
+       96.5,
+       30
+      ],
+      [
+       98,
+       25
+      ],
+      [
+       99.5,
+       21
+      ],
+      [
+       101,
+       17
+      ],
+      [
+       102.5,
+       14
+      ],
+      [
+       104,
+       11
+      ],
+      [
+       105.5,
+       9
+      ]
+     ]
+    ]
+   ],
+   "riparians": [
+    "CHN",
+    "MMR",
+    "LAO",
+    "THA",
+    "KHM",
+    "VNM"
+   ],
+   "dispute": "Barragens chinesas no alto Mekong"
+  },
+  {
+   "id": "bacia-tigre-eufrates",
+   "name": "Bacia do Tigre e Eufrates",
+   "description": "Bacia dos rios que formam a Mesopotâmia.",
+   "relevance": "Iraque vive a pior seca em quase um século; a Turquia controla a maior parte das nascentes.",
+   "countries": [
+    "TUR",
+    "SYR",
+    "IRQ",
+    "IRN"
+   ],
+   "confidence": "estimado",
+   "sources": [
+    {
+     "name": "International Crisis Group e Council on Foreign Relations",
+     "url": "https://www.crisisgroup.org/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "kind": "bacia-compartilhada",
+   "polygons": [
+    [
+     [
+      [
+       47.9,
+       30
+      ],
+      [
+       46.5,
+       32
+      ],
+      [
+       44.5,
+       34
+      ],
+      [
+       42,
+       35
+      ],
+      [
+       39,
+       35.8
+      ],
+      [
+       37.5,
+       37
+      ],
+      [
+       38.5,
+       39
+      ],
+      [
+       41.5,
+       40
+      ],
+      [
+       43.5,
+       38.5
+      ],
+      [
+       45.5,
+       36.5
+      ],
+      [
+       47.5,
+       33
+      ],
+      [
+       47.9,
+       30
+      ]
+     ]
+    ]
+   ],
+   "riparians": [
+    "TUR",
+    "SYR",
+    "IRQ",
+    "IRN"
+   ],
+   "dispute": "Barragens turcas e seca no Iraque"
+  }
+ ]
 }

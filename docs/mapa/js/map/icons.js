@@ -121,6 +121,8 @@ export const ICONS = {
   "dam": { shape: "disc", fill: "#4dabf7", glyph: "dam", ink: "#0b1433" },
   "mineral": { shape: "disc", fill: "#c0eb75", glyph: "mineral", ink: "#0b1433" },
   "chip": { shape: "square", fill: "#63e6be", glyph: "chip", ink: "#0b1433" },
+  "sat": { shape: "diamond", fill: "#d0bfff", glyph: "dot", ink: "#0b1433" },
+  "dot": { shape: "disc", fill: "#e8452c", glyph: "dot", ink: "#fff" },
   "bank": { shape: "disc", fill: "#ffd8a8", glyph: "bank", ink: "#0b1433" },
 };
 

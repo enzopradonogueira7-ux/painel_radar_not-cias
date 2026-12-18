@@ -2,25 +2,226 @@
  "schema": 1,
  "layer": "espacoportos",
  "updated": "2026-12-18",
- "note": "Provisório; completo na Fase 4.",
+ "note": "Bases de lançamento orbital e de testes de mísseis.",
  "sources": [
   {
-   "name": "Lista base curada de fontes abertas (Fase 1 do Radar)",
+   "name": "Agências espaciais e operadoras",
+   "checked": "2026-06"
+  },
+  {
+   "name": "CSIS Missile Defense Project",
+   "url": "https://missilethreat.csis.org/",
+   "checked": "2026-06"
+  },
+  {
+   "name": "38 North (Stimson Center)",
+   "url": "https://www.38north.org/",
+   "checked": "2026-06"
+  },
+  {
+   "name": "Ministério da Defesa do Brasil (gov.br/defesa)",
+   "url": "https://www.gov.br/defesa/",
    "checked": "2026-06"
   }
  ],
  "items": [
   {
-   "id": "ru-plesetsk",
-   "name": "Plesetsk",
-   "description": "Cosmódromo militar e testes de mísseis.",
+   "id": "us-cabo-canaveral-ksc",
+   "name": "Cabo Canaveral e Centro Espacial Kennedy",
+   "description": "Principal centro de lançamentos dos EUA; usado por SpaceX, ULA, Blue Origin e NASA.",
+   "relevance": "Origem da maioria dos lançamentos orbitais do mundo, incluindo os satélites Starlink e cargas militares.",
+   "countries": [
+    "USA"
+   ],
+   "confidence": "confirmado",
+   "sources": [
+    {
+     "name": "Agências espaciais e operadoras",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    -80.6,
+    28.5
+   ],
+   "positionAccuracy": "exata",
+   "country": "USA",
+   "operator": "Força Espacial dos EUA e NASA",
+   "kind": "orbital",
+   "inclinations": "28,5° a 57°",
+   "firstLaunch": 1950
+  },
+  {
+   "id": "us-vandenberg",
+   "name": "Base da Força Espacial de Vandenberg",
+   "description": "Lança satélites em órbita polar e testa mísseis intercontinentais Minuteman III.",
+   "relevance": "Satélites de reconhecimento (NRO) partem daqui; testes de ICBM sobre o Pacífico até Kwajalein.",
+   "countries": [
+    "USA"
+   ],
+   "confidence": "confirmado",
+   "sources": [
+    {
+     "name": "Agências espaciais e operadoras",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    -120.6,
+    34.74
+   ],
+   "positionAccuracy": "exata",
+   "country": "USA",
+   "operator": "Força Espacial dos EUA",
+   "kind": "militar",
+   "inclinations": "56° a 104° (polar e heliossíncrona)",
+   "firstLaunch": 1958
+  },
+  {
+   "id": "us-starbase",
+   "name": "Starbase (Boca Chica)",
+   "description": "Base de testes e lançamento do foguete Starship.",
+   "relevance": "O maior foguete já construído; peça central do retorno à Lua da NASA.",
+   "countries": [
+    "USA"
+   ],
+   "confidence": "confirmado",
+   "sources": [
+    {
+     "name": "Agências espaciais e operadoras",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    -97.16,
+    25.99
+   ],
+   "positionAccuracy": "exata",
+   "country": "USA",
+   "operator": "SpaceX",
+   "kind": "orbital",
+   "firstLaunch": 2023
+  },
+  {
+   "id": "us-wallops",
+   "name": "Wallops Flight Facility",
+   "description": "Centro da NASA na Virgínia usado pelos foguetes Antares/Minotaur e Electron.",
+   "relevance": "Lançamentos de reabastecimento da Estação Espacial e de cargas militares pequenas.",
+   "countries": [
+    "USA"
+   ],
+   "confidence": "confirmado",
+   "sources": [
+    {
+     "name": "Agências espaciais e operadoras",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    -75.47,
+    37.94
+   ],
+   "positionAccuracy": "exata",
+   "country": "USA",
+   "operator": "NASA",
+   "kind": "orbital",
+   "firstLaunch": 1945
+  },
+  {
+   "id": "us-kodiak",
+   "name": "Pacific Spaceport Complex (Kodiak)",
+   "description": "Espaçoporto no Alasca usado para testes de defesa antimíssil e lançamentos polares.",
+   "relevance": "Teste de interceptadores e alvos da Agência de Defesa de Mísseis.",
+   "countries": [
+    "USA"
+   ],
+   "confidence": "confirmado",
+   "sources": [
+    {
+     "name": "Agências espaciais e operadoras",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    -152.34,
+    57.43
+   ],
+   "positionAccuracy": "exata",
+   "country": "USA",
+   "operator": "Alaska Aerospace",
+   "kind": "militar",
+   "firstLaunch": 1998
+  },
+  {
+   "id": "mh-kwajalein",
+   "name": "Reagan Test Site (Kwajalein)",
+   "description": "Campo de testes no Pacífico onde caem as ogivas de teste dos ICBMs lançados de Vandenberg.",
+   "relevance": "Também rastreia satélites e já lançou foguetes Falcon 1.",
+   "countries": [
+    "MHL",
+    "USA"
+   ],
+   "confidence": "confirmado",
+   "sources": [
+    {
+     "name": "Agências espaciais e operadoras",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    167.73,
+    9.4
+   ],
+   "positionAccuracy": "exata",
+   "country": "MHL",
+   "operator": "Exército dos EUA",
+   "kind": "teste-misseis"
+  },
+  {
+   "id": "ru-vostochny",
+   "name": "Cosmódromo de Vostochny",
+   "description": "Novo cosmódromo russo no Extremo Oriente, para reduzir a dependência de Baikonur.",
+   "relevance": "Kim Jong-un visitou em 2023 para tratar de cooperação espacial e militar com a Rússia.",
    "countries": [
     "RUS"
    ],
-   "confidence": "provável",
+   "confidence": "confirmado",
    "sources": [
     {
-     "name": "Lista base curada de fontes abertas (Fase 1 do Radar)",
+     "name": "Agências espaciais e operadoras",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    128.33,
+    51.88
+   ],
+   "positionAccuracy": "exata",
+   "country": "RUS",
+   "operator": "Roscosmos",
+   "kind": "orbital",
+   "inclinations": "51,7° a 98°",
+   "firstLaunch": 2016
+  },
+  {
+   "id": "ru-plesetsk",
+   "name": "Cosmódromo de Plesetsk",
+   "description": "Cosmódromo militar russo, usado para satélites militares e testes de mísseis intercontinentais.",
+   "relevance": "Lança satélites de reconhecimento e alerta antecipado e testa o ICBM Sarmat.",
+   "countries": [
+    "RUS"
+   ],
+   "confidence": "confirmado",
+   "sources": [
+    {
+     "name": "Agências espaciais e operadoras",
      "checked": "2026-06"
     }
    ],
@@ -29,47 +230,79 @@
     40.58,
     62.93
    ],
-   "positionAccuracy": "aproximada",
+   "positionAccuracy": "exata",
    "country": "RUS",
-   "operator": "RUS",
-   "kind": "militar"
+   "operator": "Forças Aeroespaciais da Rússia",
+   "kind": "militar",
+   "inclinations": "62,8° a 98°",
+   "firstLaunch": 1966
   },
   {
    "id": "ru-baikonur",
-   "name": "Baikonur",
-   "description": "Cosmódromo arrendado pela Rússia.",
+   "name": "Cosmódromo de Baikonur",
+   "description": "Primeiro cosmódromo do mundo, no Cazaquistão, arrendado pela Rússia.",
+   "relevance": "De onde partem os voos tripulados Soyuz para a Estação Espacial.",
    "countries": [
     "KAZ",
     "RUS"
    ],
-   "confidence": "provável",
+   "confidence": "confirmado",
    "sources": [
     {
-     "name": "Lista base curada de fontes abertas (Fase 1 do Radar)",
+     "name": "Agências espaciais e operadoras",
      "checked": "2026-06"
     }
    ],
    "updated": "2026-12-18",
    "position": [
-    63.3,
+    63.31,
     45.96
    ],
-   "positionAccuracy": "aproximada",
+   "positionAccuracy": "exata",
    "country": "KAZ",
-   "operator": "RUS",
-   "kind": "militar"
+   "operator": "Roscosmos (arrendado até 2050)",
+   "kind": "orbital",
+   "inclinations": "51,6° (ISS), 45° a 65°",
+   "firstLaunch": 1957
+  },
+  {
+   "id": "ru-kapustin-yar",
+   "name": "Kapustin Yar",
+   "description": "Campo de testes de mísseis desde 1947; lançou o míssil Oreshnik contra Dnipro em novembro de 2024.",
+   "relevance": "Base de testes de mísseis balísticos e de defesa aérea.",
+   "countries": [
+    "RUS"
+   ],
+   "confidence": "confirmado",
+   "sources": [
+    {
+     "name": "Agências espaciais e operadoras",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    46.3,
+    48.58
+   ],
+   "positionAccuracy": "exata",
+   "country": "RUS",
+   "operator": "Forças Armadas da Rússia",
+   "kind": "teste-misseis",
+   "firstLaunch": 1947
   },
   {
    "id": "cn-jiuquan",
-   "name": "Jiuquan",
-   "description": "Centro de lançamentos espaciais e testes.",
+   "name": "Centro de Lançamento de Satélites de Jiuquan",
+   "description": "Primeiro centro espacial chinês, no deserto de Gobi; lança os astronautas Shenzhou.",
+   "relevance": "Também usado por empresas privadas chinesas e para testes militares.",
    "countries": [
     "CHN"
    ],
-   "confidence": "provável",
+   "confidence": "confirmado",
    "sources": [
     {
-     "name": "Lista base curada de fontes abertas (Fase 1 do Radar)",
+     "name": "Agências espaciais e operadoras",
      "checked": "2026-06"
     }
    ],
@@ -78,47 +311,213 @@
     100.29,
     40.96
    ],
-   "positionAccuracy": "aproximada",
+   "positionAccuracy": "exata",
    "country": "CHN",
-   "operator": "CHN",
-   "kind": "orbital"
+   "operator": "Forças Armadas da China (Força de Apoio Aeroespacial)",
+   "kind": "orbital",
+   "inclinations": "41° a 98°",
+   "firstLaunch": 1970
   },
   {
-   "id": "fr-kourou",
-   "name": "Kourou",
-   "description": "Centro Espacial Europeu, vizinho do Brasil.",
+   "id": "cn-wenchang",
+   "name": "Centro de Lançamento Espacial de Wenchang",
+   "description": "Centro costeiro na ilha de Hainan para os foguetes pesados Longa Marcha 5 e 7.",
+   "relevance": "Lança módulos da estação Tiangong e missões à Lua e a Marte.",
    "countries": [
-    "FRA",
-    "GUF"
+    "CHN"
    ],
-   "confidence": "provável",
+   "confidence": "confirmado",
    "sources": [
     {
-     "name": "Lista base curada de fontes abertas (Fase 1 do Radar)",
+     "name": "Agências espaciais e operadoras",
      "checked": "2026-06"
     }
    ],
    "updated": "2026-12-18",
    "position": [
-    -52.77,
-    5.24
+    110.95,
+    19.61
    ],
-   "positionAccuracy": "aproximada",
-   "country": "GUF",
-   "operator": "FRA",
-   "kind": "orbital"
+   "positionAccuracy": "exata",
+   "country": "CHN",
+   "operator": "Força de Apoio Aeroespacial da China",
+   "kind": "orbital",
+   "inclinations": "19° a 70°",
+   "firstLaunch": 2016
+  },
+  {
+   "id": "cn-xichang",
+   "name": "Centro de Lançamento de Satélites de Xichang",
+   "description": "Centro em Sichuan especializado em órbita geoestacionária.",
+   "relevance": "Lança satélites de navegação BeiDou e de comunicações militares.",
+   "countries": [
+    "CHN"
+   ],
+   "confidence": "confirmado",
+   "sources": [
+    {
+     "name": "Agências espaciais e operadoras",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    102.03,
+    28.25
+   ],
+   "positionAccuracy": "exata",
+   "country": "CHN",
+   "operator": "Força de Apoio Aeroespacial da China",
+   "kind": "orbital",
+   "inclinations": "28°",
+   "firstLaunch": 1984
+  },
+  {
+   "id": "cn-taiyuan",
+   "name": "Centro de Lançamento de Satélites de Taiyuan",
+   "description": "Centro em Shanxi para órbitas polares e heliossíncronas.",
+   "relevance": "Lança satélites de reconhecimento Yaogan e meteorológicos.",
+   "countries": [
+    "CHN"
+   ],
+   "confidence": "confirmado",
+   "sources": [
+    {
+     "name": "Agências espaciais e operadoras",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    111.61,
+    38.85
+   ],
+   "positionAccuracy": "exata",
+   "country": "CHN",
+   "operator": "Força de Apoio Aeroespacial da China",
+   "kind": "militar",
+   "inclinations": "97° a 99° (polar)",
+   "firstLaunch": 1988
+  },
+  {
+   "id": "cn-haiyang",
+   "name": "Porto espacial oriental (Haiyang)",
+   "description": "Base de lançamentos marítimos a partir de plataformas no Mar Amarelo.",
+   "relevance": "Lançar do mar dá à China flexibilidade de órbita sem sobrevoar áreas povoadas.",
+   "countries": [
+    "CHN"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Agências espaciais e operadoras",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    121.47,
+    36.69
+   ],
+   "positionAccuracy": "exata",
+   "country": "CHN",
+   "operator": "China Aerospace",
+   "kind": "orbital",
+   "firstLaunch": 2019
+  },
+  {
+   "id": "in-sriharikota",
+   "name": "Centro Espacial Satish Dhawan (Sriharikota)",
+   "description": "Principal centro espacial da Índia, de onde partiram as missões Chandrayaan.",
+   "relevance": "Lança o programa tripulado Gaganyaan e satélites militares indianos.",
+   "countries": [
+    "IND"
+   ],
+   "confidence": "confirmado",
+   "sources": [
+    {
+     "name": "Agências espaciais e operadoras",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    80.23,
+    13.72
+   ],
+   "positionAccuracy": "exata",
+   "country": "IND",
+   "operator": "ISRO",
+   "kind": "orbital",
+   "inclinations": "18° a 98°",
+   "firstLaunch": 1971
+  },
+  {
+   "id": "jp-tanegashima",
+   "name": "Centro Espacial de Tanegashima",
+   "description": "Principal centro espacial japonês, base do foguete H3.",
+   "relevance": "Lança satélites de reconhecimento IGS e de navegação QZSS.",
+   "countries": [
+    "JPN"
+   ],
+   "confidence": "confirmado",
+   "sources": [
+    {
+     "name": "Agências espaciais e operadoras",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    130.97,
+    30.4
+   ],
+   "positionAccuracy": "exata",
+   "country": "JPN",
+   "operator": "JAXA",
+   "kind": "orbital",
+   "inclinations": "30° a 98°",
+   "firstLaunch": 1969
+  },
+  {
+   "id": "kr-naro",
+   "name": "Centro Espacial Naro",
+   "description": "Único centro de lançamento orbital da Coreia do Sul.",
+   "relevance": "Base do foguete Nuri, que deu autonomia espacial ao país.",
+   "countries": [
+    "KOR"
+   ],
+   "confidence": "confirmado",
+   "sources": [
+    {
+     "name": "Agências espaciais e operadoras",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    127.54,
+    34.43
+   ],
+   "positionAccuracy": "exata",
+   "country": "KOR",
+   "operator": "KARI",
+   "kind": "orbital",
+   "firstLaunch": 2009
   },
   {
    "id": "kp-sohae",
-   "name": "Sohae",
-   "description": "Lançamento de satélites e testes de motores.",
+   "name": "Estação de Lançamento de Satélites de Sohae",
+   "description": "Base norte-coreana de lançamento de satélites e testes de motores, ampliada com ajuda russa.",
+   "relevance": "Satélites espiões Malligyong e testes de motores que servem a mísseis intercontinentais.",
    "countries": [
     "PRK"
    ],
    "confidence": "provável",
    "sources": [
     {
-     "name": "Lista base curada de fontes abertas (Fase 1 do Radar)",
+     "name": "38 North (Stimson Center)",
+     "url": "https://www.38north.org/",
      "checked": "2026-06"
     }
    ],
@@ -127,34 +526,248 @@
     124.7,
     39.66
    ],
-   "positionAccuracy": "aproximada",
+   "positionAccuracy": "exata",
    "country": "PRK",
-   "operator": "PRK",
-   "kind": "militar"
+   "operator": "Administração Nacional de Tecnologia Aeroespacial (Coreia do Norte)",
+   "kind": "militar",
+   "firstLaunch": 2012
   },
   {
-   "id": "br-centro-de-lancamento-de-alcantara",
-   "name": "Centro de Lançamento de Alcântara",
-   "description": "Base de lançamentos perto do Equador.",
+   "id": "ir-imam-khomeini-semnan",
+   "name": "Centro Espacial Imam Khomeini (Semnan)",
+   "description": "Centro de lançamento de satélites iraniano no deserto de Semnan.",
+   "relevance": "Os mesmos foguetes servem de base para mísseis de longo alcance.",
    "countries": [
-    "BRA"
+    "IRN"
    ],
    "confidence": "provável",
    "sources": [
     {
-     "name": "Lista base curada de fontes abertas (Fase 1 do Radar)",
+     "name": "CSIS Missile Defense Project",
+     "url": "https://missilethreat.csis.org/",
      "checked": "2026-06"
     }
    ],
    "updated": "2026-12-18",
    "position": [
-    -44.4,
-    -2.37
+    53.95,
+    35.24
+   ],
+   "positionAccuracy": "exata",
+   "country": "IRN",
+   "operator": "Agência Espacial do Irã",
+   "kind": "orbital"
+  },
+  {
+   "id": "ir-shahroud",
+   "name": "Base de Shahroud (IRGC)",
+   "description": "Base da Guarda Revolucionária que lança o foguete Qaem-100 e testa mísseis.",
+   "relevance": "Programa espacial militar paralelo ao civil.",
+   "countries": [
+    "IRN"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "CSIS Missile Defense Project",
+     "url": "https://missilethreat.csis.org/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    55.34,
+    36.2
    ],
    "positionAccuracy": "aproximada",
+   "country": "IRN",
+   "operator": "Força Aeroespacial da Guarda Revolucionária",
+   "kind": "militar"
+  },
+  {
+   "id": "il-palmachim",
+   "name": "Base Aérea de Palmachim",
+   "description": "Lança satélites espiões Ofek para oeste, sobre o Mediterrâneo.",
+   "relevance": "Também testa mísseis Jericó e sistemas Arrow.",
+   "countries": [
+    "ISR"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Imagens de satélite comerciais e relatos de imprensa (fontes abertas)",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    34.69,
+    31.88
+   ],
+   "positionAccuracy": "exata",
+   "country": "ISR",
+   "operator": "Forças de Defesa de Israel",
+   "kind": "militar"
+  },
+  {
+   "id": "fr-kourou",
+   "name": "Centro Espacial da Guiana (Kourou)",
+   "description": "Espaçoporto europeu na Guiana Francesa, vizinho do Amapá.",
+   "relevance": "Base do Ariane 6 e do Vega-C, garantia de acesso autônomo da Europa ao espaço.",
+   "countries": [
+    "GUF",
+    "FRA"
+   ],
+   "confidence": "confirmado",
+   "sources": [
+    {
+     "name": "Agências espaciais e operadoras",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    -52.77,
+    5.24
+   ],
+   "positionAccuracy": "exata",
+   "country": "GUF",
+   "operator": "CNES / ESA / Arianespace",
+   "kind": "orbital",
+   "inclinations": "5° a 98°",
+   "firstLaunch": 1968
+  },
+  {
+   "id": "br-alcantara",
+   "name": "Centro de Lançamento de Alcântara",
+   "description": "Base de lançamentos no Maranhão, a 2° do Equador, o que economiza combustível em órbitas equatoriais.",
+   "relevance": "Acordo de Salvaguardas Tecnológicas com os EUA (2019) permitiu a empresas estrangeiras lançar daqui; o primeiro lançamento comercial (Coreia do Sul) foi em 2023.",
+   "countries": [
+    "BRA"
+   ],
+   "confidence": "confirmado",
+   "sources": [
+    {
+     "name": "Ministério da Defesa do Brasil (gov.br/defesa)",
+     "url": "https://www.gov.br/defesa/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    -44.37,
+    -2.37
+   ],
+   "positionAccuracy": "exata",
    "country": "BRA",
-   "operator": "BRA",
-   "kind": "orbital"
+   "operator": "Força Aérea Brasileira",
+   "kind": "orbital",
+   "inclinations": "2° a 100°",
+   "firstLaunch": 1990
+  },
+  {
+   "id": "nz-mahia",
+   "name": "Complexo de Lançamento 1 da Rocket Lab (Mahia)",
+   "description": "Primeiro espaçoporto privado do mundo, na Nova Zelândia.",
+   "relevance": "Lança satélites pequenos, inclusive do governo dos EUA (NRO).",
+   "countries": [
+    "NZL"
+   ],
+   "confidence": "confirmado",
+   "sources": [
+    {
+     "name": "Agências espaciais e operadoras",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    177.86,
+    -39.26
+   ],
+   "positionAccuracy": "exata",
+   "country": "NZL",
+   "operator": "Rocket Lab",
+   "kind": "orbital",
+   "firstLaunch": 2017
+  },
+  {
+   "id": "no-andoya",
+   "name": "Andøya Spaceport",
+   "description": "Espaçoporto ártico norueguês, primeiro lançamento orbital da Europa continental (2025).",
+   "relevance": "Dá à OTAN capacidade de lançar satélites polares a partir da Europa.",
+   "countries": [
+    "NOR"
+   ],
+   "confidence": "confirmado",
+   "sources": [
+    {
+     "name": "Agências espaciais e operadoras",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    16.02,
+    69.29
+   ],
+   "positionAccuracy": "exata",
+   "country": "NOR",
+   "operator": "Andøya Space",
+   "kind": "orbital",
+   "firstLaunch": 2025
+  },
+  {
+   "id": "se-esrange",
+   "name": "Esrange (Kiruna)",
+   "description": "Centro sueco de foguetes de sondagem e balões, em preparação para lançamentos orbitais.",
+   "relevance": "Junto com Andøya, base da autonomia espacial do norte da Europa.",
+   "countries": [
+    "SWE"
+   ],
+   "confidence": "confirmado",
+   "sources": [
+    {
+     "name": "Agências espaciais e operadoras",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    21.1,
+    67.89
+   ],
+   "positionAccuracy": "exata",
+   "country": "SWE",
+   "operator": "Swedish Space Corporation",
+   "kind": "suborbital",
+   "firstLaunch": 1966
+  },
+  {
+   "id": "au-woomera",
+   "name": "Woomera Range Complex",
+   "description": "Maior campo de testes militares terrestres do mundo, no deserto australiano.",
+   "relevance": "Usado por Austrália, EUA e Reino Unido para testes de mísseis e foguetes.",
+   "countries": [
+    "AUS"
+   ],
+   "confidence": "confirmado",
+   "sources": [
+    {
+     "name": "Agências espaciais e operadoras",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    136.5,
+    -30.95
+   ],
+   "positionAccuracy": "exata",
+   "country": "AUS",
+   "operator": "Força Aérea Australiana",
+   "kind": "teste-misseis",
+   "firstLaunch": 1947
   }
  ]
 }

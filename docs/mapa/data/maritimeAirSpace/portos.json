@@ -2,12 +2,1114 @@
  "schema": 1,
  "layer": "portos",
  "updated": "2026-12-18",
- "note": "Dados entram na Fase 4.",
+ "note": "Maiores portos e portos estratégicos. TEU de 2024, arredondado. Congestionamento ainda sem medição (aparece como 'sem dados').",
  "sources": [
   {
-   "name": "Lista base curada de fontes abertas (Fase 1 do Radar)",
+   "name": "Lloyd's List One Hundred Ports",
+   "url": "https://www.lloydslist.com/one-hundred-container-ports",
+   "checked": "2026-06"
+  },
+  {
+   "name": "Imagens de satélite comerciais e relatos de imprensa (fontes abertas)",
+   "checked": "2026-06"
+  },
+  {
+   "name": "EIA (Administração de Informação de Energia dos EUA)",
+   "url": "https://www.eia.gov/",
    "checked": "2026-06"
   }
  ],
- "items": []
+ "items": [
+  {
+   "id": "cn-xangai",
+   "name": "Porto de Xangai (Yangshan)",
+   "description": "Maior porto de contêineres do mundo; terminal automatizado de Yangshan em águas profundas.",
+   "relevance": "Termômetro do comércio exterior chinês; qualquer interrupção mexe com fretes no mundo todo.",
+   "countries": [
+    "CHN"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Lloyd's List One Hundred Ports",
+     "url": "https://www.lloydslist.com/one-hundred-container-ports",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    122.06,
+    30.63
+   ],
+   "positionAccuracy": "exata",
+   "country": "CHN",
+   "kind": [
+    "conteineres",
+    "transbordo"
+   ],
+   "teu": 51500000,
+   "rank": 1,
+   "congestion": {
+    "level": "sem-dados"
+   }
+  },
+  {
+   "id": "sg-singapura",
+   "name": "Porto de Singapura",
+   "description": "Maior centro de transbordo do mundo e maior porto de abastecimento de combustível naval.",
+   "relevance": "Fica na saída do Estreito de Malaca; concentra o abastecimento de navios entre Ásia e Europa.",
+   "countries": [
+    "SGP"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Lloyd's List One Hundred Ports",
+     "url": "https://www.lloydslist.com/one-hundred-container-ports",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    103.75,
+    1.27
+   ],
+   "positionAccuracy": "exata",
+   "country": "SGP",
+   "kind": [
+    "conteineres",
+    "transbordo",
+    "petroleo"
+   ],
+   "teu": 41100000,
+   "rank": 2,
+   "congestion": {
+    "level": "sem-dados"
+   }
+  },
+  {
+   "id": "cn-ningbo-zhoushan",
+   "name": "Porto de Ningbo-Zhoushan",
+   "description": "Maior porto do mundo em tonelagem total; recebe minério de ferro, petróleo e contêineres.",
+   "relevance": "Porta de entrada de minério brasileiro e australiano para as siderúrgicas chinesas.",
+   "countries": [
+    "CHN"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Lloyd's List One Hundred Ports",
+     "url": "https://www.lloydslist.com/one-hundred-container-ports",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    121.85,
+    29.93
+   ],
+   "positionAccuracy": "exata",
+   "country": "CHN",
+   "kind": [
+    "conteineres",
+    "granel",
+    "petroleo"
+   ],
+   "teu": 39300000,
+   "rank": 3,
+   "congestion": {
+    "level": "sem-dados"
+   }
+  },
+  {
+   "id": "cn-shenzhen",
+   "name": "Porto de Shenzhen",
+   "description": "Complexo de Yantian, Shekou e Chiwan no Delta do Rio das Pérolas.",
+   "relevance": "Escoa eletrônicos do sul da China para os EUA e a Europa.",
+   "countries": [
+    "CHN"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Lloyd's List One Hundred Ports",
+     "url": "https://www.lloydslist.com/one-hundred-container-ports",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    113.87,
+    22.48
+   ],
+   "positionAccuracy": "exata",
+   "country": "CHN",
+   "kind": [
+    "conteineres"
+   ],
+   "teu": 33400000,
+   "rank": 4,
+   "congestion": {
+    "level": "sem-dados"
+   }
+  },
+  {
+   "id": "cn-qingdao",
+   "name": "Porto de Qingdao",
+   "description": "Grande porto do norte da China, vizinho da base da Frota do Norte em Qingdao.",
+   "relevance": "Recebe petróleo e minério e serve à indústria de Shandong.",
+   "countries": [
+    "CHN"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Lloyd's List One Hundred Ports",
+     "url": "https://www.lloydslist.com/one-hundred-container-ports",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    120.22,
+    36.0
+   ],
+   "positionAccuracy": "exata",
+   "country": "CHN",
+   "kind": [
+    "conteineres",
+    "granel",
+    "petroleo"
+   ],
+   "teu": 30900000,
+   "rank": 5,
+   "congestion": {
+    "level": "sem-dados"
+   }
+  },
+  {
+   "id": "cn-guangzhou",
+   "name": "Porto de Guangzhou (Nansha)",
+   "description": "Porto do Delta do Rio das Pérolas, com grande movimento de grãos e veículos.",
+   "relevance": "Entrada de soja e milho importados, inclusive do Brasil.",
+   "countries": [
+    "CHN"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Lloyd's List One Hundred Ports",
+     "url": "https://www.lloydslist.com/one-hundred-container-ports",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    113.62,
+    22.73
+   ],
+   "positionAccuracy": "exata",
+   "country": "CHN",
+   "kind": [
+    "conteineres",
+    "granel"
+   ],
+   "teu": 26100000,
+   "rank": 6,
+   "congestion": {
+    "level": "sem-dados"
+   }
+  },
+  {
+   "id": "kr-busan",
+   "name": "Porto de Busan",
+   "description": "Maior porto da Coreia do Sul e grande centro de transbordo do Nordeste Asiático.",
+   "relevance": "Liga as rotas do Pacífico Norte; base da Marinha dos EUA e da Coreia fica ao lado.",
+   "countries": [
+    "KOR"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Lloyd's List One Hundred Ports",
+     "url": "https://www.lloydslist.com/one-hundred-container-ports",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    129.04,
+    35.08
+   ],
+   "positionAccuracy": "exata",
+   "country": "KOR",
+   "kind": [
+    "conteineres",
+    "transbordo"
+   ],
+   "teu": 24400000,
+   "rank": 7,
+   "congestion": {
+    "level": "sem-dados"
+   }
+  },
+  {
+   "id": "cn-tianjin",
+   "name": "Porto de Tianjin",
+   "description": "Principal porto de Pequim e do norte da China.",
+   "relevance": "Recebe GNL, minério e carvão para a região da capital.",
+   "countries": [
+    "CHN"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Lloyd's List One Hundred Ports",
+     "url": "https://www.lloydslist.com/one-hundred-container-ports",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    117.78,
+    38.98
+   ],
+   "positionAccuracy": "exata",
+   "country": "CHN",
+   "kind": [
+    "conteineres",
+    "granel",
+    "gnl"
+   ],
+   "teu": 23300000,
+   "rank": 8,
+   "congestion": {
+    "level": "sem-dados"
+   }
+  },
+  {
+   "id": "ae-jebel-ali",
+   "name": "Porto de Jebel Ali",
+   "description": "Maior porto do Oriente Médio; o porto que mais recebe navios da Marinha dos EUA fora do país.",
+   "relevance": "Fica dentro do Golfo, antes do Estreito de Ormuz: vulnerável a qualquer fechamento do estreito.",
+   "countries": [
+    "ARE"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Lloyd's List One Hundred Ports",
+     "url": "https://www.lloydslist.com/one-hundred-container-ports",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    55.03,
+    25.01
+   ],
+   "positionAccuracy": "exata",
+   "country": "ARE",
+   "kind": [
+    "conteineres",
+    "transbordo",
+    "militar-dual"
+   ],
+   "teu": 15500000,
+   "rank": 9,
+   "congestion": {
+    "level": "sem-dados"
+   }
+  },
+  {
+   "id": "my-port-klang",
+   "name": "Port Klang",
+   "description": "Principal porto da Malásia, no Estreito de Malaca.",
+   "relevance": "Alternativa a Singapura para transbordo no estreito.",
+   "countries": [
+    "MYS"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Lloyd's List One Hundred Ports",
+     "url": "https://www.lloydslist.com/one-hundred-container-ports",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    101.32,
+    3.0
+   ],
+   "positionAccuracy": "exata",
+   "country": "MYS",
+   "kind": [
+    "conteineres",
+    "transbordo"
+   ],
+   "teu": 14600000,
+   "rank": 10,
+   "congestion": {
+    "level": "sem-dados"
+   }
+  },
+  {
+   "id": "nl-roterda",
+   "name": "Porto de Roterdã",
+   "description": "Maior porto da Europa, com refinarias, terminal de GNL e grande movimento de contêineres.",
+   "relevance": "Principal entrada de energia e mercadorias da União Europeia; COSCO tem participação em terminal.",
+   "countries": [
+    "NLD"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Lloyd's List One Hundred Ports",
+     "url": "https://www.lloydslist.com/one-hundred-container-ports",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    4.05,
+    51.95
+   ],
+   "positionAccuracy": "exata",
+   "country": "NLD",
+   "kind": [
+    "conteineres",
+    "petroleo",
+    "granel",
+    "gnl"
+   ],
+   "teu": 13800000,
+   "rank": 11,
+   "foreignStake": "COSCO tem 35% do Euromax Terminal.",
+   "congestion": {
+    "level": "sem-dados"
+   }
+  },
+  {
+   "id": "be-antuerpia-bruges",
+   "name": "Porto de Antuérpia-Bruges",
+   "description": "Segundo porto da Europa e grande polo químico; Zeebrugge recebe GNL.",
+   "relevance": "Zeebrugge recebeu GNL russo para transbordo até a proibição da UE em 2025.",
+   "countries": [
+    "BEL"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Lloyd's List One Hundred Ports",
+     "url": "https://www.lloydslist.com/one-hundred-container-ports",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    4.3,
+    51.3
+   ],
+   "positionAccuracy": "exata",
+   "country": "BEL",
+   "kind": [
+    "conteineres",
+    "gnl",
+    "granel"
+   ],
+   "teu": 13500000,
+   "rank": 12,
+   "foreignStake": "COSCO opera terminal em Zeebrugge.",
+   "congestion": {
+    "level": "sem-dados"
+   }
+  },
+  {
+   "id": "ma-tanger-med",
+   "name": "Tânger Med",
+   "description": "Maior porto do Mediterrâneo e da África, no Estreito de Gibraltar.",
+   "relevance": "Ponto de transbordo entre Europa, África e Américas; ganhou peso com o desvio do Mar Vermelho.",
+   "countries": [
+    "MAR"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Lloyd's List One Hundred Ports",
+     "url": "https://www.lloydslist.com/one-hundred-container-ports",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    -5.5,
+    35.89
+   ],
+   "positionAccuracy": "exata",
+   "country": "MAR",
+   "kind": [
+    "conteineres",
+    "transbordo"
+   ],
+   "teu": 10200000,
+   "rank": 18,
+   "congestion": {
+    "level": "sem-dados"
+   }
+  },
+  {
+   "id": "us-los-angeles-long-beach",
+   "name": "Portos de Los Angeles e Long Beach",
+   "description": "Complexo portuário vizinho que recebe cerca de 40% das importações em contêineres dos EUA.",
+   "relevance": "Principal entrada de produtos asiáticos nos EUA; tarifas e greves se refletem aqui primeiro.",
+   "countries": [
+    "USA"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Lloyd's List One Hundred Ports",
+     "url": "https://www.lloydslist.com/one-hundred-container-ports",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    -118.24,
+    33.74
+   ],
+   "positionAccuracy": "exata",
+   "country": "USA",
+   "kind": [
+    "conteineres",
+    "petroleo"
+   ],
+   "teu": 19900000,
+   "congestion": {
+    "level": "sem-dados"
+   }
+  },
+  {
+   "id": "de-hamburgo",
+   "name": "Porto de Hamburgo",
+   "description": "Maior porto da Alemanha.",
+   "relevance": "Polêmica de 2023: a COSCO comprou 24,9% de um terminal com aval do governo alemão.",
+   "countries": [
+    "DEU"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Lloyd's List One Hundred Ports",
+     "url": "https://www.lloydslist.com/one-hundred-container-ports",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    9.93,
+    53.53
+   ],
+   "positionAccuracy": "exata",
+   "country": "DEU",
+   "kind": [
+    "conteineres"
+   ],
+   "teu": 7800000,
+   "foreignStake": "COSCO tem 24,9% do Terminal Tollerort.",
+   "congestion": {
+    "level": "sem-dados"
+   }
+  },
+  {
+   "id": "gr-pireu",
+   "name": "Porto do Pireu",
+   "description": "Maior porto da Grécia, controlado pela chinesa COSCO desde 2016.",
+   "relevance": "Vitrine da Nova Rota da Seda na Europa; porta de entrada chinesa no Mediterrâneo.",
+   "countries": [
+    "GRC"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Lloyd's List One Hundred Ports",
+     "url": "https://www.lloydslist.com/one-hundred-container-ports",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    23.6,
+    37.94
+   ],
+   "positionAccuracy": "exata",
+   "country": "GRC",
+   "kind": [
+    "conteineres",
+    "transbordo"
+   ],
+   "teu": 5100000,
+   "foreignStake": "COSCO tem 67% da Autoridade Portuária do Pireu.",
+   "congestion": {
+    "level": "sem-dados"
+   }
+  },
+  {
+   "id": "lk-colombo",
+   "name": "Porto de Colombo",
+   "description": "Centro de transbordo do Oceano Índico.",
+   "relevance": "Disputa de influência entre China (Colombo Port City) e Índia (terminal do Adani).",
+   "countries": [
+    "LKA"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Lloyd's List One Hundred Ports",
+     "url": "https://www.lloydslist.com/one-hundred-container-ports",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    79.84,
+    6.95
+   ],
+   "positionAccuracy": "exata",
+   "country": "LKA",
+   "kind": [
+    "conteineres",
+    "transbordo"
+   ],
+   "teu": 7800000,
+   "foreignStake": "China Merchants opera o terminal CICT; Adani constrói o West Container Terminal.",
+   "congestion": {
+    "level": "sem-dados"
+   }
+  },
+  {
+   "id": "lk-hambantota",
+   "name": "Porto de Hambantota",
+   "description": "Porto arrendado à China Merchants por 99 anos em 2017, depois de o Sri Lanka não conseguir pagar as dívidas.",
+   "relevance": "Exemplo mais citado de 'armadilha da dívida'; navios chineses de pesquisa já atracaram aqui.",
+   "countries": [
+    "LKA"
+   ],
+   "confidence": "confirmado",
+   "sources": [
+    {
+     "name": "Imagens de satélite comerciais e relatos de imprensa (fontes abertas)",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    81.11,
+    6.12
+   ],
+   "positionAccuracy": "exata",
+   "country": "LKA",
+   "kind": [
+    "conteineres",
+    "militar-dual"
+   ],
+   "foreignStake": "China Merchants: arrendamento de 99 anos (70%).",
+   "congestion": {
+    "level": "sem-dados"
+   }
+  },
+  {
+   "id": "pk-gwadar",
+   "name": "Porto de Gwadar",
+   "description": "Porto operado por estatal chinesa, ponta do Corredor Econômico China-Paquistão (CPEC).",
+   "relevance": "Daria à China saída para o Mar Arábico sem passar por Malaca; região alvo de ataques separatistas balúchis.",
+   "countries": [
+    "PAK"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Imagens de satélite comerciais e relatos de imprensa (fontes abertas)",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    62.33,
+    25.12
+   ],
+   "positionAccuracy": "exata",
+   "country": "PAK",
+   "kind": [
+    "conteineres",
+    "militar-dual"
+   ],
+   "foreignStake": "China Overseas Port Holding opera o porto por 40 anos.",
+   "congestion": {
+    "level": "sem-dados"
+   }
+  },
+  {
+   "id": "dj-doraleh",
+   "name": "Porto de Doraleh (Djibouti)",
+   "description": "Porto de águas profundas ao lado da base naval chinesa em Djibouti.",
+   "relevance": "Controla a entrada do Mar Vermelho; Djibouti abriga bases de EUA, China, França, Japão e Itália.",
+   "countries": [
+    "DJI"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Imagens de satélite comerciais e relatos de imprensa (fontes abertas)",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    43.05,
+    11.6
+   ],
+   "positionAccuracy": "exata",
+   "country": "DJI",
+   "kind": [
+    "conteineres",
+    "petroleo",
+    "militar-dual"
+   ],
+   "foreignStake": "China Merchants tem 23,5% do porto.",
+   "congestion": {
+    "level": "sem-dados"
+   }
+  },
+  {
+   "id": "pe-chancay",
+   "name": "Porto de Chancay",
+   "description": "Megaporto inaugurado em novembro de 2024, controlado pela COSCO, ao norte de Lima.",
+   "relevance": "Encurta a rota América do Sul–Ásia e é visto por Washington como ponto de influência chinesa no Pacífico.",
+   "countries": [
+    "PER"
+   ],
+   "confidence": "confirmado",
+   "sources": [
+    {
+     "name": "Imagens de satélite comerciais e relatos de imprensa (fontes abertas)",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    -77.27,
+    -11.58
+   ],
+   "positionAccuracy": "exata",
+   "country": "PER",
+   "kind": [
+    "conteineres",
+    "militar-dual"
+   ],
+   "foreignStake": "COSCO Shipping tem 60%.",
+   "congestion": {
+    "level": "sem-dados"
+   }
+  },
+  {
+   "id": "br-santos",
+   "name": "Porto de Santos",
+   "description": "Maior porto da América Latina; escoa soja, açúcar, café e contêineres.",
+   "relevance": "Principal porta do comércio exterior brasileiro; congestionamentos encarecem a exportação de grãos.",
+   "countries": [
+    "BRA"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Lloyd's List One Hundred Ports",
+     "url": "https://www.lloydslist.com/one-hundred-container-ports",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    -46.3,
+    -23.97
+   ],
+   "positionAccuracy": "exata",
+   "country": "BRA",
+   "kind": [
+    "conteineres",
+    "granel"
+   ],
+   "teu": 5400000,
+   "congestion": {
+    "level": "sem-dados"
+   }
+  },
+  {
+   "id": "br-paranagua",
+   "name": "Porto de Paranaguá",
+   "description": "Segundo maior porto de grãos do Brasil.",
+   "relevance": "Escoa soja e milho do Paraná e do Centro-Oeste para a China.",
+   "countries": [
+    "BRA"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Imagens de satélite comerciais e relatos de imprensa (fontes abertas)",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    -48.5,
+    -25.5
+   ],
+   "positionAccuracy": "exata",
+   "country": "BRA",
+   "kind": [
+    "granel",
+    "conteineres"
+   ],
+   "congestion": {
+    "level": "sem-dados"
+   }
+  },
+  {
+   "id": "br-itaqui",
+   "name": "Porto do Itaqui (São Luís)",
+   "description": "Porto do Arco Norte, ao lado do terminal de minério de Ponta da Madeira (Vale).",
+   "relevance": "Rota mais curta do grão do Matopiba e do minério de Carajás para a Ásia e a Europa.",
+   "countries": [
+    "BRA"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Imagens de satélite comerciais e relatos de imprensa (fontes abertas)",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    -44.37,
+    -2.57
+   ],
+   "positionAccuracy": "exata",
+   "country": "BRA",
+   "kind": [
+    "granel",
+    "petroleo"
+   ],
+   "congestion": {
+    "level": "sem-dados"
+   }
+  },
+  {
+   "id": "br-tubarao",
+   "name": "Porto de Tubarão (Vitória)",
+   "description": "Terminal de minério de ferro da Vale.",
+   "relevance": "Um dos maiores portos de exportação de minério do mundo.",
+   "countries": [
+    "BRA"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Imagens de satélite comerciais e relatos de imprensa (fontes abertas)",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    -40.25,
+    -20.29
+   ],
+   "positionAccuracy": "exata",
+   "country": "BRA",
+   "kind": [
+    "granel"
+   ],
+   "congestion": {
+    "level": "sem-dados"
+   }
+  },
+  {
+   "id": "sa-ras-tanura",
+   "name": "Ras Tanura",
+   "description": "Maior terminal de exportação de petróleo da Arábia Saudita, dentro do Golfo.",
+   "relevance": "Boa parte do petróleo saudita sai daqui e precisa atravessar Ormuz.",
+   "countries": [
+    "SAU"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "EIA (Administração de Informação de Energia dos EUA)",
+     "url": "https://www.eia.gov/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    50.16,
+    26.64
+   ],
+   "positionAccuracy": "exata",
+   "country": "SAU",
+   "kind": [
+    "petroleo"
+   ],
+   "congestion": {
+    "level": "sem-dados"
+   }
+  },
+  {
+   "id": "ir-kharg",
+   "name": "Ilha de Kharg",
+   "description": "Terminal que embarca cerca de 90% do petróleo exportado pelo Irã.",
+   "relevance": "Alvo citado em toda crise Irã-Israel-EUA; quase todo o petróleo iraniano vai para a China.",
+   "countries": [
+    "IRN"
+   ],
+   "confidence": "confirmado",
+   "sources": [
+    {
+     "name": "EIA (Administração de Informação de Energia dos EUA)",
+     "url": "https://www.eia.gov/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    50.32,
+    29.23
+   ],
+   "positionAccuracy": "exata",
+   "country": "IRN",
+   "kind": [
+    "petroleo"
+   ],
+   "congestion": {
+    "level": "sem-dados"
+   }
+  },
+  {
+   "id": "qa-ras-laffan",
+   "name": "Ras Laffan",
+   "description": "Maior complexo exportador de GNL do mundo.",
+   "relevance": "O Catar responde por cerca de 20% do GNL mundial, todo passando por Ormuz.",
+   "countries": [
+    "QAT"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "EIA (Administração de Informação de Energia dos EUA)",
+     "url": "https://www.eia.gov/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    51.55,
+    25.92
+   ],
+   "positionAccuracy": "exata",
+   "country": "QAT",
+   "kind": [
+    "gnl"
+   ],
+   "congestion": {
+    "level": "sem-dados"
+   }
+  },
+  {
+   "id": "ru-novorossiysk",
+   "name": "Novorossiysk",
+   "description": "Maior porto russo do Mar Negro; terminal do oleoduto CPC (petróleo do Cazaquistão) ao lado.",
+   "relevance": "Atacado por drones navais ucranianos; base para a Frota do Mar Negro após a saída de Sebastopol.",
+   "countries": [
+    "RUS"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Imagens de satélite comerciais e relatos de imprensa (fontes abertas)",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    37.8,
+    44.7
+   ],
+   "positionAccuracy": "exata",
+   "country": "RUS",
+   "kind": [
+    "petroleo",
+    "granel",
+    "militar-dual"
+   ],
+   "congestion": {
+    "level": "sem-dados"
+   }
+  },
+  {
+   "id": "ru-primorsk-ust-luga",
+   "name": "Primorsk e Ust-Luga",
+   "description": "Terminais russos do Golfo da Finlândia que embarcam petróleo e derivados.",
+   "relevance": "Ponto de partida da 'frota fantasma' que leva petróleo russo sob sanções pelo Báltico; alvo de drones ucranianos.",
+   "countries": [
+    "RUS"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Imagens de satélite comerciais e relatos de imprensa (fontes abertas)",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    28.67,
+    60.35
+   ],
+   "positionAccuracy": "exata",
+   "country": "RUS",
+   "kind": [
+    "petroleo",
+    "gnl"
+   ],
+   "congestion": {
+    "level": "sem-dados"
+   }
+  },
+  {
+   "id": "us-houston",
+   "name": "Porto de Houston",
+   "description": "Maior porto dos EUA em tonelagem, centro petroquímico do país.",
+   "relevance": "Escoa petróleo e derivados americanos; perto dos terminais de GNL de Freeport e Sabine Pass.",
+   "countries": [
+    "USA"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Imagens de satélite comerciais e relatos de imprensa (fontes abertas)",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    -95.02,
+    29.61
+   ],
+   "positionAccuracy": "exata",
+   "country": "USA",
+   "kind": [
+    "petroleo",
+    "conteineres",
+    "gnl"
+   ],
+   "tonnage": 300000000,
+   "congestion": {
+    "level": "sem-dados"
+   }
+  },
+  {
+   "id": "in-mundra",
+   "name": "Porto de Mundra",
+   "description": "Maior porto privado da Índia, do grupo Adani.",
+   "relevance": "Entrada de petróleo, inclusive russo, para refinarias indianas.",
+   "countries": [
+    "IND"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Lloyd's List One Hundred Ports",
+     "url": "https://www.lloydslist.com/one-hundred-container-ports",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    69.71,
+    22.75
+   ],
+   "positionAccuracy": "exata",
+   "country": "IND",
+   "kind": [
+    "conteineres",
+    "granel",
+    "petroleo"
+   ],
+   "teu": 7400000,
+   "congestion": {
+    "level": "sem-dados"
+   }
+  },
+  {
+   "id": "il-haifa",
+   "name": "Porto de Haifa",
+   "description": "Principal porto de Israel, vendido em 2023 ao grupo indiano Adani; o novo terminal Bayport é operado pela chinesa SIPG.",
+   "relevance": "Alvo de mísseis do Hezbollah e do Irã; porta israelense para o Mediterrâneo.",
+   "countries": [
+    "ISR"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Imagens de satélite comerciais e relatos de imprensa (fontes abertas)",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    35.0,
+    32.82
+   ],
+   "positionAccuracy": "exata",
+   "country": "ISR",
+   "kind": [
+    "conteineres",
+    "militar-dual"
+   ],
+   "foreignStake": "Adani tem 70%; SIPG (Xangai) opera o Bayport.",
+   "congestion": {
+    "level": "sem-dados"
+   }
+  },
+  {
+   "id": "ua-odessa",
+   "name": "Portos de Odesa (Odesa, Chornomorsk, Pivdennyi)",
+   "description": "Portos que escoam os grãos ucranianos pelo corredor marítimo aberto em 2023.",
+   "relevance": "Bombardeados com frequência; a exportação de grãos depende da segurança do Mar Negro.",
+   "countries": [
+    "UKR"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Imagens de satélite comerciais e relatos de imprensa (fontes abertas)",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    30.75,
+    46.5
+   ],
+   "positionAccuracy": "exata",
+   "country": "UKR",
+   "kind": [
+    "granel",
+    "conteineres"
+   ],
+   "congestion": {
+    "level": "sem-dados"
+   }
+  }
+ ]
 }

@@ -28,7 +28,8 @@ jobs:
             let bad = 0;
             const walk = (d) => fs.readdirSync(d, { withFileTypes: true }).flatMap((e) => e.isDirectory() ? walk(path.join(d, e.name)) : [path.join(d, e.name)]);
             for (const f of walk("docs/mapa/data").filter((f) => f.endsWith(".json") && !f.endsWith("iso-numerico-alfa3.json"))) {
-              try { const j = JSON.parse(fs.readFileSync(f, "utf8")); if (j.schema !== 1 || !Array.isArray(j.items)) throw new Error("fora do formato"); }
+              try { const j = JSON.parse(fs.readFileSync(f, "utf8")); if (j.schema !== 1 || !Array.isArray(j.items)) throw new Error("fora do formato");
+                for (const it of j.items) if (it && it.polygons && it.polygons.length && typeof it.polygons[0]?.[0]?.[0]?.[0] !== "number") throw new Error(`polígono mal aninhado em ${it.id}`); }
               catch (e) { bad++; console.error(f, e.message); }
             }
             if (bad) process.exit(1);

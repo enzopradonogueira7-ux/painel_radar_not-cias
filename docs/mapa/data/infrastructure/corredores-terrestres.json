@@ -2,12 +2,536 @@
  "schema": 1,
  "layer": "corredores-terrestres",
  "updated": "2026-12-18",
- "note": "Dados entram na Fase 4.",
+ "note": "Corredores de comércio terrestres e multimodais em disputa geopolítica. Traçados simplificados.",
  "sources": [
   {
-   "name": "Lista base curada de fontes abertas (Fase 1 do Radar)",
+   "name": "Imagens de satélite comerciais e relatos de imprensa (fontes abertas)",
    "checked": "2026-06"
   }
  ],
- "items": []
+ "items": [
+  {
+   "id": "cor-china-europa",
+   "name": "Ferrovia China-Europa (rota norte)",
+   "description": "Trens de carga entre Chongqing e Duisburg passando por Cazaquistão, Rússia e Belarus.",
+   "relevance": "As sanções à Rússia desviaram parte do tráfego para o Corredor do Meio.",
+   "countries": [
+    "CHN",
+    "KAZ",
+    "RUS",
+    "BLR",
+    "POL",
+    "DEU"
+   ],
+   "confidence": "confirmado",
+   "sources": [
+    {
+     "name": "Imagens de satélite comerciais e relatos de imprensa (fontes abertas)",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "paths": [
+    [
+     [
+      106.55,
+      29.56
+     ],
+     [
+      87.6,
+      43.8
+     ],
+     [
+      80.2,
+      44.2
+     ],
+     [
+      71.4,
+      51.2
+     ],
+     [
+      55,
+      54
+     ],
+     [
+      37.6,
+      55.75
+     ],
+     [
+      27.6,
+      53.9
+     ],
+     [
+      23.7,
+      52.1
+     ],
+     [
+      21.0,
+      52.2
+     ],
+     [
+      6.76,
+      51.43
+     ]
+    ]
+   ],
+   "mode": "ferroviario",
+   "program": "Nova Rota da Seda",
+   "route": [
+    "CHN",
+    "KAZ",
+    "RUS",
+    "BLR",
+    "POL",
+    "DEU"
+   ]
+  },
+  {
+   "id": "cor-meio",
+   "name": "Corredor do Meio (Transcaspiano)",
+   "description": "Rota China-Europa pelo Cazaquistão, Mar Cáspio, Azerbaijão, Geórgia e Turquia.",
+   "relevance": "Contorna a Rússia; a UE prometeu investimentos de 10 bilhões de euros.",
+   "countries": [
+    "CHN",
+    "KAZ",
+    "AZE",
+    "GEO",
+    "TUR"
+   ],
+   "confidence": "confirmado",
+   "sources": [
+    {
+     "name": "Imagens de satélite comerciais e relatos de imprensa (fontes abertas)",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "paths": [
+    [
+     [
+      87.6,
+      43.8
+     ],
+     [
+      80.2,
+      44.2
+     ],
+     [
+      71.4,
+      42.9
+     ],
+     [
+      63,
+      44
+     ],
+     [
+      52.9,
+      43.7
+     ],
+     [
+      49.9,
+      40.4
+     ],
+     [
+      44.8,
+      41.7
+     ],
+     [
+      41.0,
+      39.9
+     ],
+     [
+      28.9,
+      41.0
+     ]
+    ]
+   ],
+   "mode": "multimodal",
+   "program": "Corredor do Meio",
+   "route": [
+    "CHN",
+    "KAZ",
+    "AZE",
+    "GEO",
+    "TUR"
+   ]
+  },
+  {
+   "id": "cor-instc",
+   "name": "INSTC (Corredor Norte-Sul)",
+   "description": "Corredor Índia-Irã-Rússia pelo porto de Bandar Abbas e o Cáspio.",
+   "relevance": "Rússia e Irã aceleram a ferrovia Rasht-Astara para fugir de sanções.",
+   "countries": [
+    "IND",
+    "IRN",
+    "AZE",
+    "RUS"
+   ],
+   "confidence": "confirmado",
+   "sources": [
+    {
+     "name": "Imagens de satélite comerciais e relatos de imprensa (fontes abertas)",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "paths": [
+    [
+     [
+      72.88,
+      18.95
+     ],
+     [
+      56.27,
+      27.18
+     ],
+     [
+      51.4,
+      35.7
+     ],
+     [
+      49.6,
+      37.3
+     ],
+     [
+      48.0,
+      46.35
+     ],
+     [
+      37.6,
+      55.75
+     ]
+    ]
+   ],
+   "mode": "multimodal",
+   "program": "INSTC",
+   "route": [
+    "IND",
+    "IRN",
+    "AZE",
+    "RUS"
+   ]
+  },
+  {
+   "id": "cor-imec",
+   "name": "IMEC (Índia-Oriente Médio-Europa)",
+   "description": "Corredor anunciado no G20 de 2023 como alternativa à Rota da Seda.",
+   "relevance": "Travado pela guerra em Gaza; parte dos trechos ferroviários no Golfo avança.",
+   "countries": [
+    "IND",
+    "ARE",
+    "SAU",
+    "JOR",
+    "ISR",
+    "GRC",
+    "ITA",
+    "FRA"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Imagens de satélite comerciais e relatos de imprensa (fontes abertas)",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "paths": [
+    [
+     [
+      72.88,
+      18.95
+     ],
+     [
+      56.35,
+      25.12
+     ],
+     [
+      46.7,
+      24.7
+     ],
+     [
+      35.9,
+      31.9
+     ],
+     [
+      35.0,
+      32.8
+     ],
+     [
+      23.6,
+      37.9
+     ],
+     [
+      5.37,
+      43.3
+     ]
+    ]
+   ],
+   "mode": "multimodal",
+   "program": "IMEC",
+   "route": [
+    "IND",
+    "ARE",
+    "SAU",
+    "JOR",
+    "ISR",
+    "GRC",
+    "ITA",
+    "FRA"
+   ],
+   "status": "incerta"
+  },
+  {
+   "id": "cor-cpec",
+   "name": "Corredor Econômico China-Paquistão (CPEC)",
+   "description": "Estradas, energia e porto de Kashgar a Gwadar.",
+   "relevance": "Passa pela Caxemira administrada pelo Paquistão, contestada pela Índia; alvo de ataques separatistas no Baluchistão.",
+   "countries": [
+    "CHN",
+    "PAK"
+   ],
+   "confidence": "confirmado",
+   "sources": [
+    {
+     "name": "Imagens de satélite comerciais e relatos de imprensa (fontes abertas)",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "paths": [
+    [
+     [
+      75.99,
+      39.47
+     ],
+     [
+      74.9,
+      36.5
+     ],
+     [
+      73.05,
+      33.7
+     ],
+     [
+      67.0,
+      30.2
+     ],
+     [
+      62.33,
+      25.11
+     ]
+    ]
+   ],
+   "mode": "rodoviario",
+   "program": "Nova Rota da Seda",
+   "route": [
+    "CHN",
+    "PAK"
+   ]
+  },
+  {
+   "id": "cor-rota-desenvolvimento",
+   "name": "Rota do Desenvolvimento (Iraque-Turquia)",
+   "description": "Projeto de ferrovia e estrada do porto iraquiano de Faw até a Turquia.",
+   "relevance": "Concorre com o IMEC e com o Canal de Suez.",
+   "countries": [
+    "IRQ",
+    "TUR",
+    "QAT",
+    "ARE"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Imagens de satélite comerciais e relatos de imprensa (fontes abertas)",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "paths": [
+    [
+     [
+      48.5,
+      29.95
+     ],
+     [
+      47.0,
+      31.0
+     ],
+     [
+      44.4,
+      33.3
+     ],
+     [
+      43.1,
+      36.3
+     ],
+     [
+      42.5,
+      37.2
+     ],
+     [
+      41.0,
+      41.0
+     ]
+    ]
+   ],
+   "mode": "multimodal",
+   "program": "Rota do Desenvolvimento",
+   "route": [
+    "IRQ",
+    "TUR",
+    "QAT",
+    "ARE"
+   ],
+   "status": "em construção"
+  },
+  {
+   "id": "cor-tripp",
+   "name": "Rota Trump (TRIPP) por Zangezur",
+   "description": "Corredor pelo sul da Armênia ligando o Azerbaijão ao enclave de Nakhichevan, administrado com os EUA.",
+   "relevance": "Acordo de paz Armênia-Azerbaijão mediado pelos EUA em agosto de 2025; preocupa Irã e Rússia.",
+   "countries": [
+    "ARM",
+    "AZE",
+    "USA"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Imagens de satélite comerciais e relatos de imprensa (fontes abertas)",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "paths": [
+    [
+     [
+      45.4,
+      39.2
+     ],
+     [
+      46.0,
+      39.0
+     ],
+     [
+      46.4,
+      39.2
+     ]
+    ]
+   ],
+   "mode": "multimodal",
+   "program": "TRIPP (acordo de 2025)",
+   "route": [
+    "ARM",
+    "AZE",
+    "USA"
+   ],
+   "status": "em construção"
+  },
+  {
+   "id": "cor-lobito",
+   "name": "Corredor do Lobito",
+   "description": "Ferrovia do porto do Lobito (Angola) ao cinturão do cobre (Congo e Zâmbia).",
+   "relevance": "Aposta americana e europeia para competir com a China por cobre e cobalto.",
+   "countries": [
+    "AGO",
+    "COD",
+    "ZMB"
+   ],
+   "confidence": "confirmado",
+   "sources": [
+    {
+     "name": "Imagens de satélite comerciais e relatos de imprensa (fontes abertas)",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "paths": [
+    [
+     [
+      13.54,
+      -12.36
+     ],
+     [
+      16,
+      -12.5
+     ],
+     [
+      22,
+      -11.5
+     ],
+     [
+      25.5,
+      -10.7
+     ],
+     [
+      28.2,
+      -12.8
+     ]
+    ]
+   ],
+   "mode": "ferroviario",
+   "program": "PGII (EUA e UE)",
+   "route": [
+    "AGO",
+    "COD",
+    "ZMB"
+   ]
+  },
+  {
+   "id": "cor-bioceanico",
+   "name": "Rota Bioceânica",
+   "description": "Estrada de Campo Grande a Antofagasta, passando por Porto Murtinho, Chaco paraguaio e norte argentino.",
+   "relevance": "Encurta o caminho das exportações do Centro-Oeste brasileiro para a Ásia; ponte Brasil-Paraguai prevista para 2026.",
+   "countries": [
+    "BRA",
+    "PRY",
+    "ARG",
+    "CHL"
+   ],
+   "confidence": "confirmado",
+   "sources": [
+    {
+     "name": "Ministério da Defesa do Brasil (gov.br/defesa)",
+     "url": "https://www.gov.br/defesa/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "paths": [
+    [
+     [
+      -54.6,
+      -20.45
+     ],
+     [
+      -57.88,
+      -22.0
+     ],
+     [
+      -60.0,
+      -22.4
+     ],
+     [
+      -65.4,
+      -24.8
+     ],
+     [
+      -70.4,
+      -23.65
+     ]
+    ]
+   ],
+   "mode": "rodoviario",
+   "program": "Rota de Integração Latino-Americana",
+   "route": [
+    "BRA",
+    "PRY",
+    "ARG",
+    "CHL"
+   ],
+   "status": "em construção"
+  }
+ ]
 }

@@ -2,12 +2,1028 @@
  "schema": 1,
  "layer": "dutos",
  "updated": "2026-12-18",
- "note": "Dados entram na Fase 4.",
+ "note": "Oleodutos e gasodutos transfronteiriços com traçado simplificado.",
  "sources": [
   {
-   "name": "Lista base curada de fontes abertas (Fase 1 do Radar)",
+   "name": "Global Energy Monitor (rastreadores de dutos, usinas e GNL)",
+   "url": "https://globalenergymonitor.org/",
+   "checked": "2026-06"
+  },
+  {
+   "name": "EIA (Administração de Informação de Energia dos EUA)",
+   "url": "https://www.eia.gov/",
    "checked": "2026-06"
   }
  ],
- "items": []
+ "items": [
+  {
+   "id": "duto-nord-stream",
+   "name": "Nord Stream 1 e 2",
+   "description": "Gasodutos submarinos Rússia-Alemanha pelo Báltico.",
+   "relevance": "Explodidos em setembro de 2022; a investigação alemã aponta para um grupo ucraniano. Só uma linha do Nord Stream 2 está intacta.",
+   "countries": [
+    "RUS",
+    "DEU"
+   ],
+   "confidence": "confirmado",
+   "sources": [
+    {
+     "name": "Global Energy Monitor (rastreadores de dutos, usinas e GNL)",
+     "url": "https://globalenergymonitor.org/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "paths": [
+    [
+     [
+      28.7,
+      60.7
+     ],
+     [
+      26,
+      59.8
+     ],
+     [
+      20.5,
+      57.5
+     ],
+     [
+      15.5,
+      55.3
+     ],
+     [
+      13.65,
+      54.14
+     ]
+    ]
+   ],
+   "fuel": "gas",
+   "status": "danificado",
+   "route": [
+    "RUS",
+    "DEU"
+   ],
+   "capacity": "110 bilhões m³/ano (os dois)",
+   "operator": "Nord Stream AG / Gazprom"
+  },
+  {
+   "id": "duto-turkstream",
+   "name": "TurkStream",
+   "description": "Gasoduto do Mar Negro, da Rússia à Turquia e daí aos Bálcãs.",
+   "relevance": "Única rota de gás russo por duto para a União Europeia desde o fim do trânsito pela Ucrânia em 2025.",
+   "countries": [
+    "RUS",
+    "TUR",
+    "BGR",
+    "SRB",
+    "HUN"
+   ],
+   "confidence": "confirmado",
+   "sources": [
+    {
+     "name": "Global Energy Monitor (rastreadores de dutos, usinas e GNL)",
+     "url": "https://globalenergymonitor.org/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "paths": [
+    [
+     [
+      37.3,
+      44.9
+     ],
+     [
+      33,
+      43.5
+     ],
+     [
+      28.0,
+      41.6
+     ]
+    ]
+   ],
+   "fuel": "gas",
+   "status": "operando",
+   "route": [
+    "RUS",
+    "TUR",
+    "BGR",
+    "SRB",
+    "HUN"
+   ],
+   "capacity": "31,5 bilhões m³/ano",
+   "operator": "Gazprom / BOTAŞ"
+  },
+  {
+   "id": "duto-transito-ucrania",
+   "name": "Trânsito de gás pela Ucrânia (Urengoy-Pomary-Uzhgorod)",
+   "description": "Principal rota histórica do gás russo para a Europa.",
+   "relevance": "A Ucrânia encerrou o trânsito em 1º de janeiro de 2025, ao fim do contrato com a Gazprom.",
+   "countries": [
+    "RUS",
+    "UKR",
+    "SVK"
+   ],
+   "confidence": "confirmado",
+   "sources": [
+    {
+     "name": "Global Energy Monitor (rastreadores de dutos, usinas e GNL)",
+     "url": "https://globalenergymonitor.org/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "paths": [
+    [
+     [
+      76.5,
+      66.0
+     ],
+     [
+      60,
+      58
+     ],
+     [
+      48,
+      55
+     ],
+     [
+      37,
+      51
+     ],
+     [
+      30.5,
+      50.0
+     ],
+     [
+      22.3,
+      48.6
+     ]
+    ]
+   ],
+   "fuel": "gas",
+   "status": "parado",
+   "route": [
+    "RUS",
+    "UKR",
+    "SVK"
+   ],
+   "capacity": "até 40 bilhões m³/ano antes da guerra",
+   "operator": "Gazprom / GTSOU"
+  },
+  {
+   "id": "duto-yamal-europa",
+   "name": "Yamal-Europa",
+   "description": "Gasoduto Rússia-Belarus-Polônia-Alemanha.",
+   "relevance": "Sem fluxo para o oeste desde 2022 por sanções polonesas.",
+   "countries": [
+    "RUS",
+    "BLR",
+    "POL",
+    "DEU"
+   ],
+   "confidence": "confirmado",
+   "sources": [
+    {
+     "name": "Global Energy Monitor (rastreadores de dutos, usinas e GNL)",
+     "url": "https://globalenergymonitor.org/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "paths": [
+    [
+     [
+      68,
+      68
+     ],
+     [
+      50,
+      60
+     ],
+     [
+      33,
+      55
+     ],
+     [
+      23.5,
+      52.3
+     ],
+     [
+      14.6,
+      52.3
+     ]
+    ]
+   ],
+   "fuel": "gas",
+   "status": "parado",
+   "route": [
+    "RUS",
+    "BLR",
+    "POL",
+    "DEU"
+   ],
+   "capacity": "33 bilhões m³/ano",
+   "operator": "Gazprom / EuRoPol GAZ"
+  },
+  {
+   "id": "duto-druzhba",
+   "name": "Oleoduto Druzhba",
+   "description": "Maior rede de oleodutos do mundo, da Rússia à Europa Central.",
+   "relevance": "O ramal sul ainda abastece Hungria e Eslováquia; foi atacado por drones ucranianos em 2025.",
+   "countries": [
+    "RUS",
+    "BLR",
+    "POL",
+    "UKR",
+    "SVK",
+    "HUN",
+    "CZE",
+    "DEU"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Global Energy Monitor (rastreadores de dutos, usinas e GNL)",
+     "url": "https://globalenergymonitor.org/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "paths": [
+    [
+     [
+      52.3,
+      54.6
+     ],
+     [
+      38,
+      53.5
+     ],
+     [
+      29,
+      52.4
+     ],
+     [
+      24,
+      52
+     ],
+     [
+      14.3,
+      53.1
+     ]
+    ]
+   ],
+   "fuel": "petroleo",
+   "status": "operando",
+   "route": [
+    "RUS",
+    "BLR",
+    "POL",
+    "UKR",
+    "SVK",
+    "HUN",
+    "CZE",
+    "DEU"
+   ],
+   "capacity": "até 1,2 milhão barris/dia (ramal sul reduzido)",
+   "operator": "Transneft"
+  },
+  {
+   "id": "duto-power-of-siberia",
+   "name": "Força da Sibéria 1",
+   "description": "Gasoduto da Sibéria Oriental à China, aberto em 2019.",
+   "relevance": "Símbolo da virada do gás russo para a Ásia.",
+   "countries": [
+    "RUS",
+    "CHN"
+   ],
+   "confidence": "confirmado",
+   "sources": [
+    {
+     "name": "Global Energy Monitor (rastreadores de dutos, usinas e GNL)",
+     "url": "https://globalenergymonitor.org/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "paths": [
+    [
+     [
+      111.0,
+      60.5
+     ],
+     [
+      120,
+      56
+     ],
+     [
+      127.5,
+      50.3
+     ]
+    ]
+   ],
+   "fuel": "gas",
+   "status": "operando",
+   "route": [
+    "RUS",
+    "CHN"
+   ],
+   "capacity": "38 bilhões m³/ano",
+   "operator": "Gazprom / CNPC"
+  },
+  {
+   "id": "duto-power-of-siberia-2",
+   "name": "Força da Sibéria 2 (projeto)",
+   "description": "Gasoduto da península de Yamal à China pela Mongólia.",
+   "relevance": "Memorando 'juridicamente vinculante' assinado em setembro de 2025, ainda sem preço definido.",
+   "countries": [
+    "RUS",
+    "MNG",
+    "CHN"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Global Energy Monitor (rastreadores de dutos, usinas e GNL)",
+     "url": "https://globalenergymonitor.org/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "paths": [
+    [
+     [
+      72.0,
+      67.5
+     ],
+     [
+      84,
+      56
+     ],
+     [
+      92,
+      50.5
+     ],
+     [
+      106.9,
+      47.9
+     ],
+     [
+      111.9,
+      43.6
+     ],
+     [
+      116.4,
+      39.9
+     ]
+    ]
+   ],
+   "fuel": "gas",
+   "status": "proposto",
+   "route": [
+    "RUS",
+    "MNG",
+    "CHN"
+   ],
+   "capacity": "50 bilhões m³/ano previstos",
+   "operator": "Gazprom / CNPC"
+  },
+  {
+   "id": "duto-espo",
+   "name": "ESPO (Sibéria Oriental-Pacífico)",
+   "description": "Oleoduto de Taishet ao porto de Kozmino, com ramal para Daqing (China).",
+   "relevance": "Principal rota do petróleo russo para a Ásia.",
+   "countries": [
+    "RUS",
+    "CHN"
+   ],
+   "confidence": "confirmado",
+   "sources": [
+    {
+     "name": "Global Energy Monitor (rastreadores de dutos, usinas e GNL)",
+     "url": "https://globalenergymonitor.org/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "paths": [
+    [
+     [
+      98.0,
+      55.9
+     ],
+     [
+      113,
+      57
+     ],
+     [
+      123.9,
+      54.0
+     ],
+     [
+      124.9,
+      49.0
+     ],
+     [
+      133,
+      45
+     ],
+     [
+      132.9,
+      42.8
+     ]
+    ]
+   ],
+   "fuel": "petroleo",
+   "status": "operando",
+   "route": [
+    "RUS",
+    "CHN"
+   ],
+   "capacity": "cerca de 1,6 milhão barris/dia",
+   "operator": "Transneft"
+  },
+  {
+   "id": "duto-cpc",
+   "name": "CPC (Consórcio do Oleoduto do Cáspio)",
+   "description": "Leva petróleo do Cazaquistão ao terminal russo de Novorossiysk.",
+   "relevance": "Cerca de 1% do petróleo mundial; estações atacadas por drones em 2025.",
+   "countries": [
+    "KAZ",
+    "RUS"
+   ],
+   "confidence": "confirmado",
+   "sources": [
+    {
+     "name": "Global Energy Monitor (rastreadores de dutos, usinas e GNL)",
+     "url": "https://globalenergymonitor.org/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "paths": [
+    [
+     [
+      53.4,
+      46.2
+     ],
+     [
+      47,
+      46.5
+     ],
+     [
+      41,
+      45.3
+     ],
+     [
+      37.6,
+      44.7
+     ]
+    ]
+   ],
+   "fuel": "petroleo",
+   "status": "operando",
+   "route": [
+    "KAZ",
+    "RUS"
+   ],
+   "capacity": "cerca de 1,5 milhão barris/dia",
+   "operator": "CPC (Chevron, ExxonMobil, Transneft e outros)"
+  },
+  {
+   "id": "duto-btc",
+   "name": "BTC (Baku-Tbilisi-Ceyhan)",
+   "description": "Oleoduto que leva petróleo do Cáspio ao Mediterrâneo evitando a Rússia.",
+   "relevance": "Rota estratégica do 'Corredor do Meio'.",
+   "countries": [
+    "AZE",
+    "GEO",
+    "TUR"
+   ],
+   "confidence": "confirmado",
+   "sources": [
+    {
+     "name": "Global Energy Monitor (rastreadores de dutos, usinas e GNL)",
+     "url": "https://globalenergymonitor.org/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "paths": [
+    [
+     [
+      49.9,
+      40.4
+     ],
+     [
+      44.8,
+      41.7
+     ],
+     [
+      41.0,
+      39.9
+     ],
+     [
+      35.9,
+      36.9
+     ]
+    ]
+   ],
+   "fuel": "petroleo",
+   "status": "operando",
+   "route": [
+    "AZE",
+    "GEO",
+    "TUR"
+   ],
+   "capacity": "1,2 milhão barris/dia",
+   "operator": "BP"
+  },
+  {
+   "id": "duto-tanap-tap",
+   "name": "Corredor Sul de Gás (TANAP + TAP)",
+   "description": "Leva gás do Azerbaijão à Itália.",
+   "relevance": "Alternativa ao gás russo no sul da Europa.",
+   "countries": [
+    "AZE",
+    "GEO",
+    "TUR",
+    "GRC",
+    "ALB",
+    "ITA"
+   ],
+   "confidence": "confirmado",
+   "sources": [
+    {
+     "name": "Global Energy Monitor (rastreadores de dutos, usinas e GNL)",
+     "url": "https://globalenergymonitor.org/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "paths": [
+    [
+     [
+      49.9,
+      40.4
+     ],
+     [
+      44.8,
+      41.7
+     ],
+     [
+      41,
+      40
+     ],
+     [
+      33,
+      39.9
+     ],
+     [
+      26.6,
+      41.1
+     ],
+     [
+      20.5,
+      40.8
+     ],
+     [
+      18.4,
+      40.3
+     ]
+    ]
+   ],
+   "fuel": "gas",
+   "status": "operando",
+   "route": [
+    "AZE",
+    "GEO",
+    "TUR",
+    "GRC",
+    "ALB",
+    "ITA"
+   ],
+   "capacity": "cerca de 16 a 20 bilhões m³/ano",
+   "operator": "SOCAR / BP / Snam"
+  },
+  {
+   "id": "duto-kirkuk-ceyhan",
+   "name": "Kirkuk-Ceyhan",
+   "description": "Oleoduto do norte do Iraque ao porto turco de Ceyhan.",
+   "relevance": "Fechado de 2023 a setembro de 2025 por disputa entre Bagdá e o Curdistão.",
+   "countries": [
+    "IRQ",
+    "TUR"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Global Energy Monitor (rastreadores de dutos, usinas e GNL)",
+     "url": "https://globalenergymonitor.org/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "paths": [
+    [
+     [
+      44.4,
+      35.5
+     ],
+     [
+      42.5,
+      37.0
+     ],
+     [
+      38.5,
+      37.2
+     ],
+     [
+      35.9,
+      36.9
+     ]
+    ]
+   ],
+   "fuel": "petroleo",
+   "status": "operando",
+   "route": [
+    "IRQ",
+    "TUR"
+   ],
+   "capacity": "cerca de 0,2 a 0,4 milhão barris/dia",
+   "operator": "Iraque / BOTAŞ"
+  },
+  {
+   "id": "duto-petroline",
+   "name": "East-West (Petroline)",
+   "description": "Oleoduto saudita do Golfo ao Mar Vermelho (Yanbu).",
+   "relevance": "Permite exportar petróleo sem passar pelo Estreito de Ormuz.",
+   "countries": [
+    "SAU"
+   ],
+   "confidence": "confirmado",
+   "sources": [
+    {
+     "name": "Global Energy Monitor (rastreadores de dutos, usinas e GNL)",
+     "url": "https://globalenergymonitor.org/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "paths": [
+    [
+     [
+      49.68,
+      25.93
+     ],
+     [
+      44,
+      24.5
+     ],
+     [
+      38.06,
+      24.09
+     ]
+    ]
+   ],
+   "fuel": "petroleo",
+   "status": "operando",
+   "route": [
+    "SAU"
+   ],
+   "capacity": "até 7 milhões barris/dia",
+   "operator": "Saudi Aramco"
+  },
+  {
+   "id": "duto-adcop",
+   "name": "Habshan-Fujairah (ADCOP)",
+   "description": "Oleoduto dos Emirados até Fujairah, no Golfo de Omã.",
+   "relevance": "Contorna o Estreito de Ormuz.",
+   "countries": [
+    "ARE"
+   ],
+   "confidence": "confirmado",
+   "sources": [
+    {
+     "name": "Global Energy Monitor (rastreadores de dutos, usinas e GNL)",
+     "url": "https://globalenergymonitor.org/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "paths": [
+    [
+     [
+      53.6,
+      23.8
+     ],
+     [
+      56.34,
+      25.12
+     ]
+    ]
+   ],
+   "fuel": "petroleo",
+   "status": "operando",
+   "route": [
+    "ARE"
+   ],
+   "capacity": "1,5 milhão barris/dia",
+   "operator": "ADNOC"
+  },
+  {
+   "id": "duto-baltic-pipe",
+   "name": "Baltic Pipe",
+   "description": "Leva gás norueguês à Polônia.",
+   "relevance": "Inaugurado em 2022, permitiu à Polônia cortar o gás russo.",
+   "countries": [
+    "NOR",
+    "DNK",
+    "POL"
+   ],
+   "confidence": "confirmado",
+   "sources": [
+    {
+     "name": "Global Energy Monitor (rastreadores de dutos, usinas e GNL)",
+     "url": "https://globalenergymonitor.org/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "paths": [
+    [
+     [
+      4.0,
+      58.0
+     ],
+     [
+      8.6,
+      56.5
+     ],
+     [
+      12.0,
+      55.3
+     ],
+     [
+      15.0,
+      54.9
+     ],
+     [
+      16.0,
+      54.2
+     ]
+    ]
+   ],
+   "fuel": "gas",
+   "status": "operando",
+   "route": [
+    "NOR",
+    "DNK",
+    "POL"
+   ],
+   "capacity": "10 bilhões m³/ano",
+   "operator": "Gaz-System / Energinet"
+  },
+  {
+   "id": "duto-balticconnector",
+   "name": "Balticconnector",
+   "description": "Gasoduto submarino Finlândia-Estônia.",
+   "relevance": "Danificado em outubro de 2023 pela âncora do navio chinês Newnew Polar Bear; reparado em 2024.",
+   "countries": [
+    "FIN",
+    "EST"
+   ],
+   "confidence": "confirmado",
+   "sources": [
+    {
+     "name": "Global Energy Monitor (rastreadores de dutos, usinas e GNL)",
+     "url": "https://globalenergymonitor.org/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "paths": [
+    [
+     [
+      24.2,
+      60.1
+     ],
+     [
+      24.3,
+      59.4
+     ]
+    ]
+   ],
+   "fuel": "gas",
+   "status": "operando",
+   "route": [
+    "FIN",
+    "EST"
+   ],
+   "capacity": "7,2 milhões m³/dia",
+   "operator": "Gasgrid / Elering"
+  },
+  {
+   "id": "duto-gasbol",
+   "name": "Gasbol (Bolívia-Brasil)",
+   "description": "Gasoduto que leva gás boliviano a São Paulo e ao Sul do Brasil.",
+   "relevance": "A produção boliviana em queda reduziu o fluxo; o Brasil passou a receber gás argentino de Vaca Muerta pela Bolívia em 2025.",
+   "countries": [
+    "BOL",
+    "BRA"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Global Energy Monitor (rastreadores de dutos, usinas e GNL)",
+     "url": "https://globalenergymonitor.org/",
+     "checked": "2026-06"
+    },
+    {
+     "name": "Ministério da Defesa do Brasil (gov.br/defesa)",
+     "url": "https://www.gov.br/defesa/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "paths": [
+    [
+     [
+      -63.2,
+      -17.8
+     ],
+     [
+      -57.7,
+      -19.0
+     ],
+     [
+      -54.6,
+      -20.5
+     ],
+     [
+      -47.1,
+      -22.9
+     ],
+     [
+      -51.2,
+      -30.0
+     ]
+    ]
+   ],
+   "fuel": "gas",
+   "status": "operando",
+   "route": [
+    "BOL",
+    "BRA"
+   ],
+   "capacity": "até 30 milhões m³/dia (hoje bem menos)",
+   "operator": "TBG / YPFB"
+  },
+  {
+   "id": "duto-medgaz-transmed",
+   "name": "Medgaz e Transmed",
+   "description": "Gasoduto submarino Argélia-Espanha.",
+   "relevance": "A Argélia virou fornecedora-chave para o sul da Europa depois de 2022.",
+   "countries": [
+    "DZA",
+    "ESP"
+   ],
+   "confidence": "confirmado",
+   "sources": [
+    {
+     "name": "Global Energy Monitor (rastreadores de dutos, usinas e GNL)",
+     "url": "https://globalenergymonitor.org/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "paths": [
+    [
+     [
+      3.0,
+      33.0
+     ],
+     [
+      -1.8,
+      35.4
+     ],
+     [
+      -2.4,
+      36.8
+     ]
+    ]
+   ],
+   "fuel": "gas",
+   "status": "operando",
+   "route": [
+    "DZA",
+    "ESP"
+   ],
+   "capacity": "cerca de 10 bilhões m³/ano (Medgaz)",
+   "operator": "Sonatrach / Naturgy"
+  },
+  {
+   "id": "duto-trans-mountain",
+   "name": "Trans Mountain (TMX)",
+   "description": "Oleoduto de Alberta ao Pacífico, ampliado em 2024.",
+   "relevance": "Permite ao Canadá exportar para a Ásia sem depender dos EUA.",
+   "countries": [
+    "CAN"
+   ],
+   "confidence": "confirmado",
+   "sources": [
+    {
+     "name": "Global Energy Monitor (rastreadores de dutos, usinas e GNL)",
+     "url": "https://globalenergymonitor.org/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "paths": [
+    [
+     [
+      -113.5,
+      53.5
+     ],
+     [
+      -119,
+      51
+     ],
+     [
+      -122.95,
+      49.28
+     ]
+    ]
+   ],
+   "fuel": "petroleo",
+   "status": "operando",
+   "route": [
+    "CAN"
+   ],
+   "capacity": "890 mil barris/dia",
+   "operator": "Governo do Canadá"
+  },
+  {
+   "id": "duto-asia-central-china",
+   "name": "Gasoduto Ásia Central-China",
+   "description": "Leva gás do Turcomenistão à China.",
+   "relevance": "Principal fonte de gás importado por duto da China.",
+   "countries": [
+    "TKM",
+    "UZB",
+    "KAZ",
+    "CHN"
+   ],
+   "confidence": "confirmado",
+   "sources": [
+    {
+     "name": "Global Energy Monitor (rastreadores de dutos, usinas e GNL)",
+     "url": "https://globalenergymonitor.org/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "paths": [
+    [
+     [
+      61.0,
+      37.5
+     ],
+     [
+      64.4,
+      39.8
+     ],
+     [
+      69.3,
+      41.3
+     ],
+     [
+      76.9,
+      43.2
+     ],
+     [
+      80.4,
+      44.2
+     ],
+     [
+      87.6,
+      43.8
+     ]
+    ]
+   ],
+   "fuel": "gas",
+   "status": "operando",
+   "route": [
+    "TKM",
+    "UZB",
+    "KAZ",
+    "CHN"
+   ],
+   "capacity": "55 bilhões m³/ano",
+   "operator": "CNPC"
+  }
+ ]
 }

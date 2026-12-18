@@ -111,6 +111,7 @@ h1,h2{font-family:"Red Hat Display",system-ui,sans-serif}
 /* ficha */
 .badges{display:flex;flex-wrap:wrap;gap:6px;margin:2px 0 10px}
 .badge{font-size:.74rem;font-weight:700;padding:2px 9px;border-radius:999px;color:#0b1433;background:var(--bc)}
+.sheet-body .desc{font-size:.88rem;line-height:1.45;margin:0 0 10px;color:inherit;opacity:.92}
 .relevance{background:#141f52;border-left:3px solid var(--sun);padding:8px 10px;border-radius:6px;font-size:.88rem;margin:0 0 10px}
 .facts{display:grid;grid-template-columns:auto 1fr;gap:5px 12px;margin:8px 0;font-size:.86rem}
 .facts dt{color:#9ea8d2}.facts dd{margin:0;font-weight:600}

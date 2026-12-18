@@ -2,12 +2,621 @@
  "schema": 1,
  "layer": "hubs-aeroportuarios",
  "updated": "2026-12-18",
- "note": "Dados entram na Fase 4.",
+ "note": "Passageiros e carga de 2024 (ACI World), arredondados.",
  "sources": [
   {
-   "name": "Lista base curada de fontes abertas (Fase 1 do Radar)",
+   "name": "ACI World (ranking de aeroportos)",
+   "url": "https://aci.aero/",
    "checked": "2026-06"
   }
  ],
- "items": []
+ "items": [
+  {
+   "id": "atl",
+   "name": "Aeroporto de Atlanta (Hartsfield-Jackson)",
+   "description": "Aeroporto mais movimentado do mundo em passageiros, base da Delta.",
+   "relevance": "Centro de conexões doméstico dos EUA.",
+   "countries": [
+    "USA"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "ACI World (ranking de aeroportos)",
+     "url": "https://aci.aero/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    -84.43,
+    33.64
+   ],
+   "positionAccuracy": "exata",
+   "iata": "ATL",
+   "icao": "KATL",
+   "country": "USA",
+   "passengers": 108000000,
+   "rank": 1
+  },
+  {
+   "id": "dxb",
+   "name": "Aeroporto Internacional de Dubai",
+   "description": "Maior aeroporto do mundo em passageiros internacionais, base da Emirates.",
+   "relevance": "Ponte entre Europa, Ásia, África e Oceania; fechamentos de espaço aéreo no Golfo afetam milhares de voos.",
+   "countries": [
+    "ARE"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "ACI World (ranking de aeroportos)",
+     "url": "https://aci.aero/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    55.36,
+    25.25
+   ],
+   "positionAccuracy": "exata",
+   "iata": "DXB",
+   "icao": "OMDB",
+   "country": "ARE",
+   "passengers": 92300000,
+   "rank": 2
+  },
+  {
+   "id": "dfw",
+   "name": "Aeroporto de Dallas/Fort Worth",
+   "description": "Principal base da American Airlines.",
+   "relevance": "Grande centro de conexões dos EUA.",
+   "countries": [
+    "USA"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "ACI World (ranking de aeroportos)",
+     "url": "https://aci.aero/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    -97.04,
+    32.9
+   ],
+   "positionAccuracy": "exata",
+   "iata": "DFW",
+   "icao": "KDFW",
+   "country": "USA",
+   "passengers": 87800000,
+   "rank": 3
+  },
+  {
+   "id": "hnd",
+   "name": "Aeroporto de Tóquio-Haneda",
+   "description": "Aeroporto central de Tóquio.",
+   "relevance": "Porta de entrada do Japão.",
+   "countries": [
+    "JPN"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "ACI World (ranking de aeroportos)",
+     "url": "https://aci.aero/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    139.78,
+    35.55
+   ],
+   "positionAccuracy": "exata",
+   "iata": "HND",
+   "icao": "RJTT",
+   "country": "JPN",
+   "passengers": 85900000,
+   "rank": 4
+  },
+  {
+   "id": "lhr",
+   "name": "Aeroporto de Londres-Heathrow",
+   "description": "Maior aeroporto da Europa em passageiros internacionais.",
+   "relevance": "Centro das rotas transatlânticas; um incêndio em subestação o fechou por um dia em março de 2025.",
+   "countries": [
+    "GBR"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "ACI World (ranking de aeroportos)",
+     "url": "https://aci.aero/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    -0.45,
+    51.47
+   ],
+   "positionAccuracy": "exata",
+   "iata": "LHR",
+   "icao": "EGLL",
+   "country": "GBR",
+   "passengers": 83900000,
+   "rank": 5
+  },
+  {
+   "id": "ist",
+   "name": "Aeroporto de Istambul",
+   "description": "Base da Turkish Airlines, que voa para mais países que qualquer outra companhia.",
+   "relevance": "Ganhou peso com o fechamento do espaço aéreo russo: liga Europa, Ásia, África e Rússia.",
+   "countries": [
+    "TUR"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "ACI World (ranking de aeroportos)",
+     "url": "https://aci.aero/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    28.75,
+    41.26
+   ],
+   "positionAccuracy": "exata",
+   "iata": "IST",
+   "icao": "LTFM",
+   "country": "TUR",
+   "passengers": 80100000,
+   "rank": 7
+  },
+  {
+   "id": "del",
+   "name": "Aeroporto de Délhi (Indira Gandhi)",
+   "description": "Maior aeroporto da Índia.",
+   "relevance": "Mercado aéreo que mais cresce no mundo.",
+   "countries": [
+    "IND"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "ACI World (ranking de aeroportos)",
+     "url": "https://aci.aero/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    77.1,
+    28.56
+   ],
+   "positionAccuracy": "exata",
+   "iata": "DEL",
+   "icao": "VIDP",
+   "country": "IND",
+   "passengers": 77800000,
+   "rank": 9
+  },
+  {
+   "id": "pvg",
+   "name": "Aeroporto de Xangai-Pudong",
+   "description": "Principal aeroporto internacional da China.",
+   "relevance": "Entre os três maiores do mundo em carga aérea.",
+   "countries": [
+    "CHN"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "ACI World (ranking de aeroportos)",
+     "url": "https://aci.aero/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    121.8,
+    31.14
+   ],
+   "positionAccuracy": "exata",
+   "iata": "PVG",
+   "icao": "ZSPD",
+   "country": "CHN",
+   "passengers": 76800000,
+   "cargoTonnes": 3800000,
+   "rank": 10
+  },
+  {
+   "id": "hkg",
+   "name": "Aeroporto Internacional de Hong Kong",
+   "description": "Maior aeroporto de carga do mundo.",
+   "relevance": "Escoa eletrônicos e produtos de alto valor do sul da China.",
+   "countries": [
+    "CHN"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "ACI World (ranking de aeroportos)",
+     "url": "https://aci.aero/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    113.92,
+    22.31
+   ],
+   "positionAccuracy": "exata",
+   "iata": "HKG",
+   "icao": "VHHH",
+   "country": "CHN",
+   "passengers": 53000000,
+   "cargoTonnes": 4900000
+  },
+  {
+   "id": "mem",
+   "name": "Aeroporto de Memphis",
+   "description": "Super-hub da FedEx.",
+   "relevance": "Segundo maior aeroporto de carga do mundo.",
+   "countries": [
+    "USA"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "ACI World (ranking de aeroportos)",
+     "url": "https://aci.aero/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    -89.98,
+    35.04
+   ],
+   "positionAccuracy": "exata",
+   "iata": "MEM",
+   "icao": "KMEM",
+   "country": "USA",
+   "cargoTonnes": 3900000
+  },
+  {
+   "id": "anc",
+   "name": "Aeroporto de Anchorage",
+   "description": "Parada técnica de cargueiros entre Ásia e América do Norte.",
+   "relevance": "Entre os maiores aeroportos de carga do mundo graças à rota do Pacífico Norte.",
+   "countries": [
+    "USA"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "ACI World (ranking de aeroportos)",
+     "url": "https://aci.aero/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    -149.99,
+    61.17
+   ],
+   "positionAccuracy": "exata",
+   "iata": "ANC",
+   "icao": "PANC",
+   "country": "USA",
+   "cargoTonnes": 3000000
+  },
+  {
+   "id": "icn",
+   "name": "Aeroporto de Incheon (Seul)",
+   "description": "Principal aeroporto da Coreia do Sul.",
+   "relevance": "Grande centro de carga de semicondutores.",
+   "countries": [
+    "KOR"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "ACI World (ranking de aeroportos)",
+     "url": "https://aci.aero/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    126.44,
+    37.46
+   ],
+   "positionAccuracy": "exata",
+   "iata": "ICN",
+   "icao": "RKSI",
+   "country": "KOR",
+   "passengers": 71000000,
+   "cargoTonnes": 2900000
+  },
+  {
+   "id": "doh",
+   "name": "Aeroporto Internacional Hamad (Doha)",
+   "description": "Base da Qatar Airways.",
+   "relevance": "Centro de conexões e de carga do Golfo; fechou brevemente em junho de 2025 com o ataque iraniano à base de Al Udeid.",
+   "countries": [
+    "QAT"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "ACI World (ranking de aeroportos)",
+     "url": "https://aci.aero/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    51.61,
+    25.27
+   ],
+   "positionAccuracy": "exata",
+   "iata": "DOH",
+   "icao": "OTHH",
+   "country": "QAT",
+   "passengers": 52700000,
+   "cargoTonnes": 2600000
+  },
+  {
+   "id": "fra",
+   "name": "Aeroporto de Frankfurt",
+   "description": "Base da Lufthansa e maior aeroporto de carga da Alemanha.",
+   "relevance": "Centro financeiro e logístico europeu.",
+   "countries": [
+    "DEU"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "ACI World (ranking de aeroportos)",
+     "url": "https://aci.aero/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    8.57,
+    50.03
+   ],
+   "positionAccuracy": "exata",
+   "iata": "FRA",
+   "icao": "EDDF",
+   "country": "DEU",
+   "passengers": 61600000,
+   "cargoTonnes": 2000000
+  },
+  {
+   "id": "cdg",
+   "name": "Aeroporto de Paris-Charles de Gaulle",
+   "description": "Base da Air France.",
+   "relevance": "Grande ligação entre Europa, África e América do Sul.",
+   "countries": [
+    "FRA"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "ACI World (ranking de aeroportos)",
+     "url": "https://aci.aero/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    2.55,
+    49.01
+   ],
+   "positionAccuracy": "exata",
+   "iata": "CDG",
+   "icao": "LFPG",
+   "country": "FRA",
+   "passengers": 70300000
+  },
+  {
+   "id": "ams",
+   "name": "Aeroporto de Amsterdã-Schiphol",
+   "description": "Base da KLM.",
+   "relevance": "Centro de conexões e carga de flores e eletrônicos.",
+   "countries": [
+    "NLD"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "ACI World (ranking de aeroportos)",
+     "url": "https://aci.aero/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    4.76,
+    52.31
+   ],
+   "positionAccuracy": "exata",
+   "iata": "AMS",
+   "icao": "EHAM",
+   "country": "NLD",
+   "passengers": 66800000
+  },
+  {
+   "id": "sin",
+   "name": "Aeroporto de Singapura-Changi",
+   "description": "Base da Singapore Airlines.",
+   "relevance": "Centro de conexões do Sudeste Asiático.",
+   "countries": [
+    "SGP"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "ACI World (ranking de aeroportos)",
+     "url": "https://aci.aero/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    103.99,
+    1.36
+   ],
+   "positionAccuracy": "exata",
+   "iata": "SIN",
+   "icao": "WSSS",
+   "country": "SGP",
+   "passengers": 67700000
+  },
+  {
+   "id": "pkx",
+   "name": "Aeroporto de Pequim-Daxing",
+   "description": "Novo aeroporto de Pequim, inaugurado em 2019.",
+   "relevance": "Base de companhias chinesas que sobrevoam a Rússia para chegar à Europa.",
+   "countries": [
+    "CHN"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "ACI World (ranking de aeroportos)",
+     "url": "https://aci.aero/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    116.41,
+    39.51
+   ],
+   "positionAccuracy": "exata",
+   "iata": "PKX",
+   "icao": "ZBAD",
+   "country": "CHN",
+   "passengers": 49400000
+  },
+  {
+   "id": "lej",
+   "name": "Aeroporto de Leipzig/Halle",
+   "description": "Hub europeu da DHL.",
+   "relevance": "Pacote em trânsito por aqui pegou fogo em 2024 em suposta sabotagem russa contra cargueiros.",
+   "countries": [
+    "DEU"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "ACI World (ranking de aeroportos)",
+     "url": "https://aci.aero/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    12.24,
+    51.43
+   ],
+   "positionAccuracy": "exata",
+   "iata": "LEJ",
+   "icao": "EDDP",
+   "country": "DEU",
+   "cargoTonnes": 1400000
+  },
+  {
+   "id": "gru",
+   "name": "Aeroporto de São Paulo-Guarulhos",
+   "description": "Maior aeroporto da América do Sul.",
+   "relevance": "Principal porta aérea internacional do Brasil.",
+   "countries": [
+    "BRA"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "ACI World (ranking de aeroportos)",
+     "url": "https://aci.aero/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    -46.47,
+    -23.43
+   ],
+   "positionAccuracy": "exata",
+   "iata": "GRU",
+   "icao": "SBGR",
+   "country": "BRA",
+   "passengers": 43000000
+  },
+  {
+   "id": "vcp",
+   "name": "Aeroporto de Viracopos (Campinas)",
+   "description": "Base da Azul e maior terminal de carga aérea do Brasil.",
+   "relevance": "Entrada de componentes eletrônicos e fármacos importados.",
+   "countries": [
+    "BRA"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "ACI World (ranking de aeroportos)",
+     "url": "https://aci.aero/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    -47.13,
+    -23.01
+   ],
+   "positionAccuracy": "exata",
+   "iata": "VCP",
+   "icao": "SBKP",
+   "country": "BRA",
+   "cargoTonnes": 300000
+  },
+  {
+   "id": "bog",
+   "name": "Aeroporto El Dorado (Bogotá)",
+   "description": "Maior aeroporto de carga da América Latina (flores e perecíveis).",
+   "relevance": "Base da Avianca.",
+   "countries": [
+    "COL"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "ACI World (ranking de aeroportos)",
+     "url": "https://aci.aero/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    -74.15,
+    4.7
+   ],
+   "positionAccuracy": "exata",
+   "iata": "BOG",
+   "icao": "SKBO",
+   "country": "COL",
+   "passengers": 45000000
+  }
+ ]
 }

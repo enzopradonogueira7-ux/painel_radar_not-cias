@@ -2,12 +2,452 @@
  "schema": 1,
  "layer": "transmissao",
  "updated": "2026-12-18",
- "note": "Dados entram na Fase 4.",
+ "note": "Interconexões elétricas internacionais (corrente contínua HVDC) e sincronizações de redes. Traçados simplificados.",
  "sources": [
   {
-   "name": "Lista base curada de fontes abertas (Fase 1 do Radar)",
+   "name": "ENTSO-E e operadores de transmissão",
+   "url": "https://www.entsoe.eu/",
    "checked": "2026-06"
   }
  ],
- "items": []
+ "items": [
+  {
+   "id": "tr-estlink-2",
+   "name": "Estlink 2",
+   "description": "Cabo de energia submarino Finlândia-Estônia.",
+   "relevance": "Danificado no Natal de 2024 pela âncora do Eagle S, navio da frota fantasma russa; reparado em 2025.",
+   "countries": [
+    "FIN",
+    "EST"
+   ],
+   "confidence": "confirmado",
+   "sources": [
+    {
+     "name": "ENTSO-E e operadores de transmissão",
+     "url": "https://www.entsoe.eu/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "paths": [
+    [
+     [
+      25.6,
+      60.4
+     ],
+     [
+      26.1,
+      59.5
+     ]
+    ]
+   ],
+   "kind": "hvdc",
+   "route": [
+    "FIN",
+    "EST"
+   ],
+   "voltageKv": 450,
+   "capacityMw": 650
+  },
+  {
+   "id": "tr-sincronizacao-baltica",
+   "name": "Sincronização dos Bálticos com a Europa",
+   "description": "Em fevereiro de 2025 Estônia, Letônia e Lituânia se desligaram da rede elétrica russa (BRELL) e se ligaram à rede europeia.",
+   "relevance": "Fim da dependência elétrica da Rússia; a ligação LitPol com a Polônia é o ponto central.",
+   "countries": [
+    "LTU",
+    "LVA",
+    "EST",
+    "POL"
+   ],
+   "confidence": "confirmado",
+   "sources": [
+    {
+     "name": "ENTSO-E e operadores de transmissão",
+     "url": "https://www.entsoe.eu/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "paths": [
+    [
+     [
+      21.0,
+      54.6
+     ],
+     [
+      23.9,
+      54.9
+     ],
+     [
+      24.1,
+      56.9
+     ],
+     [
+      24.8,
+      59.4
+     ]
+    ]
+   ],
+   "kind": "sincronizacao",
+   "route": [
+    "LTU",
+    "LVA",
+    "EST",
+    "POL"
+   ]
+  },
+  {
+   "id": "tr-ucrania-entsoe",
+   "name": "Ucrânia e Moldávia na rede europeia",
+   "description": "A Ucrânia se sincronizou com a rede europeia em março de 2022.",
+   "relevance": "Permite importar energia da UE durante os ataques russos à rede ucraniana.",
+   "countries": [
+    "UKR",
+    "MDA",
+    "POL",
+    "SVK",
+    "HUN",
+    "ROU"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "ENTSO-E e operadores de transmissão",
+     "url": "https://www.entsoe.eu/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "paths": [
+    [
+     [
+      22.3,
+      48.6
+     ],
+     [
+      24.0,
+      49.8
+     ],
+     [
+      30.5,
+      50.45
+     ]
+    ]
+   ],
+   "kind": "sincronizacao",
+   "route": [
+    "UKR",
+    "MDA",
+    "POL",
+    "SVK",
+    "HUN",
+    "ROU"
+   ],
+   "capacityMw": 2100
+  },
+  {
+   "id": "tr-nordlink",
+   "name": "NordLink",
+   "description": "Cabo de energia Noruega-Alemanha.",
+   "relevance": "Troca energia hidrelétrica norueguesa por eólica alemã.",
+   "countries": [
+    "NOR",
+    "DEU"
+   ],
+   "confidence": "confirmado",
+   "sources": [
+    {
+     "name": "ENTSO-E e operadores de transmissão",
+     "url": "https://www.entsoe.eu/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "paths": [
+    [
+     [
+      6.6,
+      58.3
+     ],
+     [
+      8.0,
+      56.5
+     ],
+     [
+      9.3,
+      54.1
+     ]
+    ]
+   ],
+   "kind": "hvdc",
+   "route": [
+    "NOR",
+    "DEU"
+   ],
+   "voltageKv": 525,
+   "capacityMw": 1400
+  },
+  {
+   "id": "tr-north-sea-link",
+   "name": "North Sea Link",
+   "description": "Cabo de energia Noruega-Reino Unido, um dos mais longos do mundo.",
+   "relevance": "Segurança energética britânica.",
+   "countries": [
+    "NOR",
+    "GBR"
+   ],
+   "confidence": "confirmado",
+   "sources": [
+    {
+     "name": "ENTSO-E e operadores de transmissão",
+     "url": "https://www.entsoe.eu/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "paths": [
+    [
+     [
+      6.3,
+      59.3
+     ],
+     [
+      2,
+      57.5
+     ],
+     [
+      -1.5,
+      55.1
+     ]
+    ]
+   ],
+   "kind": "hvdc",
+   "route": [
+    "NOR",
+    "GBR"
+   ],
+   "voltageKv": 515,
+   "capacityMw": 1400
+  },
+  {
+   "id": "tr-viking-link",
+   "name": "Viking Link",
+   "description": "Cabo de energia Dinamarca-Reino Unido, aberto em 2023.",
+   "relevance": "Mais longo cabo de energia terrestre e submarino do mundo na inauguração.",
+   "countries": [
+    "DNK",
+    "GBR"
+   ],
+   "confidence": "confirmado",
+   "sources": [
+    {
+     "name": "ENTSO-E e operadores de transmissão",
+     "url": "https://www.entsoe.eu/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "paths": [
+    [
+     [
+      8.6,
+      55.6
+     ],
+     [
+      4,
+      54.5
+     ],
+     [
+      0.1,
+      53.0
+     ]
+    ]
+   ],
+   "kind": "hvdc",
+   "route": [
+    "DNK",
+    "GBR"
+   ],
+   "voltageKv": 525,
+   "capacityMw": 1400
+  },
+  {
+   "id": "tr-itaipu-hvdc",
+   "name": "Elo HVDC de Itaipu",
+   "description": "Linhas de corrente contínua de Itaipu (Foz do Iguaçu) a Ibiúna (SP).",
+   "relevance": "Levam a energia da metade paraguaia de Itaipu (60 Hz) ao Sudeste.",
+   "countries": [
+    "BRA",
+    "PRY"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "ENTSO-E e operadores de transmissão",
+     "url": "https://www.entsoe.eu/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "paths": [
+    [
+     [
+      -54.59,
+      -25.41
+     ],
+     [
+      -51,
+      -24.5
+     ],
+     [
+      -47.22,
+      -23.53
+     ]
+    ]
+   ],
+   "kind": "hvdc",
+   "route": [
+    "BRA",
+    "PRY"
+   ],
+   "voltageKv": 600,
+   "capacityMw": 6300
+  },
+  {
+   "id": "tr-rio-madeira",
+   "name": "Elo HVDC do Rio Madeira",
+   "description": "Uma das linhas de transmissão mais longas do mundo, de Porto Velho a Araraquara (2.375 km).",
+   "relevance": "Liga as usinas do Madeira ao Sudeste brasileiro.",
+   "countries": [
+    "BRA"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "ENTSO-E e operadores de transmissão",
+     "url": "https://www.entsoe.eu/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "paths": [
+    [
+     [
+      -63.9,
+      -8.76
+     ],
+     [
+      -58,
+      -13
+     ],
+     [
+      -52,
+      -18
+     ],
+     [
+      -48.18,
+      -21.79
+     ]
+    ]
+   ],
+   "kind": "hvdc",
+   "route": [
+    "BRA"
+   ],
+   "voltageKv": 600,
+   "capacityMw": 6300
+  },
+  {
+   "id": "tr-changji-guquan",
+   "name": "Changji-Guquan",
+   "description": "Linha de ultra-alta tensão de 1.100 kV entre Xinjiang e Anhui (3.300 km).",
+   "relevance": "Recorde mundial de tensão e distância em corrente contínua.",
+   "countries": [
+    "CHN"
+   ],
+   "confidence": "confirmado",
+   "sources": [
+    {
+     "name": "ENTSO-E e operadores de transmissão",
+     "url": "https://www.entsoe.eu/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "paths": [
+    [
+     [
+      87.3,
+      44.0
+     ],
+     [
+      100,
+      40
+     ],
+     [
+      110,
+      36
+     ],
+     [
+      118.4,
+      31.0
+     ]
+    ]
+   ],
+   "kind": "hvdc",
+   "route": [
+    "CHN"
+   ],
+   "voltageKv": 1100,
+   "capacityMw": 12000
+  },
+  {
+   "id": "tr-xlinks",
+   "name": "Xlinks Marrocos-Reino Unido (projeto)",
+   "description": "Projeto de cabo de energia solar e eólica do Marrocos ao Reino Unido.",
+   "relevance": "O governo britânico recusou apoio em 2025; futuro incerto.",
+   "countries": [
+    "MAR",
+    "GBR"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "ENTSO-E e operadores de transmissão",
+     "url": "https://www.entsoe.eu/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "paths": [
+    [
+     [
+      -12.5,
+      27.2
+     ],
+     [
+      -14,
+      35
+     ],
+     [
+      -8,
+      46
+     ],
+     [
+      -4.4,
+      51.0
+     ]
+    ]
+   ],
+   "kind": "hvdc",
+   "route": [
+    "MAR",
+    "GBR"
+   ],
+   "voltageKv": 515,
+   "capacityMw": 3600,
+   "status": "incerta"
+  }
+ ]
 }

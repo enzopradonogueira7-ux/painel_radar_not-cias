@@ -785,6 +785,8 @@ export interface InspectorPayload {
   facts: { label: string; value: string }[];
   /** Seções extras (ex.: "Ativos presentes", "Composição do grupo"). */
   sections: { title: string; items: { primary: string; secondary?: string }[] }[];
+  /** Resumo do item (o `description` da entidade). */
+  description?: string;
   relevance?: string;
   sources: SourceRef[];
   links?: { label: string; url: string }[];
@@ -893,6 +895,9 @@ export interface FetchOptions {
   signal?: AbortSignal;
   /** Limitar à área visível. */
   bbox?: BBox;
+  /** Camada pedida e o arquivo curado dela (provedores coletados juntam os dois). */
+  layer?: LayerId;
+  url?: string;
 }
 
 /**

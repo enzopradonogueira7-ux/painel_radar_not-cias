@@ -2,12 +2,1128 @@
  "schema": 1,
  "layer": "semicondutores",
  "updated": "2026-12-18",
- "note": "Dados entram na Fase 4.",
+ "note": "Fábricas e empresas-chave da cadeia de chips. Posições aproximadas do complexo.",
  "sources": [
   {
-   "name": "Lista base curada de fontes abertas (Fase 1 do Radar)",
+   "name": "Relatórios das empresas e SEMI",
+   "url": "https://www.semi.org/",
+   "checked": "2026-06"
+  },
+  {
+   "name": "Sites das empresas e relatórios anuais",
    "checked": "2026-06"
   }
  ],
- "items": []
+ "items": [
+  {
+   "id": "tw-tsmc-hsinchu",
+   "name": "TSMC Hsinchu (Baoshan, 2 nm)",
+   "description": "Sede e fábricas de ponta da TSMC no Parque Científico de Hsinchu.",
+   "relevance": "A TSMC faz cerca de 90% dos chips mais avançados do mundo; o 'escudo de silício' de Taiwan.",
+   "countries": [
+    "TWN"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Relatórios das empresas e SEMI",
+     "url": "https://www.semi.org/",
+     "checked": "2026-06"
+    },
+    {
+     "name": "Sites das empresas e relatórios anuais",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    121.0,
+    24.78
+   ],
+   "positionAccuracy": "aproximada",
+   "company": "TSMC",
+   "country": "TWN",
+   "kind": "fab-logica",
+   "status": "ativa",
+   "node": "2 nm"
+  },
+  {
+   "id": "tw-tsmc-tainan",
+   "name": "TSMC Tainan (Fab 18)",
+   "description": "Megafábrica de 3 nm e 5 nm no sul de Taiwan.",
+   "relevance": "Produz chips da Apple, Nvidia e AMD.",
+   "countries": [
+    "TWN"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Relatórios das empresas e SEMI",
+     "url": "https://www.semi.org/",
+     "checked": "2026-06"
+    },
+    {
+     "name": "Sites das empresas e relatórios anuais",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    120.27,
+    23.11
+   ],
+   "positionAccuracy": "aproximada",
+   "company": "TSMC",
+   "country": "TWN",
+   "kind": "fab-logica",
+   "status": "ativa",
+   "node": "3 nm"
+  },
+  {
+   "id": "tw-tsmc-kaohsiung",
+   "name": "TSMC Kaohsiung (Fab 22)",
+   "description": "Nova fábrica de 2 nm.",
+   "relevance": "Amplia a produção de ponta em Taiwan.",
+   "countries": [
+    "TWN"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Relatórios das empresas e SEMI",
+     "url": "https://www.semi.org/",
+     "checked": "2026-06"
+    },
+    {
+     "name": "Sites das empresas e relatórios anuais",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    120.3,
+    22.73
+   ],
+   "positionAccuracy": "aproximada",
+   "company": "TSMC",
+   "country": "TWN",
+   "kind": "fab-logica",
+   "status": "em expansão",
+   "node": "2 nm"
+  },
+  {
+   "id": "us-tsmc-arizona",
+   "name": "TSMC Arizona (Phoenix)",
+   "description": "Primeira fábrica de ponta da TSMC nos EUA, produzindo desde 2025; investimento anunciado de US$ 165 bilhões.",
+   "relevance": "Peça central da Lei CHIPS para trazer chips avançados aos EUA.",
+   "countries": [
+    "USA",
+    "TWN"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Relatórios das empresas e SEMI",
+     "url": "https://www.semi.org/",
+     "checked": "2026-06"
+    },
+    {
+     "name": "Sites das empresas e relatórios anuais",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    -112.15,
+    33.75
+   ],
+   "positionAccuracy": "aproximada",
+   "company": "TSMC",
+   "country": "USA",
+   "kind": "fab-logica",
+   "status": "em expansão",
+   "node": "4 nm"
+  },
+  {
+   "id": "jp-tsmc-kumamoto",
+   "name": "JASM (TSMC Kumamoto)",
+   "description": "Fábrica da TSMC no Japão, subsidiada por Tóquio.",
+   "relevance": "Chips para carros e câmeras; segunda fábrica em construção.",
+   "countries": [
+    "JPN",
+    "TWN"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Relatórios das empresas e SEMI",
+     "url": "https://www.semi.org/",
+     "checked": "2026-06"
+    },
+    {
+     "name": "Sites das empresas e relatórios anuais",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    130.82,
+    32.88
+   ],
+   "positionAccuracy": "aproximada",
+   "company": "TSMC, Sony e Denso",
+   "country": "JPN",
+   "kind": "fab-madura",
+   "status": "ativa",
+   "node": "12 nm"
+  },
+  {
+   "id": "de-esmc-dresden",
+   "name": "ESMC (TSMC Dresden)",
+   "description": "Primeira fábrica da TSMC na Europa, com subsídio alemão.",
+   "relevance": "Chips para a indústria automotiva europeia.",
+   "countries": [
+    "DEU",
+    "TWN"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Relatórios das empresas e SEMI",
+     "url": "https://www.semi.org/",
+     "checked": "2026-06"
+    },
+    {
+     "name": "Sites das empresas e relatórios anuais",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    13.77,
+    51.12
+   ],
+   "positionAccuracy": "aproximada",
+   "company": "TSMC, Bosch, Infineon e NXP",
+   "country": "DEU",
+   "kind": "fab-madura",
+   "status": "em construção",
+   "node": "16 nm"
+  },
+  {
+   "id": "kr-samsung-hwaseong",
+   "name": "Samsung Hwaseong",
+   "description": "Fábrica de lógica avançada da Samsung, primeira a usar transistores GAA.",
+   "relevance": "Única concorrente da TSMC na fronteira tecnológica.",
+   "countries": [
+    "KOR"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Relatórios das empresas e SEMI",
+     "url": "https://www.semi.org/",
+     "checked": "2026-06"
+    },
+    {
+     "name": "Sites das empresas e relatórios anuais",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    127.07,
+    37.21
+   ],
+   "positionAccuracy": "aproximada",
+   "company": "Samsung",
+   "country": "KOR",
+   "kind": "fab-logica",
+   "status": "ativa",
+   "node": "3 nm"
+  },
+  {
+   "id": "kr-samsung-pyeongtaek",
+   "name": "Samsung Pyeongtaek",
+   "description": "Maior fábrica de chips do mundo, de memória DRAM e NAND.",
+   "relevance": "A Coreia do Sul produz a maior parte da memória do mundo.",
+   "countries": [
+    "KOR"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Relatórios das empresas e SEMI",
+     "url": "https://www.semi.org/",
+     "checked": "2026-06"
+    },
+    {
+     "name": "Sites das empresas e relatórios anuais",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    127.05,
+    37.02
+   ],
+   "positionAccuracy": "aproximada",
+   "company": "Samsung",
+   "country": "KOR",
+   "kind": "fab-memoria",
+   "status": "ativa"
+  },
+  {
+   "id": "us-samsung-taylor",
+   "name": "Samsung Taylor (Texas)",
+   "description": "Fábrica em construção que vai produzir chips da Tesla a partir de 2026 (contrato de US$ 16,5 bilhões).",
+   "relevance": "Segunda fábrica de ponta estrangeira nos EUA.",
+   "countries": [
+    "USA",
+    "KOR"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Relatórios das empresas e SEMI",
+     "url": "https://www.semi.org/",
+     "checked": "2026-06"
+    },
+    {
+     "name": "Sites das empresas e relatórios anuais",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    -97.4,
+    30.56
+   ],
+   "positionAccuracy": "aproximada",
+   "company": "Samsung",
+   "country": "USA",
+   "kind": "fab-logica",
+   "status": "em construção",
+   "node": "2 nm"
+  },
+  {
+   "id": "kr-skhynix-icheon",
+   "name": "SK hynix Icheon",
+   "description": "Sede e fábricas de DRAM da SK hynix.",
+   "relevance": "Líder em memória HBM, gargalo dos chips de IA da Nvidia.",
+   "countries": [
+    "KOR"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Relatórios das empresas e SEMI",
+     "url": "https://www.semi.org/",
+     "checked": "2026-06"
+    },
+    {
+     "name": "Sites das empresas e relatórios anuais",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    127.48,
+    37.2
+   ],
+   "positionAccuracy": "aproximada",
+   "company": "SK hynix",
+   "country": "KOR",
+   "kind": "fab-memoria",
+   "status": "ativa"
+  },
+  {
+   "id": "kr-skhynix-cheongju",
+   "name": "SK hynix Cheongju (M15X)",
+   "description": "Nova fábrica de HBM.",
+   "relevance": "Expansão para atender a demanda de IA.",
+   "countries": [
+    "KOR"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Relatórios das empresas e SEMI",
+     "url": "https://www.semi.org/",
+     "checked": "2026-06"
+    },
+    {
+     "name": "Sites das empresas e relatórios anuais",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    127.43,
+    36.64
+   ],
+   "positionAccuracy": "aproximada",
+   "company": "SK hynix",
+   "country": "KOR",
+   "kind": "fab-memoria",
+   "status": "em expansão"
+  },
+  {
+   "id": "us-intel-oregon",
+   "name": "Intel Hillsboro (Oregon)",
+   "description": "Centro de pesquisa e desenvolvimento de processos da Intel.",
+   "relevance": "Onde nasceu o processo 18A; o governo dos EUA virou acionista de 10% da Intel em agosto de 2025.",
+   "countries": [
+    "USA"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Relatórios das empresas e SEMI",
+     "url": "https://www.semi.org/",
+     "checked": "2026-06"
+    },
+    {
+     "name": "Sites das empresas e relatórios anuais",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    -122.92,
+    45.54
+   ],
+   "positionAccuracy": "aproximada",
+   "company": "Intel",
+   "country": "USA",
+   "kind": "fab-logica",
+   "status": "ativa",
+   "node": "18A"
+  },
+  {
+   "id": "us-intel-arizona",
+   "name": "Intel Ocotillo (Fab 52, Arizona)",
+   "description": "Fábrica do processo 18A, em produção desde o fim de 2025.",
+   "relevance": "Principal aposta americana de fabricação de ponta com empresa nacional.",
+   "countries": [
+    "USA"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Relatórios das empresas e SEMI",
+     "url": "https://www.semi.org/",
+     "checked": "2026-06"
+    },
+    {
+     "name": "Sites das empresas e relatórios anuais",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    -111.88,
+    33.27
+   ],
+   "positionAccuracy": "aproximada",
+   "company": "Intel",
+   "country": "USA",
+   "kind": "fab-logica",
+   "status": "ativa",
+   "node": "18A"
+  },
+  {
+   "id": "us-intel-ohio",
+   "name": "Intel Ohio (New Albany)",
+   "description": "Megafábrica adiada para depois de 2030.",
+   "relevance": "Símbolo das dificuldades da Intel.",
+   "countries": [
+    "USA"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Relatórios das empresas e SEMI",
+     "url": "https://www.semi.org/",
+     "checked": "2026-06"
+    },
+    {
+     "name": "Sites das empresas e relatórios anuais",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    -82.73,
+    40.08
+   ],
+   "positionAccuracy": "aproximada",
+   "company": "Intel",
+   "country": "USA",
+   "kind": "fab-logica",
+   "status": "em construção"
+  },
+  {
+   "id": "il-intel-kiryat-gat",
+   "name": "Intel Kiryat Gat",
+   "description": "Maior fábrica da Intel fora dos EUA.",
+   "relevance": "Fica a 30 km de Gaza.",
+   "countries": [
+    "ISR",
+    "USA"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Relatórios das empresas e SEMI",
+     "url": "https://www.semi.org/",
+     "checked": "2026-06"
+    },
+    {
+     "name": "Sites das empresas e relatórios anuais",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    34.76,
+    31.62
+   ],
+   "positionAccuracy": "aproximada",
+   "company": "Intel",
+   "country": "ISR",
+   "kind": "fab-logica",
+   "status": "ativa"
+  },
+  {
+   "id": "ie-intel-leixlip",
+   "name": "Intel Leixlip (Fab 34)",
+   "description": "Primeira fábrica com litografia EUV na Europa.",
+   "relevance": "Maior fábrica de ponta da UE.",
+   "countries": [
+    "IRL",
+    "USA"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Relatórios das empresas e SEMI",
+     "url": "https://www.semi.org/",
+     "checked": "2026-06"
+    },
+    {
+     "name": "Sites das empresas e relatórios anuais",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    -6.52,
+    53.37
+   ],
+   "positionAccuracy": "aproximada",
+   "company": "Intel",
+   "country": "IRL",
+   "kind": "fab-logica",
+   "status": "ativa",
+   "node": "Intel 4"
+  },
+  {
+   "id": "us-micron-boise",
+   "name": "Micron Boise (Idaho)",
+   "description": "Sede da única fabricante americana de memória; nova fábrica em construção.",
+   "relevance": "Memória HBM americana para IA.",
+   "countries": [
+    "USA"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Relatórios das empresas e SEMI",
+     "url": "https://www.semi.org/",
+     "checked": "2026-06"
+    },
+    {
+     "name": "Sites das empresas e relatórios anuais",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    -116.15,
+    43.53
+   ],
+   "positionAccuracy": "aproximada",
+   "company": "Micron",
+   "country": "USA",
+   "kind": "fab-memoria",
+   "status": "em expansão"
+  },
+  {
+   "id": "jp-micron-hiroshima",
+   "name": "Micron Hiroshima",
+   "description": "Fábrica de DRAM da Micron no Japão.",
+   "relevance": "Diversifica a memória para fora da Coreia.",
+   "countries": [
+    "JPN",
+    "USA"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Relatórios das empresas e SEMI",
+     "url": "https://www.semi.org/",
+     "checked": "2026-06"
+    },
+    {
+     "name": "Sites das empresas e relatórios anuais",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    132.73,
+    34.41
+   ],
+   "positionAccuracy": "aproximada",
+   "company": "Micron",
+   "country": "JPN",
+   "kind": "fab-memoria",
+   "status": "ativa"
+  },
+  {
+   "id": "nl-asml-veldhoven",
+   "name": "ASML (Veldhoven)",
+   "description": "Única fabricante do mundo de máquinas de litografia EUV.",
+   "relevance": "Sem ASML não há chip de ponta; a Holanda proíbe vender as máquinas EUV à China.",
+   "countries": [
+    "NLD"
+   ],
+   "confidence": "confirmado",
+   "sources": [
+    {
+     "name": "Relatórios das empresas e SEMI",
+     "url": "https://www.semi.org/",
+     "checked": "2026-06"
+    },
+    {
+     "name": "Sites das empresas e relatórios anuais",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    5.4,
+    51.4
+   ],
+   "positionAccuracy": "aproximada",
+   "company": "ASML",
+   "country": "NLD",
+   "kind": "litografia-equipamentos",
+   "status": "ativa"
+  },
+  {
+   "id": "de-zeiss-oberkochen",
+   "name": "Carl Zeiss SMT (Oberkochen)",
+   "description": "Fabrica as ópticas das máquinas EUV da ASML.",
+   "relevance": "Fornecedor único de um componente sem substituto.",
+   "countries": [
+    "DEU"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Relatórios das empresas e SEMI",
+     "url": "https://www.semi.org/",
+     "checked": "2026-06"
+    },
+    {
+     "name": "Sites das empresas e relatórios anuais",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    10.1,
+    48.78
+   ],
+   "positionAccuracy": "aproximada",
+   "company": "Zeiss",
+   "country": "DEU",
+   "kind": "litografia-equipamentos",
+   "status": "ativa"
+  },
+  {
+   "id": "jp-tokyo-electron",
+   "name": "Tokyo Electron (Nirasaki)",
+   "description": "Grande fabricante japonesa de equipamentos de deposição e corrosão.",
+   "relevance": "O Japão aderiu aos controles de exportação dos EUA contra a China.",
+   "countries": [
+    "JPN"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Relatórios das empresas e SEMI",
+     "url": "https://www.semi.org/",
+     "checked": "2026-06"
+    },
+    {
+     "name": "Sites das empresas e relatórios anuais",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    138.45,
+    35.7
+   ],
+   "positionAccuracy": "aproximada",
+   "company": "Tokyo Electron",
+   "country": "JPN",
+   "kind": "litografia-equipamentos",
+   "status": "ativa"
+  },
+  {
+   "id": "us-applied-materials",
+   "name": "Applied Materials (Santa Clara)",
+   "description": "Maior fabricante de equipamentos de chips do mundo.",
+   "relevance": "Alvo de restrições de venda à China.",
+   "countries": [
+    "USA"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Relatórios das empresas e SEMI",
+     "url": "https://www.semi.org/",
+     "checked": "2026-06"
+    },
+    {
+     "name": "Sites das empresas e relatórios anuais",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    -121.98,
+    37.39
+   ],
+   "positionAccuracy": "aproximada",
+   "company": "Applied Materials",
+   "country": "USA",
+   "kind": "litografia-equipamentos",
+   "status": "ativa"
+  },
+  {
+   "id": "cn-smic-shanghai",
+   "name": "SMIC Xangai (SN2)",
+   "description": "Maior fundição da China; produz chips de 7 nm para a Huawei sem máquinas EUV.",
+   "relevance": "Mostra até onde a China consegue avançar apesar das sanções.",
+   "countries": [
+    "CHN"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Relatórios das empresas e SEMI",
+     "url": "https://www.semi.org/",
+     "checked": "2026-06"
+    },
+    {
+     "name": "Sites das empresas e relatórios anuais",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    121.62,
+    31.21
+   ],
+   "positionAccuracy": "aproximada",
+   "company": "SMIC",
+   "country": "CHN",
+   "kind": "fab-logica",
+   "status": "ativa",
+   "node": "7 nm"
+  },
+  {
+   "id": "cn-ymtc-wuhan",
+   "name": "YMTC (Wuhan)",
+   "description": "Maior fabricante chinesa de memória NAND.",
+   "relevance": "Na lista de sanções dos EUA desde 2022.",
+   "countries": [
+    "CHN"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Relatórios das empresas e SEMI",
+     "url": "https://www.semi.org/",
+     "checked": "2026-06"
+    },
+    {
+     "name": "Sites das empresas e relatórios anuais",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    114.4,
+    30.45
+   ],
+   "positionAccuracy": "aproximada",
+   "company": "Yangtze Memory",
+   "country": "CHN",
+   "kind": "fab-memoria",
+   "status": "ativa"
+  },
+  {
+   "id": "cn-cxmt-hefei",
+   "name": "CXMT (Hefei)",
+   "description": "Maior fabricante chinesa de DRAM, desenvolvendo HBM.",
+   "relevance": "Desafia Samsung, SK hynix e Micron.",
+   "countries": [
+    "CHN"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Relatórios das empresas e SEMI",
+     "url": "https://www.semi.org/",
+     "checked": "2026-06"
+    },
+    {
+     "name": "Sites das empresas e relatórios anuais",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    117.2,
+    31.8
+   ],
+   "positionAccuracy": "aproximada",
+   "company": "ChangXin Memory",
+   "country": "CHN",
+   "kind": "fab-memoria",
+   "status": "ativa"
+  },
+  {
+   "id": "cn-huahong-wuxi",
+   "name": "Hua Hong (Wuxi)",
+   "description": "Fundição chinesa de chips maduros.",
+   "relevance": "A China domina cada vez mais os chips maduros, usados em carros e eletrodomésticos.",
+   "countries": [
+    "CHN"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Relatórios das empresas e SEMI",
+     "url": "https://www.semi.org/",
+     "checked": "2026-06"
+    },
+    {
+     "name": "Sites das empresas e relatórios anuais",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    120.3,
+    31.5
+   ],
+   "positionAccuracy": "aproximada",
+   "company": "Hua Hong",
+   "country": "CHN",
+   "kind": "fab-madura",
+   "status": "ativa"
+  },
+  {
+   "id": "jp-rapidus-chitose",
+   "name": "Rapidus (Chitose, Hokkaido)",
+   "description": "Fábrica-piloto de 2 nm do consórcio japonês com IBM, ativa desde 2025.",
+   "relevance": "Aposta do Japão para voltar à fronteira dos chips.",
+   "countries": [
+    "JPN"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Relatórios das empresas e SEMI",
+     "url": "https://www.semi.org/",
+     "checked": "2026-06"
+    },
+    {
+     "name": "Sites das empresas e relatórios anuais",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    141.69,
+    42.82
+   ],
+   "positionAccuracy": "aproximada",
+   "company": "Rapidus",
+   "country": "JPN",
+   "kind": "fab-logica",
+   "status": "em construção",
+   "node": "2 nm"
+  },
+  {
+   "id": "us-globalfoundries-malta",
+   "name": "GlobalFoundries Malta (Nova York)",
+   "description": "Maior fundição americana de chips maduros.",
+   "relevance": "Fornece chips seguros ao Pentágono.",
+   "countries": [
+    "USA"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Relatórios das empresas e SEMI",
+     "url": "https://www.semi.org/",
+     "checked": "2026-06"
+    },
+    {
+     "name": "Sites das empresas e relatórios anuais",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    -73.78,
+    42.97
+   ],
+   "positionAccuracy": "aproximada",
+   "company": "GlobalFoundries",
+   "country": "USA",
+   "kind": "fab-madura",
+   "status": "ativa",
+   "node": "12 nm"
+  },
+  {
+   "id": "tw-ase-kaohsiung",
+   "name": "ASE (Kaohsiung)",
+   "description": "Maior empresa de encapsulamento e teste de chips do mundo.",
+   "relevance": "O encapsulamento avançado (CoWoS) é gargalo dos chips de IA.",
+   "countries": [
+    "TWN"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Relatórios das empresas e SEMI",
+     "url": "https://www.semi.org/",
+     "checked": "2026-06"
+    },
+    {
+     "name": "Sites das empresas e relatórios anuais",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    120.3,
+    22.72
+   ],
+   "positionAccuracy": "aproximada",
+   "company": "ASE Technology",
+   "country": "TWN",
+   "kind": "encapsulamento-teste",
+   "status": "ativa"
+  },
+  {
+   "id": "my-penang",
+   "name": "Polo de Penang",
+   "description": "Cerca de 13% do encapsulamento e teste mundial é feito na Malásia, concentrado em Penang.",
+   "relevance": "Alternativa à China para empresas ocidentais.",
+   "countries": [
+    "MYS"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Relatórios das empresas e SEMI",
+     "url": "https://www.semi.org/",
+     "checked": "2026-06"
+    },
+    {
+     "name": "Sites das empresas e relatórios anuais",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    100.3,
+    5.35
+   ],
+   "positionAccuracy": "aproximada",
+   "company": "Intel, Micron, ASE e outras",
+   "country": "MYS",
+   "kind": "encapsulamento-teste",
+   "status": "ativa"
+  },
+  {
+   "id": "in-tata-dholera",
+   "name": "Tata Electronics (Dholera)",
+   "description": "Primeira fábrica de chips comercial da Índia.",
+   "relevance": "Plano indiano de autonomia em chips.",
+   "countries": [
+    "IND",
+    "TWN"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Relatórios das empresas e SEMI",
+     "url": "https://www.semi.org/",
+     "checked": "2026-06"
+    },
+    {
+     "name": "Sites das empresas e relatórios anuais",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    72.1,
+    22.3
+   ],
+   "positionAccuracy": "aproximada",
+   "company": "Tata e PSMC",
+   "country": "IND",
+   "kind": "fab-madura",
+   "status": "em construção",
+   "node": "28 nm"
+  },
+  {
+   "id": "us-nvidia-santa-clara",
+   "name": "Nvidia (Santa Clara)",
+   "description": "Maior empresa de design de chips do mundo, líder em processadores de IA.",
+   "relevance": "Os EUA limitam a venda dos chips da Nvidia à China; empresa mais valiosa do mundo em 2025.",
+   "countries": [
+    "USA"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Relatórios das empresas e SEMI",
+     "url": "https://www.semi.org/",
+     "checked": "2026-06"
+    },
+    {
+     "name": "Sites das empresas e relatórios anuais",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    -121.96,
+    37.37
+   ],
+   "positionAccuracy": "aproximada",
+   "company": "Nvidia",
+   "country": "USA",
+   "kind": "design",
+   "status": "ativa"
+  },
+  {
+   "id": "gb-arm-cambridge",
+   "name": "Arm (Cambridge)",
+   "description": "Projeta a arquitetura usada em quase todos os celulares do mundo.",
+   "relevance": "Propriedade intelectual britânica controlada pelo japonês SoftBank.",
+   "countries": [
+    "GBR",
+    "JPN"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Relatórios das empresas e SEMI",
+     "url": "https://www.semi.org/",
+     "checked": "2026-06"
+    },
+    {
+     "name": "Sites das empresas e relatórios anuais",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    0.14,
+    52.2
+   ],
+   "positionAccuracy": "aproximada",
+   "company": "Arm (SoftBank)",
+   "country": "GBR",
+   "kind": "design",
+   "status": "ativa"
+  },
+  {
+   "id": "br-ceitec",
+   "name": "CEITEC (Porto Alegre)",
+   "description": "Estatal brasileira de chips, retomada após a liquidação ser revertida em 2023.",
+   "relevance": "Única fábrica de chips da América Latina.",
+   "countries": [
+    "BRA"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Relatórios das empresas e SEMI",
+     "url": "https://www.semi.org/",
+     "checked": "2026-06"
+    },
+    {
+     "name": "Sites das empresas e relatórios anuais",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    -51.1,
+    -30.07
+   ],
+   "positionAccuracy": "aproximada",
+   "company": "CEITEC",
+   "country": "BRA",
+   "kind": "fab-madura",
+   "status": "ativa",
+   "node": "600 nm"
+  },
+  {
+   "id": "br-ht-micron",
+   "name": "HT Micron (São Leopoldo)",
+   "description": "Encapsulamento de memórias no Rio Grande do Sul.",
+   "relevance": "Parte do esforço brasileiro de política de semicondutores (Brasil Semicon).",
+   "countries": [
+    "BRA"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Relatórios das empresas e SEMI",
+     "url": "https://www.semi.org/",
+     "checked": "2026-06"
+    },
+    {
+     "name": "Sites das empresas e relatórios anuais",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    -51.15,
+    -29.79
+   ],
+   "positionAccuracy": "aproximada",
+   "company": "HT Micron",
+   "country": "BRA",
+   "kind": "encapsulamento-teste",
+   "status": "ativa"
+  }
+ ]
 }

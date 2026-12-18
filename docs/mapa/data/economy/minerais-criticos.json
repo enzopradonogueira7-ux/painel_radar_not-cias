@@ -2,12 +2,1002 @@
  "schema": 1,
  "layer": "minerais-criticos",
  "updated": "2026-12-18",
- "note": "Dados entram na Fase 4.",
+ "note": "Minas e refino de minerais críticos. Participações mundiais aproximadas (USGS 2026).",
  "sources": [
   {
-   "name": "Lista base curada de fontes abertas (Fase 1 do Radar)",
+   "name": "USGS Mineral Commodity Summaries 2026",
+   "url": "https://www.usgs.gov/centers/national-minerals-information-center",
+   "checked": "2026-06"
+  },
+  {
+   "name": "IEA (Agência Internacional de Energia)",
+   "url": "https://www.iea.org/",
+   "checked": "2026-06"
+  },
+  {
+   "name": "Sites das empresas e relatórios anuais",
    "checked": "2026-06"
   }
  ],
- "items": []
+ "items": [
+  {
+   "id": "cn-bayan-obo",
+   "name": "Bayan Obo",
+   "description": "Maior mina de terras raras do mundo, na Mongólia Interior.",
+   "relevance": "A China extrai cerca de 70% e refina cerca de 90% das terras raras do mundo; impôs licenças de exportação em abril de 2025.",
+   "countries": [
+    "CHN"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "USGS Mineral Commodity Summaries 2026",
+     "url": "https://www.usgs.gov/centers/national-minerals-information-center",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    109.97,
+    41.78
+   ],
+   "positionAccuracy": "exata",
+   "minerals": [
+    "terras-raras",
+    "niobio"
+   ],
+   "kind": "mina",
+   "country": "CHN",
+   "operator": "Baotou Steel (Northern Rare Earth)",
+   "worldShare": "Cerca de 40% da mineração mundial de terras raras"
+  },
+  {
+   "id": "cn-baotou",
+   "name": "Polo de refino de Baotou",
+   "description": "Principal centro de separação de terras raras e de fabricação de ímãs.",
+   "relevance": "Os ímãs de neodímio daqui movem carros elétricos, turbinas e mísseis.",
+   "countries": [
+    "CHN"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "USGS Mineral Commodity Summaries 2026",
+     "url": "https://www.usgs.gov/centers/national-minerals-information-center",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    109.84,
+    40.65
+   ],
+   "positionAccuracy": "aproximada",
+   "minerals": [
+    "terras-raras"
+   ],
+   "kind": "refino",
+   "country": "CHN",
+   "operator": "China Northern Rare Earth"
+  },
+  {
+   "id": "cn-ganzhou",
+   "name": "Ganzhou (terras raras pesadas e tungstênio)",
+   "description": "Centro de terras raras pesadas (disprósio, térbio) e de tungstênio.",
+   "relevance": "Disprósio e térbio, quase só chineses, são essenciais para ímãs de alta temperatura de uso militar.",
+   "countries": [
+    "CHN"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "USGS Mineral Commodity Summaries 2026",
+     "url": "https://www.usgs.gov/centers/national-minerals-information-center",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    114.93,
+    25.83
+   ],
+   "positionAccuracy": "aproximada",
+   "minerals": [
+    "terras-raras",
+    "tungstenio"
+   ],
+   "kind": "processamento",
+   "country": "CHN",
+   "operator": "China Rare Earth Group"
+  },
+  {
+   "id": "us-mountain-pass",
+   "name": "Mountain Pass",
+   "description": "Única mina de terras raras em operação nos EUA.",
+   "relevance": "O Pentágono virou o maior acionista da MP Materials em julho de 2025, com preço mínimo garantido.",
+   "countries": [
+    "USA"
+   ],
+   "confidence": "confirmado",
+   "sources": [
+    {
+     "name": "USGS Mineral Commodity Summaries 2026",
+     "url": "https://www.usgs.gov/centers/national-minerals-information-center",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    -115.53,
+    35.48
+   ],
+   "positionAccuracy": "exata",
+   "minerals": [
+    "terras-raras"
+   ],
+   "kind": "mina",
+   "country": "USA",
+   "operator": "MP Materials",
+   "ownership": "Departamento de Defesa dos EUA é o maior acionista."
+  },
+  {
+   "id": "au-mount-weld",
+   "name": "Mount Weld",
+   "description": "Mina de terras raras de alto teor no oeste da Austrália.",
+   "relevance": "A Lynas é a maior produtora fora da China e separa terras raras pesadas na Malásia desde 2025.",
+   "countries": [
+    "AUS"
+   ],
+   "confidence": "confirmado",
+   "sources": [
+    {
+     "name": "USGS Mineral Commodity Summaries 2026",
+     "url": "https://www.usgs.gov/centers/national-minerals-information-center",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    122.55,
+    -28.86
+   ],
+   "positionAccuracy": "exata",
+   "minerals": [
+    "terras-raras"
+   ],
+   "kind": "mina",
+   "country": "AUS",
+   "operator": "Lynas Rare Earths"
+  },
+  {
+   "id": "my-lynas-kuantan",
+   "name": "Refinaria da Lynas em Kuantan",
+   "description": "Maior unidade de separação de terras raras fora da China.",
+   "relevance": "Primeiro disprósio separado fora da China em escala comercial (2025).",
+   "countries": [
+    "MYS",
+    "AUS"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "USGS Mineral Commodity Summaries 2026",
+     "url": "https://www.usgs.gov/centers/national-minerals-information-center",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    103.4,
+    3.97
+   ],
+   "positionAccuracy": "exata",
+   "minerals": [
+    "terras-raras"
+   ],
+   "kind": "refino",
+   "country": "MYS",
+   "operator": "Lynas Rare Earths"
+  },
+  {
+   "id": "br-serra-verde",
+   "name": "Serra Verde (Minaçu)",
+   "description": "Mina de argilas iônicas em Goiás, das poucas fora da Ásia com terras raras pesadas.",
+   "relevance": "Recebeu financiamento dos EUA (DFC) em 2025; o Brasil tem a segunda maior reserva de terras raras do mundo.",
+   "countries": [
+    "BRA"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "USGS Mineral Commodity Summaries 2026",
+     "url": "https://www.usgs.gov/centers/national-minerals-information-center",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    -48.22,
+    -13.53
+   ],
+   "positionAccuracy": "exata",
+   "minerals": [
+    "terras-raras"
+   ],
+   "kind": "mina",
+   "country": "BRA",
+   "operator": "Mineração Serra Verde"
+  },
+  {
+   "id": "br-araxa-cbmm",
+   "name": "Araxá (CBMM)",
+   "description": "Maior produtora de nióbio do mundo, em Minas Gerais.",
+   "relevance": "O Brasil detém mais de 90% da produção mundial; nióbio é usado em aços de alta resistência e ligas aeroespaciais.",
+   "countries": [
+    "BRA"
+   ],
+   "confidence": "confirmado",
+   "sources": [
+    {
+     "name": "USGS Mineral Commodity Summaries 2026",
+     "url": "https://www.usgs.gov/centers/national-minerals-information-center",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    -46.94,
+    -19.65
+   ],
+   "positionAccuracy": "exata",
+   "minerals": [
+    "niobio"
+   ],
+   "kind": "mina",
+   "country": "BRA",
+   "operator": "CBMM (Moreira Salles, com sócios chineses, japoneses e coreanos)",
+   "worldShare": "Cerca de 80% do nióbio mundial"
+  },
+  {
+   "id": "br-catalao",
+   "name": "Catalão",
+   "description": "Segundo polo de nióbio do Brasil, em Goiás.",
+   "relevance": "Controlado por empresa chinesa até a venda à britânica MAC em 2025.",
+   "countries": [
+    "BRA"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "USGS Mineral Commodity Summaries 2026",
+     "url": "https://www.usgs.gov/centers/national-minerals-information-center",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    -47.95,
+    -18.17
+   ],
+   "positionAccuracy": "aproximada",
+   "minerals": [
+    "niobio",
+    "terras-raras"
+   ],
+   "kind": "mina",
+   "country": "BRA",
+   "operator": "CMOC → MAC (Reino Unido)"
+  },
+  {
+   "id": "br-vale-jequitinhonha",
+   "name": "Vale do Jequitinhonha (Vale do Lítio)",
+   "description": "Polo de lítio em rocha (espodumênio) em Minas Gerais.",
+   "relevance": "Coloca o Brasil entre os produtores de lítio para baterias.",
+   "countries": [
+    "BRA"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "USGS Mineral Commodity Summaries 2026",
+     "url": "https://www.usgs.gov/centers/national-minerals-information-center",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    -42.05,
+    -16.85
+   ],
+   "positionAccuracy": "aproximada",
+   "minerals": [
+    "litio"
+   ],
+   "kind": "mina",
+   "country": "BRA",
+   "operator": "Sigma Lithium e outras"
+  },
+  {
+   "id": "br-carajas",
+   "name": "Carajás",
+   "description": "Maior província mineral do Brasil, com a maior mina de minério de ferro do mundo (S11D).",
+   "relevance": "Minério de ferro de alto teor que abastece siderúrgicas chinesas.",
+   "countries": [
+    "BRA"
+   ],
+   "confidence": "confirmado",
+   "sources": [
+    {
+     "name": "USGS Mineral Commodity Summaries 2026",
+     "url": "https://www.usgs.gov/centers/national-minerals-information-center",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    -50.15,
+    -6.05
+   ],
+   "positionAccuracy": "aproximada",
+   "minerals": [
+    "cobre",
+    "manganes",
+    "niquel",
+    "outro"
+   ],
+   "kind": "mina",
+   "country": "BRA",
+   "operator": "Vale"
+  },
+  {
+   "id": "cl-salar-atacama",
+   "name": "Salar de Atacama",
+   "description": "Maior produtor de lítio em salmoura do mundo.",
+   "relevance": "A estatal Codelco passou a controlar o lítio com a SQM a partir de 2025; a chinesa Tianqi é sócia da SQM.",
+   "countries": [
+    "CHL"
+   ],
+   "confidence": "confirmado",
+   "sources": [
+    {
+     "name": "USGS Mineral Commodity Summaries 2026",
+     "url": "https://www.usgs.gov/centers/national-minerals-information-center",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    -68.25,
+    -23.5
+   ],
+   "positionAccuracy": "exata",
+   "minerals": [
+    "litio"
+   ],
+   "kind": "mina",
+   "country": "CHL",
+   "operator": "SQM, Albemarle e Codelco",
+   "ownership": "Tianqi (China) tem cerca de 22% da SQM."
+  },
+  {
+   "id": "ar-hombre-muerto",
+   "name": "Salar del Hombre Muerto",
+   "description": "Salar do 'triângulo do lítio' na Argentina.",
+   "relevance": "A Argentina atraiu investimentos com o regime RIGI de 2024.",
+   "countries": [
+    "ARG"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "USGS Mineral Commodity Summaries 2026",
+     "url": "https://www.usgs.gov/centers/national-minerals-information-center",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    -67.0,
+    -25.4
+   ],
+   "positionAccuracy": "exata",
+   "minerals": [
+    "litio"
+   ],
+   "kind": "mina",
+   "country": "ARG",
+   "operator": "Rio Tinto (Arcadium) e POSCO"
+  },
+  {
+   "id": "au-greenbushes",
+   "name": "Greenbushes",
+   "description": "Maior mina de lítio em rocha do mundo.",
+   "relevance": "Metade pertence à chinesa Tianqi; quase todo o concentrado vai para refino na China.",
+   "countries": [
+    "AUS"
+   ],
+   "confidence": "confirmado",
+   "sources": [
+    {
+     "name": "USGS Mineral Commodity Summaries 2026",
+     "url": "https://www.usgs.gov/centers/national-minerals-information-center",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    116.06,
+    -33.86
+   ],
+   "positionAccuracy": "exata",
+   "minerals": [
+    "litio"
+   ],
+   "kind": "mina",
+   "country": "AUS",
+   "operator": "Talison (Tianqi/IGO e Albemarle)",
+   "ownership": "Tianqi tem 51% indiretamente."
+  },
+  {
+   "id": "cd-kolwezi-tenke",
+   "name": "Kolwezi e Tenke Fungurume",
+   "description": "Cinturão do cobre do Congo, de onde vem cerca de 70% do cobalto mundial.",
+   "relevance": "A China controla a maior parte das minas; o Congo suspendeu exportações de cobalto em 2025 e depois impôs cotas.",
+   "countries": [
+    "COD"
+   ],
+   "confidence": "confirmado",
+   "sources": [
+    {
+     "name": "USGS Mineral Commodity Summaries 2026",
+     "url": "https://www.usgs.gov/centers/national-minerals-information-center",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    26.2,
+    -10.6
+   ],
+   "positionAccuracy": "aproximada",
+   "minerals": [
+    "cobalto",
+    "cobre"
+   ],
+   "kind": "mina",
+   "country": "COD",
+   "operator": "CMOC, Glencore, ERG",
+   "worldShare": "Cerca de 70% do cobalto mundial",
+   "ownership": "Maioria das minas é chinesa."
+  },
+  {
+   "id": "id-morowali",
+   "name": "Parque Industrial de Morowali (IMIP)",
+   "description": "Maior polo de processamento de níquel do mundo, montado por empresas chinesas.",
+   "relevance": "A Indonésia proibiu exportar minério bruto e virou dona de mais da metade do níquel mundial.",
+   "countries": [
+    "IDN"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "USGS Mineral Commodity Summaries 2026",
+     "url": "https://www.usgs.gov/centers/national-minerals-information-center",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    122.15,
+    -2.83
+   ],
+   "positionAccuracy": "exata",
+   "minerals": [
+    "niquel",
+    "cobalto"
+   ],
+   "kind": "processamento",
+   "country": "IDN",
+   "operator": "Tsingshan e parceiros",
+   "worldShare": "Indonésia: mais de 50% do níquel mundial",
+   "ownership": "Controle chinês."
+  },
+  {
+   "id": "id-weda-bay",
+   "name": "Weda Bay",
+   "description": "Maior mina de níquel do mundo, em Halmahera.",
+   "relevance": "Abastece baterias e aço inoxidável.",
+   "countries": [
+    "IDN"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "USGS Mineral Commodity Summaries 2026",
+     "url": "https://www.usgs.gov/centers/national-minerals-information-center",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    127.95,
+    0.48
+   ],
+   "positionAccuracy": "exata",
+   "minerals": [
+    "niquel"
+   ],
+   "kind": "mina",
+   "country": "IDN",
+   "operator": "Tsingshan e Eramet"
+  },
+  {
+   "id": "ru-norilsk",
+   "name": "Norilsk",
+   "description": "Complexo ártico da Nornickel, maior produtor de paládio do mundo.",
+   "relevance": "Paládio russo segue fora da maior parte das sanções por falta de substituto.",
+   "countries": [
+    "RUS"
+   ],
+   "confidence": "confirmado",
+   "sources": [
+    {
+     "name": "USGS Mineral Commodity Summaries 2026",
+     "url": "https://www.usgs.gov/centers/national-minerals-information-center",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    88.2,
+    69.35
+   ],
+   "positionAccuracy": "exata",
+   "minerals": [
+    "niquel",
+    "platina",
+    "cobre"
+   ],
+   "kind": "mina",
+   "country": "RUS",
+   "operator": "Nornickel",
+   "worldShare": "Cerca de 40% do paládio mundial"
+  },
+  {
+   "id": "cl-escondida",
+   "name": "Escondida",
+   "description": "Maior mina de cobre do mundo.",
+   "relevance": "O cobre é chave para redes elétricas, data centers e veículos elétricos.",
+   "countries": [
+    "CHL"
+   ],
+   "confidence": "confirmado",
+   "sources": [
+    {
+     "name": "USGS Mineral Commodity Summaries 2026",
+     "url": "https://www.usgs.gov/centers/national-minerals-information-center",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    -69.07,
+    -24.27
+   ],
+   "positionAccuracy": "exata",
+   "minerals": [
+    "cobre"
+   ],
+   "kind": "mina",
+   "country": "CHL",
+   "operator": "BHP e Rio Tinto"
+  },
+  {
+   "id": "id-grasberg",
+   "name": "Grasberg",
+   "description": "Uma das maiores minas de cobre e ouro do mundo, na Papua.",
+   "relevance": "Deslizamento de lama em setembro de 2025 paralisou a mina e subiu o preço do cobre.",
+   "countries": [
+    "IDN"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "USGS Mineral Commodity Summaries 2026",
+     "url": "https://www.usgs.gov/centers/national-minerals-information-center",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    137.12,
+    -4.06
+   ],
+   "positionAccuracy": "exata",
+   "minerals": [
+    "cobre",
+    "outro"
+   ],
+   "kind": "mina",
+   "country": "IDN",
+   "operator": "Freeport-McMoRan e governo indonésio"
+  },
+  {
+   "id": "za-bushveld",
+   "name": "Complexo de Bushveld (Rustenburg)",
+   "description": "Maior reserva de metais do grupo da platina do mundo.",
+   "relevance": "A África do Sul produz cerca de 70% da platina mundial.",
+   "countries": [
+    "ZAF"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "USGS Mineral Commodity Summaries 2026",
+     "url": "https://www.usgs.gov/centers/national-minerals-information-center",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    27.25,
+    -25.67
+   ],
+   "positionAccuracy": "aproximada",
+   "minerals": [
+    "platina",
+    "manganes"
+   ],
+   "kind": "mina",
+   "country": "ZAF",
+   "operator": "Anglo American Platinum (Valterra), Impala, Sibanye",
+   "worldShare": "Cerca de 70% da platina mundial"
+  },
+  {
+   "id": "za-kalahari-manganes",
+   "name": "Campo de Manganês do Kalahari",
+   "description": "Maior reserva de manganês do mundo.",
+   "relevance": "Manganês é essencial para aço e baterias.",
+   "countries": [
+    "ZAF"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "USGS Mineral Commodity Summaries 2026",
+     "url": "https://www.usgs.gov/centers/national-minerals-information-center",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    22.9,
+    -27.2
+   ],
+   "positionAccuracy": "aproximada",
+   "minerals": [
+    "manganes"
+   ],
+   "kind": "mina",
+   "country": "ZAF",
+   "operator": "South32, Assmang e outras"
+  },
+  {
+   "id": "kz-shu-sarysu",
+   "name": "Bacia de Shu-Sarysu (urânio)",
+   "description": "Região das minas de urânio por lixiviação da Kazatomprom.",
+   "relevance": "O Cazaquistão produz cerca de 40% do urânio mundial; parte vai para Rússia e China.",
+   "countries": [
+    "KAZ"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "USGS Mineral Commodity Summaries 2026",
+     "url": "https://www.usgs.gov/centers/national-minerals-information-center",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    68.6,
+    44.9
+   ],
+   "positionAccuracy": "aproximada",
+   "minerals": [
+    "uranio"
+   ],
+   "kind": "mina",
+   "country": "KAZ",
+   "operator": "Kazatomprom e sócios",
+   "worldShare": "Cerca de 40% do urânio mundial"
+  },
+  {
+   "id": "ca-athabasca",
+   "name": "Bacia de Athabasca (Cigar Lake e McArthur River)",
+   "description": "Minas de urânio de mais alto teor do mundo.",
+   "relevance": "Alternativa ocidental ao urânio russo e cazaque.",
+   "countries": [
+    "CAN"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "USGS Mineral Commodity Summaries 2026",
+     "url": "https://www.usgs.gov/centers/national-minerals-information-center",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    -104.5,
+    58.0
+   ],
+   "positionAccuracy": "aproximada",
+   "minerals": [
+    "uranio"
+   ],
+   "kind": "mina",
+   "country": "CAN",
+   "operator": "Cameco e Orano"
+  },
+  {
+   "id": "cn-jixi",
+   "name": "Jixi (grafite)",
+   "description": "Polo de grafite natural em Heilongjiang.",
+   "relevance": "A China domina mais de 90% do grafite para baterias e controla a exportação desde 2023.",
+   "countries": [
+    "CHN"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "USGS Mineral Commodity Summaries 2026",
+     "url": "https://www.usgs.gov/centers/national-minerals-information-center",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    130.97,
+    45.3
+   ],
+   "positionAccuracy": "aproximada",
+   "minerals": [
+    "grafite"
+   ],
+   "kind": "mina",
+   "country": "CHN"
+  },
+  {
+   "id": "mz-balama",
+   "name": "Balama",
+   "description": "Uma das maiores minas de grafite fora da China.",
+   "relevance": "Abastece a fábrica de ânodos da Syrah nos EUA; área com insurgência jihadista em Cabo Delgado.",
+   "countries": [
+    "MOZ"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "USGS Mineral Commodity Summaries 2026",
+     "url": "https://www.usgs.gov/centers/national-minerals-information-center",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    38.6,
+    -13.3
+   ],
+   "positionAccuracy": "aproximada",
+   "minerals": [
+    "grafite"
+   ],
+   "kind": "mina",
+   "country": "MOZ",
+   "operator": "Syrah Resources"
+  },
+  {
+   "id": "cn-lincang",
+   "name": "Lincang (germânio)",
+   "description": "Maior polo de germânio do mundo, em Yunnan.",
+   "relevance": "A China proibiu exportar gálio e germânio para os EUA em dezembro de 2024 (suspenso em novembro de 2025).",
+   "countries": [
+    "CHN"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "USGS Mineral Commodity Summaries 2026",
+     "url": "https://www.usgs.gov/centers/national-minerals-information-center",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    100.08,
+    23.88
+   ],
+   "positionAccuracy": "aproximada",
+   "minerals": [
+    "germanio"
+   ],
+   "kind": "processamento",
+   "country": "CHN"
+  },
+  {
+   "id": "cn-xikuangshan",
+   "name": "Xikuangshan (antimônio)",
+   "description": "Maior mina de antimônio do mundo, em Hunan.",
+   "relevance": "Antimônio é usado em munição e visão noturna; a China restringiu exportações em 2024.",
+   "countries": [
+    "CHN"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "USGS Mineral Commodity Summaries 2026",
+     "url": "https://www.usgs.gov/centers/national-minerals-information-center",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    111.45,
+    27.75
+   ],
+   "positionAccuracy": "aproximada",
+   "minerals": [
+    "antimonio"
+   ],
+   "kind": "mina",
+   "country": "CHN"
+  },
+  {
+   "id": "kr-sangdong",
+   "name": "Sangdong",
+   "description": "Mina de tungstênio reaberta em 2025, uma das maiores fora da China.",
+   "relevance": "Tungstênio é usado em munição perfurante e ferramentas.",
+   "countries": [
+    "KOR"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "USGS Mineral Commodity Summaries 2026",
+     "url": "https://www.usgs.gov/centers/national-minerals-information-center",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    128.97,
+    37.15
+   ],
+   "positionAccuracy": "exata",
+   "minerals": [
+    "tungstenio"
+   ],
+   "kind": "mina",
+   "country": "KOR",
+   "operator": "Almonty Industries"
+  },
+  {
+   "id": "mm-wa-man-maw",
+   "name": "Man Maw (Estado Wa)",
+   "description": "Mina de estanho em território controlado pelo Exército Unido do Estado Wa, milícia ligada à China.",
+   "relevance": "Paralisações aqui mexem com o preço mundial do estanho, usado em solda de eletrônicos.",
+   "countries": [
+    "MMR"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "USGS Mineral Commodity Summaries 2026",
+     "url": "https://www.usgs.gov/centers/national-minerals-information-center",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    99.2,
+    22.7
+   ],
+   "positionAccuracy": "aproximada",
+   "minerals": [
+    "estanho"
+   ],
+   "kind": "mina",
+   "country": "MMR"
+  },
+  {
+   "id": "cd-bisie",
+   "name": "Bisie",
+   "description": "Mina de estanho de alto teor no leste do Congo.",
+   "relevance": "Suspensa em 2025 com o avanço do M23.",
+   "countries": [
+    "COD"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "USGS Mineral Commodity Summaries 2026",
+     "url": "https://www.usgs.gov/centers/national-minerals-information-center",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    27.67,
+    -1.0
+   ],
+   "positionAccuracy": "aproximada",
+   "minerals": [
+    "estanho"
+   ],
+   "kind": "mina",
+   "country": "COD",
+   "operator": "Alphamin Resources"
+  },
+  {
+   "id": "gl-kvanefjeld-tanbreez",
+   "name": "Kvanefjeld e Tanbreez",
+   "description": "Grandes depósitos de terras raras no sul da Groenlândia.",
+   "relevance": "Parte do interesse dos EUA em controlar a Groenlândia.",
+   "countries": [
+    "GRL",
+    "DNK"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "USGS Mineral Commodity Summaries 2026",
+     "url": "https://www.usgs.gov/centers/national-minerals-information-center",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    -45.9,
+    60.96
+   ],
+   "positionAccuracy": "exata",
+   "minerals": [
+    "terras-raras",
+    "uranio"
+   ],
+   "kind": "reserva",
+   "country": "GRL"
+  },
+  {
+   "id": "ua-shevchenko",
+   "name": "Depósito de lítio de Shevchenko",
+   "description": "Um dos maiores depósitos de lítio da Europa, perto de Pokrovsk.",
+   "relevance": "Ficou sob controle russo em 2025; o acordo de minerais EUA–Ucrânia de abril de 2025 envolve reservas como esta.",
+   "countries": [
+    "UKR",
+    "RUS"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "USGS Mineral Commodity Summaries 2026",
+     "url": "https://www.usgs.gov/centers/national-minerals-information-center",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    37.15,
+    47.95
+   ],
+   "positionAccuracy": "aproximada",
+   "minerals": [
+    "litio"
+   ],
+   "kind": "reserva",
+   "country": "UKR"
+  }
+ ]
 }

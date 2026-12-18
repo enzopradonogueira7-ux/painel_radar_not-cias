@@ -22,6 +22,8 @@ const D = "data/";
 const STATIC = { kind: "estatico" };
 /** @param {string} folder @param {string} id */
 const file = (folder, id) => ({ url: `${D}${folder}/${id}.json`, provider: /** @type {const} */ ("arquivo-estatico") });
+/** Arquivo curado + coleta automática do robô (collector/mapa_fontes.py). @param {string} folder @param {string} id @param {import("../../../../types/mapa").DataProviderId} provider */
+const both = (folder, id, provider) => ({ url: `${D}${folder}/${id}.json`, provider });
 
 /** Cores dos 4 tipos de base (usadas também nos botões de filtro rápido). */
 /** @type {Record<string, `#${string}`>} */
@@ -31,7 +33,7 @@ export const BASE_COLORS = { naval: "#4ea8ff", aerea: "#4fc1c6", exercito: "#94d
 export const LAYERS = [
   // ---------- Grupo 1: Geopolítica e conflitos ----------
   { id: "conflitos", group: "geopolitica", label: "Conflitos armados ativos", hint: "Guerras, linhas de frente e áreas contestadas", geometry: "area",
-    style: { color: "#e8452c", fillOpacity: 0.18, lineWidth: 1.5 }, defaultOn: true, data: file("geopolitics", "conflitos"), refresh: STATIC,
+    style: { color: "#e8452c", fillOpacity: 0.18, lineWidth: 1.5 }, defaultOn: true, data: both("geopolitics", "conflitos", "acled"), refresh: { kind: "coletado", everyMinutes: 1440 },
     freeSource: "Curadoria de fontes abertas + notícias do Radar", paidAlternative: "ACLED tem cadastro grátis para uso não comercial; licença comercial é paga" },
   { id: "disputas", group: "geopolitica", label: "Disputas territoriais e DMZs", hint: "Fronteiras sensíveis, linhas de controle, ilhas disputadas", geometry: "misto",
     style: { color: "#f0a202", fillOpacity: 0.12, lineWidth: 2, dash: [2, 2] }, defaultOn: false, data: file("geopolitics", "disputas"), refresh: STATIC,
@@ -69,7 +71,7 @@ export const LAYERS = [
     style: { color: "#16a085", icon: "plane", labelMinZoom: 6 }, defaultOn: false, data: { url: "../data/map/air.json", provider: "adsb" }, refresh: { kind: "coletado", everyMinutes: 60 },
     freeSource: "adsb.lol (reserva: airplanes.live, adsb.fi)", paidAlternative: "ADS-B Exchange (~US$ 10/mês), pouco mais de cobertura" },
   { id: "navwarns", group: "militar", label: "Testes de mísseis (NAVWARNs)", hint: "Áreas de exclusão temporária por avisos de navegação", geometry: "misto",
-    style: { color: "#ff922b", fillOpacity: 0.15, lineWidth: 1.5, dash: [1, 1] }, defaultOn: false, data: file("militaryAssets", "navwarns"), refresh: STATIC,
+    style: { color: "#ff922b", fillOpacity: 0.15, lineWidth: 1.5, dash: [1, 1] }, defaultOn: false, data: both("militaryAssets", "navwarns", "nga-msi"), refresh: { kind: "coletado", everyMinutes: 180 },
     freeSource: "NGA Maritime Safety Information (grátis, sem chave)" },
   { id: "no-fly-zones", group: "militar", label: "Zonas de exclusão aérea", hint: "Espaço aéreo fechado ou restrito por conflito", geometry: "area",
     style: { color: "#fa5252", fillOpacity: 0.1, lineWidth: 1.5, dash: [5, 3] }, defaultOn: false, data: file("militaryAssets", "no-fly-zones"), refresh: STATIC,
@@ -86,13 +88,13 @@ export const LAYERS = [
     style: { color: "#f7e463", icon: "diamond", labelMinZoom: 2 }, defaultOn: true, data: file("maritimeAirSpace", "chokepoints"), refresh: STATIC,
     freeSource: "EIA (fluxos de petróleo) + contagem AIS do robô" },
   { id: "navios-fantasma", group: "maritimo", label: "Navios fantasma (AIS desligado)", hint: "Lacunas de sinal suspeitas", geometry: "ponto",
-    style: { color: "#868e96", icon: "ship-dark", labelMinZoom: 6 }, defaultOn: false, data: file("maritimeAirSpace", "navios-fantasma"), refresh: STATIC,
+    style: { color: "#868e96", icon: "ship-dark", labelMinZoom: 6 }, defaultOn: false, data: both("maritimeAirSpace", "navios-fantasma", "gfw"), refresh: { kind: "coletado", everyMinutes: 1440 },
     freeSource: "Global Fishing Watch (grátis não comercial, exige token)", paidAlternative: "Windward, Kpler (detecção por satélite)" },
   { id: "areas-sts", group: "maritimo", label: "Transferência navio-a-navio (STS)", hint: "Áreas de transbordo, muitas ligadas a sanções", geometry: "area",
     style: { color: "#a9e34b", fillOpacity: 0.15, lineWidth: 1 }, defaultOn: false, data: file("maritimeAirSpace", "areas-sts"), refresh: STATIC,
     freeSource: "Relatórios abertos (CREA, Kpler público, imprensa)" },
   { id: "pirataria", group: "maritimo", label: "Pirataria e ataques a navios", hint: "Golfo de Áden, Golfo da Guiné, Singapura, Mar Vermelho", geometry: "area",
-    style: { color: "#ff6b6b", fillOpacity: 0.14, lineWidth: 1, dash: [2, 2] }, defaultOn: false, data: file("maritimeAirSpace", "pirataria"), refresh: STATIC,
+    style: { color: "#ff6b6b", fillOpacity: 0.14, lineWidth: 1, dash: [2, 2] }, defaultOn: false, data: both("maritimeAirSpace", "pirataria", "nga-msi"), refresh: { kind: "coletado", everyMinutes: 720 },
     freeSource: "IMB Piracy Reporting Centre, UKMTO" },
   { id: "portos", group: "maritimo", label: "Portos estratégicos", hint: "Maiores portos e status de congestionamento", geometry: "ponto",
     style: { color: "#66d9e8", icon: "port", clusterMaxZoom: 3, labelMinZoom: 4 }, defaultOn: false, data: file("maritimeAirSpace", "portos"), refresh: STATIC,
@@ -109,13 +111,13 @@ export const LAYERS = [
     style: { color: "#bac8ff", icon: "airport", clusterMaxZoom: 3, labelMinZoom: 4 }, defaultOn: false, data: file("maritimeAirSpace", "hubs-aeroportuarios"), refresh: STATIC,
     freeSource: "ACI World (rankings anuais)" },
   { id: "notams", group: "aereo-espacial", label: "NOTAMs críticos", hint: "Avisos aeronáuticos de restrição e perigo", geometry: "misto",
-    style: { color: "#ffd43b", fillOpacity: 0.1, lineWidth: 1, dash: [2, 2] }, defaultOn: false, data: file("maritimeAirSpace", "notams"), refresh: STATIC,
+    style: { color: "#ffd43b", fillOpacity: 0.1, lineWidth: 1, dash: [2, 2] }, defaultOn: false, data: both("maritimeAirSpace", "notams", "faa-notam"), refresh: { kind: "coletado", everyMinutes: 180 },
     freeSource: "FAA NOTAM API (grátis, exige chave)", paidAlternative: "ICAO/serviços comerciais com cobertura mundial" },
   { id: "espacoportos", group: "aereo-espacial", label: "Espaçoportos", hint: "Bases de lançamento orbital e de testes", geometry: "ponto",
     style: { color: "#e599f7", icon: "rocket", labelMinZoom: 3 }, defaultOn: false, data: file("maritimeAirSpace", "espacoportos"), refresh: STATIC,
     freeSource: "Curadoria de fontes abertas" },
   { id: "satelites", group: "aereo-espacial", label: "Satélites estratégicos", hint: "Trajetórias de satélites militares e de reconhecimento", geometry: "linha",
-    style: { color: "#d0bfff", lineWidth: 1, dash: [1, 2] }, defaultOn: false, data: file("maritimeAirSpace", "satelites"), refresh: STATIC,
+    style: { color: "#d0bfff", icon: "sat", lineWidth: 1, dash: [1, 2], labelMinZoom: 3 }, defaultOn: false, data: both("maritimeAirSpace", "satelites", "celestrak"), refresh: { kind: "coletado", everyMinutes: 180 },
     freeSource: "CelesTrak (TLE grátis, sem chave)" },
   { id: "estacoes-terrestres", group: "aereo-espacial", label: "Estações terrestres espaciais", hint: "Rastreamento, controle de satélites e radares de alerta", geometry: "ponto",
     style: { color: "#b197fc", icon: "dish", labelMinZoom: 4 }, defaultOn: false, data: file("maritimeAirSpace", "estacoes-terrestres"), refresh: STATIC,

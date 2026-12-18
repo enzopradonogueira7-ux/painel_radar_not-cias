@@ -83,3 +83,24 @@ Os arquivos antigos `docs/mapa/mapa.js` e `docs/mapa/data/{bases,aliancas,regioe
 - Ativos militares: 18 grupos navais (posições do USNI de 14/12/2026; porta-aviões de outros países no porto-base quando a posição não é pública), 45 sítios de defesa aérea e antimíssil, 16 exercícios, 14 zonas de exclusão aérea e 53 fábricas e estaleiros de armamento.
 - NAVWARNs ficam para o robô do NGA MSI na Fase 4, porque mudam todos os dias.
 - Dados compilados de fontes abertas (IISS, FAS, CSIS, USNI, sites oficiais e imprensa) até meados de 2026. Números em texto são aproximações; ogivas são estimativas da FAS.
+
+## Situação da Fase 4 (18/12/2026)
+
+- Infraestrutura: 19 cabos submarinos, 20 dutos, 20 usinas, 24 refinarias e terminais de GNL, 16 data centers e IXPs, 10 interligações elétricas, 9 corredores terrestres e 10 bacias e barragens disputadas.
+- Mar, ar e espaço: 34 portos, 9 zonas de pirataria e ataques a navios, 8 áreas de transferência navio-a-navio, 3 rotas árticas e a ZEE do Brasil, 8 corredores aéreos e desvios, 22 aeroportos, 28 espaçoportos e 21 estações terrestres.
+- Geopolítica e economia: 25 disputas territoriais, 20 grupos armados não estatais, linha de frente aproximada da Ucrânia (meados de 2026), 33 minas e refinarias de minerais críticos, 35 instalações de semicondutores e 28 bolsas, bancos centrais e câmaras.
+- Robô `collector/mapa_fontes.py`, dentro do `collect.yml`, com intervalo mínimo por fonte:
+
+| Camada | Fonte | Chave | A cada |
+|---|---|---|---|
+| Satélites | CelesTrak (elementos OMM, propagação no robô) | não | 3 h |
+| Testes de mísseis (NAVWARNs) | NGA MSI, avisos de navegação ativos | não | 3 h |
+| Pirataria (ataques do último ano) | NGA MSI, ASAM | não | 12 h |
+| Conflitos (eventos de 30 dias) | ACLED | grátis com cadastre: `ACLED_EMAIL` e `ACLED_PASSWORD` | 24 h |
+| Navios fantasma | Global Fishing Watch, eventos de AIS desligado | grátis, uso não comercial: `GFW_TOKEN` | 24 h |
+| NOTAMs | FAA NOTAM API | grátis com cadastro: `FAA_CLIENT_ID` e `FAA_CLIENT_SECRET` | 3 h |
+
+- As chaves ficam só nos segredos do repositório (Settings → Secrets and variables → Actions). O site nunca vê a chave: recebe só o JSON pronto em `docs/data/map/<camada>.json`.
+- Sem chave, a camada mostra os dados curados e a nota "desligado"; com erro de rede, o robô mantém o arquivo anterior.
+- Fichas passaram a mostrar o resumo (`description`) de cada item e rótulos legíveis para tipos, países e datas.
+- Alternativas pagas, se um dia fizer sentido: ACLED comercial (uso empresarial), Spire ou MarineTraffic (AIS por satélite, cobre o Mar Vermelho), Kpler (frota fantasma), LeoLabs (rastreamento de satélites), Flightradar24 Business.

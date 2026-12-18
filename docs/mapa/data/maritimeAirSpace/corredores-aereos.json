@@ -2,12 +2,528 @@
  "schema": 1,
  "layer": "corredores-aereos",
  "updated": "2026-12-18",
- "note": "Dados entram na Fase 4.",
+ "note": "Trajetos aproximados de rotas e desvios. Não são aerovias oficiais.",
  "sources": [
   {
-   "name": "Lista base curada de fontes abertas (Fase 1 do Radar)",
+   "name": "Flightradar24 e companhias aéreas (rotas e desvios)",
+   "url": "https://www.flightradar24.com/",
+   "checked": "2026-06"
+  },
+  {
+   "name": "EASA Conflict Zone Information Bulletins",
+   "url": "https://www.easa.europa.eu/en/domains/air-operations/czibs",
+   "checked": "2026-06"
+  },
+  {
+   "name": "FAA: proibições e avisos para operadores dos EUA",
+   "url": "https://www.faa.gov/air_traffic/publications/us_restrictions/",
+   "checked": "2026-06"
+  },
+  {
+   "name": "Imagens de satélite comerciais e relatos de imprensa (fontes abertas)",
    "checked": "2026-06"
   }
  ],
- "items": []
+ "items": [
+  {
+   "id": "desvio-asia-central",
+   "name": "Europa–Ásia pelo Corredor da Ásia Central",
+   "description": "Rota que voos europeus usam para chegar à China, Coreia e Japão contornando a Rússia: Turquia, Cáucaso, Mar Cáspio e Ásia Central.",
+   "relevance": "Acrescenta de 1 a 3 horas aos voos; companhias chinesas, que podem sobrevoar a Rússia, ganharam vantagem de custo.",
+   "countries": [
+    "TUR",
+    "GEO",
+    "AZE",
+    "KAZ",
+    "UZB",
+    "CHN"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Flightradar24 e companhias aéreas (rotas e desvios)",
+     "url": "https://www.flightradar24.com/",
+     "checked": "2026-06"
+    },
+    {
+     "name": "EASA Conflict Zone Information Bulletins",
+     "url": "https://www.easa.europa.eu/en/domains/air-operations/czibs",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "paths": [
+    [
+     [
+      8.57,
+      50.03
+     ],
+     [
+      28.8,
+      41.26
+     ],
+     [
+      44.4,
+      41.7
+     ],
+     [
+      50.05,
+      40.47
+     ],
+     [
+      62.0,
+      41.5
+     ],
+     [
+      76.9,
+      43.35
+     ],
+     [
+      87.47,
+      43.9
+     ],
+     [
+      103.0,
+      38.0
+     ],
+     [
+      116.58,
+      40.08
+     ]
+    ]
+   ],
+   "geodesic": true,
+   "kind": "desvio-de-rota",
+   "reason": "Espaço aéreo russo fechado a companhias da UE, EUA, Reino Unido, Canadá e Japão desde fevereiro de 2022, e espaço aéreo ucraniano fechado pela guerra."
+  },
+  {
+   "id": "rota-polar-europa-japao",
+   "name": "Rota polar Europa–Japão",
+   "description": "Voos entre Europa e Japão que sobem pelo Ártico, passam perto do Polo Norte e descem pelo Alasca e Estreito de Bering. Trajeto aproximado.",
+   "relevance": "Revive a rota polar da Guerra Fria, quando a URSS também era fechada às companhias ocidentais.",
+   "countries": [
+    "FIN",
+    "GRL",
+    "CAN",
+    "USA",
+    "JPN"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Flightradar24 e companhias aéreas (rotas e desvios)",
+     "url": "https://www.flightradar24.com/",
+     "checked": "2026-06"
+    },
+    {
+     "name": "EASA Conflict Zone Information Bulletins",
+     "url": "https://www.easa.europa.eu/en/domains/air-operations/czibs",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "paths": [
+    [
+     [
+      24.96,
+      60.32
+     ],
+     [
+      10.0,
+      75.0
+     ],
+     [
+      -40.0,
+      82.0
+     ],
+     [
+      -120.0,
+      80.0
+     ],
+     [
+      -160.0,
+      72.0
+     ],
+     [
+      -169.0,
+      64.5
+     ],
+     [
+      175.0,
+      55.0
+     ],
+     [
+      160.0,
+      46.0
+     ],
+     [
+      140.39,
+      35.77
+     ]
+    ]
+   ],
+   "geodesic": false,
+   "kind": "rota-polar",
+   "reason": "Alternativa ao sobrevoo da Rússia, fechado desde 2022."
+  },
+  {
+   "id": "desvio-oriente-medio",
+   "name": "Europa–Golfo pelo Egito e Arábia Saudita",
+   "description": "Rota usada por voos Europa–Golfo quando os espaços aéreos de Irã, Iraque, Síria, Israel e Líbano ficam fechados ou de risco.",
+   "relevance": "Crises com mísseis (abril e outubro de 2024, junho de 2025) concentraram centenas de voos neste corredor.",
+   "countries": [
+    "EGY",
+    "SAU",
+    "ARE",
+    "GRC",
+    "ITA"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Flightradar24 e companhias aéreas (rotas e desvios)",
+     "url": "https://www.flightradar24.com/",
+     "checked": "2026-06"
+    },
+    {
+     "name": "EASA Conflict Zone Information Bulletins",
+     "url": "https://www.easa.europa.eu/en/domains/air-operations/czibs",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "paths": [
+    [
+     [
+      -0.45,
+      51.47
+     ],
+     [
+      12.25,
+      41.8
+     ],
+     [
+      23.94,
+      37.94
+     ],
+     [
+      31.4,
+      30.12
+     ],
+     [
+      39.2,
+      26.0
+     ],
+     [
+      46.7,
+      24.96
+     ],
+     [
+      55.36,
+      25.25
+     ]
+    ]
+   ],
+   "geodesic": true,
+   "kind": "desvio-de-rota",
+   "reason": "Conflito Israel–Irã e boletins de zona de conflito da EASA para Irã, Iraque, Síria, Líbano e Israel."
+  },
+  {
+   "id": "desvio-paquistao-india",
+   "name": "Índia–Europa sem sobrevoar o Paquistão",
+   "description": "Voos de companhias indianas para Europa e América do Norte descem pelo Mar Arábico e cruzam Omã e Arábia Saudita.",
+   "relevance": "Aumenta custos da Air India e IndiGo; voos para a América do Norte às vezes precisam de escala técnica.",
+   "countries": [
+    "IND",
+    "PAK",
+    "OMN",
+    "SAU",
+    "EGY"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Flightradar24 e companhias aéreas (rotas e desvios)",
+     "url": "https://www.flightradar24.com/",
+     "checked": "2026-06"
+    },
+    {
+     "name": "EASA Conflict Zone Information Bulletins",
+     "url": "https://www.easa.europa.eu/en/domains/air-operations/czibs",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "paths": [
+    [
+     [
+      77.1,
+      28.56
+     ],
+     [
+      72.6,
+      23.07
+     ],
+     [
+      66.0,
+      21.5
+     ],
+     [
+      58.3,
+      23.6
+     ],
+     [
+      46.7,
+      24.96
+     ],
+     [
+      36.0,
+      28.0
+     ],
+     [
+      31.4,
+      30.12
+     ],
+     [
+      23.94,
+      37.94
+     ],
+     [
+      12.25,
+      41.8
+     ],
+     [
+      -0.45,
+      51.47
+     ]
+    ]
+   ],
+   "geodesic": true,
+   "kind": "desvio-de-rota",
+   "reason": "O Paquistão fechou seu espaço aéreo a aviões indianos em abril de 2025, após o atentado de Pahalgam, e a Índia fez o mesmo; a medida vem sendo renovada mês a mês."
+  },
+  {
+   "id": "atlantico-norte-nat",
+   "name": "Atlântico Norte (trilhas NAT)",
+   "description": "Espaço aéreo oceânico mais movimentado do mundo, com trilhas que mudam duas vezes por dia conforme a corrente de jato.",
+   "relevance": "Cerca de 1.500 voos por dia ligam América do Norte e Europa; monitorado por radar via satélite.",
+   "countries": [
+    "USA",
+    "CAN",
+    "GBR",
+    "IRL",
+    "ISL"
+   ],
+   "confidence": "confirmado",
+   "sources": [
+    {
+     "name": "Flightradar24 e companhias aéreas (rotas e desvios)",
+     "url": "https://www.flightradar24.com/",
+     "checked": "2026-06"
+    },
+    {
+     "name": "EASA Conflict Zone Information Bulletins",
+     "url": "https://www.easa.europa.eu/en/domains/air-operations/czibs",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "paths": [
+    [
+     [
+      -73.78,
+      40.64
+     ],
+     [
+      -60.0,
+      47.0
+     ],
+     [
+      -50.0,
+      52.0
+     ],
+     [
+      -30.0,
+      55.0
+     ],
+     [
+      -15.0,
+      54.5
+     ],
+     [
+      -0.45,
+      51.47
+     ]
+    ]
+   ],
+   "geodesic": true,
+   "kind": "corredor-comercial"
+  },
+  {
+   "id": "brasil-europa-eur-sam",
+   "name": "Brasil–Europa (corredor EUR/SAM)",
+   "description": "Corredor aéreo sobre o Atlântico entre a América do Sul e a Europa, com saída pelo Nordeste brasileiro e passagem por Cabo Verde e Canárias.",
+   "relevance": "Principal ligação aérea do Brasil com a Europa; segue em boa parte o eixo da antiga rota da Air France pelo Nordeste.",
+   "countries": [
+    "BRA",
+    "CPV",
+    "ESP",
+    "PRT"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Flightradar24 e companhias aéreas (rotas e desvios)",
+     "url": "https://www.flightradar24.com/",
+     "checked": "2026-06"
+    },
+    {
+     "name": "EASA Conflict Zone Information Bulletins",
+     "url": "https://www.easa.europa.eu/en/domains/air-operations/czibs",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "paths": [
+    [
+     [
+      -46.47,
+      -23.43
+     ],
+     [
+      -38.0,
+      -10.0
+     ],
+     [
+      -35.2,
+      -5.8
+     ],
+     [
+      -30.0,
+      2.0
+     ],
+     [
+      -23.5,
+      15.0
+     ],
+     [
+      -17.0,
+      28.0
+     ],
+     [
+      -9.13,
+      38.77
+     ]
+    ]
+   ],
+   "geodesic": true,
+   "kind": "corredor-comercial"
+  },
+  {
+   "id": "ponte-aerea-ucrania",
+   "name": "Ponte aérea de ajuda militar à Ucrânia",
+   "description": "Voos de cargueiros militares que levam armas dos EUA (Dover) à Alemanha (Ramstein) e ao aeroporto de Rzeszów, na Polônia, a 80 km da Ucrânia.",
+   "relevance": "Rzeszów é o centro logístico da ajuda ocidental à Ucrânia, protegido por baterias Patriot.",
+   "countries": [
+    "USA",
+    "DEU",
+    "POL",
+    "UKR"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Flightradar24 e companhias aéreas (rotas e desvios)",
+     "url": "https://www.flightradar24.com/",
+     "checked": "2026-06"
+    },
+    {
+     "name": "Imagens de satélite comerciais e relatos de imprensa (fontes abertas)",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "paths": [
+    [
+     [
+      -75.47,
+      39.13
+     ],
+     [
+      -40.0,
+      52.0
+     ],
+     [
+      7.6,
+      49.44
+     ],
+     [
+      22.02,
+      50.11
+     ]
+    ]
+   ],
+   "geodesic": true,
+   "kind": "corredor-militar"
+  },
+  {
+   "id": "pacifico-norte-nopac",
+   "name": "Pacífico Norte (rotas NOPAC)",
+   "description": "Rotas entre Ásia e América do Norte que margeiam as Aleutas; Anchorage é parada técnica de cargueiros.",
+   "relevance": "Corredor de carga aérea Ásia–EUA, com Anchorage entre os maiores aeroportos de carga do mundo.",
+   "countries": [
+    "JPN",
+    "USA",
+    "CAN"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Flightradar24 e companhias aéreas (rotas e desvios)",
+     "url": "https://www.flightradar24.com/",
+     "checked": "2026-06"
+    },
+    {
+     "name": "EASA Conflict Zone Information Bulletins",
+     "url": "https://www.easa.europa.eu/en/domains/air-operations/czibs",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "paths": [
+    [
+     [
+      140.39,
+      35.77
+     ],
+     [
+      155.0,
+      45.0
+     ],
+     [
+      175.0,
+      52.0
+     ],
+     [
+      -160.0,
+      57.0
+     ],
+     [
+      -150.0,
+      61.17
+     ],
+     [
+      -135.0,
+      55.0
+     ],
+     [
+      -122.31,
+      47.45
+     ]
+    ]
+   ],
+   "geodesic": false,
+   "kind": "corredor-comercial"
+  }
+ ]
 }

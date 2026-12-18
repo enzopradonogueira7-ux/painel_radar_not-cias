@@ -2,12 +2,1315 @@
  "schema": 1,
  "layer": "grupos-nao-estatais",
  "updated": "2026-12-18",
- "note": "Dados entram na Fase 4.",
+ "note": "Áreas de influência aproximadas, com base em relatórios de fontes abertas.",
  "sources": [
   {
-   "name": "Lista base curada de fontes abertas (Fase 1 do Radar)",
+   "name": "International Crisis Group e Council on Foreign Relations",
+   "url": "https://www.crisisgroup.org/",
+   "checked": "2026-06"
+  },
+  {
+   "name": "Nações Unidas e relatórios do Conselho de Segurança",
+   "url": "https://www.un.org/",
+   "checked": "2026-06"
+  },
+  {
+   "name": "Imagens de satélite comerciais e relatos de imprensa (fontes abertas)",
    "checked": "2026-06"
   }
  ],
- "items": []
+ "items": [
+  {
+   "id": "hezbollah",
+   "name": "Hezbollah (sul do Líbano e Bekaa)",
+   "description": "Partido-milícia xiita libanês, o grupo não estatal mais armado do mundo antes da guerra de 2024 com Israel, que matou seu líder Hassan Nasrallah.",
+   "relevance": "Enfraquecido e pressionado a se desarmar pelo novo governo libanês; perdeu a rota de armas pela Síria.",
+   "countries": [
+    "LBN",
+    "IRN"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "International Crisis Group e Council on Foreign Relations",
+     "url": "https://www.crisisgroup.org/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "polygons": [
+    [
+     [
+      [
+       35.1,
+       33.1
+      ],
+      [
+       35.6,
+       33.05
+      ],
+      [
+       35.85,
+       33.3
+      ],
+      [
+       36.0,
+       33.5
+      ],
+      [
+       36.4,
+       33.8
+      ],
+      [
+       36.6,
+       34.3
+      ],
+      [
+       36.3,
+       34.55
+      ],
+      [
+       35.95,
+       34.1
+      ],
+      [
+       35.6,
+       33.6
+      ],
+      [
+       35.2,
+       33.4
+      ],
+      [
+       35.1,
+       33.1
+      ]
+     ]
+    ]
+   ],
+   "group": "Hezbollah",
+   "kind": "milicia",
+   "influence": "forte",
+   "backers": [
+    "IRN"
+   ]
+  },
+  {
+   "id": "houthis",
+   "name": "Houthis (Ansar Allah)",
+   "description": "Governam o noroeste do Iêmen e a capital Sanaa desde 2014.",
+   "relevance": "Atacaram navios no Mar Vermelho e lançaram mísseis contra Israel; foram bombardeados por EUA e Israel em 2024 e 2025.",
+   "countries": [
+    "YEM",
+    "IRN"
+   ],
+   "confidence": "confirmado",
+   "sources": [
+    {
+     "name": "International Crisis Group e Council on Foreign Relations",
+     "url": "https://www.crisisgroup.org/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "polygons": [
+    [
+     [
+      [
+       42.7,
+       16.4
+      ],
+      [
+       43.5,
+       17.4
+      ],
+      [
+       45.0,
+       17.3
+      ],
+      [
+       45.5,
+       16.2
+      ],
+      [
+       45.0,
+       15.0
+      ],
+      [
+       45.0,
+       14.3
+      ],
+      [
+       44.2,
+       13.6
+      ],
+      [
+       43.25,
+       13.3
+      ],
+      [
+       42.95,
+       14.8
+      ],
+      [
+       42.7,
+       16.4
+      ]
+     ]
+    ]
+   ],
+   "group": "Houthis (Ansar Allah)",
+   "kind": "milicia",
+   "influence": "controle",
+   "backers": [
+    "IRN"
+   ]
+  },
+  {
+   "id": "hamas",
+   "name": "Hamas (Gaza)",
+   "description": "Grupo que governava Gaza e realizou o ataque de 7 de outubro de 2023 contra Israel.",
+   "relevance": "Pelo cessar-fogo de outubro de 2025, Israel segue ocupando parte de Gaza; o desarmamento do Hamas é o ponto mais difícil do acordo.",
+   "countries": [
+    "PSE",
+    "ISR",
+    "IRN"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "International Crisis Group e Council on Foreign Relations",
+     "url": "https://www.crisisgroup.org/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "polygons": [
+    [
+     [
+      [
+       34.22,
+       31.32
+      ],
+      [
+       34.37,
+       31.22
+      ],
+      [
+       34.57,
+       31.53
+      ],
+      [
+       34.49,
+       31.6
+      ],
+      [
+       34.27,
+       31.42
+      ],
+      [
+       34.22,
+       31.32
+      ]
+     ]
+    ]
+   ],
+   "group": "Hamas",
+   "kind": "terrorista",
+   "influence": "forte",
+   "backers": [
+    "IRN"
+   ]
+  },
+  {
+   "id": "milicias-pro-ira-iraque",
+   "name": "Milícias pró-Irã no Iraque",
+   "description": "Milícias xiitas integradas em parte às forças de segurança iraquianas.",
+   "relevance": "Atacaram bases dos EUA no Iraque e na Síria com drones; mataram três soldados americanos na Jordânia em janeiro de 2024.",
+   "countries": [
+    "IRQ",
+    "IRN"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "International Crisis Group e Council on Foreign Relations",
+     "url": "https://www.crisisgroup.org/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "polygons": [
+    [
+     [
+      [
+       41.0,
+       34.4
+      ],
+      [
+       43.5,
+       35.5
+      ],
+      [
+       45.0,
+       34.5
+      ],
+      [
+       46.5,
+       32.5
+      ],
+      [
+       47.8,
+       30.5
+      ],
+      [
+       46.0,
+       29.8
+      ],
+      [
+       44.0,
+       31.5
+      ],
+      [
+       42.0,
+       33.0
+      ],
+      [
+       41.0,
+       34.4
+      ]
+     ]
+    ]
+   ],
+   "group": "Kataib Hezbollah, Nujaba e outras (Resistência Islâmica no Iraque)",
+   "kind": "milicia",
+   "influence": "presenca",
+   "backers": [
+    "IRN"
+   ]
+  },
+  {
+   "id": "estado-islamico-siria-iraque",
+   "name": "Estado Islâmico (remanescentes na Síria e Iraque)",
+   "description": "Células no deserto da Badia que sobreviveram à queda do califado em 2019.",
+   "relevance": "Milhares de ex-combatentes seguem presos em campos no nordeste da Síria, uma bomba-relógio após a queda de Assad.",
+   "countries": [
+    "SYR",
+    "IRQ"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "International Crisis Group e Council on Foreign Relations",
+     "url": "https://www.crisisgroup.org/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "polygons": [
+    [
+     [
+      [
+       37.5,
+       34.0
+      ],
+      [
+       39.5,
+       35.8
+      ],
+      [
+       41.0,
+       35.6
+      ],
+      [
+       42.5,
+       34.5
+      ],
+      [
+       41.0,
+       33.2
+      ],
+      [
+       38.5,
+       33.3
+      ],
+      [
+       37.5,
+       34.0
+      ]
+     ]
+    ]
+   ],
+   "group": "Estado Islâmico",
+   "kind": "terrorista",
+   "influence": "presenca"
+  },
+  {
+   "id": "iswap",
+   "name": "Estado Islâmico na África Ocidental (ISWAP)",
+   "description": "Ramo do Estado Islâmico em torno do Lago Chade, rival do Boko Haram.",
+   "relevance": "Uma das filiais mais ativas do EI no mundo.",
+   "countries": [
+    "NGA",
+    "TCD",
+    "NER",
+    "CMR"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "International Crisis Group e Council on Foreign Relations",
+     "url": "https://www.crisisgroup.org/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "polygons": [
+    [
+     [
+      [
+       12.5,
+       12.0
+      ],
+      [
+       13.3,
+       13.3
+      ],
+      [
+       14.6,
+       13.7
+      ],
+      [
+       14.5,
+       12.3
+      ],
+      [
+       13.5,
+       11.2
+      ],
+      [
+       12.6,
+       11.0
+      ],
+      [
+       12.5,
+       12.0
+      ]
+     ]
+    ]
+   ],
+   "group": "Estado Islâmico – Província da África Ocidental",
+   "kind": "terrorista",
+   "influence": "forte"
+  },
+  {
+   "id": "jnim",
+   "name": "JNIM (al-Qaeda no Sahel)",
+   "description": "Aliança ligada à al-Qaeda que domina o campo em Mali e Burkina Faso.",
+   "relevance": "Em 2025 bloqueou o combustível de Bamako, a capital do Mali, ameaçando a junta militar aliada da Rússia.",
+   "countries": [
+    "MLI",
+    "BFA",
+    "NER",
+    "BEN",
+    "TGO"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "International Crisis Group e Council on Foreign Relations",
+     "url": "https://www.crisisgroup.org/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "polygons": [
+    [
+     [
+      [
+       -5.5,
+       15.5
+      ],
+      [
+       -1.0,
+       15.5
+      ],
+      [
+       1.5,
+       14.5
+      ],
+      [
+       2.5,
+       12.5
+      ],
+      [
+       1.0,
+       11.0
+      ],
+      [
+       -3.0,
+       9.8
+      ],
+      [
+       -5.5,
+       11.5
+      ],
+      [
+       -6.5,
+       13.5
+      ],
+      [
+       -5.5,
+       15.5
+      ]
+     ]
+    ]
+   ],
+   "group": "Jama'at Nusrat al-Islam wal-Muslimin",
+   "kind": "terrorista",
+   "influence": "forte"
+  },
+  {
+   "id": "ei-sahel",
+   "name": "Estado Islâmico no Sahel",
+   "description": "Ramo do EI na tríplice fronteira Mali–Níger–Burkina Faso (Liptako-Gourma).",
+   "relevance": "Massacres de civis e de soldados nigerinos; região sem forças ocidentais desde 2023.",
+   "countries": [
+    "MLI",
+    "NER",
+    "BFA"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "International Crisis Group e Council on Foreign Relations",
+     "url": "https://www.crisisgroup.org/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "polygons": [
+    [
+     [
+      [
+       0.0,
+       15.8
+      ],
+      [
+       3.5,
+       16.5
+      ],
+      [
+       4.5,
+       15.0
+      ],
+      [
+       2.5,
+       13.8
+      ],
+      [
+       0.5,
+       14.3
+      ],
+      [
+       0.0,
+       15.8
+      ]
+     ]
+    ]
+   ],
+   "group": "Estado Islâmico – Província do Sahel",
+   "kind": "terrorista",
+   "influence": "forte"
+  },
+  {
+   "id": "al-shabaab",
+   "name": "al-Shabaab",
+   "description": "Grupo ligado à al-Qaeda que controla boa parte do sul e do centro da Somália.",
+   "relevance": "Retomou território em 2025 e ameaça Mogadíscio; os EUA mantêm ataques aéreos frequentes.",
+   "countries": [
+    "SOM",
+    "KEN"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "International Crisis Group e Council on Foreign Relations",
+     "url": "https://www.crisisgroup.org/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "polygons": [
+    [
+     [
+      [
+       41.0,
+       -1.0
+      ],
+      [
+       42.5,
+       2.0
+      ],
+      [
+       44.0,
+       3.5
+      ],
+      [
+       45.5,
+       4.5
+      ],
+      [
+       46.5,
+       4.0
+      ],
+      [
+       45.3,
+       2.0
+      ],
+      [
+       42.0,
+       -1.5
+      ],
+      [
+       41.0,
+       -1.0
+      ]
+     ]
+    ]
+   ],
+   "group": "al-Shabaab",
+   "kind": "terrorista",
+   "influence": "controle"
+  },
+  {
+   "id": "rsf-sudao",
+   "name": "Forças de Apoio Rápido (RSF)",
+   "description": "Milícia em guerra com o Exército sudanês desde abril de 2023; tomou El Fasher, última cidade do Exército em Darfur, em outubro de 2025.",
+   "relevance": "Acusada de genocídio pelos EUA; a guerra criou a maior crise de deslocados do mundo.",
+   "countries": [
+    "SDN",
+    "ARE",
+    "TCD"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "International Crisis Group e Council on Foreign Relations",
+     "url": "https://www.crisisgroup.org/",
+     "checked": "2026-06"
+    },
+    {
+     "name": "Nações Unidas e relatórios do Conselho de Segurança",
+     "url": "https://www.un.org/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "polygons": [
+    [
+     [
+      [
+       22.0,
+       10.0
+      ],
+      [
+       22.5,
+       13.0
+      ],
+      [
+       22.0,
+       15.5
+      ],
+      [
+       24.0,
+       19.5
+      ],
+      [
+       25.0,
+       20.0
+      ],
+      [
+       27.5,
+       16.0
+      ],
+      [
+       28.5,
+       13.5
+      ],
+      [
+       29.5,
+       11.5
+      ],
+      [
+       27.5,
+       10.0
+      ],
+      [
+       25.0,
+       9.5
+      ],
+      [
+       22.0,
+       10.0
+      ]
+     ]
+    ]
+   ],
+   "group": "Forças de Apoio Rápido",
+   "kind": "milicia",
+   "influence": "controle",
+   "backers": [
+    "ARE"
+   ]
+  },
+  {
+   "id": "m23",
+   "name": "M23 / Aliança do Rio Congo",
+   "description": "Rebeldes que tomaram Goma e Bukavu, as duas maiores cidades do leste do Congo, no início de 2025.",
+   "relevance": "A ONU diz que Ruanda comanda o grupo; a região tem coltan, ouro e estanho.",
+   "countries": [
+    "COD",
+    "RWA"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "International Crisis Group e Council on Foreign Relations",
+     "url": "https://www.crisisgroup.org/",
+     "checked": "2026-06"
+    },
+    {
+     "name": "Nações Unidas e relatórios do Conselho de Segurança",
+     "url": "https://www.un.org/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "polygons": [
+    [
+     [
+      [
+       29.0,
+       -0.6
+      ],
+      [
+       29.6,
+       -0.8
+      ],
+      [
+       29.6,
+       -1.6
+      ],
+      [
+       29.3,
+       -2.0
+      ],
+      [
+       29.0,
+       -2.6
+      ],
+      [
+       28.75,
+       -2.55
+      ],
+      [
+       28.6,
+       -1.9
+      ],
+      [
+       28.75,
+       -1.0
+      ],
+      [
+       29.0,
+       -0.6
+      ]
+     ]
+    ]
+   ],
+   "group": "M23 (AFC)",
+   "kind": "insurgente",
+   "influence": "controle",
+   "backers": [
+    "RWA"
+   ]
+  },
+  {
+   "id": "adf-iscap",
+   "name": "ADF (Estado Islâmico na África Central)",
+   "description": "Grupo de origem ugandense filiado ao EI, ativo em Beni e Ituri.",
+   "relevance": "Massacres frequentes de civis no leste do Congo.",
+   "countries": [
+    "COD",
+    "UGA"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "International Crisis Group e Council on Foreign Relations",
+     "url": "https://www.crisisgroup.org/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "polygons": [
+    [
+     [
+      [
+       29.3,
+       0.2
+      ],
+      [
+       29.8,
+       0.2
+      ],
+      [
+       30.1,
+       1.0
+      ],
+      [
+       29.9,
+       1.6
+      ],
+      [
+       29.4,
+       1.5
+      ],
+      [
+       29.3,
+       0.2
+      ]
+     ]
+    ]
+   ],
+   "group": "Allied Democratic Forces",
+   "kind": "terrorista",
+   "influence": "forte"
+  },
+  {
+   "id": "ttp",
+   "name": "Talibã paquistanês (TTP)",
+   "description": "Insurgência no noroeste do Paquistão, com bases no Afeganistão.",
+   "relevance": "Levou a combates diretos entre Paquistão e Afeganistão em outubro de 2025.",
+   "countries": [
+    "PAK",
+    "AFG"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "International Crisis Group e Council on Foreign Relations",
+     "url": "https://www.crisisgroup.org/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "polygons": [
+    [
+     [
+      [
+       69.5,
+       32.0
+      ],
+      [
+       70.5,
+       33.5
+      ],
+      [
+       71.0,
+       34.5
+      ],
+      [
+       71.8,
+       35.2
+      ],
+      [
+       72.2,
+       34.0
+      ],
+      [
+       71.0,
+       32.5
+      ],
+      [
+       70.0,
+       31.3
+      ],
+      [
+       69.5,
+       32.0
+      ]
+     ]
+    ]
+   ],
+   "group": "Tehrik-i-Taliban Pakistan",
+   "kind": "terrorista",
+   "influence": "presenca"
+  },
+  {
+   "id": "bla",
+   "name": "Exército de Libertação do Baluchistão (BLA)",
+   "description": "Separatistas que atacam forças paquistanesas e projetos chineses; sequestraram um trem com 400 passageiros em março de 2025.",
+   "relevance": "Ameaça direta ao porto de Gwadar e ao Corredor China-Paquistão.",
+   "countries": [
+    "PAK"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "International Crisis Group e Council on Foreign Relations",
+     "url": "https://www.crisisgroup.org/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "polygons": [
+    [
+     [
+      [
+       61.0,
+       29.5
+      ],
+      [
+       66.5,
+       30.5
+      ],
+      [
+       69.0,
+       29.5
+      ],
+      [
+       68.0,
+       27.0
+      ],
+      [
+       66.0,
+       25.5
+      ],
+      [
+       62.0,
+       25.2
+      ],
+      [
+       61.0,
+       29.5
+      ]
+     ]
+    ]
+   ],
+   "group": "Balochistan Liberation Army",
+   "kind": "insurgente",
+   "influence": "presenca"
+  },
+  {
+   "id": "cartel-sinaloa",
+   "name": "Cartel de Sinaloa",
+   "description": "Um dos maiores cartéis do mundo, em guerra interna desde a prisão de 'El Mayo' Zambada em 2024.",
+   "relevance": "Classificado como organização terrorista pelos EUA em fevereiro de 2025; principal fornecedor de fentanil aos EUA.",
+   "countries": [
+    "MEX",
+    "USA"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "International Crisis Group e Council on Foreign Relations",
+     "url": "https://www.crisisgroup.org/",
+     "checked": "2026-06"
+    },
+    {
+     "name": "Imagens de satélite comerciais e relatos de imprensa (fontes abertas)",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "polygons": [
+    [
+     [
+      [
+       -112.5,
+       31.5
+      ],
+      [
+       -106.0,
+       31.8
+      ],
+      [
+       -104.5,
+       26.0
+      ],
+      [
+       -105.3,
+       22.5
+      ],
+      [
+       -109.0,
+       25.5
+      ],
+      [
+       -111.0,
+       28.0
+      ],
+      [
+       -112.5,
+       31.5
+      ]
+     ]
+    ]
+   ],
+   "group": "Cartel de Sinaloa",
+   "kind": "crime-organizado",
+   "influence": "forte"
+  },
+  {
+   "id": "cjng",
+   "name": "Cartel Jalisco Nova Geração (CJNG)",
+   "description": "Cartel em expansão, com drones explosivos e minas terrestres em Michoacán.",
+   "relevance": "Também classificado como terrorista pelos EUA; presença em dezenas de países, inclusive o Brasil.",
+   "countries": [
+    "MEX",
+    "USA"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "International Crisis Group e Council on Foreign Relations",
+     "url": "https://www.crisisgroup.org/",
+     "checked": "2026-06"
+    },
+    {
+     "name": "Imagens de satélite comerciais e relatos de imprensa (fontes abertas)",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "polygons": [
+    [
+     [
+      [
+       -105.6,
+       20.5
+      ],
+      [
+       -103.5,
+       22.5
+      ],
+      [
+       -100.5,
+       21.5
+      ],
+      [
+       -100.5,
+       19.0
+      ],
+      [
+       -102.0,
+       18.0
+      ],
+      [
+       -104.5,
+       19.0
+      ],
+      [
+       -105.6,
+       20.5
+      ]
+     ]
+    ]
+   ],
+   "group": "Cartel Jalisco Nueva Generación",
+   "kind": "crime-organizado",
+   "influence": "forte"
+  },
+  {
+   "id": "gangues-haiti",
+   "name": "Gangues do Haiti (Viv Ansanm)",
+   "description": "Coalizão de gangues que controla quase toda Porto Príncipe e avança sobre o vale do Artibonite.",
+   "relevance": "A missão liderada pelo Quênia foi substituída em 2025 por uma Força de Supressão de Gangues aprovada pela ONU.",
+   "countries": [
+    "HTI"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "International Crisis Group e Council on Foreign Relations",
+     "url": "https://www.crisisgroup.org/",
+     "checked": "2026-06"
+    },
+    {
+     "name": "Nações Unidas e relatórios do Conselho de Segurança",
+     "url": "https://www.un.org/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "polygons": [
+    [
+     [
+      [
+       -72.55,
+       18.45
+      ],
+      [
+       -72.1,
+       18.45
+      ],
+      [
+       -72.05,
+       18.65
+      ],
+      [
+       -72.35,
+       19.2
+      ],
+      [
+       -72.7,
+       19.2
+      ],
+      [
+       -72.6,
+       18.7
+      ],
+      [
+       -72.55,
+       18.45
+      ]
+     ]
+    ]
+   ],
+   "group": "Viv Ansanm",
+   "kind": "crime-organizado",
+   "influence": "controle"
+  },
+  {
+   "id": "africa-corps",
+   "name": "Africa Corps (ex-Grupo Wagner)",
+   "description": "Força russa que substituiu o Grupo Wagner na África, subordinada ao Ministério da Defesa russo.",
+   "relevance": "Protege juntas militares em troca de ouro e minérios; usa bases na Líbia como ponte para o Sahel.",
+   "countries": [
+    "MLI",
+    "CAF",
+    "LBY",
+    "BFA",
+    "NER",
+    "RUS"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "International Crisis Group e Council on Foreign Relations",
+     "url": "https://www.crisisgroup.org/",
+     "checked": "2026-06"
+    },
+    {
+     "name": "Imagens de satélite comerciais e relatos de imprensa (fontes abertas)",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "polygons": [
+    [
+     [
+      [
+       -8.5,
+       12.0
+      ],
+      [
+       -4.0,
+       12.0
+      ],
+      [
+       -3.5,
+       15.0
+      ],
+      [
+       -8.0,
+       15.0
+      ],
+      [
+       -8.5,
+       12.0
+      ]
+     ]
+    ],
+    [
+     [
+      [
+       16.5,
+       3.5
+      ],
+      [
+       21.0,
+       3.5
+      ],
+      [
+       21.0,
+       6.5
+      ],
+      [
+       16.5,
+       6.5
+      ],
+      [
+       16.5,
+       3.5
+      ]
+     ]
+    ],
+    [
+     [
+      [
+       15.5,
+       28.0
+      ],
+      [
+       21.0,
+       28.0
+      ],
+      [
+       21.0,
+       32.5
+      ],
+      [
+       15.5,
+       32.5
+      ],
+      [
+       15.5,
+       28.0
+      ]
+     ]
+    ]
+   ],
+   "group": "Africa Corps (Rússia)",
+   "kind": "pmc",
+   "influence": "presenca",
+   "backers": [
+    "RUS"
+   ]
+  },
+  {
+   "id": "pcc",
+   "name": "PCC (Primeiro Comando da Capital)",
+   "description": "Maior facção criminosa do Brasil, nascida nos presídios paulistas; domina rotas de cocaína pelo Paraguai e Bolívia e exporta pelo porto de Santos.",
+   "relevance": "Operação Carbono Oculto (agosto de 2025) mostrou a infiltração no setor de combustíveis e em fintechs da Faria Lima.",
+   "countries": [
+    "BRA",
+    "PRY",
+    "BOL"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Imagens de satélite comerciais e relatos de imprensa (fontes abertas)",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "polygons": [
+    [
+     [
+      [
+       -53.1,
+       -22.6
+      ],
+      [
+       -50.0,
+       -20.0
+      ],
+      [
+       -47.3,
+       -20.0
+      ],
+      [
+       -44.2,
+       -22.7
+      ],
+      [
+       -47.8,
+       -25.2
+      ],
+      [
+       -50.0,
+       -24.5
+      ],
+      [
+       -54.6,
+       -25.5
+      ],
+      [
+       -55.8,
+       -22.3
+      ],
+      [
+       -53.1,
+       -22.6
+      ]
+     ]
+    ]
+   ],
+   "group": "Primeiro Comando da Capital",
+   "kind": "crime-organizado",
+   "influence": "forte",
+   "keywords": [
+    "PCC",
+    "Carbono Oculto"
+   ]
+  },
+  {
+   "id": "comando-vermelho",
+   "name": "Comando Vermelho (Rio de Janeiro)",
+   "description": "Facção carioca que controla grande parte das favelas do Rio e se expandiu para a Amazônia.",
+   "relevance": "A Operação Contenção, em outubro de 2025 nos complexos do Alemão e da Penha, foi a mais letal da história do país.",
+   "countries": [
+    "BRA"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Imagens de satélite comerciais e relatos de imprensa (fontes abertas)",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "polygons": [
+    [
+     [
+      [
+       -43.65,
+       -22.98
+      ],
+      [
+       -43.15,
+       -22.95
+      ],
+      [
+       -43.05,
+       -22.75
+      ],
+      [
+       -43.35,
+       -22.7
+      ],
+      [
+       -43.75,
+       -22.8
+      ],
+      [
+       -43.65,
+       -22.98
+      ]
+     ]
+    ]
+   ],
+   "group": "Comando Vermelho",
+   "kind": "crime-organizado",
+   "influence": "forte",
+   "keywords": [
+    "Comando Vermelho",
+    "Operação Contenção"
+   ]
+  }
+ ]
 }

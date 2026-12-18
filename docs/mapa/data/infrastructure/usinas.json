@@ -2,12 +2,648 @@
  "schema": 1,
  "layer": "usinas",
  "updated": "2026-12-18",
- "note": "Dados entram na Fase 4.",
+ "note": "Grandes usinas nucleares e hidrelétricas com papel estratégico. Capacidade em megawatts.",
  "sources": [
   {
-   "name": "Lista base curada de fontes abertas (Fase 1 do Radar)",
+   "name": "AIEA PRIS (reatores nucleares)",
+   "url": "https://pris.iaea.org/",
+   "checked": "2026-06"
+  },
+  {
+   "name": "Global Energy Monitor (rastreadores de dutos, usinas e GNL)",
+   "url": "https://globalenergymonitor.org/",
    "checked": "2026-06"
   }
  ],
- "items": []
+ "items": [
+  {
+   "id": "usina-zaporizhzhia",
+   "name": "Usina Nuclear de Zaporizhzhia",
+   "description": "Maior usina nuclear da Europa, ocupada pela Rússia desde março de 2022.",
+   "relevance": "Em desligamento a frio, com inspetores da AIEA; perdeu a energia externa várias vezes, risco de acidente.",
+   "countries": [
+    "UKR",
+    "RUS"
+   ],
+   "confidence": "confirmado",
+   "sources": [
+    {
+     "name": "AIEA PRIS (reatores nucleares)",
+     "url": "https://pris.iaea.org/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    34.585,
+    47.512
+   ],
+   "positionAccuracy": "exata",
+   "fuel": "nuclear",
+   "capacityMw": 5700,
+   "country": "UKR",
+   "status": "inativa",
+   "operator": "Ocupada pela Rússia (Rosatom)",
+   "reactors": {
+    "count": 6,
+    "type": "VVER-1000"
+   }
+  },
+  {
+   "id": "usina-kashiwazaki",
+   "name": "Kashiwazaki-Kariwa",
+   "description": "Maior usina nuclear do mundo em capacidade.",
+   "relevance": "Parada desde 2011; religamento do reator 6 aprovado para 2026.",
+   "countries": [
+    "JPN"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "AIEA PRIS (reatores nucleares)",
+     "url": "https://pris.iaea.org/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    138.598,
+    37.428
+   ],
+   "positionAccuracy": "exata",
+   "fuel": "nuclear",
+   "capacityMw": 7965,
+   "country": "JPN",
+   "status": "reduzida",
+   "operator": "TEPCO",
+   "reactors": {
+    "count": 7,
+    "type": "BWR/ABWR"
+   }
+  },
+  {
+   "id": "usina-kori-saeul",
+   "name": "Kori e Saeul",
+   "description": "Complexo nuclear em Busan e Ulsan.",
+   "relevance": "Um dos maiores do mundo; a Coreia exporta reatores APR-1400.",
+   "countries": [
+    "KOR"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "AIEA PRIS (reatores nucleares)",
+     "url": "https://pris.iaea.org/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    129.29,
+    35.32
+   ],
+   "positionAccuracy": "exata",
+   "fuel": "nuclear",
+   "capacityMw": 7500,
+   "country": "KOR",
+   "status": "ativa",
+   "operator": "KHNP",
+   "reactors": {
+    "count": 8,
+    "type": "PWR/APR-1400"
+   }
+  },
+  {
+   "id": "usina-bruce",
+   "name": "Bruce",
+   "description": "Maior usina nuclear em operação no mundo por potência líquida.",
+   "relevance": "Abastece cerca de 30% de Ontário.",
+   "countries": [
+    "CAN"
+   ],
+   "confidence": "confirmado",
+   "sources": [
+    {
+     "name": "AIEA PRIS (reatores nucleares)",
+     "url": "https://pris.iaea.org/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    -81.6,
+    44.33
+   ],
+   "positionAccuracy": "exata",
+   "fuel": "nuclear",
+   "capacityMw": 6550,
+   "country": "CAN",
+   "status": "ativa",
+   "operator": "Bruce Power",
+   "reactors": {
+    "count": 8,
+    "type": "CANDU"
+   }
+  },
+  {
+   "id": "usina-taishan",
+   "name": "Taishan",
+   "description": "Primeiros reatores EPR do mundo em operação.",
+   "relevance": "A China constrói mais reatores do que todo o resto do mundo.",
+   "countries": [
+    "CHN"
+   ],
+   "confidence": "confirmado",
+   "sources": [
+    {
+     "name": "AIEA PRIS (reatores nucleares)",
+     "url": "https://pris.iaea.org/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    112.98,
+    21.92
+   ],
+   "positionAccuracy": "exata",
+   "fuel": "nuclear",
+   "capacityMw": 3500,
+   "country": "CHN",
+   "status": "ativa",
+   "operator": "CGN / EDF",
+   "reactors": {
+    "count": 2,
+    "type": "EPR"
+   }
+  },
+  {
+   "id": "usina-hinkley-point-c",
+   "name": "Hinkley Point C",
+   "description": "Nova usina nuclear britânica.",
+   "relevance": "Atrasada e muito acima do orçamento; prevista para o início da década de 2030.",
+   "countries": [
+    "GBR"
+   ],
+   "confidence": "confirmado",
+   "sources": [
+    {
+     "name": "AIEA PRIS (reatores nucleares)",
+     "url": "https://pris.iaea.org/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    -3.13,
+    51.21
+   ],
+   "positionAccuracy": "exata",
+   "fuel": "nuclear",
+   "capacityMw": 3260,
+   "country": "GBR",
+   "status": "em construção",
+   "operator": "EDF",
+   "reactors": {
+    "count": 2,
+    "type": "EPR"
+   }
+  },
+  {
+   "id": "usina-barakah",
+   "name": "Barakah",
+   "description": "Primeira usina nuclear do mundo árabe.",
+   "relevance": "Construída pela Coreia do Sul; cerca de 25% da eletricidade dos Emirados.",
+   "countries": [
+    "ARE"
+   ],
+   "confidence": "confirmado",
+   "sources": [
+    {
+     "name": "AIEA PRIS (reatores nucleares)",
+     "url": "https://pris.iaea.org/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    52.24,
+    23.96
+   ],
+   "positionAccuracy": "exata",
+   "fuel": "nuclear",
+   "capacityMw": 5600,
+   "country": "ARE",
+   "status": "ativa",
+   "operator": "ENEC",
+   "reactors": {
+    "count": 4,
+    "type": "APR-1400"
+   }
+  },
+  {
+   "id": "usina-akkuyu",
+   "name": "Akkuyu",
+   "description": "Primeira usina nuclear turca, construída e controlada pela Rússia.",
+   "relevance": "Dependência estratégica da Turquia em relação à Rosatom.",
+   "countries": [
+    "TUR"
+   ],
+   "confidence": "confirmado",
+   "sources": [
+    {
+     "name": "AIEA PRIS (reatores nucleares)",
+     "url": "https://pris.iaea.org/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    33.54,
+    36.14
+   ],
+   "positionAccuracy": "exata",
+   "fuel": "nuclear",
+   "capacityMw": 4800,
+   "country": "TUR",
+   "status": "em construção",
+   "operator": "Rosatom",
+   "reactors": {
+    "count": 4,
+    "type": "VVER-1200"
+   }
+  },
+  {
+   "id": "usina-rooppur",
+   "name": "Rooppur",
+   "description": "Usina nuclear de Bangladesh construída pela Rosatom.",
+   "relevance": "Exportação nuclear russa no Sul da Ásia.",
+   "countries": [
+    "BGD"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "AIEA PRIS (reatores nucleares)",
+     "url": "https://pris.iaea.org/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    89.05,
+    24.07
+   ],
+   "positionAccuracy": "exata",
+   "fuel": "nuclear",
+   "capacityMw": 2400,
+   "country": "BGD",
+   "status": "em construção",
+   "operator": "Rosatom / BAEC",
+   "reactors": {
+    "count": 2,
+    "type": "VVER-1200"
+   }
+  },
+  {
+   "id": "usina-kudankulam",
+   "name": "Kudankulam",
+   "description": "Maior usina nuclear da Índia, de tecnologia russa.",
+   "relevance": "Mais quatro reatores em construção.",
+   "countries": [
+    "IND"
+   ],
+   "confidence": "confirmado",
+   "sources": [
+    {
+     "name": "AIEA PRIS (reatores nucleares)",
+     "url": "https://pris.iaea.org/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    77.71,
+    8.17
+   ],
+   "positionAccuracy": "exata",
+   "fuel": "nuclear",
+   "capacityMw": 2000,
+   "country": "IND",
+   "status": "em expansão",
+   "operator": "NPCIL / Rosatom",
+   "reactors": {
+    "count": 2,
+    "type": "VVER-1000"
+   }
+  },
+  {
+   "id": "usina-bushehr",
+   "name": "Bushehr",
+   "description": "Única usina nuclear de potência do Irã.",
+   "relevance": "Operada com a Rússia; não foi alvo direto dos ataques de 2025.",
+   "countries": [
+    "IRN"
+   ],
+   "confidence": "confirmado",
+   "sources": [
+    {
+     "name": "AIEA PRIS (reatores nucleares)",
+     "url": "https://pris.iaea.org/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    50.89,
+    28.83
+   ],
+   "positionAccuracy": "exata",
+   "fuel": "nuclear",
+   "capacityMw": 1000,
+   "country": "IRN",
+   "status": "ativa",
+   "operator": "AEOI / Rosatom",
+   "reactors": {
+    "count": 1,
+    "type": "VVER-1000"
+   }
+  },
+  {
+   "id": "usina-angra",
+   "name": "Angra 1, 2 e 3",
+   "description": "Central nuclear brasileira em Angra dos Reis.",
+   "relevance": "Angra 3 tem obras paradas há anos e custo de retomada em debate.",
+   "countries": [
+    "BRA"
+   ],
+   "confidence": "confirmado",
+   "sources": [
+    {
+     "name": "AIEA PRIS (reatores nucleares)",
+     "url": "https://pris.iaea.org/",
+     "checked": "2026-06"
+    },
+    {
+     "name": "Ministério da Defesa do Brasil (gov.br/defesa)",
+     "url": "https://www.gov.br/defesa/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    -44.46,
+    -23.01
+   ],
+   "positionAccuracy": "exata",
+   "fuel": "nuclear",
+   "capacityMw": 1990,
+   "country": "BRA",
+   "status": "ativa",
+   "operator": "Eletronuclear",
+   "reactors": {
+    "count": 2,
+    "type": "PWR"
+   }
+  },
+  {
+   "id": "usina-flamanville",
+   "name": "Flamanville",
+   "description": "Usina francesa com o novo EPR, ligado em 2024.",
+   "relevance": "O EPR de Flamanville levou 17 anos para ficar pronto.",
+   "countries": [
+    "FRA"
+   ],
+   "confidence": "confirmado",
+   "sources": [
+    {
+     "name": "AIEA PRIS (reatores nucleares)",
+     "url": "https://pris.iaea.org/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    -1.88,
+    49.54
+   ],
+   "positionAccuracy": "exata",
+   "fuel": "nuclear",
+   "capacityMw": 2950,
+   "country": "FRA",
+   "status": "ativa",
+   "operator": "EDF",
+   "reactors": {
+    "count": 3,
+    "type": "PWR/EPR"
+   }
+  },
+  {
+   "id": "usina-tres-gargantas",
+   "name": "Três Gargantas",
+   "description": "Maior usina do mundo em capacidade instalada, no rio Yangtzé.",
+   "relevance": "Símbolo do poder de engenharia chinês.",
+   "countries": [
+    "CHN"
+   ],
+   "confidence": "confirmado",
+   "sources": [
+    {
+     "name": "Global Energy Monitor (rastreadores de dutos, usinas e GNL)",
+     "url": "https://globalenergymonitor.org/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    111.0,
+    30.82
+   ],
+   "positionAccuracy": "exata",
+   "fuel": "hidreletrica",
+   "capacityMw": 22500,
+   "country": "CHN",
+   "status": "ativa",
+   "operator": "China Three Gorges"
+  },
+  {
+   "id": "usina-itaipu",
+   "name": "Itaipu",
+   "description": "Usina binacional Brasil-Paraguai no rio Paraná.",
+   "relevance": "Maior geradora de energia acumulada do mundo; tarifa renegociada a partir de 2023.",
+   "countries": [
+    "BRA",
+    "PRY"
+   ],
+   "confidence": "confirmado",
+   "sources": [
+    {
+     "name": "Global Energy Monitor (rastreadores de dutos, usinas e GNL)",
+     "url": "https://globalenergymonitor.org/",
+     "checked": "2026-06"
+    },
+    {
+     "name": "Ministério da Defesa do Brasil (gov.br/defesa)",
+     "url": "https://www.gov.br/defesa/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    -54.59,
+    -25.41
+   ],
+   "positionAccuracy": "exata",
+   "fuel": "hidreletrica",
+   "capacityMw": 14000,
+   "country": "BRA",
+   "status": "ativa",
+   "operator": "Itaipu Binacional"
+  },
+  {
+   "id": "usina-belo-monte",
+   "name": "Belo Monte",
+   "description": "Hidrelétrica no rio Xingu, Pará.",
+   "relevance": "Maior hidrelétrica totalmente brasileira, com grande impacto socioambiental.",
+   "countries": [
+    "BRA"
+   ],
+   "confidence": "confirmado",
+   "sources": [
+    {
+     "name": "Global Energy Monitor (rastreadores de dutos, usinas e GNL)",
+     "url": "https://globalenergymonitor.org/",
+     "checked": "2026-06"
+    },
+    {
+     "name": "Ministério da Defesa do Brasil (gov.br/defesa)",
+     "url": "https://www.gov.br/defesa/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    -51.77,
+    -3.12
+   ],
+   "positionAccuracy": "exata",
+   "fuel": "hidreletrica",
+   "capacityMw": 11233,
+   "country": "BRA",
+   "status": "ativa",
+   "operator": "Norte Energia"
+  },
+  {
+   "id": "usina-guri",
+   "name": "Guri (Simón Bolívar)",
+   "description": "Principal fonte de energia da Venezuela.",
+   "relevance": "Falhas de manutenção causaram grandes apagões no país.",
+   "countries": [
+    "VEN"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Global Energy Monitor (rastreadores de dutos, usinas e GNL)",
+     "url": "https://globalenergymonitor.org/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    -62.99,
+    7.76
+   ],
+   "positionAccuracy": "exata",
+   "fuel": "hidreletrica",
+   "capacityMw": 10235,
+   "country": "VEN",
+   "status": "reduzida",
+   "operator": "Corpoelec"
+  },
+  {
+   "id": "usina-baihetan",
+   "name": "Baihetan",
+   "description": "Segunda maior hidrelétrica do mundo, no rio Jinsha.",
+   "relevance": "Concluída em 2022.",
+   "countries": [
+    "CHN"
+   ],
+   "confidence": "confirmado",
+   "sources": [
+    {
+     "name": "Global Energy Monitor (rastreadores de dutos, usinas e GNL)",
+     "url": "https://globalenergymonitor.org/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    102.9,
+    27.22
+   ],
+   "positionAccuracy": "exata",
+   "fuel": "hidreletrica",
+   "capacityMw": 16000,
+   "country": "CHN",
+   "status": "ativa",
+   "operator": "China Three Gorges"
+  },
+  {
+   "id": "usina-grand-coulee",
+   "name": "Grand Coulee",
+   "description": "Maior usina dos EUA, no rio Columbia.",
+   "relevance": "Base da rede elétrica do noroeste americano.",
+   "countries": [
+    "USA"
+   ],
+   "confidence": "confirmado",
+   "sources": [
+    {
+     "name": "Global Energy Monitor (rastreadores de dutos, usinas e GNL)",
+     "url": "https://globalenergymonitor.org/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    -118.98,
+    47.96
+   ],
+   "positionAccuracy": "exata",
+   "fuel": "hidreletrica",
+   "capacityMw": 6809,
+   "country": "USA",
+   "status": "ativa",
+   "operator": "Bureau of Reclamation"
+  },
+  {
+   "id": "usina-inga",
+   "name": "Inga I e II",
+   "description": "Usinas no rio Congo, com potencial de 40 GW (Grand Inga).",
+   "relevance": "O projeto Grand Inga atrai interesse da China e dos EUA.",
+   "countries": [
+    "COD"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Global Energy Monitor (rastreadores de dutos, usinas e GNL)",
+     "url": "https://globalenergymonitor.org/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    13.6,
+    -5.52
+   ],
+   "positionAccuracy": "exata",
+   "fuel": "hidreletrica",
+   "capacityMw": 1775,
+   "country": "COD",
+   "status": "reduzida",
+   "operator": "SNEL"
+  }
+ ]
 }
