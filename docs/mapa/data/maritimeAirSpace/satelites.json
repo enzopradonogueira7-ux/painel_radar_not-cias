@@ -1,0 +1,13 @@
+{
+ "schema": 1,
+ "layer": "satelites",
+ "updated": "2026-12-18",
+ "note": "Dados entram na Fase 4.",
+ "sources": [
+  {
+   "name": "Lista base curada de fontes abertas (Fase 1 do Radar)",
+   "checked": "2026-06"
+  }
+ ],
+ "items": []
+}

@@ -1,0 +1,448 @@
+{
+ "schema": 1,
+ "layer": "bases-exercito",
+ "updated": "2026-12-18",
+ "note": "Lista provisória migrada do mapa anterior; a lista completa com os ativos de cada base entra na Fase 3.",
+ "sources": [
+  {
+   "name": "Lista base curada de fontes abertas (Fase 1 do Radar)",
+   "checked": "2026-06"
+  }
+ ],
+ "items": [
+  {
+   "id": "us-camp-bondsteel",
+   "name": "Camp Bondsteel",
+   "description": "Missão KFOR da OTAN.",
+   "countries": [
+    "USA",
+    "XKX"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Lista base curada de fontes abertas (Fase 1 do Radar)",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    21.25,
+    42.367
+   ],
+   "positionAccuracy": "aproximada",
+   "type": "exercito",
+   "subtypes": [
+    "guarnicao-blindada"
+   ],
+   "operator": "USA",
+   "host": "XKX",
+   "forward": true,
+   "status": "ativa",
+   "assets": []
+  },
+  {
+   "id": "us-camp-arifjan",
+   "name": "Camp Arifjan",
+   "description": "Logística do Exército dos EUA na região.",
+   "countries": [
+    "KWT",
+    "USA"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Lista base curada de fontes abertas (Fase 1 do Radar)",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    48.161,
+    28.876
+   ],
+   "positionAccuracy": "aproximada",
+   "type": "exercito",
+   "subtypes": [
+    "guarnicao-blindada"
+   ],
+   "operator": "USA",
+   "host": "KWT",
+   "forward": true,
+   "status": "ativa",
+   "assets": []
+  },
+  {
+   "id": "us-camp-lemonnier",
+   "name": "Camp Lemonnier",
+   "description": "Única base permanente dos EUA na África; vigia Bab el-Mandeb.",
+   "countries": [
+    "DJI",
+    "USA"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Lista base curada de fontes abertas (Fase 1 do Radar)",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    43.155,
+    11.547
+   ],
+   "positionAccuracy": "aproximada",
+   "type": "exercito",
+   "subtypes": [
+    "guarnicao-blindada"
+   ],
+   "operator": "USA",
+   "host": "DJI",
+   "forward": true,
+   "status": "ativa",
+   "assets": []
+  },
+  {
+   "id": "us-camp-humphreys",
+   "name": "Camp Humphreys",
+   "description": "Maior base dos EUA no exterior; Forças dos EUA na Coreia.",
+   "countries": [
+    "KOR",
+    "USA"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Lista base curada de fontes abertas (Fase 1 do Radar)",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    127.031,
+    36.963
+   ],
+   "positionAccuracy": "aproximada",
+   "type": "exercito",
+   "subtypes": [
+    "guarnicao-blindada"
+   ],
+   "operator": "USA",
+   "host": "KOR",
+   "forward": true,
+   "status": "ativa",
+   "assets": []
+  },
+  {
+   "id": "us-darwin-rotacao-dos-fuzileiros",
+   "name": "Darwin (rotação dos Fuzileiros)",
+   "description": "Rotação de fuzileiros dos EUA e acordo AUKUS.",
+   "countries": [
+    "AUS",
+    "USA"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Lista base curada de fontes abertas (Fase 1 do Radar)",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    130.877,
+    -12.414
+   ],
+   "positionAccuracy": "aproximada",
+   "type": "exercito",
+   "subtypes": [
+    "guarnicao-blindada"
+   ],
+   "operator": "USA",
+   "host": "AUS",
+   "forward": true,
+   "status": "ativa",
+   "assets": []
+  },
+  {
+   "id": "nato-sede-da-otan",
+   "name": "Sede da OTAN",
+   "description": "Sede política da aliança em Bruxelas.",
+   "countries": [
+    "BEL",
+    "NATO"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Lista base curada de fontes abertas (Fase 1 do Radar)",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    4.425,
+    50.877
+   ],
+   "positionAccuracy": "aproximada",
+   "type": "exercito",
+   "subtypes": [
+    "quartel-general"
+   ],
+   "operator": "NATO",
+   "host": "BEL",
+   "forward": false,
+   "status": "ativa",
+   "assets": []
+  },
+  {
+   "id": "nato-shape-comando-militar-da-otan",
+   "name": "SHAPE (comando militar da OTAN)",
+   "description": "Quartel-general militar da OTAN em Mons.",
+   "countries": [
+    "BEL",
+    "NATO"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Lista base curada de fontes abertas (Fase 1 do Radar)",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    3.98,
+    50.5
+   ],
+   "positionAccuracy": "aproximada",
+   "type": "exercito",
+   "subtypes": [
+    "quartel-general"
+   ],
+   "operator": "NATO",
+   "host": "BEL",
+   "forward": false,
+   "status": "ativa",
+   "assets": []
+  },
+  {
+   "id": "ru-102a-base-gyumri",
+   "name": "102ª Base (Gyumri)",
+   "description": "Base russa no Cáucaso.",
+   "countries": [
+    "ARM",
+    "RUS"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Lista base curada de fontes abertas (Fase 1 do Radar)",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    43.85,
+    40.79
+   ],
+   "positionAccuracy": "aproximada",
+   "type": "exercito",
+   "subtypes": [
+    "guarnicao-blindada"
+   ],
+   "operator": "RUS",
+   "host": "ARM",
+   "forward": true,
+   "status": "ativa",
+   "assets": []
+  },
+  {
+   "id": "ru-201a-base-dushanbe",
+   "name": "201ª Base (Dushanbe)",
+   "description": "Maior base russa no exterior, fronteira afegã.",
+   "countries": [
+    "RUS",
+    "TJK"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Lista base curada de fontes abertas (Fase 1 do Radar)",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    68.78,
+    38.56
+   ],
+   "positionAccuracy": "aproximada",
+   "type": "exercito",
+   "subtypes": [
+    "guarnicao-blindada"
+   ],
+   "operator": "RUS",
+   "host": "TJK",
+   "forward": true,
+   "status": "ativa",
+   "assets": []
+  },
+  {
+   "id": "ru-tiraspol-transnistria",
+   "name": "Tiraspol (Transnístria)",
+   "description": "Tropas russas na região separatista.",
+   "countries": [
+    "MDA",
+    "RUS"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Lista base curada de fontes abertas (Fase 1 do Radar)",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    29.63,
+    46.84
+   ],
+   "positionAccuracy": "aproximada",
+   "type": "exercito",
+   "subtypes": [
+    "guarnicao-blindada"
+   ],
+   "operator": "RUS",
+   "host": "MDA",
+   "forward": true,
+   "status": "ativa",
+   "assets": []
+  },
+  {
+   "id": "ru-gudauta-abecasia",
+   "name": "Gudauta (Abecásia)",
+   "description": "Região separatista ocupada desde 2008.",
+   "countries": [
+    "GEO",
+    "RUS"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Lista base curada de fontes abertas (Fase 1 do Radar)",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    40.62,
+    43.1
+   ],
+   "positionAccuracy": "aproximada",
+   "type": "exercito",
+   "subtypes": [
+    "guarnicao-blindada"
+   ],
+   "operator": "RUS",
+   "host": "GEO",
+   "forward": true,
+   "status": "ativa",
+   "assets": []
+  },
+  {
+   "id": "fr-djibuti-ba-188",
+   "name": "Djibuti (BA 188)",
+   "description": "Maior presença militar francesa na África.",
+   "countries": [
+    "DJI",
+    "FRA"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Lista base curada de fontes abertas (Fase 1 do Radar)",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    43.15,
+    11.55
+   ],
+   "positionAccuracy": "aproximada",
+   "type": "exercito",
+   "subtypes": [
+    "guarnicao-blindada"
+   ],
+   "operator": "FRA",
+   "host": "DJI",
+   "forward": true,
+   "status": "ativa",
+   "assets": []
+  },
+  {
+   "id": "tr-tariq-bin-ziyad",
+   "name": "Tariq bin Ziyad",
+   "description": "Base turca no Golfo.",
+   "countries": [
+    "QAT",
+    "TUR"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Lista base curada de fontes abertas (Fase 1 do Radar)",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    51.4,
+    25.25
+   ],
+   "positionAccuracy": "aproximada",
+   "type": "exercito",
+   "subtypes": [
+    "guarnicao-blindada"
+   ],
+   "operator": "TUR",
+   "host": "QAT",
+   "forward": true,
+   "status": "ativa",
+   "assets": []
+  },
+  {
+   "id": "tr-turksom",
+   "name": "TURKSOM",
+   "description": "Maior base turca no exterior.",
+   "countries": [
+    "SOM",
+    "TUR"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Lista base curada de fontes abertas (Fase 1 do Radar)",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    45.3,
+    2.01
+   ],
+   "positionAccuracy": "aproximada",
+   "type": "exercito",
+   "subtypes": [
+    "guarnicao-blindada"
+   ],
+   "operator": "TUR",
+   "host": "SOM",
+   "forward": true,
+   "status": "ativa",
+   "assets": []
+  }
+ ]
+}

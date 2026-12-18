@@ -1,0 +1,78 @@
+# Mapa Estratégico: Fase 1 (inspeção e arquitetura)
+
+## O que o repositório tem hoje
+- Site estático no GitHub Pages, publicado a partir de `docs/` por `.github/workflows/collect.yml` (a cada 15 min).
+- **Sem `package.json` e sem etapa de build**: HTML, CSS e JavaScript puro. As bibliotecas vêm da CDN jsDelivr com a versão fixada.
+- Navegação: o Radar (`docs/index.html` + `app.js`) tem abas internas (Início, Para você, Recentes, Regiões…) e um botão 🌍 no topo que abre `docs/mapa/`.
+- Visual: `docs/style.css` com variáveis de cor (`--navy`, `--blue`, `--teal`, `--sun`, `--red`, `light-dark()`), fontes Red Hat Display/Text, tema claro/escuro salvo em `localStorage.prefs.theme`.
+- O mapa atual (`docs/mapa/`, Leaflet) já tem os dados coletados de hora em hora: `docs/data/map/air.json` (aviões militares, adsb.lol) e `ships.json` (navios, Open Waters AIS), feitos por `collector/mapa.py`.
+- Service worker `docs/sw.js` (cache `radar-v4`) cobre também `/mapa/`.
+
+## Decisões propostas
+1. **O novo mapa substitui o atual no mesmo endereço** (`docs/mapa/`), aberto pelo mesmo botão 🌍. Os dados de aviões e navios do robô são reaproveitados.
+2. **Continua sem build.** Usa módulos ES no navegador. A checagem de tipos é feita pelo TypeScript só para conferir o código (JSDoc + `checkJs`), num workflow separado que não mexe na publicação. O `package.json` novo tem só `typescript` como dependência de desenvolvimento.
+3. **MapLibre GL JS 6 (WebGL) sozinho, sem deck.gl.** O MapLibre já faz clusters, linhas, polígonos e ícones. Os raios A2/AD e as órbitas são calculados em JavaScript como polígonos e linhas geodésicas. Com uma biblioteca a menos, o mapa fica mais leve no celular Android.
+4. **Mapa de fundo: OpenFreeMap, estilo "dark"** (vetorial, grátis, sem chave), com troca para "positron" no tema claro.
+5. **Dados carregados sob demanda**: cada camada é um JSON próprio, baixado só quando é ligada.
+
+## Dependências novas
+| Biblioteca | Versão | Onde | Para quê |
+|---|---|---|---|
+| maplibre-gl | 6.22.0 | CDN (jsDelivr) | motor WebGL do mapa |
+| satellite.js | 6.x | CDN, só na Fase 4 | calcular órbitas a partir dos TLE |
+| typescript | 5.9 | só no workflow de verificação | checar os tipos (não vai para o site) |
+
+## Árvore de arquivos
+```
+package.json                       NOVO  (só devDependency: typescript)
+tsconfig.json                      NOVO  (checkJs em docs/mapa/js)
+types/mapa.d.ts                    NOVO  (Fase 1: tipagens completas)
+.github/workflows/typecheck.yml    NOVO  (Fase 2: tsc --noEmit em cada push)
+docs/index.html                    ALTERA (Fase 2: botão 🌍 vira aba "Mapa" na navegação)
+docs/sw.js                         ALTERA (Fase 2: cache v5, arquivos do mapa)
+docs/mapa/index.html               REESCRITO (Fase 2)
+docs/mapa/mapa.css                 REESCRITO (Fase 2)
+docs/mapa/js/
+  main.js                 entrada: carrega preferências, monta mapa e painéis
+  config/theaters.js      7 botões de câmera (Global, EUA, Europa/OTAN, Ucrânia/Rússia/Turquia, Oriente Médio, Índia/Paquistão, Indo-Pacífico)
+  config/layers.js        registro das 39 camadas nos 6 grupos (LayerDefinition)
+  config/airDefenseSpecs.js  ficha técnica dos sistemas (alcances)
+  map/engine.js           MapLibre, fundo, sprites de ícones, eventos de clique/cursor
+  map/render.js           transforma cada camada em fontes/estilos do MapLibre (clusters, LOD)
+  map/geodesic.js         círculos geodésicos reais e arcos de círculo máximo
+  ui/layerPanel.js        painel esquerdo: árvore dos 6 grupos, contadores, filtros (4 tipos de base, país, região)
+  ui/search.js            busca instantânea em todas as camadas carregadas
+  ui/inspector.js         painel direito: ficha detalhada
+  ui/hud.js               legenda dinâmica + coordenadas do cursor
+  data/loader.js          baixa e guarda os JSON por camada
+  dataProviders/index.js  registro dos provedores
+  dataProviders/staticFile.js, adsb.js, ais.js, radarNews.js        (Fase 2, já funcionam)
+  dataProviders/celestrak.js, ngaMsi.js, faaNotam.js, acled.js, gfw.js  (Fase 4)
+docs/mapa/data/
+  geopolitics/  conflitos, disputas, aliancas, grupos-nao-estatais
+  bases/        bases-navais, bases-aereas, bases-exercito, bases-nucleares
+  militaryAssets/ grupos-navais, exercicios, defesa-aerea, navwarns, no-fly-zones, industria-belica
+  maritimeAirSpace/ chokepoints, portos, navios-fantasma, areas-sts, pirataria, zee-rotas-articas,
+                corredores-aereos, hubs-aeroportuarios, notams, espacoportos, satelites, estacoes-terrestres
+  infrastructure/ cabos-submarinos, dutos, usinas, refinarias-gnl, data-centers-ixp, transmissao,
+                corredores-terrestres, bacias-barragens
+  economy/      minerais-criticos, semicondutores, centros-financeiros
+collector/mapa.py                  ALTERA (Fase 4: NAVWARNs NGA, TLE CelesTrak, provedores com chave)
+```
+Os arquivos antigos `docs/mapa/mapa.js` e `docs/mapa/data/{bases,aliancas,regioes}.json` saem na Fase 2. O conteúdo deles migra para o formato novo.
+
+## Fontes grátis e pagas por camada (resumo)
+- Aviões militares: adsb.lol (grátis, já funciona). Pago: ADS-B Exchange (~US$ 10/mês), um pouco mais de cobertura.
+- Navios: Open Waters (grátis, já funciona; fraca em alto-mar). Pago: AIS por satélite (Spire, MarineTraffic), planos empresariais.
+- NAVWARNs: NGA MSI (grátis, sem chave).
+- Satélites: CelesTrak (grátis, sem chave).
+- NOTAMs: FAA NOTAM API (grátis, exige cadastro e chave). Fora dos EUA a cobertura é limitada; a cobertura mundial completa é paga.
+- Conflitos: ACLED (grátis para uso não comercial, exige cadastro). Alternativa sem cadastro: UCDP (anual) e as notícias do Radar.
+- Navios fantasma e STS: Global Fishing Watch (grátis não comercial, exige token). Sem token, a camada mostra as áreas conhecidas, sem os eventos.
+- Cabos submarinos: TeleGeography (CC BY-NC-SA). Dutos: Global Energy Monitor (CC BY 4.0). Usinas: Global Power Plant Database (CC BY 4.0). IXPs: PeeringDB (grátis).
+- Bases, ativos, grupos navais, A2/AD: listas curadas de fontes abertas (FAS, IISS, CSIS, USNI, documentos oficiais), com data e grau de confiança em cada item. Não há API grátis. As pagas (Janes) custam milhares de dólares por ano.
+
+## Limites a deixar claros
+- **Posição de porta-aviões não é ao vivo**: navios de guerra desligam o AIS. A fonte aberta mais usada é o USNI Fleet Tracker, semanal. O mapa mostra a última posição conhecida e a data dela.
+- **"Ativos presentes" vem de fontes abertas**: unidades e modelos publicados oficialmente ou por institutos. Números de ogivas são estimativas (FAS). Cada item traz o grau de confiança.
+- Os dados de referência vão até meados de 2026. O que mudou depois entra pelas notícias do Radar e pelos provedores ao vivo.

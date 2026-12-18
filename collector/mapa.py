@@ -18,7 +18,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "docs" / "data" / "map"
-REGIOES = ROOT / "docs" / "mapa" / "data" / "regioes.json"
+CHOKEPOINTS = ROOT / "docs" / "mapa" / "data" / "maritimeAirSpace" / "chokepoints.json"
 UA = "RadarMapa/1.0 (+https://github.com/enzopradonogueira7-ux/painel_radar_not-cias)"
 MIN_AGE_S = 55 * 60
 KEEP_S = 24 * 3600
@@ -167,9 +167,12 @@ def ship_kind(code) -> str:
 
 def collect_ships(prev: dict) -> dict | None:
     try:
-        regioes = json.loads(REGIOES.read_text("utf-8"))["pontos"]
+        items = json.loads(CHOKEPOINTS.read_text("utf-8"))["items"]
+        # aisBBox = [oeste, sul, leste, norte]; a API quer [latMin, lonMin, latMax, lonMax]
+        regioes = [{"id": c["id"], "bbox": [c["aisBBox"][1], c["aisBBox"][0], c["aisBBox"][3], c["aisBBox"][2]]}
+                   for c in items if c.get("aisBBox")]
     except Exception as e:
-        print(f"navios: regioes.json ilegível: {e}", file=sys.stderr)
+        print(f"navios: chokepoints.json ilegível: {e}", file=sys.stderr)
         return None
     t = now()
     ships, regions, sources, ok = [], {}, set(), 0

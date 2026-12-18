@@ -1,0 +1,254 @@
+{
+ "schema": 1,
+ "layer": "bases-nucleares",
+ "updated": "2026-12-18",
+ "note": "Lista provisória migrada do mapa anterior; a lista completa com os ativos de cada base entra na Fase 3.",
+ "sources": [
+  {
+   "name": "Lista base curada de fontes abertas (Fase 1 do Radar)",
+   "checked": "2026-06"
+  }
+ ],
+ "items": [
+  {
+   "id": "ru-gadzhiyevo",
+   "name": "Gadzhiyevo",
+   "description": "Submarinos nucleares com mísseis balísticos.",
+   "countries": [
+    "RUS"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Lista base curada de fontes abertas (Fase 1 do Radar)",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    33.33,
+    69.25
+   ],
+   "positionAccuracy": "aproximada",
+   "type": "nuclear",
+   "subtypes": [
+    "base-ssbn"
+   ],
+   "operator": "RUS",
+   "host": "RUS",
+   "forward": false,
+   "status": "ativa",
+   "assets": []
+  },
+  {
+   "id": "ru-vilyuchinsk",
+   "name": "Vilyuchinsk",
+   "description": "Submarinos nucleares do Pacífico.",
+   "countries": [
+    "RUS"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Lista base curada de fontes abertas (Fase 1 do Radar)",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    158.4,
+    52.93
+   ],
+   "positionAccuracy": "aproximada",
+   "type": "nuclear",
+   "subtypes": [
+    "base-ssbn"
+   ],
+   "operator": "RUS",
+   "host": "RUS",
+   "forward": false,
+   "status": "ativa",
+   "assets": []
+  },
+  {
+   "id": "uk-faslane",
+   "name": "Faslane",
+   "description": "Submarinos nucleares Trident.",
+   "countries": [
+    "GBR"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Lista base curada de fontes abertas (Fase 1 do Radar)",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    -4.82,
+    56.07
+   ],
+   "positionAccuracy": "aproximada",
+   "type": "nuclear",
+   "subtypes": [
+    "base-ssbn"
+   ],
+   "operator": "GBR",
+   "host": "GBR",
+   "forward": false,
+   "status": "ativa",
+   "assets": []
+  },
+  {
+   "id": "fr-ile-longue",
+   "name": "Île Longue",
+   "description": "Submarinos nucleares franceses.",
+   "countries": [
+    "FRA"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Lista base curada de fontes abertas (Fase 1 do Radar)",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    -4.52,
+    48.3
+   ],
+   "positionAccuracy": "aproximada",
+   "type": "nuclear",
+   "subtypes": [
+    "base-ssbn"
+   ],
+   "operator": "FRA",
+   "host": "FRA",
+   "forward": false,
+   "status": "ativa",
+   "assets": []
+  },
+  {
+   "id": "il-dimona",
+   "name": "Dimona",
+   "description": "Centro de pesquisa nuclear.",
+   "countries": [
+    "ISR"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Lista base curada de fontes abertas (Fase 1 do Radar)",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    35.14,
+    31.0
+   ],
+   "positionAccuracy": "aproximada",
+   "type": "nuclear",
+   "subtypes": [
+    "pesquisa-enriquecimento"
+   ],
+   "operator": "ISR",
+   "host": "ISR",
+   "forward": false,
+   "status": "ativa",
+   "assets": []
+  },
+  {
+   "id": "ir-natanz",
+   "name": "Natanz",
+   "description": "Enriquecimento de urânio; atacada em 2025.",
+   "countries": [
+    "IRN"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Lista base curada de fontes abertas (Fase 1 do Radar)",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    51.73,
+    33.72
+   ],
+   "positionAccuracy": "aproximada",
+   "type": "nuclear",
+   "subtypes": [
+    "pesquisa-enriquecimento"
+   ],
+   "operator": "IRN",
+   "host": "IRN",
+   "forward": false,
+   "status": "ativa",
+   "assets": []
+  },
+  {
+   "id": "ir-fordow",
+   "name": "Fordow",
+   "description": "Instalação subterrânea; atacada em 2025.",
+   "countries": [
+    "IRN"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Lista base curada de fontes abertas (Fase 1 do Radar)",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    50.99,
+    34.88
+   ],
+   "positionAccuracy": "aproximada",
+   "type": "nuclear",
+   "subtypes": [
+    "pesquisa-enriquecimento"
+   ],
+   "operator": "IRN",
+   "host": "IRN",
+   "forward": false,
+   "status": "ativa",
+   "assets": []
+  },
+  {
+   "id": "kp-yongbyon",
+   "name": "Yongbyon",
+   "description": "Principal complexo nuclear norte-coreano.",
+   "countries": [
+    "PRK"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Lista base curada de fontes abertas (Fase 1 do Radar)",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    125.76,
+    39.8
+   ],
+   "positionAccuracy": "aproximada",
+   "type": "nuclear",
+   "subtypes": [
+    "pesquisa-enriquecimento"
+   ],
+   "operator": "PRK",
+   "host": "PRK",
+   "forward": false,
+   "status": "ativa",
+   "assets": []
+  }
+ ]
+}
