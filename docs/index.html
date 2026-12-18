@@ -20,20 +20,19 @@
     <button id="modeBtn" class="mode" aria-haspopup="menu">Meu feed ▾</button>
     <span class="grow"></span>
     <button id="searchBtn" class="ib" aria-label="Buscar" title="Buscar">⌕</button>
+    <button id="themeBtn" class="ib" aria-label="Tema claro ou escuro" title="Tema claro ou escuro">◐</button>
     <button id="listenBtn" class="ib" aria-label="Ouvir as manchetes" title="Ouvir as manchetes">🔊</button>
     <button id="densityBtn" class="ib" aria-label="Alternar modo compacto" title="Compacto ou confortável">☰</button>
     <button id="settingsBtn" class="ib" aria-label="Configurações" title="Configurações">⚙</button>
   </div>
-  <div id="ticker" class="ticker" aria-label="Mercado" hidden><div class="track"></div></div>
   <nav id="tabs" class="tabs" role="tablist">
+    <button data-view="home">Início</button>
     <button data-view="foryou">Para você</button>
     <button data-view="latest">Recentes</button>
-    <button data-view="sections">Seções</button>
     <button data-view="regions">Regiões</button>
     <button data-view="panorama">Panorama</button>
     <button data-view="saved">Salvas</button>
   </nav>
-  <div id="follows" class="row chips" aria-label="Assuntos que você segue"></div>
   <div id="searchPanel" class="search" hidden>
     <input id="q" type="search" placeholder='Buscar… use "aspas" para frase exata' autocomplete="off">
     <div class="row">
@@ -42,8 +41,12 @@
       <select id="qLang" aria-label="Idioma"><option value="">Todos os idiomas</option><option value="pt">Português</option><option value="en">Inglês</option><option value="other">Outros</option></select>
     </div>
   </div>
-  <div class="row chips filters"><div id="topicChips" class="chips"></div><div id="regionChips" class="chips"></div></div>
 </header>
+<div class="subbar">
+  <div id="ticker" class="ticker" aria-label="Mercado" hidden><div class="track"></div></div>
+  <div id="follows" class="row chips" aria-label="Assuntos que você segue"></div>
+  <div class="row chips filters"><div id="topicChips" class="chips"></div><div id="regionChips" class="chips"></div></div>
+</div>
 
 <div id="ptr" class="ptr" aria-hidden="true">⟳</div>
 <button id="newPill" class="newpill" hidden></button>
@@ -100,9 +103,9 @@
       <input id="mute" type="text" placeholder="ex.: futebol, celebridade">
     </section>
     <section>
-      <h3>Veículos</h3>
-      <p class="hint">Desmarque para esconder um veículo. Silenciados por tempo aparecem com a data de volta.</p>
-      <div id="sourceToggles" class="toggles sources"></div>
+      <h3>Com que frequência cada site aparece</h3>
+      <p class="hint">"Mais" sobe o site no ranking, "Menos" desce, "Ocultar" tira do feed. Silenciados por tempo mostram a data de volta.</p>
+      <div id="sourceFreq" class="freq"></div>
     </section>
     <section>
       <h3>O que o Radar aprendeu</h3>

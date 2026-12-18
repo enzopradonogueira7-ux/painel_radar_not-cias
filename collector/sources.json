@@ -471,32 +471,35 @@
   {
    "name": "GDELT - Brasil",
    "query": "(sourcecountry:brazil OR brazil OR brasil) (economy OR politics OR market OR government)",
-   "region": "BR"
-  },
-  {
-   "name": "GDELT - EUA",
-   "query": "sourcecountry:us (economy OR \"federal reserve\" OR congress OR \"white house\" OR markets)",
-   "region": "US"
-  },
-  {
-   "name": "GDELT - UE",
-   "query": "(\"european union\" OR \"european commission\" OR ecb OR eurozone)",
-   "region": "EU"
-  },
-  {
-   "name": "GDELT - China",
-   "query": "(china OR beijing) (economy OR military OR trade OR taiwan)",
-   "region": "CN"
-  },
-  {
-   "name": "GDELT - Russia",
-   "query": "(russia OR kremlin) (military OR sanctions OR economy OR ukraine)",
-   "region": "RU"
-  },
-  {
-   "name": "GDELT - Japao",
-   "query": "(japan OR tokyo) (economy OR \"bank of japan\" OR military OR government)",
-   "region": "JP"
+   "region": "BR",
+   "domains": [
+    "valor.globo.com",
+    "oglobo.globo.com",
+    "estadao.com.br",
+    "folha.uol.com.br",
+    "uol.com.br",
+    "g1.globo.com",
+    "cnnbrasil.com.br",
+    "poder360.com.br",
+    "metropoles.com",
+    "correiobraziliense.com.br",
+    "gazetadopovo.com.br",
+    "exame.com",
+    "infomoney.com.br",
+    "veja.abril.com.br",
+    "istoe.com.br",
+    "cartacapital.com.br",
+    "terra.com.br",
+    "band.uol.com.br",
+    "r7.com",
+    "agenciabrasil.ebc.com.br",
+    "bbc.com",
+    "braziljournal.com",
+    "neofeed.com.br",
+    "jota.info",
+    "nexojornal.com.br",
+    "piaui.folha.uol.com.br"
+   ]
   }
  ]
 }

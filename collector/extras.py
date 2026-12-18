@@ -159,9 +159,10 @@ def write_markets(path: Path, fetch) -> None:
                            "change": round((price / prev - 1) * 100, 2) if prev else 0})
         except Exception as e:
             print(f"  mercado: {name} indisponivel:", str(e)[:120])
-    if quotes:
+    indicators = bcb_indicators(fetch)
+    if quotes or indicators:
         path.write_text(json.dumps({"generated": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
-                                    "quotes": quotes}, ensure_ascii=False), encoding="utf-8")
+                                    "quotes": quotes, "indicators": indicators}, ensure_ascii=False), encoding="utf-8")
 
 
 # ------------------------------------------------------------------ alertas
@@ -216,3 +217,71 @@ def send_alerts(items: list[dict], cfg_path: Path, state_path: Path, fetch_previ
     # guarda so os ultimos 2 dias de historias avisadas
     live = {it["cluster"] for it in items}
     state_path.write_text(json.dumps(sorted(new_sent & live)), encoding="utf-8")
+
+
+# ------------------------------------------------------------------ indicadores do Banco Central (gratis, oficial)
+BCB = [(432, "Selic (meta)", "% a.a."), (13522, "IPCA 12 meses", "%"), (24369, "Desemprego", "%"), (4390, "Selic no mês", "%")]
+
+
+def bcb_indicators(fetch) -> list[dict]:
+    out = []
+    for code, name, unit in BCB[:3]:
+        try:
+            rows = json.loads(fetch(f"https://api.bcb.gov.br/dados/serie/bcdata.sgs.{code}/dados/ultimos/2?formato=json"))
+            last, prev = rows[-1], rows[-2] if len(rows) > 1 else rows[-1]
+            v, p = float(last["valor"].replace(",", ".")), float(prev["valor"].replace(",", "."))
+            out.append({"name": name, "unit": unit, "value": v, "prev": p, "date": last["data"]})
+        except Exception as e:
+            print(f"  indicador {name} indisponivel:", str(e)[:120])
+    return out
+
+
+# ------------------------------------------------------------------ foto da pagina (og:image)
+OG_RE = re.compile(r"""<meta[^>]+(?:property|name)=["'](?:og:image|twitter:image)(?::src)?["'][^>]*>""", re.I)
+CONTENT_RE = re.compile(r"""content=["'](https://[^"']+)["']""", re.I)
+
+
+def og_image(url: str) -> str | None:
+    import urllib.request
+    req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (compatible; PersonalNewsFeed/1.0)"})
+    with urllib.request.urlopen(req, timeout=6) as r:
+        head = r.read(150_000).decode("utf-8", "ignore")
+    for tag in OG_RE.findall(head):
+        m = CONTENT_RE.search(tag)
+        if m:
+            return html_unescape(m.group(1))
+    return None
+
+
+def html_unescape(s: str) -> str:
+    import html
+    return html.unescape(s)
+
+
+def fill_images(items: list[dict], limit: int = 90, budget_s: float = 70) -> int:
+    """Busca a foto principal (og:image) das materias recentes que vieram sem imagem no RSS."""
+    import concurrent.futures as cf
+    import time
+    todo = [i for i in items if not i.get("image") and not i.get("_ogTried")][:limit]
+    for i in todo:
+        i["_ogTried"] = True
+    if not todo:
+        return 0
+    found = 0
+    start = time.time()
+    pool = cf.ThreadPoolExecutor(max_workers=10)
+    futs = {pool.submit(og_image, i["url"]): i for i in todo}
+    try:
+        for f in cf.as_completed(futs, timeout=budget_s):
+            try:
+                img = f.result()
+            except Exception:
+                continue
+            if img:
+                futs[f]["image"] = img
+                found += 1
+    except cf.TimeoutError:
+        pass
+    pool.shutdown(wait=False, cancel_futures=True)
+    print(f"  fotos buscadas nas paginas: {found} de {len(todo)} em {time.time() - start:.0f} s")
+    return found

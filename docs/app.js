@@ -23,6 +23,7 @@ const DEFAULTS = {
   hiddenClusters: {},    // id da história -> data em ms
   follows: [],
   learn: { sources: {}, topics: {} },
+  sourceWeights: {},     // site -> -0.5 (menos) .. +0.5 (mais)
   mode: "custom", theme: "auto", fontScale: 1, density: "comfy",
   onboarded: false,
 };
@@ -41,7 +42,7 @@ let folders = store.get("folders", []);
 let readIds = new Set(store.get("read", []));
 const prevVisit = store.get("lastVisit", 0);
 let data = { items: [] }, markets = null, events = [];
-let view = "foryou", follow = null, filterTopic = null, filterRegion = null, filterCountry = null;
+let view = "home", follow = null, filterTopic = null, filterRegion = null, filterCountry = null;
 let shown = PAGE, savedFolder = null, renderedIds = new Set();
 const $ = (s) => document.querySelector(s);
 
@@ -52,6 +53,7 @@ function loadPrefs() {
     delete p.hiddenSources;
   }
   p.learn = { sources: {}, topics: {}, ...(p.learn || {}) };
+  p.sourceWeights = p.sourceWeights || {};
   return p;
 }
 const savePrefs = () => store.set("prefs", prefs);
@@ -61,9 +63,10 @@ const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "
 const safeUrl = (u) => (/^https:\/\//i.test(u || "") ? u : null);
 const fold = (s) => (s || "").toLowerCase().normalize("NFKD").replace(/[\u0300-\u036f]/g, "");
 const words = (s) => s.split(",").map((w) => fold(w.trim())).filter(Boolean);
-const textOf = (it) => fold([it.title, it.titleEn, it.summary].join(" "));
-const sourceKey = (it) => (it.via === "gdelt" ? "Outros sites (GDELT)" : it.source.split(" - ")[0]);
-const ageH = (it) => (Date.now() - Date.parse(it.date)) / 36e5;
+const textOf = (it) => it._t ?? (it._t = fold([it.title, it.titleEn, it.summary].join(" ")));
+const sourceKey = (it) => it._src ?? (it._src = it.via === "gdelt" ? "Outros sites (GDELT)" : it.source.split(" - ")[0]);
+const msOf = (it) => it._ms ?? (it._ms = Date.parse(it.date));
+const ageH = (it) => (Date.now() - msOf(it)) / 36e5;
 function timeAgo(d) {
   const h = (Date.now() - Date.parse(d)) / 36e5;
   if (h < 1) return `${Math.max(1, Math.round(h * 60))} min`;
@@ -72,7 +75,12 @@ function timeAgo(d) {
 }
 const hhmm = (d) => new Date(d).toLocaleString("pt-BR", { day: "2-digit", month: "2-digit", hour: "2-digit", minute: "2-digit" });
 const titleOf = (it) => (it.titleEn && it.titleEn !== it.title ? it.titleEn : it.title);
-const hasTerm = (t, term) => new RegExp(`(^|[^a-z0-9])${fold(term).replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}([^a-z0-9]|$)`).test(t);
+const RX = new Map();
+function hasTerm(t, term) {
+  let r = RX.get(term);
+  if (!r) RX.set(term, (r = new RegExp(`(^|[^a-z0-9])${fold(term).replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}([^a-z0-9]|$)`)));
+  return r.test(t);
+}
 
 function toast(msg, undo) {
   const t = $("#toast");
@@ -94,7 +102,7 @@ function score(it, size) {
   const tw = it.topics.some((t) => activeTopics().includes(t)) ? 1 : 0.3;
   const t = textOf(it);
   const boosts = words(prefs.boost).filter((w) => hasTerm(t, w)).length + prefs.follows.filter((f) => hasTerm(t, f)).length;
-  const learned = 1 + (prefs.learn.sources[sourceKey(it)] || 0) + it.topics.reduce((a, k) => a + (prefs.learn.topics[k] || 0), 0) / 2;
+  const learned = 1 + (prefs.sourceWeights[sourceKey(it)] || 0) + (prefs.learn.sources[sourceKey(it)] || 0) + it.topics.reduce((a, k) => a + (prefs.learn.topics[k] || 0), 0) / 2;
   const reach = 1 + Math.log2(size);
   const fresh = Math.exp(-ageH(it) / (MODES[prefs.mode]?.decay || 14));
   return rw * tw * (1 + 0.6 * boosts) * Math.max(0.2, learned) * reach * fresh;
@@ -139,10 +147,11 @@ function groups(items = data.items.filter(visible)) {
   const map = new Map();
   for (const it of items) (map.get(it.cluster) || map.set(it.cluster, []).get(it.cluster)).push(it);
   return [...map.values()].map((g) => {
-    g.sort((a, b) => (b.via === "rss") - (a.via === "rss") || !!b.image - !!a.image || Date.parse(b.date) - Date.parse(a.date));
+    g.sort((a, b) => (b.via === "rss") - (a.via === "rss") || !!b.image - !!a.image || msOf(b) - msOf(a));
     const srcs = new Set(g.map((i) => i.source));
     return { id: g[0].cluster, lead: g[0], items: g, size: srcs.size, score: Math.max(...g.map((i) => score(i, srcs.size))),
-             newest: Math.max(...g.map((i) => Date.parse(i.date))) };
+             newest: Math.max(...g.map(msOf)), regions: new Set(g.flatMap((i) => i.regions)),
+             brSrc: new Set(g.filter((i) => i.srcRegion === "BR" || i.lang === "pt").map((i) => i.source)).size };
   });
 }
 const byScore = (a, b) => b.score - a.score;
@@ -192,9 +201,9 @@ let current = []; // grupos desenhados, para o player e a prévia
 const byId = new Map();
 function register(list) { list.forEach((g) => byId.set(g.id, g)); return list; }
 
-function statusLine(n) {
-  const gen = data.generated ? hhmm(data.generated) : "—";
-  const fresh = prevVisit ? groups().filter((g) => g.newest > prevVisit).length : 0;
+function statusLine(list) {
+  const n = list.length, gen = data.generated ? hhmm(data.generated) : "—";
+  const fresh = prevVisit ? list.filter((g) => g.newest > prevVisit).length : 0;
   const chips = [filterCountry && `País: ${filterCountry.name}`, follow && `Seguindo: ${follow}`, searchActive() && "Busca ativa"].filter(Boolean);
   return `<div class="status"><span><b>${n}</b> histórias</span><span>atualizado ${gen}</span>${fresh ? `<span><b>${fresh}</b> novas desde sua última visita</span>` : ""}${chips.map((c) => `<span class="tag">${esc(c)} <button type="button" data-clear="1" aria-label="Limpar filtro" style="border:0;background:none">✕</button></span>`).join("")}${data.errors?.length ? `<span>${data.errors.length} fontes fora do ar agora</span>` : ""}</div>`;
 }
@@ -239,14 +248,16 @@ function render() {
   const main = $("#view");
   document.querySelectorAll("#tabs button").forEach((b) => b.setAttribute("aria-selected", String(b.dataset.view === view && !follow)));
   renderFollows();
+  $("#ticker").hidden = view === "home" || !markets?.quotes?.length;
   if (view === "saved" && !follow && !searchActive()) return renderSaved(main);
   if (view === "panorama" && !follow && !searchActive()) return renderPanorama(main);
   const all = register(groups());
+  if (view === "home" && !follow && !searchActive() && !filterCountry) return renderHome(main, all);
   if (view === "sections" && !follow && !searchActive()) return renderSections(main, all);
   if (view === "regions" && !follow && !searchActive()) return renderRegions(main, all);
 
   const list = all.sort(view === "latest" || follow || searchActive() ? byTime : byScore);
-  let html = statusLine(list.length), rest = list;
+  let html = statusLine(list), rest = list;
   if (view === "foryou" && !follow && !searchActive() && !filterCountry) {
     const h = hero(list); html += h.html; rest = list.filter((g) => !h.ids.has(g.id));
   }
@@ -261,7 +272,7 @@ function render() {
 }
 
 function renderSections(main, all) {
-  const used = new Set(); let html = statusLine(all.length);
+  const used = new Set(); let html = statusLine(all);
   const order = Object.keys(TOPICS).sort((a, b) => activeTopics().includes(b) - activeTopics().includes(a));
   current = [];
   for (const t of order) {
@@ -280,7 +291,7 @@ function renderSections(main, all) {
 
 function renderRegions(main, all) {
   current = [];
-  main.innerHTML = statusLine(all.length) + `<div class="cols">${Object.keys(REGIONS).map((r) => {
+  main.innerHTML = statusLine(all) + `<div class="cols">${Object.keys(REGIONS).map((r) => {
     const list = all.filter((g) => g.lead.regions.includes(r)).sort(byScore).slice(0, 8);
     current.push(...list);
     return `<section class="col"><h2>${FLAGS[r]} ${REGIONS[r]}</h2><div class="feed">${list.map((g) => card(g)).join("") || '<p class="empty">Sem histórias agora.</p>'}</div></section>`;
@@ -301,6 +312,110 @@ function renderSaved(main) {
     $("#newFolder").replaceWith(box); $("#nf").focus();
     $("#nfOk").onclick = () => { const n = $("#nf").value.trim(); if (n && !folders.includes(n)) { folders.push(n); store.set("folders", folders); } render(); };
   };
+}
+
+// ------------------------------------------------------------------ tela inicial
+// "Mais vistas": não existe dado público de audiência, então usamos a repercussão — quantos veículos
+// diferentes publicaram a mesma história nas últimas 24 h, com bônus quando ela aparece em várias regiões.
+function reach(g) {
+  const h = (Date.now() - g.newest) / 36e5;
+  return g.size * (1 + 0.25 * Math.max(0, g.regions.size - 1)) * Math.exp(-h / 18);
+}
+function top10(list) {
+  return `<ol class="top10">${list.map((g) => {
+    const img = safeUrl(g.lead.image);
+    return `<li data-g="${esc(g.id)}" class="${img ? "" : "noimg"}"><div><b>${esc(titleOf(g.lead))}</b><small>${g.size > 1 ? `${g.size} veículos · ` : ""}${esc(g.lead.source)} · ${timeAgo(g.lead.date)}</small></div>${img ? `<img src="${esc(img)}" alt="" loading="lazy" referrerpolicy="no-referrer">` : ""}</li>`;
+  }).join("") || '<p class="hint">Ainda sem histórias nas últimas 24 horas.</p>'}</ol>`;
+}
+function mini(g) {
+  const img = safeUrl(g.lead.image);
+  return `<div class="mini ${img ? "" : "noimg"}" data-g="${esc(g.id)}"><div><b>${esc(titleOf(g.lead))}</b><small>${esc(g.lead.source)} · ${timeAgo(g.lead.date)}${g.size > 1 ? ` · ${g.size} veículos` : ""}</small></div>${img ? `<img src="${esc(img)}" alt="" loading="lazy" referrerpolicy="no-referrer">` : ""}</div>`;
+}
+function leadCard(g) {
+  const img = safeUrl(g.lead.image);
+  return `<div class="lead" data-g="${esc(g.id)}">${img ? `<img src="${esc(img)}" alt="" loading="lazy" referrerpolicy="no-referrer">` : ""}
+    <div class="in"><h3>${esc(titleOf(g.lead))}</h3>${g.lead.summary ? `<p class="hint">${esc(g.lead.summary)}</p>` : ""}
+    <div class="meta" style="padding:0"><span class="src">${esc(g.lead.source)}</span><span>${timeAgo(g.lead.date)}</span>${g.size > 1 ? `<span class="more">+${g.size - 1} veículos</span>` : ""}</div></div></div>`;
+}
+
+function renderHome(main, all) {
+  const day = all.filter((g) => Date.now() - g.newest < DAY);
+  const world = [...day].sort((a, b) => reach(b) - reach(a)).slice(0, 10);
+  // Brasil: o que os veículos brasileiros mais publicaram, com bônus para histórias sobre o Brasil
+  const brReach = (g) => (g.brSrc + (g.regions.has("BR") ? 1 : 0)) * Math.exp(-(Date.now() - g.newest) / 36e5 / 18);
+  const br = day.filter((g) => g.brSrc || g.regions.has("BR")).sort((a, b) => brReach(b) - brReach(a)).slice(0, 10);
+  current = [...world, ...br];
+  let html = `<div class="home">
+    <section class="panel"><h2>🌍 Mais repercutidas no mundo</h2><p class="hint">Histórias publicadas pelo maior número de veículos nas últimas 24 h.</p>${top10(world)}</section>
+    <section class="panel"><h2>🇧🇷 Mais repercutidas no Brasil</h2><p class="hint">O que os veículos brasileiros mais publicaram nas últimas 24 h.</p>${top10(br)}</section>
+    <div class="side">
+      <section class="panel" id="indPanel"><h2>📈 Indicadores</h2>${indicatorsHtml()}</section>
+      <section class="panel" id="wxPanel"><h2>🌤 Clima da semana</h2><div id="wx"><p class="hint">Carregando a previsão…</p></div></section>
+    </div></div>`;
+  const used = new Set();
+  const order = Object.keys(TOPICS).sort((a, b) => activeTopics().includes(b) - activeTopics().includes(a));
+  for (const t of order) {
+    const list = all.filter((g) => g.lead.topics.includes(t) && !used.has(g.id)).sort(byScore).slice(0, 5);
+    if (!list.length) continue;
+    list.forEach((g) => used.add(g.id));
+    const withImg = list.findIndex((g) => safeUrl(g.lead.image));
+    if (withImg > 0) list.unshift(list.splice(withImg, 1)[0]);
+    html += `<section class="theme-sec"><h2 class="sec">${TOPICS[t]} <small>as 5 principais</small></h2><div class="theme-grid">${leadCard(list[0])}${list.slice(1).map(mini).join("")}</div></section>`;
+  }
+  html += `<p class="hint" style="margin-top:24px">Atualizado ${data.generated ? hhmm(data.generated) : "—"} · ${all.length} histórias de ${new Set(data.items.map(sourceKey)).size} veículos.</p>`;
+  main.innerHTML = html;
+  drawWeather();
+}
+
+// indicadores: cotações (Yahoo, ~15 min de atraso) e números oficiais do Banco Central
+function indicatorsHtml() {
+  const q = markets?.quotes || [], ind = markets?.indicators || [];
+  if (!q.length && !ind.length) return '<p class="hint">Indicadores indisponíveis agora.</p>';
+  const num = (v, d = 2) => v.toLocaleString("pt-BR", { minimumFractionDigits: d, maximumFractionDigits: d });
+  const order = ["Ibovespa", "Dólar", "Euro", "S&P 500", "Petróleo Brent", "Juro EUA 10a", "Ouro", "Minério de ferro", "Bitcoin", "Euro Stoxx 50", "Nikkei"];
+  const qs = [...q].sort((a, b) => (order.indexOf(a.name) + 99) % 99 - (order.indexOf(b.name) + 99) % 99);
+  const tiles = qs.map((x) => `<div><span>${esc(x.name)}</span><b>${x.unit === "R$" || x.unit === "US$" ? esc(x.unit) + " " : ""}${num(x.price, x.price > 1000 ? 0 : 2)}${x.unit === "%" ? "%" : ""}</b><i class="${x.change >= 0 ? "up" : "down"}">${x.change >= 0 ? "▲" : "▼"} ${num(Math.abs(x.change))}%</i></div>`)
+    .concat(ind.map((x) => `<div><span>${esc(x.name)}</span><b>${num(x.value)}${esc(x.unit.startsWith("%") ? x.unit : " " + x.unit)}</b><i class="hint">${esc(x.date)}</i></div>`));
+  return `<p class="hint">Cotações com atraso de ~15 min${markets.generated ? ` · ${hhmm(markets.generated)}` : ""}</p><div class="ind">${tiles.join("")}</div>`;
+}
+
+// clima: Open-Meteo (grátis, sem chave). Usa a localização do aparelho se você permitir; senão, São Paulo.
+const WX = { 0: ["☀️", "Céu limpo"], 1: ["🌤", "Poucas nuvens"], 2: ["⛅", "Parcialmente nublado"], 3: ["☁️", "Nublado"], 45: ["🌫", "Neblina"], 48: ["🌫", "Neblina"],
+  51: ["🌦", "Garoa"], 53: ["🌦", "Garoa"], 55: ["🌦", "Garoa forte"], 61: ["🌧", "Chuva fraca"], 63: ["🌧", "Chuva"], 65: ["🌧", "Chuva forte"],
+  71: ["🌨", "Neve"], 73: ["🌨", "Neve"], 75: ["🌨", "Neve forte"], 80: ["🌦", "Pancadas"], 81: ["🌧", "Pancadas"], 82: ["⛈", "Pancadas fortes"],
+  95: ["⛈", "Trovoadas"], 96: ["⛈", "Trovoadas com granizo"], 99: ["⛈", "Trovoadas com granizo"] };
+let wxCache = null;
+async function drawWeather(ask = false) {
+  const box = $("#wx"); if (!box) return;
+  let loc = store.get("wxLoc", null);
+  if (ask) {
+    try {
+      const pos = await new Promise((ok, no) => navigator.geolocation.getCurrentPosition(ok, no, { timeout: 10000, maximumAge: 3600e3 }));
+      loc = { lat: +pos.coords.latitude.toFixed(3), lon: +pos.coords.longitude.toFixed(3), name: null, device: true };
+      try {
+        const g = await (await fetch(`https://api.bigdatacloud.net/data/reverse-geocode-client?latitude=${loc.lat}&longitude=${loc.lon}&localityLanguage=pt`)).json();
+        loc.name = g.city || g.locality || g.principalSubdivision || null;
+      } catch {}
+      store.set("wxLoc", loc); wxCache = null;
+    } catch { toast("Não consegui pegar a localização. Mostrando São Paulo."); }
+  } else if (!loc && navigator.permissions) {
+    try { if ((await navigator.permissions.query({ name: "geolocation" })).state === "granted") return drawWeather(true); } catch {}
+  }
+  loc = loc || { lat: -23.55, lon: -46.63, name: "São Paulo", device: false };
+  try {
+    if (!wxCache || wxCache.key !== `${loc.lat},${loc.lon}` || Date.now() - wxCache.at > 30 * 60e3) {
+      const u = `https://api.open-meteo.com/v1/forecast?latitude=${loc.lat}&longitude=${loc.lon}&current=temperature_2m,weather_code&daily=weather_code,temperature_2m_max,temperature_2m_min,precipitation_probability_max&timezone=auto&forecast_days=7`;
+      wxCache = { key: `${loc.lat},${loc.lon}`, at: Date.now(), d: await (await fetch(u)).json() };
+    }
+    const d = wxCache.d, now = WX[d.current.weather_code] || ["🌡", ""];
+    if (!$("#wx")) return;
+    $("#wx").innerHTML = `<div class="wx-now"><span class="ic">${now[0]}</span><span class="big">${Math.round(d.current.temperature_2m)}°</span><div><b>${esc(loc.name || "Sua localização")}</b><br><span class="hint">${now[1]}</span></div></div>
+      <div class="wx">${d.daily.time.map((t, i) => { const w = WX[d.daily.weather_code[i]] || ["🌡", ""]; return `<div title="${w[1]}">${i ? new Date(t + "T12:00").toLocaleDateString("pt-BR", { weekday: "short" }).replace(".", "") : "hoje"}<span class="ic">${w[0]}</span><span class="mx">${Math.round(d.daily.temperature_2m_max[i])}°</span> <span class="mn">${Math.round(d.daily.temperature_2m_min[i])}°</span><br><span class="rain">💧${d.daily.precipitation_probability_max[i] ?? 0}%</span></div>`; }).join("")}</div>
+      ${loc.device ? "" : '<button type="button" class="linkbtn" id="wxLoc">📍 Usar a localização deste aparelho</button>'}`;
+    $("#wxLoc")?.addEventListener("click", () => drawWeather(true));
+  } catch {
+    if ($("#wx")) $("#wx").innerHTML = '<p class="hint">Previsão indisponível agora.</p>';
+  }
 }
 
 // ------------------------------------------------------------------ panorama: mapa, em alta, agenda
@@ -340,16 +455,18 @@ function renderPanorama(main) {
 let mapLibs = null;
 function loadScript(src) { return new Promise((ok, fail) => { const s = document.createElement("script"); s.src = src; s.onload = ok; s.onerror = fail; document.head.append(s); }); }
 async function drawMap() {
-  const svg = $("#map"); if (!svg) return;
+  if (!$("#map")) return;
+  const msg = (t) => { const m = $("#mapMsg"); if (m) m.textContent = t; };
   try {
     if (!mapLibs) {
-      $("#mapMsg").textContent = "Carregando o mapa…";
+      msg("Carregando o mapa…");
       await loadScript("https://cdn.jsdelivr.net/npm/d3@7.9.0/dist/d3.min.js");
       await loadScript("https://cdn.jsdelivr.net/npm/topojson-client@3.1.0/dist/topojson-client.min.js");
       const topo = await (await fetch("https://cdn.jsdelivr.net/npm/world-atlas@2.0.2/countries-110m.json")).json();
       mapLibs = topojson.feature(topo, topo.objects.countries).features.filter((f) => f.id !== "010");
     }
-    $("#mapMsg").textContent = "";
+    const svg = $("#map"); if (!svg) return;
+    msg("");
     const counts = {};
     for (const it of data.items) if (!isMuted(it)) for (const c of it.countries || []) counts[c] = (counts[c] || 0) + 1;
     const max = Math.max(1, ...Object.values(counts));
@@ -367,14 +484,14 @@ async function drawMap() {
       filterCountry = { id: p.dataset.id, name: p.dataset.name }; view = "foryou"; shown = PAGE; render(); scrollTo(0, 0);
     }));
   } catch {
-    $("#mapMsg").textContent = "Não consegui carregar o mapa agora (precisa de internet).";
+    msg("Não consegui carregar o mapa agora (precisa de internet).");
   }
 }
 
 // ------------------------------------------------------------------ seguir assuntos
 function renderFollows() {
   const el = $("#follows");
-  const counts = prefs.follows.map((f) => data.items.filter((it) => !isMuted(it) && hasTerm(textOf(it), f) && Date.parse(it.date) > prevVisit).length);
+  const counts = prefs.follows.map((f) => data.items.filter((it) => !isMuted(it) && msOf(it) > prevVisit && hasTerm(textOf(it), f)).length);
   el.innerHTML = prefs.follows.map((f, i) => `<button type="button" data-follow="${esc(f)}" aria-pressed="${follow === f}">${esc(f)}${counts[i] ? `<span class="n">${counts[i]}</span>` : ""}</button>`).join("")
     + `<button type="button" id="addFollow">+ Seguir assunto</button>`;
   el.querySelectorAll("[data-follow]").forEach((b) => (b.onclick = () => { follow = follow === b.dataset.follow ? null : b.dataset.follow; shown = PAGE; render(); }));
@@ -584,8 +701,14 @@ function applyLook() {
   document.body.classList.toggle("compact", prefs.density === "compact");
   $("#densityBtn").setAttribute("aria-pressed", String(prefs.density === "compact"));
   $("#modeBtn").textContent = `${MODES[prefs.mode].icon} ${MODES[prefs.mode].label} ▾`;
-  document.querySelector('meta[name="theme-color"]').content = "#0b1433";
+  const dark = prefs.theme === "dark" || (prefs.theme === "auto" && matchMedia("(prefers-color-scheme: dark)").matches);
+  document.querySelector('meta[name="theme-color"]').content = dark ? "#0b1433" : "#ffffff";
+  $("#themeBtn").textContent = dark ? "☀" : "☾";
 }
+$("#themeBtn").onclick = () => {
+  const dark = prefs.theme === "dark" || (prefs.theme === "auto" && matchMedia("(prefers-color-scheme: dark)").matches);
+  prefs.theme = dark ? "light" : "dark"; savePrefs(); applyLook(); toast(dark ? "Modo claro" : "Modo escuro");
+};
 $("#densityBtn").onclick = () => { prefs.density = prefs.density === "compact" ? "comfy" : "compact"; savePrefs(); applyLook(); };
 
 // ------------------------------------------------------------------ configurações
@@ -597,11 +720,16 @@ function openSettings() {
   $("#regionWeights").innerHTML = Object.entries(REGIONS).map(([k, label]) => `<label for="w-${k}">${FLAGS[k]} ${label}</label><input id="w-${k}" type="range" min="0" max="1" step="0.05" value="${prefs.regionWeights[k]}" data-region="${k}"><output>${prefs.regionWeights[k]}</output>`).join("");
   $("#regionWeights").oninput = (e) => { if (e.target.dataset.region) e.target.nextElementSibling.textContent = e.target.value; };
   $("#topicToggles").innerHTML = Object.entries(TOPICS).map(([k, l]) => `<label><input type="checkbox" data-topic="${k}" ${prefs.topics.includes(k) ? "checked" : ""}> ${l}</label>`).join("");
-  const sources = [...new Set(data.items.map(sourceKey).concat(Object.keys(prefs.mutedSources)))].sort();
-  $("#sourceToggles").innerHTML = sources.map((s) => {
-    const m = prefs.mutedSources[s], until = m ? ` (volta ${new Date(m).toLocaleDateString("pt-BR")})` : "";
-    return `<label><input type="checkbox" data-source="${esc(s)}" ${m === 0 || (m && m > Date.now()) ? "" : "checked"}> ${esc(s)}${m > Date.now() ? until : ""}</label>`;
+  const sources = [...new Set(data.items.map(sourceKey).concat(Object.keys(prefs.mutedSources), Object.keys(prefs.sourceWeights)))].sort();
+  const state = (s) => { const m = prefs.mutedSources[s]; if (m === 0 || m > Date.now()) return "off"; const w = prefs.sourceWeights[s] || 0; return w > 0 ? "more" : w < 0 ? "less" : "normal"; };
+  $("#sourceFreq").innerHTML = sources.map((s) => {
+    const m = prefs.mutedSources[s], st = state(s);
+    return `<div class="fr" data-src="${esc(s)}"><span>${esc(s)}${m > Date.now() ? ` <small class="hint">(volta ${new Date(m).toLocaleDateString("pt-BR")})</small>` : ""}</span><div class="seg">${[["less", "Menos"], ["normal", "Normal"], ["more", "Mais"], ["off", "Ocultar"]].map(([k, l]) => `<button type="button" data-f="${k}" aria-pressed="${st === k}">${l}</button>`).join("")}</div></div>`;
   }).join("");
+  $("#sourceFreq").onclick = (e) => {
+    const b = e.target.closest("[data-f]"); if (!b) return;
+    b.parentElement.querySelectorAll("button").forEach((x) => x.setAttribute("aria-pressed", String(x === b)));
+  };
   $("#boost").value = prefs.boost; $("#mute").value = prefs.mute;
   const L = prefs.learn, fav = Object.entries(L.sources).filter(([, v]) => v > 0).map(([k]) => k), less = Object.entries(L.sources).filter(([, v]) => v < 0).map(([k]) => k);
   $("#learnInfo").textContent = fav.length || less.length ? `Prefere: ${fav.join(", ") || "nada ainda"}. Menos: ${less.join(", ") || "nada ainda"}.` : "Use 👍 e 👎 no menu ⋯ das matérias para ensinar o ranking.";
@@ -610,13 +738,14 @@ function openSettings() {
 }
 $("#settings").addEventListener("close", () => {
   const rv = $("#settings").returnValue;
-  if (rv === "reset") { const keep = { follows: prefs.follows, onboarded: true }; prefs = { ...structuredClone(DEFAULTS), ...keep }; }
+  if (rv === "reset") { const keep = { follows: prefs.follows, onboarded: true, sourceWeights: prefs.sourceWeights }; prefs = { ...structuredClone(DEFAULTS), ...keep }; }
   else if (rv === "ok") {
     document.querySelectorAll("[data-region]").forEach((i) => (prefs.regionWeights[i.dataset.region] = +i.value));
     prefs.topics = [...document.querySelectorAll("[data-topic]:checked")].map((i) => i.dataset.topic);
-    document.querySelectorAll("[data-source]").forEach((i) => {
-      const s = i.dataset.source, m = prefs.mutedSources[s];
-      if (i.checked) delete prefs.mutedSources[s]; else if (!(m > Date.now())) prefs.mutedSources[s] = 0;
+    document.querySelectorAll("#sourceFreq .fr").forEach((row) => {
+      const src = row.dataset.src, f = row.querySelector('[aria-pressed="true"]')?.dataset.f || "normal", m = prefs.mutedSources[src];
+      if (f === "off") { if (!(m > Date.now())) prefs.mutedSources[src] = 0; } else delete prefs.mutedSources[src];
+      if (f === "more") prefs.sourceWeights[src] = 0.5; else if (f === "less") prefs.sourceWeights[src] = -0.5; else delete prefs.sourceWeights[src];
     });
     prefs.boost = $("#boost").value; prefs.mute = $("#mute").value;
   }
@@ -657,7 +786,7 @@ function renderTicker() {
   const one = q.map((x) => `<span><b>${esc(x.name)}</b> ${x.unit === "R$" || x.unit === "US$" ? esc(x.unit) + " " : ""}${fmt(x)}${x.unit === "%" ? "%" : ""} <span class="${x.change >= 0 ? "up" : "down"}">${x.change >= 0 ? "▲" : "▼"} ${Math.abs(x.change).toLocaleString("pt-BR", { maximumFractionDigits: 2 })}%</span></span>`).join("");
   el.querySelector(".track").innerHTML = one + one;
   el.title = `Cotações com atraso de cerca de 15 min · ${markets.generated ? hhmm(markets.generated) : ""}`;
-  el.hidden = false;
+  el.hidden = view === "home";
 }
 
 // ------------------------------------------------------------------ carregar e atualizar
@@ -676,7 +805,7 @@ async function load(manual = false) {
 }
 $("#newPill").onclick = () => { $("#newPill").hidden = true; render(); scrollTo({ top: 0, behavior: "smooth" }); };
 async function loadExtras() {
-  try { markets = await getJSON("data/markets.json"); renderTicker(); } catch {}
+  try { markets = await getJSON("data/markets.json"); renderTicker(); const p = $("#indPanel"); if (p) p.innerHTML = "<h2>📈 Indicadores</h2>" + indicatorsHtml(); } catch {}
   try { events = (await getJSON("events.json")).events.sort((a, b) => a.date.localeCompare(b.date)); } catch {}
 }
 
@@ -691,15 +820,6 @@ addEventListener("touchend", async () => {
   await Promise.all([load(true), loadExtras()]);
   $("#ptr").classList.remove("spin", "show"); toast("Feed atualizado");
 });
-
-// o topo encolhe ao rolar para baixo e volta ao rolar para cima
-let lastY = 0;
-addEventListener("scroll", () => {
-  const y = scrollY, top = $(".top");
-  if (y > 160 && y > lastY + 6) top.classList.add("collapsed");
-  else if (y < lastY - 6 || y < 80) top.classList.remove("collapsed");
-  lastY = y;
-}, { passive: true });
 
 // última visita: grava ao sair, para a próxima vez saber o que é novo
 const stamp = () => store.set("lastVisit", Date.now());

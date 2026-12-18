@@ -37,7 +37,7 @@ SOURCES = ROOT / "collector" / "sources.json"
 OUT = ROOT / "docs" / "data" / "feed.json"
 KEEP_HOURS = 48
 MAX_ITEMS = 1500
-DEADLINE = 240  # segundos para todas as fontes responderem
+DEADLINE = 180  # segundos para todas as fontes responderem
 UA = "Mozilla/5.0 (compatible; PersonalNewsFeed/1.0)"
 NOW = datetime.now(timezone.utc)
 
@@ -228,7 +228,11 @@ def collect_gdelt(src: dict) -> list[dict]:
     except json.JSONDecodeError:  # GDELT responde texto quando a busca e invalida
         return []
     items = []
+    allowed = set(src.get("domains") or [])
     for a in arts:
+        dom = (a.get("domain") or "").lower()
+        if allowed and not any(dom == x or dom.endswith("." + x) for x in allowed):
+            continue  # sites agregadores de baixa qualidade inflavam a contagem de veiculos
         lang = GDELT_LANG.get(a.get("language", ""), "other")
         if lang not in ("en", "pt") and TRANSLATE is None:
             continue
@@ -354,7 +358,12 @@ def main() -> int:
     translate = TRANSLATE
     cutoff = NOW - timedelta(hours=KEEP_HOURS)
     seen: dict[str, dict] = {}
+    allowed_gdelt = {x for g in cfg.get("gdelt", []) for x in (g.get("domains") or [])}
     for it in load_previous():
+        dom = it["source"].lower()
+        if it.get("via") == "gdelt" and "." in dom and not dom.endswith(("reuters.com", "apnews.com")) \
+                and allowed_gdelt and not any(dom == x or dom.endswith("." + x) for x in allowed_gdelt):
+            continue
         seen[it["url"]] = it
     for it in raw:
         old = seen.get(it["url"])
@@ -376,6 +385,8 @@ def main() -> int:
         i.setdefault("image", None)
         i.setdefault("tone", 0)
         i.setdefault("countries", [])
+    # foto da pagina para as materias mais recentes que vieram sem imagem (prioriza as mais novas)
+    extras.fill_images([i for i in items if i["via"] == "rss"])
     cluster(items)
 
     OUT.parent.mkdir(parents=True, exist_ok=True)
