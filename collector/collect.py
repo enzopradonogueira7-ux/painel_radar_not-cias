@@ -42,31 +42,83 @@ UA = "Mozilla/5.0 (compatible; PersonalNewsFeed/1.0)"
 NOW = datetime.now(timezone.utc)
 
 # ---------------------------------------------------------------- palavras-chave
+# Cada tema tem palavras fortes (quase sempre indicam o tema) e fracas (so contam junto com outras).
+# Pontos: forte no titulo 3, forte no resumo 2, fraca no titulo 1, fraca no resumo 0,5, secao do feed 1.
+# A materia entra no tema com 2 pontos ou mais; se nenhum tema chega la, vale a secao do feed.
 TOPICS = {
-    "financas": ["bolsa", "ibovespa", "ações", "acoes", "dólar", "dolar", "câmbio", "cambio", "títulos", "tesouro",
-                 "investimento", "fundo", "cripto", "bitcoin", "stocks", "shares", "bond", "bonds", "treasury",
-                 "yield", "nasdaq", "s&p", "dow", "wall street", "investor", "crypto", "currency", "forex", "ipo",
-                 "earnings", "lucro", "dividendos", "dividend", "bank"],
-    "economia": ["economia", "inflação", "inflacao", "pib", "juros", "selic", "copom", "banco central", "desemprego",
-                 "fiscal", "orçamento", "orcamento", "tarifa", "comércio", "comercio", "petróleo", "petroleo",
-                 "economy", "inflation", "gdp", "interest rate", "rates", "federal reserve", "fed", "ecb",
-                 "central bank", "unemployment", "jobs", "tariff", "trade", "recession", "oil", "opec", "budget",
-                 "debt", "commodities", "minério", "iron ore", "soja", "soybean"],
-    "politica": ["eleição", "eleicao", "congresso", "senado", "câmara", "camara", "stf", "governo", "ministro",
-                 "presidente", "lula", "planalto", "partido", "election", "congress", "senate", "parliament",
-                 "white house", "president", "minister", "government", "vote", "supreme court", "campaign",
-                 "democrat", "republican", "policy"],
-    "geopolitica": ["guerra", "otan", "militar", "sanções", "sancoes", "diplomacia", "conflito", "fronteira",
-                    "war", "nato", "military", "sanctions", "diplomacy", "conflict", "missile", "troops", "invasion",
-                    "ceasefire", "nuclear", "taiwan", "ukraine", "ucrânia", "gaza", "israel", "iran", "irã",
-                    "summit", "alliance", "brics", "g7", "g20", "un security council", "defense", "defence"],
-    "tecnologia": ["tecnologia", "inteligência artificial", "inteligencia artificial", "chip", "chips", "ai", "semicondutor",
-                   "startup", "big tech", "technology", "artificial intelligence", "semiconductor",
-                   "software", "apple", "google", "microsoft", "nvidia", "openai", "anthropic", "meta platforms", "tesla",
-                   "cyber", "hacker", "5g", "quantum", "robot"],
-    "ciencia": ["ciência", "ciencia", "pesquisa", "cientistas", "estudo", "clima", "espaço", "nasa", "vacina",
-                "science", "research", "scientists", "study", "climate", "space", "astronomy", "astronomers", "physics",
-                "biology", "vaccine", "genome", "species", "telescope"],
+    "financas": {
+        "strong": ["bolsa de valores", "ibovespa", "b3", "ações", "acoes", "dólar", "dolar", "câmbio", "cambio",
+                   "tesouro direto", "renda fixa", "cdb", "debêntures", "debentures", "fundos imobiliários",
+                   "criptomoeda", "criptomoedas", "bitcoin", "ethereum", "stocks", "stock market", "shares", "bonds",
+                   "treasury yields", "treasuries", "nasdaq", "s&p 500", "dow jones", "wall street", "crypto",
+                   "forex", "ipo", "earnings", "dividendos", "dividends", "hedge fund", "private equity", "etf",
+                   "investidores", "investors", "mercado financeiro", "balanço trimestral", "lucro líquido",
+                   "fusão", "aquisição", "merger", "acquisition", "valuation", "bond market", "sell-off"],
+        "weak": ["bank", "banco", "banks", "bancos", "fund", "fundo", "investimento", "investment", "lucro", "profit",
+                 "yield", "currency", "moeda", "mercado", "markets", "trading", "investor", "shareholders", "acionistas",
+                 "stake", "rally", "pension", "previdência", "seguradora", "insurer"],
+    },
+    "economia": {
+        "strong": ["inflação", "inflacao", "ipca", "pib", "juros", "selic", "copom", "banco central", "desemprego",
+                   "arcabouço fiscal", "arcabouco fiscal", "déficit", "deficit", "dívida pública", "divida publica",
+                   "economy", "inflation", "gdp", "interest rate", "interest rates", "federal reserve", "fomc", "ecb",
+                   "bce", "central bank", "unemployment", "jobless", "payrolls", "tariff", "tariffs", "tarifa",
+                   "tarifas", "recession", "recessão", "recessao", "opec", "commodities", "minério de ferro",
+                   "iron ore", "cpi", "consumer prices", "trade deficit", "trade war", "guerra comercial",
+                   "economia", "econômico", "economico", "economic", "reforma tributária", "imposto de renda",
+                   "salário mínimo", "salario minimo", "bank of japan", "pboc", "rate cut", "rate hike"],
+        "weak": ["fiscal", "orçamento", "orcamento", "budget", "debt", "dívida", "trade", "comércio", "comercio",
+                 "exportações", "exports", "imports", "importações", "petróleo", "petroleo", "oil", "jobs",
+                 "emprego", "wages", "salários", "growth", "crescimento", "imposto", "impostos", "tax", "taxes",
+                 "soja", "soybean", "agronegócio", "agro", "indústria", "industria", "varejo", "retail",
+                 "housing", "consumo", "fed", "rates"],
+    },
+    "politica": {
+        "strong": ["eleição", "eleicao", "eleições", "eleicoes", "congresso nacional", "senado", "câmara dos deputados",
+                   "camara dos deputados", "stf", "supremo", "tse", "planalto", "lula", "bolsonaro", "deputado",
+                   "deputados", "senador", "senadores", "election", "elections", "congress", "senate", "parliament",
+                   "white house", "supreme court", "campaign", "democrats", "republicans", "democrat", "republican",
+                   "gop", "midterms", "impeachment", "veto", "legislação", "ministro do stf", "pec",
+                   "prime minister", "primeiro-ministro", "trump", "governador", "prefeito", "partido", "party leader",
+                   "lawmakers", "parlamentares", "indictment", "attorney general"],
+        "weak": ["governo", "government", "ministro", "minister", "presidente", "president", "vote", "votação",
+                 "votacao", "policy", "política", "politica", "political", "lei", "law", "bill", "justiça", "court",
+                 "tribunal", "investigação", "investigation", "polls", "pesquisa eleitoral"],
+    },
+    "geopolitica": {
+        "strong": ["guerra", "otan", "nato", "militar", "militares", "sanções", "sancoes", "sanctions", "diplomacia",
+                   "diplomacy", "war", "military", "missile", "míssil", "missil", "troops", "tropas", "invasion",
+                   "invasão", "ceasefire", "cessar-fogo", "nuclear weapons", "armas nucleares", "taiwan", "ukraine",
+                   "ucrânia", "ucrania", "gaza", "hamas", "hezbollah", "kremlin", "pentagon", "pentágono",
+                   "brics", "g7", "g20", "un security council", "conselho de segurança", "geopolitics", "geopolítica",
+                   "drone strike", "airstrike", "bombardeio", "ataque aéreo", "foreign minister", "chanceler",
+                   "itamaraty", "state department", "embaixada", "embassy", "coup", "golpe de estado", "annexation"],
+        "weak": ["conflito", "conflict", "fronteira", "border", "israel", "iran", "irã", "russia", "rússia", "china",
+                 "putin", "xi jinping", "summit", "cúpula", "alliance", "aliança", "defense", "defence", "defesa",
+                 "nuclear", "attack", "ataque", "talks", "negociações", "refugees", "refugiados", "venezuela"],
+    },
+    "tecnologia": {
+        "strong": ["inteligência artificial", "inteligencia artificial", "artificial intelligence", "chatgpt",
+                   "openai", "anthropic", "nvidia", "semicondutor", "semicondutores", "semiconductor",
+                   "semiconductors", "chipmaker", "big tech", "startup", "startups", "software", "cybersecurity",
+                   "ciberataque", "cyberattack", "hacker", "hackers", "ransomware", "5g", "quantum computing",
+                   "computação quântica", "smartphone", "iphone", "android", "data center", "data centers",
+                   "tecnologia", "technology", "tech", "machine learning", "llm", "robótica", "robotics",
+                   "tiktok", "microsoft", "alphabet", "meta platforms", "tesla", "spacex", "tsmc", "samsung"],
+        "weak": ["ai", "ia", "chip", "chips", "apple", "google", "amazon", "meta", "app", "aplicativo", "internet",
+                 "online", "digital", "plataforma", "platform", "redes sociais", "social media", "robot", "robô"],
+    },
+    "ciencia": {
+        "strong": ["ciência", "ciencia", "cientistas", "scientists", "science", "nasa", "esa", "astronomia",
+                   "astronomy", "astronomers", "astrônomos", "physics", "física", "biology", "biologia", "vacina",
+                   "vaccine", "genome", "genoma", "species", "espécie", "espécies", "telescope", "telescópio",
+                   "fossil", "fóssil", "dinosaur", "dinossauro", "mudanças climáticas", "climate change",
+                   "aquecimento global", "global warming", "peer-reviewed", "nature journal", "estudo publicado",
+                   "study published", "researchers found", "pesquisadores", "researchers", "asteroid", "asteroide"],
+        "weak": ["pesquisa", "research", "estudo", "study", "clima", "climate", "espaço", "space", "saúde",
+                 "health", "doença", "disease", "cancer", "câncer", "medicine", "medicina", "planeta", "planet",
+                 "energia", "energy", "lua", "moon", "mars", "marte"],
+    },
 }
 
 REGIONS = {
@@ -106,7 +158,23 @@ def _pattern(words: list[str]) -> re.Pattern:
     return re.compile(rf"(?<![a-z0-9])(?:{alts})(?![a-z0-9])")
 
 
-TOPIC_RE = {k: _pattern(v) for k, v in TOPICS.items()}
+TOPIC_RE = {k: (_pattern(v["strong"]), _pattern(v["weak"])) for k, v in TOPICS.items()}
+
+
+def classify(title: str, summary: str, src_topics: list[str]) -> list[str]:
+    """Temas da materia por pontos (veja o comentario de TOPICS). No maximo 3, os de mais pontos."""
+    t, s = norm(title), norm(summary)
+    pts = {}
+    for k, (strong, weak) in TOPIC_RE.items():
+        p = 3 * bool(strong.search(t)) + 2 * bool(strong.search(s)) + 1 * bool(weak.search(t)) + 0.5 * bool(weak.search(s))
+        p += 0.5 * max(0, len(set(strong.findall(t + " " + s))) - 1)  # varias palavras fortes diferentes
+        if k in src_topics:
+            p += 1
+        if p >= 2:
+            pts[k] = p
+    if not pts:
+        return sorted(src_topics)
+    return sorted(sorted(pts, key=pts.get, reverse=True)[:3])
 REGION_RE = {k: _pattern(v) for k, v in REGIONS.items()}
 
 
@@ -205,6 +273,12 @@ def find_image(el, raw_html: str) -> str | None:
 def collect_rss(src: dict) -> list[dict]:
     items = []
     for it in parse_feed(fetch(src["url"])):
+        if src.get("gnews"):
+            # Google News: titulo vem com " - Reuters" no fim e o resumo e so a lista de links
+            head, _, tail = it["title"].rpartition(" - ")
+            if head and tail.strip().lower() != src["gnews"].lower():
+                continue  # outro veiculo que o Google misturou na busca
+            it["title"], it["summary"], it["image"] = head or it["title"], "", None
         items.append({**it, "source": src["name"], "srcRegion": src["region"], "lang": src["lang"],
                       "srcTopics": src.get("topics", []), "via": "rss"})
     return items
@@ -300,7 +374,7 @@ def enrich(it: dict, translate) -> dict:
     if it["lang"] not in ("en", "pt") and translate:
         it["titleEn"] = translate(it["title"], it["lang"])
     text = " ".join(filter(None, [it["title"], it.get("titleEn"), it["summary"]]))
-    it["topics"] = sorted(set(tag(text, TOPIC_RE)) | set(it.pop("srcTopics", [])))
+    it["topics"] = classify(" ".join(filter(None, [it["title"], it.get("titleEn")])), it["summary"], it.pop("srcTopics", []))
     # Regiao pelo conteudo; se o texto nao cita nenhuma, vale a regiao do veiculo.
     regions = tag(text, REGION_RE)
     if not regions and it["srcRegion"] != "GLOBAL":
@@ -359,11 +433,15 @@ def main() -> int:
     cutoff = NOW - timedelta(hours=KEEP_HOURS)
     seen: dict[str, dict] = {}
     allowed_gdelt = {x for g in cfg.get("gdelt", []) for x in (g.get("domains") or [])}
+    src_topics = {s["name"]: s.get("topics", []) for s in cfg["rss"]}
     for it in load_previous():
         dom = it["source"].lower()
         if it.get("via") == "gdelt" and "." in dom and not dom.endswith(("reuters.com", "apnews.com")) \
                 and allowed_gdelt and not any(dom == x or dom.endswith("." + x) for x in allowed_gdelt):
             continue
+        # temas recalculados a cada rodada, para valer sempre a classificacao mais nova
+        it["topics"] = classify(" ".join(filter(None, [it["title"], it.get("titleEn")])), it.get("summary") or "",
+                                src_topics.get(it["source"], []))
         seen[it["url"]] = it
     for it in raw:
         old = seen.get(it["url"])
@@ -386,7 +464,7 @@ def main() -> int:
         i.setdefault("tone", 0)
         i.setdefault("countries", [])
     # foto da pagina para as materias mais recentes que vieram sem imagem (prioriza as mais novas)
-    extras.fill_images([i for i in items if i["via"] == "rss"])
+    extras.fill_images([i for i in items if i["via"] == "rss" and "news.google.com" not in i["url"]])
     cluster(items)
 
     OUT.parent.mkdir(parents=True, exist_ok=True)

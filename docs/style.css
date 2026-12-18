@@ -267,3 +267,10 @@ body.compact .card{grid-template-columns:minmax(0,1fr) auto}
 .freq .seg{margin:0}
 .freq .seg button{padding:4px 10px;min-height:34px;font-size:.82rem}
 .top10 li.noimg{grid-template-columns:1.6rem minmax(0,1fr)}
+
+/* por que está aqui */
+.why{margin:14px 0;border:1px solid var(--line);border-radius:12px;padding:8px 12px;background:var(--soft, transparent)}
+.why summary{cursor:pointer;font-weight:600}
+.why ul{margin:8px 0 2px;padding-left:18px;display:grid;gap:4px;font-size:.92em}
+#syncToken{width:100%;box-sizing:border-box;margin:6px 0}
+.row-btns{display:flex;gap:8px;flex-wrap:wrap}

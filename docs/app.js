@@ -34,8 +34,17 @@ const STOP = new Set(("a o e de da do das dos em no na nos nas um uma para por c
 // ------------------------------------------------------------------ estado
 const store = {
   get(k, d) { try { const v = JSON.parse(localStorage.getItem(k)); return v ?? d; } catch { return d; } },
-  set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch {} },
+  set(k, v) {
+    try { localStorage.setItem(k, JSON.stringify(v)); } catch {}
+    // mudança feita por você (não na abertura do app nem vinda da sincronização): marca a hora e agenda o envio
+    if (SYNC_KEYS.includes(k) && appReady && !syncing) {
+      if (k === "prefs") localStorage.setItem("prefsMod", Date.now());
+      scheduleSync();
+    }
+  },
 };
+const SYNC_KEYS = ["saved", "folders", "prefs"];
+let appReady = false, syncing = false;
 let prefs = loadPrefs();
 let saved = store.get("saved", []);          // [{item, group:[...], folder, note, savedAt}]
 let folders = store.get("folders", []);
@@ -183,7 +192,8 @@ function highlight(s) {
   }
   return out;
 }
-const isSaved = (id) => saved.some((s) => s.group[0].cluster === id);
+const cid = (id) => String(id).replace(/^(w|br):/, ""); // ids do Top 10 levam prefixo
+const isSaved = (id) => saved.some((s) => s.group[0].cluster === cid(id));
 const isNew = (g) => prevVisit && g.newest > prevVisit;
 
 function card(g, opts = {}) {
@@ -510,6 +520,28 @@ function renderFollows() {
   };
 }
 
+// ------------------------------------------------------------------ por que está aqui
+function whyHtml(g) {
+  const it = g.lead, t = textOf(it), out = [];
+  const outlets = [...new Set(g.items.map(outletOf))];
+  out.push(outlets.length > 1 ? `Publicada por <b>${outlets.length} veículos</b>: ${esc(outlets.slice(0, 8).join(", "))}${outlets.length > 8 ? " e outros" : ""}.` : `Só <b>${esc(outlets[0])}</b> publicou até agora.`);
+  const regs = [...g.regions];
+  if (regs.length) out.push(`Fala de ${regs.map((r) => `${FLAGS[r] || "🌐"} ${REGIONS[r] || r} (peso ${Math.round(regionWeight(r) * 100)}%)`).join(", ")}.`);
+  else out.push(`Não cita nenhuma das suas regiões, por isso pesa menos (${Math.round(prefs.otherRegionWeight * 100)}%).`);
+  const tps = [...new Set(g.items.flatMap((i) => i.topics))];
+  const mine = tps.filter((k) => activeTopics().includes(k));
+  if (mine.length) out.push(`Tema que você acompanha: ${mine.map((k) => esc(TOPICS[k] || k)).join(", ")}.`);
+  else out.push(tps.length ? `Tema fora dos seus (${tps.map((k) => esc(TOPICS[k] || k)).join(", ")}), por isso pesa menos.` : "Sem tema identificado, por isso pesa menos.");
+  const hits = [...words(prefs.boost).filter((w) => hasTerm(t, w)), ...prefs.follows.filter((f) => hasTerm(t, f))];
+  if (hits.length) out.push(`Tem palavras que você pediu para subir: ${esc(hits.join(", "))}.`);
+  const sw = (prefs.sourceWeights[sourceKey(it)] || 0) + (prefs.learn.sources[sourceKey(it)] || 0);
+  if (sw > 0.05) out.push(`Você pediu mais de ${esc(sourceKey(it))}.`);
+  if (sw < -0.05) out.push(`Você pediu menos de ${esc(sourceKey(it))}, mas ela ainda pontuou o suficiente.`);
+  if (g.brSrc && g.brSrc < g.size) out.push(`Saiu em ${g.brSrc} veículo(s) brasileiro(s) e ${g.size - g.brSrc} estrangeiro(s).`);
+  out.push(`Publicada há ${timeAgo(it.date)}${Date.now() - g.newest < 3 * 36e5 ? ", ainda fresca" : ""}.`);
+  return out.map((x) => `<li>${x}</li>`).join("");
+}
+
 // ------------------------------------------------------------------ prévia
 function openPreview(id) {
   const g = byId.get(id); if (!g) return;
@@ -527,6 +559,7 @@ function openPreview(id) {
       <button type="button" class="btn" data-sheet="save">${isSaved(id) ? "★ Salva" : "☆ Salvar"}</button>
       <button type="button" class="btn" data-sheet="folder">📁 Pasta e nota</button>
       <button type="button" class="btn" data-sheet="listen">🔊 Ouvir</button></div>
+    <details class="why"><summary>Por que está aqui</summary><ul>${whyHtml(g)}</ul></details>
     ${g.items.length > 1 ? `<h3>Como cada região contou</h3><div class="cmp">${Object.entries(regions).map(([r, list]) => `<div class="rg"><b>${FLAGS[r] || "🌐"} ${REGIONS[r] || "Outras"}</b><div>${list.map((i) => `<a href="${esc(safeUrl(i.url) || "#")}" target="_blank" rel="noopener">${esc(titleOf(i))} <small>${esc(i.source)} ${toneBar(i.tone)}</small></a>`).join("")}</div></div>`).join("")}</div>
     <h3>Linha do tempo</h3><ol class="tl">${timeline.map((i) => `<li><time>${hhmm(i.date)} · ${esc(i.source)}</time><a href="${esc(safeUrl(i.url) || "#")}" target="_blank" rel="noopener">${esc(titleOf(i))}</a></li>`).join("")}</ol>` : '<p class="hint">Só este veículo publicou esta história até agora.</p>'}
     </div>`;
@@ -548,14 +581,19 @@ function markRead(id) {
 
 // ------------------------------------------------------------------ salvar e pastas
 function toggleSave(id) {
-  const i = saved.findIndex((s) => s.group[0].cluster === id);
-  if (i >= 0) { const [old] = saved.splice(i, 1); store.set("saved", saved); toast("Removida das salvas", () => { saved.push(old); store.set("saved", saved); render(); }); }
-  else { const g = byId.get(id); if (!g) return; saved.push({ group: g.items.slice(0, 12), folder: null, note: "", savedAt: Date.now() }); store.set("saved", saved); toast("Salva para ler depois"); }
+  const c = cid(id), i = saved.findIndex((s) => s.group[0].cluster === c);
+  if (i >= 0) {
+    const [old] = saved.splice(i, 1); markDeleted(c); store.set("saved", saved);
+    toast("Removida das salvas", () => { old.mod = Date.now(); saved.push(old); store.set("saved", saved); render(); });
+  } else {
+    const g = byId.get(id); if (!g) return;
+    saved.push({ group: g.items.slice(0, 12), folder: null, note: "", savedAt: Date.now(), mod: Date.now() }); store.set("saved", saved); toast("Salva para ler depois");
+  }
   render();
 }
 function openFolder(id) {
   if (!isSaved(id)) toggleSave(id);
-  const s = saved.find((x) => x.group[0].cluster === id);
+  const s = saved.find((x) => x.group[0].cluster === cid(id));
   $("#folderSel").innerHTML = '<option value="">Sem pasta</option>' + folders.map((f) => `<option ${s.folder === f ? "selected" : ""}>${esc(f)}</option>`).join("");
   $("#folderNew").value = ""; $("#folderNote").value = s.note || "";
   const dlg = $("#folderDlg");
@@ -563,7 +601,7 @@ function openFolder(id) {
     if (dlg.returnValue !== "ok") return;
     const nf = $("#folderNew").value.trim();
     if (nf && !folders.includes(nf)) { folders.push(nf); store.set("folders", folders); }
-    s.folder = nf || $("#folderSel").value || null; s.note = $("#folderNote").value.trim();
+    s.folder = nf || $("#folderSel").value || null; s.note = $("#folderNote").value.trim(); s.mod = Date.now();
     store.set("saved", saved); toast(s.folder ? `Guardada em ${s.folder}` : "Anotação salva"); render();
   };
   dlg.showModal();
@@ -740,6 +778,7 @@ function openSettings() {
   const L = prefs.learn, fav = Object.entries(L.sources).filter(([, v]) => v > 0).map(([k]) => k), less = Object.entries(L.sources).filter(([, v]) => v < 0).map(([k]) => k);
   $("#learnInfo").textContent = fav.length || less.length ? `Prefere: ${fav.join(", ") || "nada ainda"}. Menos: ${less.join(", ") || "nada ainda"}.` : "Use 👍 e 👎 no menu ⋯ das matérias para ensinar o ranking.";
   $("#learnReset").onclick = () => { prefs.learn = { sources: {}, topics: {} }; savePrefs(); $("#learnInfo").textContent = "Esqueci tudo o que tinha aprendido."; };
+  setupSync();
   $("#settings").showModal();
 }
 $("#settings").addEventListener("close", () => {
@@ -815,6 +854,81 @@ async function loadExtras() {
   try { events = (await getJSON("events.json")).events.sort((a, b) => a.date.localeCompare(b.date)); } catch {}
 }
 
+// ------------------------------------------------------------------ sincronização entre aparelhos (Gist secreto no seu GitHub)
+const SYNC_FILE = "radar-sync.json";
+let syncTimer = null;
+function markDeleted(c) { const d = store.get("savedDel", {}); d[c] = Date.now(); store.set("savedDel", d); }
+function scheduleSync() { if (!store.get("syncToken", "")) return; clearTimeout(syncTimer); syncTimer = setTimeout(syncNow, 3000); }
+async function gh(path, opt = {}) {
+  const r = await fetch("https://api.github.com" + path, { ...opt, cache: "no-store", headers: {
+    Authorization: `Bearer ${store.get("syncToken", "")}`, Accept: "application/vnd.github+json",
+    ...(opt.body ? { "Content-Type": "application/json" } : {}) } });
+  if (r.status === 401) throw new Error("a chave do GitHub é inválida ou venceu");
+  if (r.status === 403 || r.status === 404) throw new Error("a chave não tem permissão de Gist");
+  if (!r.ok) throw new Error(`o GitHub respondeu ${r.status}`);
+  return r.json();
+}
+const clock = (ms) => new Date(ms).toLocaleTimeString("pt-BR", { hour: "2-digit", minute: "2-digit" });
+function syncInfo(msg) { const e = $("#syncInfo"); if (e) e.textContent = msg; }
+function mergeRemote(remote, first) {
+  const del = { ...(remote.savedDel || {}) };
+  for (const [k, v] of Object.entries(store.get("savedDel", {}))) del[k] = Math.max(del[k] || 0, v);
+  const old = Date.now() - 90 * DAY;
+  for (const k of Object.keys(del)) if (del[k] < old) delete del[k];
+  const mod = (s) => s.mod || s.savedAt || 0, map = new Map();
+  for (const s of [...(remote.saved || []), ...saved]) { const k = s.group[0].cluster, o = map.get(k); if (!o || mod(s) > mod(o)) map.set(k, s); }
+  saved = [...map.values()].filter((s) => mod(s) > (del[s.group[0].cluster] || 0)).sort((a, b) => a.savedAt - b.savedAt);
+  folders = [...new Set([...(remote.folders || []), ...folders])];
+  // preferências: vale a mais recente; no primeiro aparelho conectado a um Gist que já existe, vale a do Gist
+  const localMod = +localStorage.getItem("prefsMod") || 0;
+  if (remote.prefs && (first || (remote.prefsMod || 0) > localMod)) {
+    prefs = { ...structuredClone(DEFAULTS), ...remote.prefs, onboarded: true };
+    localStorage.setItem("prefsMod", remote.prefsMod || Date.now());
+  }
+  syncing = true;
+  store.set("saved", saved); store.set("folders", folders); store.set("prefs", prefs); store.set("savedDel", del);
+  syncing = false;
+}
+async function syncNow(manual) {
+  if (!store.get("syncToken", "") || syncNow.busy) return;
+  syncNow.busy = true; clearTimeout(syncTimer);
+  try {
+    let id = store.get("syncGist", ""), first = !id, remote = null;
+    if (!id) { // procura o Gist de outro aparelho antes de criar um novo
+      for (let page = 1; page <= 3 && !id; page++) {
+        const list = await gh(`/gists?per_page=100&page=${page}`);
+        id = list.find((x) => x.files && x.files[SYNC_FILE])?.id || "";
+        if (list.length < 100) break;
+      }
+    }
+    if (id) {
+      const gist = await gh(`/gists/${id}`);
+      const f = gist.files[SYNC_FILE];
+      const txt = f.truncated ? await (await fetch(f.raw_url, { cache: "no-store" })).text() : f.content;
+      try { remote = JSON.parse(txt); } catch { remote = {}; }
+      mergeRemote(remote, first);
+    }
+    const body = JSON.stringify({ v: 1, saved, folders, prefs, prefsMod: +localStorage.getItem("prefsMod") || 0, savedDel: store.get("savedDel", {}), device: navigator.userAgent.slice(0, 80), at: new Date().toISOString() });
+    if (id) await gh(`/gists/${id}`, { method: "PATCH", body: JSON.stringify({ files: { [SYNC_FILE]: { content: body } } }) });
+    else id = (await gh("/gists", { method: "POST", body: JSON.stringify({ description: "Radar: notícias salvas e preferências", public: false, files: { [SYNC_FILE]: { content: body } } }) })).id;
+    store.set("syncGist", id); store.set("syncAt", Date.now());
+    syncInfo(`Sincronizado às ${clock(Date.now())}. ${saved.length} salvas.`);
+    if (remote) { applyLook(); chips(); render(); }
+    if (manual) toast("Sincronizado");
+  } catch (e) {
+    syncInfo(`Não deu para sincronizar: ${e.message}.`);
+    if (manual) toast("Falha ao sincronizar");
+  } finally { syncNow.busy = false; }
+}
+function setupSync() {
+  const tok = $("#syncToken"); if (!tok) return;
+  tok.value = store.get("syncToken", "");
+  const at = store.get("syncAt", 0);
+  syncInfo(tok.value ? (at ? `Última sincronização: ${new Date(at).toLocaleString("pt-BR", { dateStyle: "short", timeStyle: "short" })}.` : "Chave salva, ainda não sincronizado.") : "Desligado.");
+  $("#syncGo").onclick = () => { store.set("syncToken", tok.value.trim()); syncInfo("Sincronizando…"); syncNow(true); };
+  $("#syncOff").onclick = () => { localStorage.removeItem("syncToken"); localStorage.removeItem("syncGist"); tok.value = ""; syncInfo("Desligado. Suas salvas continuam neste aparelho."); };
+}
+
 // puxar para atualizar
 let pull = null;
 addEventListener("touchstart", (e) => { if (scrollY <= 0 && !e.target.closest(".top,.rail,dialog")) pull = { y: e.touches[0].clientY, d: 0 }; }, { passive: true });
@@ -830,7 +944,7 @@ addEventListener("touchend", async () => {
 // última visita: grava ao sair, para a próxima vez saber o que é novo
 const stamp = () => store.set("lastVisit", Date.now());
 addEventListener("pagehide", stamp);
-document.addEventListener("visibilitychange", () => { if (document.hidden) stamp(); else { load(); loadExtras(); } });
+document.addEventListener("visibilitychange", () => { if (document.hidden) stamp(); else { load(); loadExtras(); syncNow(); } });
 setInterval(() => { load(); loadExtras(); }, 5 * 60 * 1000);
 document.addEventListener("error", (e) => { if (e.target.tagName === "IMG") e.target.remove(); }, true);
 
@@ -838,3 +952,5 @@ if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js").catc
 applyLook(); chips();
 load().then(() => { if (!prefs.onboarded) onboarding(); });
 loadExtras();
+appReady = true;
+syncNow();

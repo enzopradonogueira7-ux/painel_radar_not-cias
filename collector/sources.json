@@ -455,19 +455,67 @@
    "region": "CN",
    "lang": "en",
    "topics": []
+  },
+  {
+   "name": "Reuters",
+   "url": "https://news.google.com/rss/search?hl=en-US&gl=US&ceid=US:en&q=site:reuters.com+when:1d",
+   "region": "GLOBAL",
+   "lang": "en",
+   "topics": [],
+   "gnews": "Reuters"
+  },
+  {
+   "name": "Reuters - Business",
+   "url": "https://news.google.com/rss/search?hl=en-US&gl=US&ceid=US:en&q=site:reuters.com/business+when:1d",
+   "region": "GLOBAL",
+   "lang": "en",
+   "topics": [
+    "economia",
+    "financas"
+   ],
+   "gnews": "Reuters"
+  },
+  {
+   "name": "Reuters - Markets",
+   "url": "https://news.google.com/rss/search?hl=en-US&gl=US&ceid=US:en&q=site:reuters.com/markets+when:1d",
+   "region": "GLOBAL",
+   "lang": "en",
+   "topics": [
+    "financas"
+   ],
+   "gnews": "Reuters"
+  },
+  {
+   "name": "AP",
+   "url": "https://news.google.com/rss/search?hl=en-US&gl=US&ceid=US:en&q=site:apnews.com+when:1d",
+   "region": "US",
+   "lang": "en",
+   "topics": [],
+   "gnews": "AP"
+  },
+  {
+   "name": "AP - Politics",
+   "url": "https://news.google.com/rss/search?hl=en-US&gl=US&ceid=US:en&q=site:apnews.com/article+politics+when:1d",
+   "region": "US",
+   "lang": "en",
+   "topics": [
+    "politica"
+   ],
+   "gnews": "AP"
+  },
+  {
+   "name": "AP - Business",
+   "url": "https://news.google.com/rss/search?hl=en-US&gl=US&ceid=US:en&q=site:apnews.com+business+when:1d",
+   "region": "US",
+   "lang": "en",
+   "topics": [
+    "economia",
+    "financas"
+   ],
+   "gnews": "AP"
   }
  ],
  "gdelt": [
-  {
-   "name": "Reuters (via GDELT)",
-   "query": "domain:reuters.com",
-   "region": "GLOBAL"
-  },
-  {
-   "name": "AP (via GDELT)",
-   "query": "domain:apnews.com",
-   "region": "GLOBAL"
-  },
   {
    "name": "GDELT - Brasil",
    "query": "(sourcecountry:brazil OR brazil OR brasil) (economy OR politics OR market OR government)",

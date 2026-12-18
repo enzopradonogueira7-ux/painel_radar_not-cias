@@ -1,5 +1,5 @@
 // Guarda o app para abrir offline. Dados (feed, mercado, agenda) vêm da rede primeiro e caem na cópia salva sem conexão.
-const CACHE = "radar-v2";
+const CACHE = "radar-v3";
 const SHELL = ["./", "index.html", "style.css", "app.js", "manifest.webmanifest", "icon.svg"];
 
 self.addEventListener("install", (e) => {

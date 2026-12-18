@@ -113,6 +113,13 @@
       <button type="button" id="learnReset">Esquecer o que aprendi</button>
     </section>
     <section>
+      <h3>Sincronizar entre aparelhos</h3>
+      <p class="hint">Suas salvas, pastas, notas e preferências ficam iguais no celular, tablet e computador, guardadas num Gist secreto do seu GitHub (grátis). Crie uma chave <a href="https://github.com/settings/tokens/new?scopes=gist&amp;description=Radar%20sync" target="_blank" rel="noopener">neste link</a> marcando só "gist", cole abaixo e repita em cada aparelho. A chave fica só neste aparelho.</p>
+      <input type="password" id="syncToken" placeholder="ghp_…" autocomplete="off" spellcheck="false">
+      <div class="row-btns"><button type="button" id="syncGo">Sincronizar agora</button> <button type="button" id="syncOff" class="ghost">Desligar</button></div>
+      <p class="hint" id="syncInfo">Desligado.</p>
+    </section>
+    <section>
       <h3>Alertas no celular</h3>
       <p class="hint" id="alertInfo">Os alertas chegam pelo app gratuito ntfy (Android e iPhone). Peça ao Claude para ligar e ele configura o canal e os assuntos.</p>
     </section>
