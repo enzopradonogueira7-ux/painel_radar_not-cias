@@ -64,3 +64,5 @@
 @media (prefers-color-scheme:dark){:root:not([data-theme=light]) .choke div{background:var(--sun);box-shadow:0 0 0 2px var(--sun);border-color:#0b1433}}
 .legend-note{font-size:.78rem;color:var(--mut);margin:4px 0 0}
 @media (max-width:759px){.mtoast{top:118px;bottom:auto}.mtop .brand img{display:none}}
+.leaflet-tile-pane{filter:saturate(.45) brightness(1.03)}
+.dark-tiles .leaflet-tile-pane{filter:invert(1) hue-rotate(180deg) brightness(.9) contrast(.9) saturate(.6)}

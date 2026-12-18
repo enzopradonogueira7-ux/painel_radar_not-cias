@@ -41,14 +41,14 @@ const map = L.map("map", { worldCopyJump: true, minZoom: 1, maxZoom: 12, zoomCon
   .setView(mp.view?.c || [25, 15], mp.view?.z || (innerWidth < 760 ? 2 : 3));
 map.on("moveend", () => { mp.view = { c: [map.getCenter().lat, map.getCenter().lng], z: map.getZoom() }; saveMp(); });
 let baseLayer;
+// Mapa de fundo: OpenStreetMap (grátis, sem chave). O CARTO passou a exigir chave e marca "API key required".
+// No tema escuro as mesmas imagens são invertidas por CSS.
 function setBase() {
-  if (baseLayer) map.removeLayer(baseLayer);
-  const style = isDark() ? "dark_all" : "light_all";
-  baseLayer = L.tileLayer(`https://{s}.basemaps.cartocdn.com/${style}/{z}/{x}/{y}{r}.png`, {
-    subdomains: "abcd", maxZoom: 19,
-    attribution: '© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> © <a href="https://carto.com/attributions">CARTO</a>',
+  if (!baseLayer) baseLayer = L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
+    maxZoom: 19,
+    attribution: '© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>',
   }).addTo(map);
-  baseLayer.bringToBack();
+  map.getContainer().classList.toggle("dark-tiles", isDark());
 }
 applyTheme(); setBase();
 map.createPane("countries").style.zIndex = 350;
