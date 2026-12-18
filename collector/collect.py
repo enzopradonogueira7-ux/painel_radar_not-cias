@@ -36,7 +36,7 @@ ROOT = Path(__file__).resolve().parent.parent
 SOURCES = ROOT / "collector" / "sources.json"
 OUT = ROOT / "docs" / "data" / "feed.json"
 KEEP_HOURS = 48
-MAX_ITEMS = 1500
+MAX_ITEMS = 2000
 DEADLINE = 180  # segundos para todas as fontes responderem
 UA = "Mozilla/5.0 (compatible; PersonalNewsFeed/1.0)"
 NOW = datetime.now(timezone.utc)
@@ -276,7 +276,7 @@ def collect_rss(src: dict) -> list[dict]:
         if src.get("gnews"):
             # Google News: titulo vem com " - Reuters" no fim e o resumo e so a lista de links
             head, _, tail = it["title"].rpartition(" - ")
-            if head and tail.strip().lower() != src["gnews"].lower():
+            if head and not tail.strip().lower().startswith(src["gnews"].lower()):  # "Reuters", "AP News"
                 continue  # outro veiculo que o Google misturou na busca
             it["title"], it["summary"], it["image"] = head or it["title"], "", None
         items.append({**it, "source": src["name"], "srcRegion": src["region"], "lang": src["lang"],

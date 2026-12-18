@@ -469,10 +469,7 @@
    "url": "https://news.google.com/rss/search?hl=en-US&gl=US&ceid=US:en&q=site:reuters.com/business+when:1d",
    "region": "GLOBAL",
    "lang": "en",
-   "topics": [
-    "economia",
-    "financas"
-   ],
+   "topics": [],
    "gnews": "Reuters"
   },
   {
@@ -480,9 +477,7 @@
    "url": "https://news.google.com/rss/search?hl=en-US&gl=US&ceid=US:en&q=site:reuters.com/markets+when:1d",
    "region": "GLOBAL",
    "lang": "en",
-   "topics": [
-    "financas"
-   ],
+   "topics": [],
    "gnews": "Reuters"
   },
   {
@@ -498,9 +493,7 @@
    "url": "https://news.google.com/rss/search?hl=en-US&gl=US&ceid=US:en&q=site:apnews.com/article+politics+when:1d",
    "region": "US",
    "lang": "en",
-   "topics": [
-    "politica"
-   ],
+   "topics": [],
    "gnews": "AP"
   },
   {
@@ -508,10 +501,7 @@
    "url": "https://news.google.com/rss/search?hl=en-US&gl=US&ceid=US:en&q=site:apnews.com+business+when:1d",
    "region": "US",
    "lang": "en",
-   "topics": [
-    "economia",
-    "financas"
-   ],
+   "topics": [],
    "gnews": "AP"
   }
  ],
