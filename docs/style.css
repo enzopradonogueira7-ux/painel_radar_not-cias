@@ -274,3 +274,16 @@ body.compact .card{grid-template-columns:minmax(0,1fr) auto}
 .why ul{margin:8px 0 2px;padding-left:18px;display:grid;gap:4px;font-size:.92em}
 #syncToken{width:100%;box-sizing:border-box;margin:6px 0}
 .row-btns{display:flex;gap:8px;flex-wrap:wrap}
+
+/* Top 10: a nº 1 vira destaque, com foto grande e título por cima */
+.top10 li.feat{display:block;position:relative;padding:0;margin:4px 0 8px;border-radius:14px;overflow:hidden;background:var(--chip);min-height:150px}
+.top10 li.feat img{display:block;width:100%;height:auto;aspect-ratio:16/10;max-height:300px;border-radius:0}
+.top10 li.feat>div{position:absolute;inset:auto 0 0 0;padding:44px 14px 12px;background:linear-gradient(transparent,rgba(5,10,30,.62) 35%,rgba(5,10,30,.9));color:#fff}
+.top10 li.feat b{font:700 1.3rem/1.22 "Red Hat Display",sans-serif;text-shadow:0 1px 3px rgba(0,0,0,.5)}
+.top10 li.feat small{color:rgba(255,255,255,.85);font-size:.82rem}
+.top10 li.feat::before{position:absolute;top:10px;left:10px;z-index:1;width:2.1rem;height:2.1rem;line-height:2.1rem;border-radius:50%;background:var(--red);color:#fff;font-size:1.1rem;box-shadow:0 2px 6px rgba(0,0,0,.35)}
+.top10 li.feat.noimg{min-height:0;padding:14px 14px 14px 56px}
+.top10 li.feat.noimg>div{position:static;padding:0;background:none;color:var(--ink)}
+.top10 li.feat.noimg b{text-shadow:none}
+.top10 li.feat.noimg small{color:var(--mut)}
+.top10 li.feat.noimg::before{top:50%;transform:translateY(-50%)}

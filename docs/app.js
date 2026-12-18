@@ -337,8 +337,10 @@ function reach(g) {
   return g.size * (1 + 0.25 * Math.max(0, g.regions.size - 1)) * Math.exp(-h / 18);
 }
 function top10(list, tag = "") {
-  return `<ol class="top10">${list.map((g) => {
+  return `<ol class="top10">${list.map((g, i) => {
     const img = safeUrl(g.lead.image);
+    if (i === 0) // destaque: foto grande com o título por cima
+      return `<li data-g="${esc(tag + g.id)}" class="feat ${img ? "" : "noimg"}">${img ? `<img src="${esc(img)}" alt="" referrerpolicy="no-referrer">` : ""}<div><b>${esc(titleOf(g.lead))}</b><small>${g.size > 1 ? `${g.size} veículos · ` : ""}${esc(g.lead.source)} · ${timeAgo(g.lead.date)}</small></div></li>`;
     return `<li data-g="${esc(tag + g.id)}" class="${img ? "" : "noimg"}"><div><b>${esc(titleOf(g.lead))}</b><small>${g.size > 1 ? `${g.size} veículos · ` : ""}${esc(g.lead.source)} · ${timeAgo(g.lead.date)}</small></div>${img ? `<img src="${esc(img)}" alt="" loading="lazy" referrerpolicy="no-referrer">` : ""}</li>`;
   }).join("") || '<p class="hint">Ainda sem histórias nas últimas 24 horas.</p>'}</ol>`;
 }
