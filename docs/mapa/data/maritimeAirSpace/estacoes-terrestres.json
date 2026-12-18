@@ -1,0 +1,63 @@
+{
+ "schema": 1,
+ "layer": "estacoes-terrestres",
+ "updated": "2026-12-18",
+ "note": "Provisório; completo na Fase 4.",
+ "sources": [
+  {
+   "name": "Lista base curada de fontes abertas (Fase 1 do Radar)",
+   "checked": "2026-06"
+  }
+ ],
+ "items": [
+  {
+   "id": "us-pituffik-ex-thule",
+   "name": "Pituffik (ex-Thule)",
+   "description": "Alerta de mísseis e vigilância espacial no Ártico.",
+   "countries": [
+    "GRL",
+    "USA"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Lista base curada de fontes abertas (Fase 1 do Radar)",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    -68.703,
+    76.531
+   ],
+   "positionAccuracy": "aproximada",
+   "operator": "USA",
+   "country": "GRL",
+   "kind": "radar-alerta"
+  },
+  {
+   "id": "au-pine-gap",
+   "name": "Pine Gap",
+   "description": "Estação conjunta Austrália-EUA de inteligência por satélite.",
+   "countries": [
+    "AUS"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Lista base curada de fontes abertas (Fase 1 do Radar)",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    133.737,
+    -23.799
+   ],
+   "positionAccuracy": "aproximada",
+   "operator": "AUS",
+   "country": "AUS",
+   "kind": "sigint"
+  }
+ ]
+}

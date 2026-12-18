@@ -1,0 +1,997 @@
+{
+ "schema": 1,
+ "layer": "bases-aereas",
+ "updated": "2026-12-18",
+ "note": "Lista provisória migrada do mapa anterior; a lista completa com os ativos de cada base entra na Fase 3.",
+ "sources": [
+  {
+   "name": "Lista base curada de fontes abertas (Fase 1 do Radar)",
+   "checked": "2026-06"
+  }
+ ],
+ "items": [
+  {
+   "id": "us-ramstein-forca-aerea",
+   "name": "Ramstein (Força Aérea)",
+   "description": "Maior base aérea dos EUA na Europa; centro logístico da OTAN.",
+   "countries": [
+    "DEU",
+    "USA"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Lista base curada de fontes abertas (Fase 1 do Radar)",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    7.6,
+    49.437
+   ],
+   "positionAccuracy": "aproximada",
+   "type": "aerea",
+   "subtypes": [
+    "base-cacas"
+   ],
+   "operator": "USA",
+   "host": "DEU",
+   "forward": true,
+   "status": "ativa",
+   "assets": []
+  },
+  {
+   "id": "us-aviano",
+   "name": "Aviano",
+   "description": "Caças F-16; armas nucleares da OTAN segundo fontes abertas.",
+   "countries": [
+    "ITA",
+    "USA"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Lista base curada de fontes abertas (Fase 1 do Radar)",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    12.596,
+    46.031
+   ],
+   "positionAccuracy": "aproximada",
+   "type": "aerea",
+   "subtypes": [
+    "base-cacas"
+   ],
+   "operator": "USA",
+   "host": "ITA",
+   "forward": true,
+   "status": "ativa",
+   "assets": []
+  },
+  {
+   "id": "us-raf-lakenheath",
+   "name": "RAF Lakenheath",
+   "description": "Caças F-35 e F-15 dos EUA.",
+   "countries": [
+    "GBR",
+    "USA"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Lista base curada de fontes abertas (Fase 1 do Radar)",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    0.561,
+    52.409
+   ],
+   "positionAccuracy": "aproximada",
+   "type": "aerea",
+   "subtypes": [
+    "base-cacas"
+   ],
+   "operator": "USA",
+   "host": "GBR",
+   "forward": true,
+   "status": "ativa",
+   "assets": []
+  },
+  {
+   "id": "us-raf-mildenhall",
+   "name": "RAF Mildenhall",
+   "description": "Aviões-tanque e operações especiais.",
+   "countries": [
+    "GBR",
+    "USA"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Lista base curada de fontes abertas (Fase 1 do Radar)",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    0.486,
+    52.362
+   ],
+   "positionAccuracy": "aproximada",
+   "type": "aerea",
+   "subtypes": [
+    "base-cacas"
+   ],
+   "operator": "USA",
+   "host": "GBR",
+   "forward": true,
+   "status": "ativa",
+   "assets": []
+  },
+  {
+   "id": "us-incirlik",
+   "name": "Incirlik",
+   "description": "Base turca usada pelos EUA e pela OTAN.",
+   "countries": [
+    "TUR",
+    "USA"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Lista base curada de fontes abertas (Fase 1 do Radar)",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    35.426,
+    37.002
+   ],
+   "positionAccuracy": "aproximada",
+   "type": "aerea",
+   "subtypes": [
+    "base-cacas"
+   ],
+   "operator": "USA",
+   "host": "TUR",
+   "forward": true,
+   "status": "ativa",
+   "assets": []
+  },
+  {
+   "id": "us-mihail-kogalniceanu",
+   "name": "Mihail Kogălniceanu",
+   "description": "Flanco leste da OTAN, perto do Mar Negro.",
+   "countries": [
+    "ROU",
+    "USA"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Lista base curada de fontes abertas (Fase 1 do Radar)",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    28.488,
+    44.362
+   ],
+   "positionAccuracy": "aproximada",
+   "type": "aerea",
+   "subtypes": [
+    "base-cacas"
+   ],
+   "operator": "USA",
+   "host": "ROU",
+   "forward": true,
+   "status": "ativa",
+   "assets": []
+  },
+  {
+   "id": "nato-keflavik",
+   "name": "Keflavík",
+   "description": "Patrulha antissubmarino na passagem GIUK.",
+   "countries": [
+    "ISL",
+    "NATO"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Lista base curada de fontes abertas (Fase 1 do Radar)",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    -22.605,
+    63.985
+   ],
+   "positionAccuracy": "aproximada",
+   "type": "aerea",
+   "subtypes": [
+    "base-cacas"
+   ],
+   "operator": "NATO",
+   "host": "ISL",
+   "forward": false,
+   "status": "ativa",
+   "assets": []
+  },
+  {
+   "id": "us-al-udeid",
+   "name": "Al Udeid",
+   "description": "Maior base dos EUA no Oriente Médio; comando aéreo do CENTCOM.",
+   "countries": [
+    "QAT",
+    "USA"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Lista base curada de fontes abertas (Fase 1 do Radar)",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    51.315,
+    25.117
+   ],
+   "positionAccuracy": "aproximada",
+   "type": "aerea",
+   "subtypes": [
+    "base-cacas"
+   ],
+   "operator": "USA",
+   "host": "QAT",
+   "forward": true,
+   "status": "ativa",
+   "assets": []
+  },
+  {
+   "id": "us-al-dhafra",
+   "name": "Al Dhafra",
+   "description": "Aviões de vigilância, tanques e caças.",
+   "countries": [
+    "ARE",
+    "USA"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Lista base curada de fontes abertas (Fase 1 do Radar)",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    54.547,
+    24.248
+   ],
+   "positionAccuracy": "aproximada",
+   "type": "aerea",
+   "subtypes": [
+    "base-cacas"
+   ],
+   "operator": "USA",
+   "host": "ARE",
+   "forward": true,
+   "status": "ativa",
+   "assets": []
+  },
+  {
+   "id": "us-prince-sultan",
+   "name": "Prince Sultan",
+   "description": "Presença aérea dos EUA reforçada desde 2019.",
+   "countries": [
+    "SAU",
+    "USA"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Lista base curada de fontes abertas (Fase 1 do Radar)",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    47.58,
+    24.062
+   ],
+   "positionAccuracy": "aproximada",
+   "type": "aerea",
+   "subtypes": [
+    "base-cacas"
+   ],
+   "operator": "USA",
+   "host": "SAU",
+   "forward": true,
+   "status": "ativa",
+   "assets": []
+  },
+  {
+   "id": "us-erbil",
+   "name": "Erbil",
+   "description": "Coalizão contra o Estado Islâmico; presença em redução.",
+   "countries": [
+    "IRQ",
+    "USA"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Lista base curada de fontes abertas (Fase 1 do Radar)",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    43.963,
+    36.237
+   ],
+   "positionAccuracy": "aproximada",
+   "type": "aerea",
+   "subtypes": [
+    "base-cacas"
+   ],
+   "operator": "USA",
+   "host": "IRQ",
+   "forward": true,
+   "status": "ativa",
+   "assets": []
+  },
+  {
+   "id": "us-kadena",
+   "name": "Kadena",
+   "description": "Maior base aérea dos EUA no Pacífico, perto de Taiwan.",
+   "countries": [
+    "JPN",
+    "USA"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Lista base curada de fontes abertas (Fase 1 do Radar)",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    127.768,
+    26.356
+   ],
+   "positionAccuracy": "aproximada",
+   "type": "aerea",
+   "subtypes": [
+    "base-cacas"
+   ],
+   "operator": "USA",
+   "host": "JPN",
+   "forward": true,
+   "status": "ativa",
+   "assets": []
+  },
+  {
+   "id": "us-misawa",
+   "name": "Misawa",
+   "description": "Caças e inteligência de sinais no norte do Pacífico.",
+   "countries": [
+    "JPN",
+    "USA"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Lista base curada de fontes abertas (Fase 1 do Radar)",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    141.368,
+    40.703
+   ],
+   "positionAccuracy": "aproximada",
+   "type": "aerea",
+   "subtypes": [
+    "base-cacas"
+   ],
+   "operator": "USA",
+   "host": "JPN",
+   "forward": true,
+   "status": "ativa",
+   "assets": []
+  },
+  {
+   "id": "us-osan",
+   "name": "Osan",
+   "description": "Força Aérea dos EUA perto da zona desmilitarizada.",
+   "countries": [
+    "KOR",
+    "USA"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Lista base curada de fontes abertas (Fase 1 do Radar)",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    127.03,
+    37.09
+   ],
+   "positionAccuracy": "aproximada",
+   "type": "aerea",
+   "subtypes": [
+    "base-cacas"
+   ],
+   "operator": "USA",
+   "host": "KOR",
+   "forward": true,
+   "status": "ativa",
+   "assets": []
+  },
+  {
+   "id": "us-andersen",
+   "name": "Andersen",
+   "description": "Bombardeiros no Pacífico ocidental.",
+   "countries": [
+    "GUM",
+    "USA"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Lista base curada de fontes abertas (Fase 1 do Radar)",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    144.93,
+    13.584
+   ],
+   "positionAccuracy": "aproximada",
+   "type": "aerea",
+   "subtypes": [
+    "base-cacas"
+   ],
+   "operator": "USA",
+   "host": "GUM",
+   "forward": true,
+   "status": "ativa",
+   "assets": []
+  },
+  {
+   "id": "us-soto-cano",
+   "name": "Soto Cano",
+   "description": "Força-tarefa dos EUA na América Central.",
+   "countries": [
+    "HND",
+    "USA"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Lista base curada de fontes abertas (Fase 1 do Radar)",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    -87.621,
+    14.382
+   ],
+   "positionAccuracy": "aproximada",
+   "type": "aerea",
+   "subtypes": [
+    "base-cacas"
+   ],
+   "operator": "USA",
+   "host": "HND",
+   "forward": true,
+   "status": "ativa",
+   "assets": []
+  },
+  {
+   "id": "ru-olenya",
+   "name": "Olenya",
+   "description": "Bombardeiros estratégicos no Ártico.",
+   "countries": [
+    "RUS"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Lista base curada de fontes abertas (Fase 1 do Radar)",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    33.46,
+    68.15
+   ],
+   "positionAccuracy": "aproximada",
+   "type": "aerea",
+   "subtypes": [
+    "base-cacas"
+   ],
+   "operator": "RUS",
+   "host": "RUS",
+   "forward": false,
+   "status": "ativa",
+   "assets": []
+  },
+  {
+   "id": "ru-engels-2",
+   "name": "Engels-2",
+   "description": "Bombardeiros estratégicos Tu-95 e Tu-160.",
+   "countries": [
+    "RUS"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Lista base curada de fontes abertas (Fase 1 do Radar)",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    46.2,
+    51.48
+   ],
+   "positionAccuracy": "aproximada",
+   "type": "aerea",
+   "subtypes": [
+    "base-cacas"
+   ],
+   "operator": "RUS",
+   "host": "RUS",
+   "forward": false,
+   "status": "ativa",
+   "assets": []
+  },
+  {
+   "id": "ru-hmeimim",
+   "name": "Hmeimim",
+   "description": "Situação incerta desde a queda de Assad (dez/2024).",
+   "countries": [
+    "RUS",
+    "SYR"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Lista base curada de fontes abertas (Fase 1 do Radar)",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    35.95,
+    35.4
+   ],
+   "positionAccuracy": "aproximada",
+   "type": "aerea",
+   "subtypes": [
+    "base-cacas"
+   ],
+   "operator": "RUS",
+   "host": "SYR",
+   "forward": true,
+   "status": "incerta",
+   "assets": []
+  },
+  {
+   "id": "ru-kant",
+   "name": "Kant",
+   "description": "Base aérea da OTSC.",
+   "countries": [
+    "KGZ",
+    "RUS"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Lista base curada de fontes abertas (Fase 1 do Radar)",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    74.85,
+    42.85
+   ],
+   "positionAccuracy": "aproximada",
+   "type": "aerea",
+   "subtypes": [
+    "base-cacas"
+   ],
+   "operator": "RUS",
+   "host": "KGZ",
+   "forward": true,
+   "status": "ativa",
+   "assets": []
+  },
+  {
+   "id": "ru-al-jufra",
+   "name": "Al Jufra",
+   "description": "Presença russa relatada (antigo Grupo Wagner / Africa Corps).",
+   "countries": [
+    "LBY",
+    "RUS"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Lista base curada de fontes abertas (Fase 1 do Radar)",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    16.0,
+    29.198
+   ],
+   "positionAccuracy": "aproximada",
+   "type": "aerea",
+   "subtypes": [
+    "base-cacas"
+   ],
+   "operator": "RUS",
+   "host": "LBY",
+   "forward": true,
+   "status": "ativa",
+   "assets": []
+  },
+  {
+   "id": "cn-recife-fiery-cross",
+   "name": "Recife Fiery Cross",
+   "description": "Pista e radares em ilha artificial disputada.",
+   "countries": [
+    "CHN"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Lista base curada de fontes abertas (Fase 1 do Radar)",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    112.89,
+    9.55
+   ],
+   "positionAccuracy": "aproximada",
+   "type": "aerea",
+   "subtypes": [
+    "base-cacas"
+   ],
+   "operator": "CHN",
+   "host": "CHN",
+   "forward": false,
+   "status": "ativa",
+   "assets": []
+  },
+  {
+   "id": "cn-recife-subi",
+   "name": "Recife Subi",
+   "description": "Ilha artificial militarizada.",
+   "countries": [
+    "CHN"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Lista base curada de fontes abertas (Fase 1 do Radar)",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    114.08,
+    10.92
+   ],
+   "positionAccuracy": "aproximada",
+   "type": "aerea",
+   "subtypes": [
+    "base-cacas"
+   ],
+   "operator": "CHN",
+   "host": "CHN",
+   "forward": false,
+   "status": "ativa",
+   "assets": []
+  },
+  {
+   "id": "cn-recife-mischief",
+   "name": "Recife Mischief",
+   "description": "Reivindicado pelas Filipinas; decisão de Haia (2016).",
+   "countries": [
+    "CHN"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Lista base curada de fontes abertas (Fase 1 do Radar)",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    115.53,
+    9.9
+   ],
+   "positionAccuracy": "aproximada",
+   "type": "aerea",
+   "subtypes": [
+    "base-cacas"
+   ],
+   "operator": "CHN",
+   "host": "CHN",
+   "forward": false,
+   "status": "ativa",
+   "assets": []
+  },
+  {
+   "id": "cn-ilha-woody",
+   "name": "Ilha Woody",
+   "description": "Mísseis antiaéreos e pista nas Paracel.",
+   "countries": [
+    "CHN"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Lista base curada de fontes abertas (Fase 1 do Radar)",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    112.34,
+    16.83
+   ],
+   "positionAccuracy": "aproximada",
+   "type": "aerea",
+   "subtypes": [
+    "base-cacas"
+   ],
+   "operator": "CHN",
+   "host": "CHN",
+   "forward": false,
+   "status": "ativa",
+   "assets": []
+  },
+  {
+   "id": "uk-akrotiri",
+   "name": "Akrotiri",
+   "description": "Operações britânicas no Oriente Médio.",
+   "countries": [
+    "CYP",
+    "GBR"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Lista base curada de fontes abertas (Fase 1 do Radar)",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    32.988,
+    34.59
+   ],
+   "positionAccuracy": "aproximada",
+   "type": "aerea",
+   "subtypes": [
+    "base-cacas"
+   ],
+   "operator": "GBR",
+   "host": "CYP",
+   "forward": true,
+   "status": "ativa",
+   "assets": []
+  },
+  {
+   "id": "uk-mount-pleasant",
+   "name": "Mount Pleasant",
+   "description": "Território disputado com a Argentina.",
+   "countries": [
+    "FLK",
+    "GBR"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Lista base curada de fontes abertas (Fase 1 do Radar)",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    -58.447,
+    -51.823
+   ],
+   "positionAccuracy": "aproximada",
+   "type": "aerea",
+   "subtypes": [
+    "base-cacas"
+   ],
+   "operator": "GBR",
+   "host": "FLK",
+   "forward": true,
+   "status": "ativa",
+   "assets": []
+  },
+  {
+   "id": "uk-ilha-de-ascensao",
+   "name": "Ilha de Ascensão",
+   "description": "Ponto de apoio no meio do Atlântico Sul.",
+   "countries": [
+    "GBR",
+    "SHN"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Lista base curada de fontes abertas (Fase 1 do Radar)",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    -14.39,
+    -7.97
+   ],
+   "positionAccuracy": "aproximada",
+   "type": "aerea",
+   "subtypes": [
+    "base-cacas"
+   ],
+   "operator": "GBR",
+   "host": "SHN",
+   "forward": true,
+   "status": "ativa",
+   "assets": []
+  },
+  {
+   "id": "in-agalega",
+   "name": "Agaléga",
+   "description": "Pista e cais construídos pela Índia no Oceano Índico.",
+   "countries": [
+    "IND",
+    "MUS"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Lista base curada de fontes abertas (Fase 1 do Radar)",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    56.65,
+    -10.43
+   ],
+   "positionAccuracy": "aproximada",
+   "type": "aerea",
+   "subtypes": [
+    "base-cacas"
+   ],
+   "operator": "IND",
+   "host": "MUS",
+   "forward": true,
+   "status": "ativa",
+   "assets": []
+  },
+  {
+   "id": "il-nevatim",
+   "name": "Nevatim",
+   "description": "Caças F-35I israelenses.",
+   "countries": [
+    "ISR"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Lista base curada de fontes abertas (Fase 1 do Radar)",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    35.01,
+    31.21
+   ],
+   "positionAccuracy": "aproximada",
+   "type": "aerea",
+   "subtypes": [
+    "base-cacas"
+   ],
+   "operator": "ISR",
+   "host": "ISR",
+   "forward": false,
+   "status": "ativa",
+   "assets": []
+  },
+  {
+   "id": "tw-hualien-chiashan",
+   "name": "Hualien (Chiashan)",
+   "description": "Hangares escavados na montanha, costa leste.",
+   "countries": [
+    "TWN"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Lista base curada de fontes abertas (Fase 1 do Radar)",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    121.62,
+    24.02
+   ],
+   "positionAccuracy": "aproximada",
+   "type": "aerea",
+   "subtypes": [
+    "base-cacas"
+   ],
+   "operator": "TWN",
+   "host": "TWN",
+   "forward": false,
+   "status": "ativa",
+   "assets": []
+  },
+  {
+   "id": "br-base-aerea-de-anapolis",
+   "name": "Base Aérea de Anápolis",
+   "description": "Caças Gripen da FAB.",
+   "countries": [
+    "BRA"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Lista base curada de fontes abertas (Fase 1 do Radar)",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    -48.96,
+    -16.23
+   ],
+   "positionAccuracy": "aproximada",
+   "type": "aerea",
+   "subtypes": [
+    "base-cacas"
+   ],
+   "operator": "BRA",
+   "host": "BRA",
+   "forward": false,
+   "status": "ativa",
+   "assets": []
+  }
+ ]
+}

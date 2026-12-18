@@ -1,0 +1,526 @@
+{
+ "schema": 1,
+ "layer": "chokepoints",
+ "updated": "2026-12-18",
+ "note": "Contagem de navios atualizada de hora em hora pelo robô (Open Waters AIS).",
+ "sources": [
+  {
+   "name": "Lista base curada de fontes abertas (Fase 1 do Radar)",
+   "checked": "2026-06"
+  }
+ ],
+ "items": [
+  {
+   "id": "ormuz",
+   "name": "Estreito de Ormuz",
+   "description": "Cerca de 1/5 do petróleo consumido no mundo passa aqui. Fechamento mexe com o preço do barril na hora.",
+   "countries": [
+    "IRN",
+    "OMN"
+   ],
+   "confidence": "confirmado",
+   "sources": [
+    {
+     "name": "Lista base curada de fontes abertas (Fase 1 do Radar)",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "keywords": [
+    "hormuz",
+    "ormuz",
+    "strait of hormuz"
+   ],
+   "position": [
+    56.25,
+    26.56
+   ],
+   "kind": "estreito",
+   "controlledBy": [
+    "IRN",
+    "OMN"
+   ],
+   "aisBBox": [
+    54.5,
+    25.0,
+    58.0,
+    27.5
+   ]
+  },
+  {
+   "id": "mandeb",
+   "name": "Bab el-Mandeb / Mar Vermelho",
+   "description": "Liga o Mar Vermelho ao Golfo de Áden. Ataques houthis desde 2023 desviaram navios para o Cabo da Boa Esperança.",
+   "countries": [
+    "YEM",
+    "DJI",
+    "ERI"
+   ],
+   "confidence": "confirmado",
+   "sources": [
+    {
+     "name": "Lista base curada de fontes abertas (Fase 1 do Radar)",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "keywords": [
+    "red sea",
+    "mar vermelho",
+    "houthi",
+    "houthis",
+    "bab el-mandeb",
+    "aden"
+   ],
+   "position": [
+    43.33,
+    12.58
+   ],
+   "kind": "estreito",
+   "controlledBy": [
+    "YEM",
+    "DJI",
+    "ERI"
+   ],
+   "aisBBox": [
+    42.5,
+    11.5,
+    44.5,
+    14.5
+   ]
+  },
+  {
+   "id": "suez",
+   "name": "Canal de Suez",
+   "description": "Cerca de 12% do comércio mundial em tempos normais. Receita importante para o Egito.",
+   "countries": [
+    "EGY"
+   ],
+   "confidence": "confirmado",
+   "sources": [
+    {
+     "name": "Lista base curada de fontes abertas (Fase 1 do Radar)",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "keywords": [
+    "suez"
+   ],
+   "position": [
+    32.33,
+    30.6
+   ],
+   "kind": "canal",
+   "controlledBy": [
+    "EGY"
+   ],
+   "aisBBox": [
+    32.0,
+    29.5,
+    33.0,
+    31.6
+   ]
+  },
+  {
+   "id": "malaca",
+   "name": "Estreito de Malaca e Singapura",
+   "description": "Rota mais curta entre o Índico e o Pacífico; passa a maior parte do petróleo importado pela China, Japão e Coreia.",
+   "countries": [
+    "MYS",
+    "IDN",
+    "SGP"
+   ],
+   "confidence": "confirmado",
+   "sources": [
+    {
+     "name": "Lista base curada de fontes abertas (Fase 1 do Radar)",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "keywords": [
+    "malacca",
+    "malaca",
+    "singapore strait"
+   ],
+   "position": [
+    101.5,
+    2.5
+   ],
+   "kind": "estreito",
+   "controlledBy": [
+    "MYS",
+    "IDN",
+    "SGP"
+   ],
+   "aisBBox": [
+    100.0,
+    0.8,
+    104.5,
+    4.5
+   ]
+  },
+  {
+   "id": "panama",
+   "name": "Canal do Panamá",
+   "description": "Liga Atlântico e Pacífico; secas recentes limitaram as passagens. Alvo de pressão dos EUA desde 2025.",
+   "countries": [
+    "PAN"
+   ],
+   "confidence": "confirmado",
+   "sources": [
+    {
+     "name": "Lista base curada de fontes abertas (Fase 1 do Radar)",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "keywords": [
+    "panama canal",
+    "canal do panamá",
+    "canal do panama"
+   ],
+   "position": [
+    -79.68,
+    9.08
+   ],
+   "kind": "canal",
+   "controlledBy": [
+    "PAN"
+   ],
+   "aisBBox": [
+    -80.2,
+    8.5,
+    -79.2,
+    9.6
+   ]
+  },
+  {
+   "id": "bosforo",
+   "name": "Bósforo e Dardanelos",
+   "description": "Única saída do Mar Negro. A Turquia controla a passagem de navios de guerra (Convenção de Montreux).",
+   "countries": [
+    "TUR"
+   ],
+   "confidence": "confirmado",
+   "sources": [
+    {
+     "name": "Lista base curada de fontes abertas (Fase 1 do Radar)",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "keywords": [
+    "bosphorus",
+    "bósforo",
+    "dardanelles",
+    "montreux"
+   ],
+   "position": [
+    29.05,
+    41.12
+   ],
+   "kind": "estreito",
+   "controlledBy": [
+    "TUR"
+   ],
+   "aisBBox": [
+    26.0,
+    40.0,
+    29.4,
+    41.4
+   ]
+  },
+  {
+   "id": "gibraltar",
+   "name": "Estreito de Gibraltar",
+   "description": "Porta do Mediterrâneo para o Atlântico.",
+   "countries": [
+    "ESP",
+    "MAR",
+    "GBR"
+   ],
+   "confidence": "confirmado",
+   "sources": [
+    {
+     "name": "Lista base curada de fontes abertas (Fase 1 do Radar)",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "keywords": [
+    "gibraltar"
+   ],
+   "position": [
+    -5.6,
+    35.95
+   ],
+   "kind": "estreito",
+   "controlledBy": [
+    "ESP",
+    "MAR",
+    "GBR"
+   ],
+   "aisBBox": [
+    -6.3,
+    35.6,
+    -4.9,
+    36.3
+   ]
+  },
+  {
+   "id": "taiwan",
+   "name": "Estreito de Taiwan",
+   "description": "Maior risco de conflito entre China e EUA. Passa grande parte dos chips e do comércio da Ásia.",
+   "countries": [
+    "CHN",
+    "TWN"
+   ],
+   "confidence": "confirmado",
+   "sources": [
+    {
+     "name": "Lista base curada de fontes abertas (Fase 1 do Radar)",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "keywords": [
+    "taiwan strait",
+    "estreito de taiwan",
+    "taiwan"
+   ],
+   "position": [
+    119.5,
+    24.0
+   ],
+   "kind": "estreito",
+   "controlledBy": [
+    "CHN",
+    "TWN"
+   ],
+   "aisBBox": [
+    118.0,
+    22.5,
+    121.0,
+    25.5
+   ]
+  },
+  {
+   "id": "dinamarca",
+   "name": "Estreitos dinamarqueses",
+   "description": "Saída do Báltico; usada pela 'frota fantasma' de petroleiros russos.",
+   "countries": [
+    "DNK",
+    "SWE"
+   ],
+   "confidence": "confirmado",
+   "sources": [
+    {
+     "name": "Lista base curada de fontes abertas (Fase 1 do Radar)",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "keywords": [
+    "shadow fleet",
+    "frota fantasma",
+    "danish straits",
+    "baltic sea",
+    "mar báltico"
+   ],
+   "position": [
+    11.5,
+    55.6
+   ],
+   "kind": "estreito",
+   "controlledBy": [
+    "DNK",
+    "SWE"
+   ],
+   "aisBBox": [
+    10.0,
+    54.8,
+    13.0,
+    56.2
+   ]
+  },
+  {
+   "id": "boaesperanca",
+   "name": "Cabo da Boa Esperança",
+   "description": "Rota alternativa ao Mar Vermelho, cerca de 10 a 14 dias mais longa.",
+   "countries": [
+    "ZAF"
+   ],
+   "confidence": "confirmado",
+   "sources": [
+    {
+     "name": "Lista base curada de fontes abertas (Fase 1 do Radar)",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "keywords": [
+    "cape of good hope",
+    "boa esperança"
+   ],
+   "position": [
+    18.47,
+    -34.36
+   ],
+   "kind": "rota",
+   "controlledBy": [
+    "ZAF"
+   ],
+   "aisBBox": [
+    17.0,
+    -35.5,
+    20.5,
+    -33.5
+   ]
+  },
+  {
+   "id": "marnegro",
+   "name": "Mar Negro (corredor de Odessa)",
+   "description": "Exportação de grãos da Ucrânia; navios e portos atacados na guerra.",
+   "countries": [
+    "UKR",
+    "RUS",
+    "TUR",
+    "ROU",
+    "BGR"
+   ],
+   "confidence": "confirmado",
+   "sources": [
+    {
+     "name": "Lista base curada de fontes abertas (Fase 1 do Radar)",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "keywords": [
+    "black sea",
+    "mar negro",
+    "odesa",
+    "odessa"
+   ],
+   "position": [
+    31.5,
+    45.0
+   ],
+   "kind": "rota",
+   "controlledBy": [
+    "UKR",
+    "RUS",
+    "TUR",
+    "ROU",
+    "BGR"
+   ],
+   "aisBBox": [
+    29.5,
+    43.5,
+    33.5,
+    46.6
+   ]
+  },
+  {
+   "id": "santos",
+   "name": "Porto de Santos",
+   "description": "Maior porto da América Latina; saída de soja, café, açúcar e minério.",
+   "countries": [
+    "BRA"
+   ],
+   "confidence": "confirmado",
+   "sources": [
+    {
+     "name": "Lista base curada de fontes abertas (Fase 1 do Radar)",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "keywords": [
+    "porto de santos",
+    "port of santos"
+   ],
+   "position": [
+    -46.3,
+    -23.98
+   ],
+   "kind": "rota",
+   "controlledBy": [
+    "BRA"
+   ],
+   "aisBBox": [
+    -46.6,
+    -24.3,
+    -46.0,
+    -23.8
+   ]
+  },
+  {
+   "id": "giuk",
+   "name": "Passagem GIUK",
+   "description": "Entre Groenlândia, Islândia e Reino Unido: por onde submarinos russos chegam ao Atlântico.",
+   "countries": [
+    "GRL",
+    "ISL",
+    "GBR"
+   ],
+   "confidence": "confirmado",
+   "sources": [
+    {
+     "name": "Lista base curada de fontes abertas (Fase 1 do Radar)",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "keywords": [
+    "giuk",
+    "greenland",
+    "groenlândia",
+    "iceland"
+   ],
+   "position": [
+    -15.0,
+    63.0
+   ],
+   "kind": "passagem",
+   "controlledBy": [
+    "GRL",
+    "ISL",
+    "GBR"
+   ]
+  },
+  {
+   "id": "bering",
+   "name": "Estreito de Bering",
+   "description": "Fronteira EUA-Rússia; ganha importância com a abertura das rotas do Ártico.",
+   "countries": [
+    "USA",
+    "RUS"
+   ],
+   "confidence": "confirmado",
+   "sources": [
+    {
+     "name": "Lista base curada de fontes abertas (Fase 1 do Radar)",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "keywords": [
+    "bering",
+    "arctic route",
+    "rota do ártico"
+   ],
+   "position": [
+    -169.0,
+    65.8
+   ],
+   "kind": "estreito",
+   "controlledBy": [
+    "USA",
+    "RUS"
+   ]
+  }
+ ]
+}

@@ -288,4 +288,5 @@ body.compact .card{grid-template-columns:minmax(0,1fr) auto}
 .top10 li.feat.noimg small{color:var(--mut)}
 .top10 li.feat.noimg::before{top:50%;transform:translateY(-50%)}
 
-.maplink{display:grid;place-items:center;text-decoration:none}
+.tabs .tablink{flex:none;color:var(--top-mut);padding:10px 12px;border-bottom:3px solid transparent;font-weight:600;font-size:.95rem;text-decoration:none}
+.tabs .tablink:hover{color:var(--top-ink)}

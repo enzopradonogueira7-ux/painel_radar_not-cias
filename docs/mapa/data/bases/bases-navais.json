@@ -1,0 +1,989 @@
+{
+ "schema": 1,
+ "layer": "bases-navais",
+ "updated": "2026-12-18",
+ "note": "Lista provisória migrada do mapa anterior; a lista completa com os ativos de cada base entra na Fase 3.",
+ "sources": [
+  {
+   "name": "Lista base curada de fontes abertas (Fase 1 do Radar)",
+   "checked": "2026-06"
+  }
+ ],
+ "items": [
+  {
+   "id": "us-sigonella",
+   "name": "Sigonella",
+   "description": "Patrulha marítima e drones no Mediterrâneo.",
+   "countries": [
+    "ITA",
+    "USA"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Lista base curada de fontes abertas (Fase 1 do Radar)",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    14.922,
+    37.401
+   ],
+   "positionAccuracy": "aproximada",
+   "type": "naval",
+   "subtypes": [
+    "porto-militar"
+   ],
+   "operator": "USA",
+   "host": "ITA",
+   "forward": true,
+   "status": "ativa",
+   "assets": []
+  },
+  {
+   "id": "us-napoles-6a-frota",
+   "name": "Nápoles (6ª Frota)",
+   "description": "Comando da 6ª Frota e das forças navais dos EUA na Europa e na África.",
+   "countries": [
+    "ITA",
+    "USA"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Lista base curada de fontes abertas (Fase 1 do Radar)",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    14.29,
+    40.88
+   ],
+   "positionAccuracy": "aproximada",
+   "type": "naval",
+   "subtypes": [
+    "porto-militar"
+   ],
+   "operator": "USA",
+   "host": "ITA",
+   "forward": true,
+   "status": "ativa",
+   "assets": []
+  },
+  {
+   "id": "us-rota",
+   "name": "Rota",
+   "description": "Destróieres de defesa antimíssil da OTAN.",
+   "countries": [
+    "ESP",
+    "USA"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Lista base curada de fontes abertas (Fase 1 do Radar)",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    -6.349,
+    36.645
+   ],
+   "positionAccuracy": "aproximada",
+   "type": "naval",
+   "subtypes": [
+    "porto-militar"
+   ],
+   "operator": "USA",
+   "host": "ESP",
+   "forward": true,
+   "status": "ativa",
+   "assets": []
+  },
+  {
+   "id": "us-bahrein-5a-frota",
+   "name": "Bahrein (5ª Frota)",
+   "description": "Comando da 5ª Frota; Golfo Pérsico e Ormuz.",
+   "countries": [
+    "BHR",
+    "USA"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Lista base curada de fontes abertas (Fase 1 do Radar)",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    50.609,
+    26.209
+   ],
+   "positionAccuracy": "aproximada",
+   "type": "naval",
+   "subtypes": [
+    "porto-militar"
+   ],
+   "operator": "USA",
+   "host": "BHR",
+   "forward": true,
+   "status": "ativa",
+   "assets": []
+  },
+  {
+   "id": "us-diego-garcia",
+   "name": "Diego Garcia",
+   "description": "Base anglo-americana; bombardeiros de longo alcance.",
+   "countries": [
+    "IOT",
+    "USA"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Lista base curada de fontes abertas (Fase 1 do Radar)",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    72.411,
+    -7.313
+   ],
+   "positionAccuracy": "aproximada",
+   "type": "naval",
+   "subtypes": [
+    "porto-militar"
+   ],
+   "operator": "USA",
+   "host": "IOT",
+   "forward": true,
+   "status": "ativa",
+   "assets": []
+  },
+  {
+   "id": "us-yokosuka-7a-frota",
+   "name": "Yokosuka (7ª Frota)",
+   "description": "Porto do porta-aviões avançado e da 7ª Frota.",
+   "countries": [
+    "JPN",
+    "USA"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Lista base curada de fontes abertas (Fase 1 do Radar)",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    139.667,
+    35.283
+   ],
+   "positionAccuracy": "aproximada",
+   "type": "naval",
+   "subtypes": [
+    "porto-militar"
+   ],
+   "operator": "USA",
+   "host": "JPN",
+   "forward": true,
+   "status": "ativa",
+   "assets": []
+  },
+  {
+   "id": "us-pearl-harbor-hickam",
+   "name": "Pearl Harbor-Hickam",
+   "description": "Comando do Indo-Pacífico (INDOPACOM).",
+   "countries": [
+    "USA"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Lista base curada de fontes abertas (Fase 1 do Radar)",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    -157.95,
+    21.35
+   ],
+   "positionAccuracy": "aproximada",
+   "type": "naval",
+   "subtypes": [
+    "porto-militar"
+   ],
+   "operator": "USA",
+   "host": "USA",
+   "forward": false,
+   "status": "ativa",
+   "assets": []
+  },
+  {
+   "id": "us-norfolk",
+   "name": "Norfolk",
+   "description": "Maior base naval do mundo; Frota do Atlântico.",
+   "countries": [
+    "USA"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Lista base curada de fontes abertas (Fase 1 do Radar)",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    -76.313,
+    36.946
+   ],
+   "positionAccuracy": "aproximada",
+   "type": "naval",
+   "subtypes": [
+    "porto-militar"
+   ],
+   "operator": "USA",
+   "host": "USA",
+   "forward": false,
+   "status": "ativa",
+   "assets": []
+  },
+  {
+   "id": "us-san-diego",
+   "name": "San Diego",
+   "description": "Principal porto da Frota do Pacífico.",
+   "countries": [
+    "USA"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Lista base curada de fontes abertas (Fase 1 do Radar)",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    -117.129,
+    32.684
+   ],
+   "positionAccuracy": "aproximada",
+   "type": "naval",
+   "subtypes": [
+    "porto-militar"
+   ],
+   "operator": "USA",
+   "host": "USA",
+   "forward": false,
+   "status": "ativa",
+   "assets": []
+  },
+  {
+   "id": "us-guantanamo",
+   "name": "Guantánamo",
+   "description": "Base naval arrendada em Cuba.",
+   "countries": [
+    "CUB",
+    "USA"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Lista base curada de fontes abertas (Fase 1 do Radar)",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    -75.13,
+    19.906
+   ],
+   "positionAccuracy": "aproximada",
+   "type": "naval",
+   "subtypes": [
+    "porto-militar"
+   ],
+   "operator": "USA",
+   "host": "CUB",
+   "forward": true,
+   "status": "ativa",
+   "assets": []
+  },
+  {
+   "id": "ru-sebastopol-frota-do-mar-negro",
+   "name": "Sebastopol (Frota do Mar Negro)",
+   "description": "Base histórica da frota; parte dos navios foi transferida para Novorossiisk.",
+   "countries": [
+    "RUS",
+    "UKR"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Lista base curada de fontes abertas (Fase 1 do Radar)",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    33.525,
+    44.616
+   ],
+   "positionAccuracy": "aproximada",
+   "type": "naval",
+   "subtypes": [
+    "porto-militar"
+   ],
+   "operator": "RUS",
+   "host": "UKR",
+   "forward": true,
+   "status": "ativa",
+   "assets": []
+  },
+  {
+   "id": "ru-novorossiisk",
+   "name": "Novorossiisk",
+   "description": "Principal porto atual da Frota do Mar Negro.",
+   "countries": [
+    "RUS"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Lista base curada de fontes abertas (Fase 1 do Radar)",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    37.79,
+    44.72
+   ],
+   "positionAccuracy": "aproximada",
+   "type": "naval",
+   "subtypes": [
+    "porto-militar"
+   ],
+   "operator": "RUS",
+   "host": "RUS",
+   "forward": false,
+   "status": "ativa",
+   "assets": []
+  },
+  {
+   "id": "ru-severomorsk-frota-do-norte",
+   "name": "Severomorsk (Frota do Norte)",
+   "description": "Comando da Frota do Norte, península de Kola.",
+   "countries": [
+    "RUS"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Lista base curada de fontes abertas (Fase 1 do Radar)",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    33.42,
+    69.07
+   ],
+   "positionAccuracy": "aproximada",
+   "type": "naval",
+   "subtypes": [
+    "porto-militar"
+   ],
+   "operator": "RUS",
+   "host": "RUS",
+   "forward": false,
+   "status": "ativa",
+   "assets": []
+  },
+  {
+   "id": "ru-baltiisk-frota-do-baltico",
+   "name": "Baltiisk (Frota do Báltico)",
+   "description": "Exclave entre Polônia e Lituânia; mísseis Iskander.",
+   "countries": [
+    "RUS"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Lista base curada de fontes abertas (Fase 1 do Radar)",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    19.9,
+    54.65
+   ],
+   "positionAccuracy": "aproximada",
+   "type": "naval",
+   "subtypes": [
+    "porto-militar"
+   ],
+   "operator": "RUS",
+   "host": "RUS",
+   "forward": false,
+   "status": "ativa",
+   "assets": []
+  },
+  {
+   "id": "ru-vladivostok-frota-do-pacifico",
+   "name": "Vladivostok (Frota do Pacífico)",
+   "description": "Comando da Frota do Pacífico.",
+   "countries": [
+    "RUS"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Lista base curada de fontes abertas (Fase 1 do Radar)",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    131.88,
+    43.11
+   ],
+   "positionAccuracy": "aproximada",
+   "type": "naval",
+   "subtypes": [
+    "porto-militar"
+   ],
+   "operator": "RUS",
+   "host": "RUS",
+   "forward": false,
+   "status": "ativa",
+   "assets": []
+  },
+  {
+   "id": "ru-tartus",
+   "name": "Tartus",
+   "description": "Situação incerta desde a queda de Assad (dez/2024).",
+   "countries": [
+    "RUS",
+    "SYR"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Lista base curada de fontes abertas (Fase 1 do Radar)",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    35.87,
+    34.91
+   ],
+   "positionAccuracy": "aproximada",
+   "type": "naval",
+   "subtypes": [
+    "porto-militar"
+   ],
+   "operator": "RUS",
+   "host": "SYR",
+   "forward": true,
+   "status": "incerta",
+   "assets": []
+  },
+  {
+   "id": "cn-djibuti-base-da-china",
+   "name": "Djibuti (base da China)",
+   "description": "Primeira base militar chinesa no exterior (2017).",
+   "countries": [
+    "CHN",
+    "DJI"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Lista base curada de fontes abertas (Fase 1 do Radar)",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    43.06,
+    11.59
+   ],
+   "positionAccuracy": "aproximada",
+   "type": "naval",
+   "subtypes": [
+    "porto-militar"
+   ],
+   "operator": "CHN",
+   "host": "DJI",
+   "forward": true,
+   "status": "ativa",
+   "assets": []
+  },
+  {
+   "id": "cn-ream",
+   "name": "Ream",
+   "description": "Base cambojana reformada pela China; acesso chinês relatado.",
+   "countries": [
+    "CHN",
+    "KHM"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Lista base curada de fontes abertas (Fase 1 do Radar)",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    103.61,
+    10.51
+   ],
+   "positionAccuracy": "aproximada",
+   "type": "naval",
+   "subtypes": [
+    "porto-militar"
+   ],
+   "operator": "CHN",
+   "host": "KHM",
+   "forward": true,
+   "status": "ativa",
+   "assets": []
+  },
+  {
+   "id": "cn-yulin-sanya",
+   "name": "Yulin (Sanya)",
+   "description": "Submarinos nucleares e porta-aviões no Mar do Sul da China.",
+   "countries": [
+    "CHN"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Lista base curada de fontes abertas (Fase 1 do Radar)",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    109.69,
+    18.22
+   ],
+   "positionAccuracy": "aproximada",
+   "type": "naval",
+   "subtypes": [
+    "base-submarinos"
+   ],
+   "operator": "CHN",
+   "host": "CHN",
+   "forward": false,
+   "status": "ativa",
+   "assets": []
+  },
+  {
+   "id": "cn-qingdao-frota-do-norte",
+   "name": "Qingdao (Frota do Norte)",
+   "description": "Comando do Teatro Norte da Marinha.",
+   "countries": [
+    "CHN"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Lista base curada de fontes abertas (Fase 1 do Radar)",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    120.38,
+    36.07
+   ],
+   "positionAccuracy": "aproximada",
+   "type": "naval",
+   "subtypes": [
+    "porto-militar"
+   ],
+   "operator": "CHN",
+   "host": "CHN",
+   "forward": false,
+   "status": "ativa",
+   "assets": []
+  },
+  {
+   "id": "cn-ningbo-frota-do-leste",
+   "name": "Ningbo (Frota do Leste)",
+   "description": "Frota voltada a Taiwan e ao Japão.",
+   "countries": [
+    "CHN"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Lista base curada de fontes abertas (Fase 1 do Radar)",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    121.89,
+    29.94
+   ],
+   "positionAccuracy": "aproximada",
+   "type": "naval",
+   "subtypes": [
+    "porto-militar"
+   ],
+   "operator": "CHN",
+   "host": "CHN",
+   "forward": false,
+   "status": "ativa",
+   "assets": []
+  },
+  {
+   "id": "cn-zhanjiang-frota-do-sul",
+   "name": "Zhanjiang (Frota do Sul)",
+   "description": "Comando do Teatro Sul da Marinha.",
+   "countries": [
+    "CHN"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Lista base curada de fontes abertas (Fase 1 do Radar)",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    110.4,
+    21.2
+   ],
+   "positionAccuracy": "aproximada",
+   "type": "naval",
+   "subtypes": [
+    "porto-militar"
+   ],
+   "operator": "CHN",
+   "host": "CHN",
+   "forward": false,
+   "status": "ativa",
+   "assets": []
+  },
+  {
+   "id": "uk-gibraltar",
+   "name": "Gibraltar",
+   "description": "Controla a entrada do Mediterrâneo.",
+   "countries": [
+    "GBR",
+    "GIB"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Lista base curada de fontes abertas (Fase 1 do Radar)",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    -5.35,
+    36.15
+   ],
+   "positionAccuracy": "aproximada",
+   "type": "naval",
+   "subtypes": [
+    "porto-militar"
+   ],
+   "operator": "GBR",
+   "host": "GIB",
+   "forward": true,
+   "status": "ativa",
+   "assets": []
+  },
+  {
+   "id": "uk-duqm",
+   "name": "Duqm",
+   "description": "Base logística britânica no Mar Arábico.",
+   "countries": [
+    "GBR",
+    "OMN"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Lista base curada de fontes abertas (Fase 1 do Radar)",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    57.7,
+    19.66
+   ],
+   "positionAccuracy": "aproximada",
+   "type": "naval",
+   "subtypes": [
+    "porto-militar"
+   ],
+   "operator": "GBR",
+   "host": "OMN",
+   "forward": true,
+   "status": "ativa",
+   "assets": []
+  },
+  {
+   "id": "fr-abu-dhabi",
+   "name": "Abu Dhabi",
+   "description": "Base francesa no Golfo.",
+   "countries": [
+    "ARE",
+    "FRA"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Lista base curada de fontes abertas (Fase 1 do Radar)",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    54.39,
+    24.52
+   ],
+   "positionAccuracy": "aproximada",
+   "type": "naval",
+   "subtypes": [
+    "porto-militar"
+   ],
+   "operator": "FRA",
+   "host": "ARE",
+   "forward": true,
+   "status": "ativa",
+   "assets": []
+  },
+  {
+   "id": "fr-toulon",
+   "name": "Toulon",
+   "description": "Porto do porta-aviões Charles de Gaulle.",
+   "countries": [
+    "FRA"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Lista base curada de fontes abertas (Fase 1 do Radar)",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    5.92,
+    43.11
+   ],
+   "positionAccuracy": "aproximada",
+   "type": "naval",
+   "subtypes": [
+    "porto-militar"
+   ],
+   "operator": "FRA",
+   "host": "FRA",
+   "forward": false,
+   "status": "ativa",
+   "assets": []
+  },
+  {
+   "id": "fr-noumea",
+   "name": "Nouméa",
+   "description": "Presença francesa no Pacífico Sul.",
+   "countries": [
+    "FRA",
+    "NCL"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Lista base curada de fontes abertas (Fase 1 do Radar)",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    166.44,
+    -22.27
+   ],
+   "positionAccuracy": "aproximada",
+   "type": "naval",
+   "subtypes": [
+    "porto-militar"
+   ],
+   "operator": "FRA",
+   "host": "NCL",
+   "forward": true,
+   "status": "ativa",
+   "assets": []
+  },
+  {
+   "id": "in-karwar-ins-kadamba",
+   "name": "Karwar (INS Kadamba)",
+   "description": "Maior base naval da Índia, em expansão.",
+   "countries": [
+    "IND"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Lista base curada de fontes abertas (Fase 1 do Radar)",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    74.12,
+    14.81
+   ],
+   "positionAccuracy": "aproximada",
+   "type": "naval",
+   "subtypes": [
+    "porto-militar"
+   ],
+   "operator": "IND",
+   "host": "IND",
+   "forward": false,
+   "status": "ativa",
+   "assets": []
+  },
+  {
+   "id": "ir-bandar-abbas",
+   "name": "Bandar Abbas",
+   "description": "Principal base naval iraniana, no Estreito de Ormuz.",
+   "countries": [
+    "IRN"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Lista base curada de fontes abertas (Fase 1 do Radar)",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    56.21,
+    27.14
+   ],
+   "positionAccuracy": "aproximada",
+   "type": "naval",
+   "subtypes": [
+    "porto-militar"
+   ],
+   "operator": "IRN",
+   "host": "IRN",
+   "forward": false,
+   "status": "ativa",
+   "assets": []
+  },
+  {
+   "id": "br-base-naval-do-rio-de-janeiro",
+   "name": "Base Naval do Rio de Janeiro",
+   "description": "Principal base da Esquadra brasileira.",
+   "countries": [
+    "BRA"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Lista base curada de fontes abertas (Fase 1 do Radar)",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    -43.13,
+    -22.89
+   ],
+   "positionAccuracy": "aproximada",
+   "type": "naval",
+   "subtypes": [
+    "porto-militar"
+   ],
+   "operator": "BRA",
+   "host": "BRA",
+   "forward": false,
+   "status": "ativa",
+   "assets": []
+  },
+  {
+   "id": "br-itaguai-submarinos",
+   "name": "Itaguaí (submarinos)",
+   "description": "Programa PROSUB e futuro submarino nuclear.",
+   "countries": [
+    "BRA"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Lista base curada de fontes abertas (Fase 1 do Radar)",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    -43.84,
+    -22.93
+   ],
+   "positionAccuracy": "aproximada",
+   "type": "naval",
+   "subtypes": [
+    "base-submarinos"
+   ],
+   "operator": "BRA",
+   "host": "BRA",
+   "forward": false,
+   "status": "ativa",
+   "assets": []
+  },
+  {
+   "id": "br-base-naval-de-aratu",
+   "name": "Base Naval de Aratu",
+   "description": "Base da Marinha na Bahia.",
+   "countries": [
+    "BRA"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Lista base curada de fontes abertas (Fase 1 do Radar)",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    -38.5,
+    -12.8
+   ],
+   "positionAccuracy": "aproximada",
+   "type": "naval",
+   "subtypes": [
+    "porto-militar"
+   ],
+   "operator": "BRA",
+   "host": "BRA",
+   "forward": false,
+   "status": "ativa",
+   "assets": []
+  }
+ ]
+}

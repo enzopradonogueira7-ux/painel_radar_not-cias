@@ -1,0 +1,462 @@
+{
+ "schema": 1,
+ "layer": "aliancas",
+ "updated": "2026-12-18",
+ "note": "Composição conferida até meados de 2026.",
+ "sources": [
+  {
+   "name": "Lista base curada de fontes abertas (Fase 1 do Radar)",
+   "checked": "2026-06"
+  }
+ ],
+ "items": [
+  {
+   "id": "otan",
+   "name": "OTAN",
+   "shortName": "OTAN",
+   "kind": "militar",
+   "color": "#2f6fd6",
+   "description": "Aliança militar do Atlântico Norte: ataque a um membro é ataque a todos (Art. 5).",
+   "members": [
+    "ALB",
+    "BEL",
+    "BGR",
+    "CAN",
+    "HRV",
+    "CZE",
+    "DNK",
+    "EST",
+    "FIN",
+    "FRA",
+    "DEU",
+    "GRC",
+    "HUN",
+    "ISL",
+    "ITA",
+    "LVA",
+    "LTU",
+    "LUX",
+    "MNE",
+    "NLD",
+    "MKD",
+    "NOR",
+    "POL",
+    "PRT",
+    "ROU",
+    "SVK",
+    "SVN",
+    "ESP",
+    "SWE",
+    "TUR",
+    "GBR",
+    "USA"
+   ],
+   "partners": [],
+   "sources": [
+    {
+     "name": "Lista base curada de fontes abertas (Fase 1 do Radar)",
+     "checked": "2026-06"
+    }
+   ]
+  },
+  {
+   "id": "ue",
+   "name": "União Europeia",
+   "shortName": "UE",
+   "kind": "politico-economico",
+   "color": "#1f4fbf",
+   "description": "Bloco político e econômico; cláusula de defesa mútua (Art. 42.7).",
+   "members": [
+    "AUT",
+    "BEL",
+    "BGR",
+    "HRV",
+    "CYP",
+    "CZE",
+    "DNK",
+    "EST",
+    "FIN",
+    "FRA",
+    "DEU",
+    "GRC",
+    "HUN",
+    "IRL",
+    "ITA",
+    "LVA",
+    "LTU",
+    "LUX",
+    "MLT",
+    "NLD",
+    "POL",
+    "PRT",
+    "ROU",
+    "SVK",
+    "SVN",
+    "ESP",
+    "SWE"
+   ],
+   "partners": [],
+   "sources": [
+    {
+     "name": "Lista base curada de fontes abertas (Fase 1 do Radar)",
+     "checked": "2026-06"
+    }
+   ]
+  },
+  {
+   "id": "brics",
+   "name": "BRICS",
+   "shortName": "BRICS",
+   "kind": "politico-economico",
+   "color": "#d9822b",
+   "description": "Bloco econômico de emergentes. Tom claro: países parceiros.",
+   "members": [
+    "BRA",
+    "RUS",
+    "IND",
+    "CHN",
+    "ZAF",
+    "EGY",
+    "ETH",
+    "IRN",
+    "ARE",
+    "IDN"
+   ],
+   "partners": [
+    {
+     "country": "BLR",
+     "status": "parceiro"
+    },
+    {
+     "country": "BOL",
+     "status": "parceiro"
+    },
+    {
+     "country": "KAZ",
+     "status": "parceiro"
+    },
+    {
+     "country": "CUB",
+     "status": "parceiro"
+    },
+    {
+     "country": "MYS",
+     "status": "parceiro"
+    },
+    {
+     "country": "THA",
+     "status": "parceiro"
+    },
+    {
+     "country": "UGA",
+     "status": "parceiro"
+    },
+    {
+     "country": "UZB",
+     "status": "parceiro"
+    },
+    {
+     "country": "NGA",
+     "status": "parceiro"
+    },
+    {
+     "country": "VNM",
+     "status": "parceiro"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Lista base curada de fontes abertas (Fase 1 do Radar)",
+     "checked": "2026-06"
+    }
+   ]
+  },
+  {
+   "id": "ocx",
+   "name": "OCX (Xangai)",
+   "shortName": "OCX",
+   "kind": "politico-economico",
+   "color": "#c0392b",
+   "description": "Organização de Cooperação de Xangai: segurança e economia na Eurásia.",
+   "members": [
+    "CHN",
+    "RUS",
+    "IND",
+    "PAK",
+    "KAZ",
+    "KGZ",
+    "TJK",
+    "UZB",
+    "IRN",
+    "BLR"
+   ],
+   "partners": [],
+   "sources": [
+    {
+     "name": "Lista base curada de fontes abertas (Fase 1 do Radar)",
+     "checked": "2026-06"
+    }
+   ]
+  },
+  {
+   "id": "otsc",
+   "name": "OTSC",
+   "shortName": "OTSC",
+   "kind": "militar",
+   "color": "#8e2c2c",
+   "description": "Tratado de Segurança Coletiva liderado pela Rússia. Armênia congelou a participação em 2024 (tom claro).",
+   "members": [
+    "RUS",
+    "BLR",
+    "KAZ",
+    "KGZ",
+    "TJK"
+   ],
+   "partners": [
+    {
+     "country": "ARM",
+     "status": "participacao-congelada"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Lista base curada de fontes abertas (Fase 1 do Radar)",
+     "checked": "2026-06"
+    }
+   ]
+  },
+  {
+   "id": "quad",
+   "name": "QUAD",
+   "shortName": "QUAD",
+   "kind": "militar",
+   "color": "#16a085",
+   "description": "Diálogo de segurança EUA, Japão, Índia e Austrália no Indo-Pacífico.",
+   "members": [
+    "USA",
+    "JPN",
+    "IND",
+    "AUS"
+   ],
+   "partners": [],
+   "sources": [
+    {
+     "name": "Lista base curada de fontes abertas (Fase 1 do Radar)",
+     "checked": "2026-06"
+    }
+   ]
+  },
+  {
+   "id": "aukus",
+   "name": "AUKUS",
+   "shortName": "AUKUS",
+   "kind": "militar",
+   "color": "#0e7c6b",
+   "description": "Pacto Austrália, Reino Unido e EUA (submarinos nucleares).",
+   "members": [
+    "AUS",
+    "GBR",
+    "USA"
+   ],
+   "partners": [],
+   "sources": [
+    {
+     "name": "Lista base curada de fontes abertas (Fase 1 do Radar)",
+     "checked": "2026-06"
+    }
+   ]
+  },
+  {
+   "id": "cinco",
+   "name": "Cinco Olhos",
+   "shortName": "5 Olhos",
+   "kind": "inteligencia",
+   "color": "#6c5ce7",
+   "description": "Aliança de inteligência de sinais.",
+   "members": [
+    "USA",
+    "GBR",
+    "CAN",
+    "AUS",
+    "NZL"
+   ],
+   "partners": [],
+   "sources": [
+    {
+     "name": "Lista base curada de fontes abertas (Fase 1 do Radar)",
+     "checked": "2026-06"
+    }
+   ]
+  },
+  {
+   "id": "g7",
+   "name": "G7",
+   "shortName": "G7",
+   "kind": "economico",
+   "color": "#34495e",
+   "description": "Grupo das 7 economias avançadas (mais a UE como convidada).",
+   "members": [
+    "CAN",
+    "FRA",
+    "DEU",
+    "ITA",
+    "JPN",
+    "GBR",
+    "USA"
+   ],
+   "partners": [],
+   "sources": [
+    {
+     "name": "Lista base curada de fontes abertas (Fase 1 do Radar)",
+     "checked": "2026-06"
+    }
+   ]
+  },
+  {
+   "id": "mercosul",
+   "name": "Mercosul",
+   "shortName": "Mercosul",
+   "kind": "economico",
+   "color": "#27ae60",
+   "description": "Bloco do Cone Sul. Bolívia em adesão (tom claro); Venezuela suspensa.",
+   "members": [
+    "ARG",
+    "BRA",
+    "PRY",
+    "URY"
+   ],
+   "partners": [
+    {
+     "country": "BOL",
+     "status": "candidato"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Lista base curada de fontes abertas (Fase 1 do Radar)",
+     "checked": "2026-06"
+    }
+   ]
+  },
+  {
+   "id": "asean",
+   "name": "ASEAN",
+   "shortName": "ASEAN",
+   "kind": "politico-economico",
+   "color": "#e1a100",
+   "description": "Associação das Nações do Sudeste Asiático (Timor-Leste entrou em 2025).",
+   "members": [
+    "BRN",
+    "KHM",
+    "IDN",
+    "LAO",
+    "MYS",
+    "MMR",
+    "PHL",
+    "SGP",
+    "THA",
+    "VNM",
+    "TLS"
+   ],
+   "partners": [],
+   "sources": [
+    {
+     "name": "Lista base curada de fontes abertas (Fase 1 do Radar)",
+     "checked": "2026-06"
+    }
+   ]
+  },
+  {
+   "id": "opep",
+   "name": "OPEP+",
+   "shortName": "OPEP+",
+   "kind": "energia",
+   "color": "#7f5a2a",
+   "description": "Produtores de petróleo. Tom escuro: OPEP; tom claro: aliados do OPEP+.",
+   "members": [
+    "DZA",
+    "COG",
+    "GNQ",
+    "GAB",
+    "IRN",
+    "IRQ",
+    "KWT",
+    "LBY",
+    "NGA",
+    "SAU",
+    "ARE",
+    "VEN"
+   ],
+   "partners": [
+    {
+     "country": "AZE",
+     "status": "parceiro"
+    },
+    {
+     "country": "BHR",
+     "status": "parceiro"
+    },
+    {
+     "country": "BRN",
+     "status": "parceiro"
+    },
+    {
+     "country": "KAZ",
+     "status": "parceiro"
+    },
+    {
+     "country": "MYS",
+     "status": "parceiro"
+    },
+    {
+     "country": "MEX",
+     "status": "parceiro"
+    },
+    {
+     "country": "OMN",
+     "status": "parceiro"
+    },
+    {
+     "country": "RUS",
+     "status": "parceiro"
+    },
+    {
+     "country": "SDN",
+     "status": "parceiro"
+    },
+    {
+     "country": "SSD",
+     "status": "parceiro"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Lista base curada de fontes abertas (Fase 1 do Radar)",
+     "checked": "2026-06"
+    }
+   ]
+  },
+  {
+   "id": "eua",
+   "name": "Tratados de defesa dos EUA",
+   "shortName": "Tratados EUA",
+   "kind": "militar",
+   "color": "#3d5a80",
+   "description": "Países com tratado de defesa com os EUA fora da OTAN (Japão, Coreia do Sul, Filipinas, Austrália).",
+   "members": [
+    "USA",
+    "JPN",
+    "KOR",
+    "PHL",
+    "AUS"
+   ],
+   "partners": [],
+   "sources": [
+    {
+     "name": "Lista base curada de fontes abertas (Fase 1 do Radar)",
+     "checked": "2026-06"
+    }
+   ]
+  }
+ ]
+}

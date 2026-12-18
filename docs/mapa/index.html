@@ -1,59 +1,58 @@
 <!DOCTYPE html>
-<html lang="pt-BR">
+<html lang="pt-BR" data-theme="dark">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Mapa geopolítico · Radar</title>
+<title>Mapa Estratégico · Radar</title>
 <meta name="theme-color" content="#0b1433">
 <link rel="manifest" href="../manifest.webmanifest">
 <link rel="icon" href="../icon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@700;800&family=Red+Hat+Text:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.css">
-<link rel="stylesheet" href="../style.css">
-<link rel="stylesheet" href="mapa.css?v=3">
+<link href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@700;800&family=Red+Hat+Text:wght@400;500;600&family=Red+Hat+Mono:wght@500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/maplibre-gl@6.22.0/dist/maplibre-gl.css">
+<link rel="stylesheet" href="mapa.css?v=5">
 </head>
 <body class="map-page">
 <header class="top mtop">
   <div class="brand">
-    <a class="back" href="../" aria-label="Voltar ao Radar de notícias">←</a>
     <img src="../icon.svg" alt="" width="28" height="28">
-    <h1>Mapa</h1>
-    <span id="fresh" class="fresh" title="Quando o robô coletou aviões e navios pela última vez"></span>
+    <nav class="apptabs" aria-label="Seções do site">
+      <a href="../">Notícias</a>
+      <a href="./" aria-current="page">Mapa</a>
+    </nav>
+    <span id="fresh" class="fresh" title="Última coleta de aviões e navios"></span>
     <span class="grow"></span>
-    <button id="themeBtn" class="ib" aria-label="Tema claro ou escuro" title="Tema claro ou escuro">◐</button>
-    <button id="layersBtn" class="mode" aria-controls="panel" aria-expanded="false">Camadas</button>
+    <button id="globeBtn" class="icon-btn" aria-pressed="false" title="Ver como globo 3D" aria-label="Ver como globo 3D">◍</button>
+    <button id="panelBtn" class="pill" aria-controls="panel" aria-expanded="true">Camadas <b id="activeCount">0</b></button>
   </div>
-  <div id="allyBar" class="chips ally-bar" role="group" aria-label="Destacar aliança"></div>
 </header>
 
-<main id="map" aria-label="Mapa-múndi interativo"></main>
+<main class="stage">
+  <div id="map" aria-label="Mapa-múndi estratégico interativo"></div>
+  <div id="theaters" class="theaters chips" role="group" aria-label="Ir para o teatro"></div>
 
-<aside id="panel" class="sheet panel" hidden aria-label="Camadas e filtros">
-  <div class="sheet-head"><h2>Camadas</h2><button class="ib close" data-close="panel" aria-label="Fechar">✕</button></div>
-  <div id="layerList" class="layer-list"></div>
-  <div id="filters"></div>
-  <section class="src">
-    <h3>De onde vêm os dados</h3>
-    <ul>
-      <li><b>Aviões militares</b>: ADS-B aberto (adsb.lol, reserva airplanes.live e adsb.fi), grátis, coletado de hora em hora. Só aparecem aviões com transponder ligado.</li>
-      <li><b>Navios</b>: AIS da Open Waters (grátis, anônimo) nas áreas dos pontos estratégicos, de hora em hora. Cobertura de antenas em terra: fraca em alto-mar.</li>
-      <li><b>Bases, alianças, pontos e zonas</b>: lista montada a partir de fontes abertas (até meados de 2026). Pode ser editada nos arquivos em <code>mapa/data/</code>.</li>
-      <li><b>Notícias militares</b>: matérias do seu Radar das últimas 48 h que falam de forças armadas, ataques e armas.</li>
-      <li>Mapa de fundo: © OpenStreetMap (grátis, sem chave).</li>
-    </ul>
+  <aside id="panel" class="sheet panel" aria-label="Camadas e filtros">
+    <div class="sheet-head">
+      <div class="search-wrap">
+        <input id="search" type="search" placeholder="Buscar base, navio, país, porto, usina…" autocomplete="off" aria-label="Buscar no mapa">
+        <ul id="searchResults" class="results" hidden></ul>
+      </div>
+      <button id="panelClose" class="icon-btn" aria-label="Fechar camadas">✕</button>
+    </div>
+    <div id="panelBody" class="sheet-body"></div>
+  </aside>
+
+  <aside id="inspector" class="sheet inspector" hidden aria-live="polite" aria-label="Ficha do item"></aside>
+
+  <section id="hud" class="hud" aria-label="Legenda e coordenadas">
+    <button id="legendBtn" class="hud-t">Legenda</button>
+    <ul id="legendList" class="legend"></ul>
+    <div id="coords" class="coords"></div>
   </section>
-</aside>
+  <div id="toast" class="mtoast" hidden></div>
+</main>
 
-<aside id="info" class="sheet info" hidden aria-live="polite">
-  <div class="sheet-head"><h2 id="infoTitle"></h2><button class="ib close" data-close="info" aria-label="Fechar">✕</button></div>
-  <div id="infoBody"></div>
-</aside>
-
-<div id="toast" class="mtoast" hidden></div>
-
-<script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.js"></script>
-<script src="https://cdn.jsdelivr.net/npm/topojson-client@3.1.0/dist/topojson-client.min.js"></script>
-<script src="mapa.js?v=3"></script>
+<script src="https://cdn.jsdelivr.net/npm/topojson-client@3.1.0/dist/topojson-client.min.js" defer></script>
+<script type="module" src="js/main.js?v=5"></script>
 </body>
 </html>

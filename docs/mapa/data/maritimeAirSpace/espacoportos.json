@@ -1,0 +1,160 @@
+{
+ "schema": 1,
+ "layer": "espacoportos",
+ "updated": "2026-12-18",
+ "note": "Provisório; completo na Fase 4.",
+ "sources": [
+  {
+   "name": "Lista base curada de fontes abertas (Fase 1 do Radar)",
+   "checked": "2026-06"
+  }
+ ],
+ "items": [
+  {
+   "id": "ru-plesetsk",
+   "name": "Plesetsk",
+   "description": "Cosmódromo militar e testes de mísseis.",
+   "countries": [
+    "RUS"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Lista base curada de fontes abertas (Fase 1 do Radar)",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    40.58,
+    62.93
+   ],
+   "positionAccuracy": "aproximada",
+   "country": "RUS",
+   "operator": "RUS",
+   "kind": "militar"
+  },
+  {
+   "id": "ru-baikonur",
+   "name": "Baikonur",
+   "description": "Cosmódromo arrendado pela Rússia.",
+   "countries": [
+    "KAZ",
+    "RUS"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Lista base curada de fontes abertas (Fase 1 do Radar)",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    63.3,
+    45.96
+   ],
+   "positionAccuracy": "aproximada",
+   "country": "KAZ",
+   "operator": "RUS",
+   "kind": "militar"
+  },
+  {
+   "id": "cn-jiuquan",
+   "name": "Jiuquan",
+   "description": "Centro de lançamentos espaciais e testes.",
+   "countries": [
+    "CHN"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Lista base curada de fontes abertas (Fase 1 do Radar)",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    100.29,
+    40.96
+   ],
+   "positionAccuracy": "aproximada",
+   "country": "CHN",
+   "operator": "CHN",
+   "kind": "orbital"
+  },
+  {
+   "id": "fr-kourou",
+   "name": "Kourou",
+   "description": "Centro Espacial Europeu, vizinho do Brasil.",
+   "countries": [
+    "FRA",
+    "GUF"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Lista base curada de fontes abertas (Fase 1 do Radar)",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    -52.77,
+    5.24
+   ],
+   "positionAccuracy": "aproximada",
+   "country": "GUF",
+   "operator": "FRA",
+   "kind": "orbital"
+  },
+  {
+   "id": "kp-sohae",
+   "name": "Sohae",
+   "description": "Lançamento de satélites e testes de motores.",
+   "countries": [
+    "PRK"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Lista base curada de fontes abertas (Fase 1 do Radar)",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    124.7,
+    39.66
+   ],
+   "positionAccuracy": "aproximada",
+   "country": "PRK",
+   "operator": "PRK",
+   "kind": "militar"
+  },
+  {
+   "id": "br-centro-de-lancamento-de-alcantara",
+   "name": "Centro de Lançamento de Alcântara",
+   "description": "Base de lançamentos perto do Equador.",
+   "countries": [
+    "BRA"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Lista base curada de fontes abertas (Fase 1 do Radar)",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    -44.4,
+    -2.37
+   ],
+   "positionAccuracy": "aproximada",
+   "country": "BRA",
+   "operator": "BRA",
+   "kind": "orbital"
+  }
+ ]
+}

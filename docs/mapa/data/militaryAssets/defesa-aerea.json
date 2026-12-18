@@ -1,0 +1,66 @@
+{
+ "schema": 1,
+ "layer": "defesa-aerea",
+ "updated": "2026-12-18",
+ "note": "Provisório; sítios completos de defesa aérea entram na Fase 3.",
+ "sources": [
+  {
+   "name": "Lista base curada de fontes abertas (Fase 1 do Radar)",
+   "checked": "2026-06"
+  }
+ ],
+ "items": [
+  {
+   "id": "us-redzikowo-aegis-ashore",
+   "name": "Redzikowo (Aegis Ashore)",
+   "description": "Escudo antimísseis da OTAN.",
+   "countries": [
+    "POL",
+    "USA"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Lista base curada de fontes abertas (Fase 1 do Radar)",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    17.097,
+    54.479
+   ],
+   "positionAccuracy": "aproximada",
+   "system": "aegis-ashore",
+   "operator": "USA",
+   "status": "ativa",
+   "protects": "Europa (escudo antimísseis da OTAN)"
+  },
+  {
+   "id": "us-deveselu-aegis-ashore",
+   "name": "Deveselu (Aegis Ashore)",
+   "description": "Escudo antimísseis da OTAN.",
+   "countries": [
+    "ROU",
+    "USA"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Lista base curada de fontes abertas (Fase 1 do Radar)",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    24.399,
+    44.083
+   ],
+   "positionAccuracy": "aproximada",
+   "system": "aegis-ashore",
+   "operator": "USA",
+   "status": "ativa",
+   "protects": "Europa (escudo antimísseis da OTAN)"
+  }
+ ]
+}
