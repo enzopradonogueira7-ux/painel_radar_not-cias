@@ -22,6 +22,7 @@ import os
 import re
 import sys
 import time
+import urllib.error
 import urllib.parse
 import urllib.request
 from datetime import datetime, timedelta, timezone
@@ -45,8 +46,13 @@ def http(url: str, *, data: bytes | None = None, headers: dict | None = None, ti
     h = {"User-Agent": UA, "Accept": "application/json"}
     h.update(headers or {})
     req = urllib.request.Request(url, data=data, headers=h)
-    with urllib.request.urlopen(req, timeout=timeout) as r:
-        return json.loads(r.read().decode("utf-8"))
+    try:
+        with urllib.request.urlopen(req, timeout=timeout) as r:
+            return json.loads(r.read().decode("utf-8"))
+    except urllib.error.HTTPError as ex:
+        # Mostra a explicação do servidor no log (sem a URL, que pode ter parâmetros longos).
+        detail = ex.read().decode("utf-8", "replace")[:300].replace("\n", " ")
+        raise RuntimeError(f"HTTP {ex.code} em {urllib.parse.urlsplit(url).path}: {detail}") from None
 
 
 def dataset(layer: str, items: list, note: str, sources: list) -> dict:
