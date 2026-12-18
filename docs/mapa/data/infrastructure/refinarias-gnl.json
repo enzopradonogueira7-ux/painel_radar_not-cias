@@ -2,12 +2,793 @@
  "schema": 1,
  "layer": "refinarias-gnl",
  "updated": "2026-12-18",
- "note": "Dados entram na Fase 4.",
+ "note": "Grandes refinarias, terminais de petróleo e de gás natural liquefeito (GNL), incluindo alvos de ataques recentes.",
  "sources": [
   {
-   "name": "Lista base curada de fontes abertas (Fase 1 do Radar)",
+   "name": "Global Energy Monitor (rastreadores de dutos, usinas e GNL)",
+   "url": "https://globalenergymonitor.org/",
+   "checked": "2026-06"
+  },
+  {
+   "name": "EIA (Administração de Informação de Energia dos EUA)",
+   "url": "https://www.eia.gov/",
+   "checked": "2026-06"
+  },
+  {
+   "name": "IEA (Agência Internacional de Energia)",
+   "url": "https://www.iea.org/",
    "checked": "2026-06"
   }
  ],
- "items": []
+ "items": [
+  {
+   "id": "ref-jamnagar",
+   "name": "Jamnagar",
+   "description": "Maior complexo de refino do mundo.",
+   "relevance": "Grande comprador de petróleo russo com desconto desde 2022, alvo de tarifas americanas em 2025.",
+   "countries": [
+    "IND"
+   ],
+   "confidence": "confirmado",
+   "sources": [
+    {
+     "name": "Global Energy Monitor (rastreadores de dutos, usinas e GNL)",
+     "url": "https://globalenergymonitor.org/",
+     "checked": "2026-06"
+    },
+    {
+     "name": "EIA (Administração de Informação de Energia dos EUA)",
+     "url": "https://www.eia.gov/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    69.85,
+    22.35
+   ],
+   "positionAccuracy": "exata",
+   "kind": "refinaria",
+   "country": "IND",
+   "capacity": "1.400 mil barris/dia",
+   "operator": "Reliance"
+  },
+  {
+   "id": "ref-ras-tanura",
+   "name": "Ras Tanura",
+   "description": "Maior terminal de exportação de petróleo do mundo.",
+   "relevance": "Alvo potencial em qualquer guerra no Golfo.",
+   "countries": [
+    "SAU"
+   ],
+   "confidence": "confirmado",
+   "sources": [
+    {
+     "name": "Global Energy Monitor (rastreadores de dutos, usinas e GNL)",
+     "url": "https://globalenergymonitor.org/",
+     "checked": "2026-06"
+    },
+    {
+     "name": "EIA (Administração de Informação de Energia dos EUA)",
+     "url": "https://www.eia.gov/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    50.16,
+    26.64
+   ],
+   "positionAccuracy": "exata",
+   "kind": "terminal-petroleo",
+   "country": "SAU",
+   "capacity": "cerca de 6.500 mil barris/dia (terminal)",
+   "operator": "Saudi Aramco"
+  },
+  {
+   "id": "ref-abqaiq",
+   "name": "Abqaiq",
+   "description": "Maior planta de processamento de petróleo do mundo.",
+   "relevance": "Atacada por drones e mísseis em 2019, o que tirou metade da produção saudita por dias.",
+   "countries": [
+    "SAU"
+   ],
+   "confidence": "confirmado",
+   "sources": [
+    {
+     "name": "Global Energy Monitor (rastreadores de dutos, usinas e GNL)",
+     "url": "https://globalenergymonitor.org/",
+     "checked": "2026-06"
+    },
+    {
+     "name": "EIA (Administração de Informação de Energia dos EUA)",
+     "url": "https://www.eia.gov/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    49.68,
+    25.93
+   ],
+   "positionAccuracy": "exata",
+   "kind": "refinaria",
+   "country": "SAU",
+   "capacity": "7.000 mil barris/dia (processamento)",
+   "operator": "Saudi Aramco"
+  },
+  {
+   "id": "ref-ruwais",
+   "name": "Ruwais",
+   "description": "Maior refinaria dos Emirados.",
+   "relevance": "Centro de refino do Golfo.",
+   "countries": [
+    "ARE"
+   ],
+   "confidence": "confirmado",
+   "sources": [
+    {
+     "name": "Global Energy Monitor (rastreadores de dutos, usinas e GNL)",
+     "url": "https://globalenergymonitor.org/",
+     "checked": "2026-06"
+    },
+    {
+     "name": "EIA (Administração de Informação de Energia dos EUA)",
+     "url": "https://www.eia.gov/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    52.73,
+    24.11
+   ],
+   "positionAccuracy": "exata",
+   "kind": "refinaria",
+   "country": "ARE",
+   "capacity": "922 mil barris/dia",
+   "operator": "ADNOC"
+  },
+  {
+   "id": "ref-ulsan",
+   "name": "Ulsan (SK Energy)",
+   "description": "Uma das maiores refinarias do mundo.",
+   "relevance": "A Coreia importa quase todo o petróleo pelo Estreito de Malaca.",
+   "countries": [
+    "KOR"
+   ],
+   "confidence": "confirmado",
+   "sources": [
+    {
+     "name": "Global Energy Monitor (rastreadores de dutos, usinas e GNL)",
+     "url": "https://globalenergymonitor.org/",
+     "checked": "2026-06"
+    },
+    {
+     "name": "EIA (Administração de Informação de Energia dos EUA)",
+     "url": "https://www.eia.gov/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    129.36,
+    35.47
+   ],
+   "positionAccuracy": "exata",
+   "kind": "refinaria",
+   "country": "KOR",
+   "capacity": "840 mil barris/dia",
+   "operator": "SK Energy"
+  },
+  {
+   "id": "ref-port-arthur",
+   "name": "Port Arthur (Motiva)",
+   "description": "Maior refinaria dos EUA.",
+   "relevance": "Pertence à petroleira estatal saudita.",
+   "countries": [
+    "USA"
+   ],
+   "confidence": "confirmado",
+   "sources": [
+    {
+     "name": "Global Energy Monitor (rastreadores de dutos, usinas e GNL)",
+     "url": "https://globalenergymonitor.org/",
+     "checked": "2026-06"
+    },
+    {
+     "name": "EIA (Administração de Informação de Energia dos EUA)",
+     "url": "https://www.eia.gov/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    -93.96,
+    29.89
+   ],
+   "positionAccuracy": "exata",
+   "kind": "refinaria",
+   "country": "USA",
+   "capacity": "630 mil barris/dia",
+   "operator": "Motiva (Saudi Aramco)"
+  },
+  {
+   "id": "ref-baytown",
+   "name": "Baytown",
+   "description": "Grande refinaria no Texas.",
+   "relevance": "Coração do polo petroquímico de Houston.",
+   "countries": [
+    "USA"
+   ],
+   "confidence": "confirmado",
+   "sources": [
+    {
+     "name": "Global Energy Monitor (rastreadores de dutos, usinas e GNL)",
+     "url": "https://globalenergymonitor.org/",
+     "checked": "2026-06"
+    },
+    {
+     "name": "EIA (Administração de Informação de Energia dos EUA)",
+     "url": "https://www.eia.gov/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    -95.01,
+    29.75
+   ],
+   "positionAccuracy": "exata",
+   "kind": "refinaria",
+   "country": "USA",
+   "capacity": "560 mil barris/dia",
+   "operator": "ExxonMobil"
+  },
+  {
+   "id": "gnl-ras-laffan",
+   "name": "Ras Laffan",
+   "description": "Maior complexo exportador de GNL do mundo.",
+   "relevance": "Cerca de 20% do GNL mundial passa pelo Estreito de Ormuz a partir daqui.",
+   "countries": [
+    "QAT"
+   ],
+   "confidence": "confirmado",
+   "sources": [
+    {
+     "name": "Global Energy Monitor (rastreadores de dutos, usinas e GNL)",
+     "url": "https://globalenergymonitor.org/",
+     "checked": "2026-06"
+    },
+    {
+     "name": "EIA (Administração de Informação de Energia dos EUA)",
+     "url": "https://www.eia.gov/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    51.54,
+    25.91
+   ],
+   "positionAccuracy": "exata",
+   "kind": "terminal-gnl-exportacao",
+   "country": "QAT",
+   "capacity": "77 milhões t/ano (expansão para 142)",
+   "operator": "QatarEnergy"
+  },
+  {
+   "id": "gnl-sabine-pass",
+   "name": "Sabine Pass LNG",
+   "description": "Maior terminal exportador de GNL dos EUA.",
+   "relevance": "Os EUA viraram o maior exportador de GNL do mundo e principal fornecedor da Europa.",
+   "countries": [
+    "USA"
+   ],
+   "confidence": "confirmado",
+   "sources": [
+    {
+     "name": "Global Energy Monitor (rastreadores de dutos, usinas e GNL)",
+     "url": "https://globalenergymonitor.org/",
+     "checked": "2026-06"
+    },
+    {
+     "name": "EIA (Administração de Informação de Energia dos EUA)",
+     "url": "https://www.eia.gov/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    -93.87,
+    29.74
+   ],
+   "positionAccuracy": "exata",
+   "kind": "terminal-gnl-exportacao",
+   "country": "USA",
+   "capacity": "30 milhões t/ano",
+   "operator": "Cheniere"
+  },
+  {
+   "id": "gnl-plaquemines",
+   "name": "Plaquemines LNG",
+   "description": "Novo terminal de GNL na Louisiana, em operação desde 2025.",
+   "relevance": "Amplia a exportação americana.",
+   "countries": [
+    "USA"
+   ],
+   "confidence": "confirmado",
+   "sources": [
+    {
+     "name": "Global Energy Monitor (rastreadores de dutos, usinas e GNL)",
+     "url": "https://globalenergymonitor.org/",
+     "checked": "2026-06"
+    },
+    {
+     "name": "EIA (Administração de Informação de Energia dos EUA)",
+     "url": "https://www.eia.gov/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    -89.68,
+    29.6
+   ],
+   "positionAccuracy": "exata",
+   "kind": "terminal-gnl-exportacao",
+   "country": "USA",
+   "capacity": "20 milhões t/ano",
+   "operator": "Venture Global"
+  },
+  {
+   "id": "gnl-yamal",
+   "name": "Yamal LNG (Sabetta)",
+   "description": "Exportação de GNL do Ártico russo.",
+   "relevance": "A Europa ainda compra GNL de Yamal; a UE aprovou o fim das importações russas até 2027.",
+   "countries": [
+    "RUS"
+   ],
+   "confidence": "confirmado",
+   "sources": [
+    {
+     "name": "Global Energy Monitor (rastreadores de dutos, usinas e GNL)",
+     "url": "https://globalenergymonitor.org/",
+     "checked": "2026-06"
+    },
+    {
+     "name": "EIA (Administração de Informação de Energia dos EUA)",
+     "url": "https://www.eia.gov/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    72.07,
+    71.27
+   ],
+   "positionAccuracy": "exata",
+   "kind": "terminal-gnl-exportacao",
+   "country": "RUS",
+   "capacity": "17,4 milhões t/ano",
+   "operator": "Novatek / TotalEnergies / CNPC"
+  },
+  {
+   "id": "gnl-arctic-2",
+   "name": "Arctic LNG 2",
+   "description": "Projeto de GNL no Ártico sob sanções americanas.",
+   "relevance": "Exporta com navios da 'frota fantasma' desde 2024.",
+   "countries": [
+    "RUS"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Global Energy Monitor (rastreadores de dutos, usinas e GNL)",
+     "url": "https://globalenergymonitor.org/",
+     "checked": "2026-06"
+    },
+    {
+     "name": "EIA (Administração de Informação de Energia dos EUA)",
+     "url": "https://www.eia.gov/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    74.0,
+    71.1
+   ],
+   "positionAccuracy": "exata",
+   "kind": "terminal-gnl-exportacao",
+   "country": "RUS",
+   "capacity": "19,8 milhões t/ano previstos",
+   "operator": "Novatek",
+   "status": "reduzida"
+  },
+  {
+   "id": "ref-ust-luga",
+   "name": "Ust-Luga",
+   "description": "Porto russo de exportação no Báltico.",
+   "relevance": "Alvo de ataques de drones ucranianos.",
+   "countries": [
+    "RUS"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Oryx e imprensa especializada (perdas e danos confirmados por imagem)",
+     "url": "https://www.oryxspioenkop.com/",
+     "checked": "2026-06"
+    },
+    {
+     "name": "Imagens de satélite comerciais e relatos de imprensa (fontes abertas)",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    28.4,
+    59.68
+   ],
+   "positionAccuracy": "exata",
+   "kind": "terminal-petroleo",
+   "country": "RUS",
+   "capacity": "grande terminal de petróleo e derivados",
+   "operator": "Novatek / Transneft",
+   "status": "destruída/danificada"
+  },
+  {
+   "id": "ref-primorsk",
+   "name": "Primorsk",
+   "description": "Maior terminal de petróleo russo no Báltico.",
+   "relevance": "Ponto de partida de petroleiros da frota fantasma.",
+   "countries": [
+    "RUS"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Global Energy Monitor (rastreadores de dutos, usinas e GNL)",
+     "url": "https://globalenergymonitor.org/",
+     "checked": "2026-06"
+    },
+    {
+     "name": "EIA (Administração de Informação de Energia dos EUA)",
+     "url": "https://www.eia.gov/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    28.68,
+    60.35
+   ],
+   "positionAccuracy": "exata",
+   "kind": "terminal-petroleo",
+   "country": "RUS",
+   "capacity": "cerca de 1.000 mil barris/dia",
+   "operator": "Transneft"
+  },
+  {
+   "id": "ref-novorossiysk",
+   "name": "Sheskharis (Novorossiysk)",
+   "description": "Terminal de petróleo no Mar Negro.",
+   "relevance": "Atacado por drones navais ucranianos.",
+   "countries": [
+    "RUS"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Global Energy Monitor (rastreadores de dutos, usinas e GNL)",
+     "url": "https://globalenergymonitor.org/",
+     "checked": "2026-06"
+    },
+    {
+     "name": "EIA (Administração de Informação de Energia dos EUA)",
+     "url": "https://www.eia.gov/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    37.79,
+    44.69
+   ],
+   "positionAccuracy": "exata",
+   "kind": "terminal-petroleo",
+   "country": "RUS",
+   "capacity": "cerca de 2.000 mil barris/dia com o CPC",
+   "operator": "Transneft"
+  },
+  {
+   "id": "ref-tuapse",
+   "name": "Refinaria de Tuapse",
+   "description": "Refinaria russa no Mar Negro.",
+   "relevance": "Atingida várias vezes por drones ucranianos em 2024 e 2025.",
+   "countries": [
+    "RUS"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Oryx e imprensa especializada (perdas e danos confirmados por imagem)",
+     "url": "https://www.oryxspioenkop.com/",
+     "checked": "2026-06"
+    },
+    {
+     "name": "Imagens de satélite comerciais e relatos de imprensa (fontes abertas)",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    39.08,
+    44.1
+   ],
+   "positionAccuracy": "exata",
+   "kind": "refinaria",
+   "country": "RUS",
+   "capacity": "240 mil barris/dia",
+   "operator": "Rosneft",
+   "status": "destruída/danificada"
+  },
+  {
+   "id": "ref-ryazan",
+   "name": "Refinaria de Ryazan",
+   "description": "Uma das maiores refinarias da Rússia.",
+   "relevance": "Alvo recorrente da campanha de drones ucraniana contra o refino russo.",
+   "countries": [
+    "RUS"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Oryx e imprensa especializada (perdas e danos confirmados por imagem)",
+     "url": "https://www.oryxspioenkop.com/",
+     "checked": "2026-06"
+    },
+    {
+     "name": "Imagens de satélite comerciais e relatos de imprensa (fontes abertas)",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    39.65,
+    54.58
+   ],
+   "positionAccuracy": "exata",
+   "kind": "refinaria",
+   "country": "RUS",
+   "capacity": "340 mil barris/dia",
+   "operator": "Rosneft",
+   "status": "destruída/danificada"
+  },
+  {
+   "id": "ref-kharg",
+   "name": "Ilha de Kharg",
+   "description": "Principal terminal de exportação de petróleo do Irã.",
+   "relevance": "Considerado alvo possível em uma escalada com Israel ou os EUA.",
+   "countries": [
+    "IRN"
+   ],
+   "confidence": "confirmado",
+   "sources": [
+    {
+     "name": "Global Energy Monitor (rastreadores de dutos, usinas e GNL)",
+     "url": "https://globalenergymonitor.org/",
+     "checked": "2026-06"
+    },
+    {
+     "name": "EIA (Administração de Informação de Energia dos EUA)",
+     "url": "https://www.eia.gov/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    50.32,
+    29.24
+   ],
+   "positionAccuracy": "exata",
+   "kind": "terminal-petroleo",
+   "country": "IRN",
+   "capacity": "cerca de 90% das exportações iranianas",
+   "operator": "NIOC"
+  },
+  {
+   "id": "ref-abadan",
+   "name": "Abadan",
+   "description": "Maior refinaria do Irã.",
+   "relevance": "Infraestrutura de energia iraniana é vulnerável em caso de guerra.",
+   "countries": [
+    "IRN"
+   ],
+   "confidence": "confirmado",
+   "sources": [
+    {
+     "name": "Global Energy Monitor (rastreadores de dutos, usinas e GNL)",
+     "url": "https://globalenergymonitor.org/",
+     "checked": "2026-06"
+    },
+    {
+     "name": "EIA (Administração de Informação de Energia dos EUA)",
+     "url": "https://www.eia.gov/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    48.27,
+    30.35
+   ],
+   "positionAccuracy": "exata",
+   "kind": "refinaria",
+   "country": "IRN",
+   "capacity": "cerca de 500 mil barris/dia",
+   "operator": "NIORDC"
+  },
+  {
+   "id": "ref-fujairah",
+   "name": "Fujairah",
+   "description": "Terminal fora do Golfo, no Golfo de Omã.",
+   "relevance": "Rota alternativa a Ormuz e área frequente de incidentes com petroleiros.",
+   "countries": [
+    "ARE"
+   ],
+   "confidence": "confirmado",
+   "sources": [
+    {
+     "name": "Global Energy Monitor (rastreadores de dutos, usinas e GNL)",
+     "url": "https://globalenergymonitor.org/",
+     "checked": "2026-06"
+    },
+    {
+     "name": "EIA (Administração de Informação de Energia dos EUA)",
+     "url": "https://www.eia.gov/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    56.35,
+    25.17
+   ],
+   "positionAccuracy": "exata",
+   "kind": "armazenagem",
+   "country": "ARE",
+   "capacity": "um dos maiores polos de armazenagem e abastecimento de navios",
+   "operator": "vários operadores"
+  },
+  {
+   "id": "ref-ceyhan",
+   "name": "Ceyhan",
+   "description": "Terminal turco no Mediterrâneo.",
+   "relevance": "Ponto de saída do petróleo do Cáspio e do norte do Iraque.",
+   "countries": [
+    "TUR"
+   ],
+   "confidence": "confirmado",
+   "sources": [
+    {
+     "name": "Global Energy Monitor (rastreadores de dutos, usinas e GNL)",
+     "url": "https://globalenergymonitor.org/",
+     "checked": "2026-06"
+    },
+    {
+     "name": "EIA (Administração de Informação de Energia dos EUA)",
+     "url": "https://www.eia.gov/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    35.9,
+    36.88
+   ],
+   "positionAccuracy": "exata",
+   "kind": "terminal-petroleo",
+   "country": "TUR",
+   "capacity": "terminal dos oleodutos BTC e Kirkuk-Ceyhan",
+   "operator": "BOTAŞ"
+  },
+  {
+   "id": "ref-rotterdam",
+   "name": "Porto de Roterdã (refino e GNL)",
+   "description": "Maior polo de refino e energia da Europa.",
+   "relevance": "Também recebe GNL americano pelo terminal Gate.",
+   "countries": [
+    "NLD"
+   ],
+   "confidence": "confirmado",
+   "sources": [
+    {
+     "name": "Global Energy Monitor (rastreadores de dutos, usinas e GNL)",
+     "url": "https://globalenergymonitor.org/",
+     "checked": "2026-06"
+    },
+    {
+     "name": "EIA (Administração de Informação de Energia dos EUA)",
+     "url": "https://www.eia.gov/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    4.1,
+    51.95
+   ],
+   "positionAccuracy": "exata",
+   "kind": "refinaria",
+   "country": "NLD",
+   "capacity": "cerca de 1.200 mil barris/dia (várias refinarias)",
+   "operator": "Shell, BP, ExxonMobil e outros"
+  },
+  {
+   "id": "ref-replan",
+   "name": "REPLAN (Paulínia)",
+   "description": "Maior refinaria do Brasil.",
+   "relevance": "Abastece o interior de São Paulo e o Centro-Oeste.",
+   "countries": [
+    "BRA"
+   ],
+   "confidence": "confirmado",
+   "sources": [
+    {
+     "name": "Global Energy Monitor (rastreadores de dutos, usinas e GNL)",
+     "url": "https://globalenergymonitor.org/",
+     "checked": "2026-06"
+    },
+    {
+     "name": "Ministério da Defesa do Brasil (gov.br/defesa)",
+     "url": "https://www.gov.br/defesa/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    -47.13,
+    -22.72
+   ],
+   "positionAccuracy": "exata",
+   "kind": "refinaria",
+   "country": "BRA",
+   "capacity": "434 mil barris/dia",
+   "operator": "Petrobras"
+  },
+  {
+   "id": "ref-zhoushan",
+   "name": "Zhoushan",
+   "description": "Grande refinaria privada chinesa.",
+   "relevance": "As refinarias independentes chinesas ('teapots') compram petróleo iraniano sob sanção.",
+   "countries": [
+    "CHN"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Global Energy Monitor (rastreadores de dutos, usinas e GNL)",
+     "url": "https://globalenergymonitor.org/",
+     "checked": "2026-06"
+    },
+    {
+     "name": "EIA (Administração de Informação de Energia dos EUA)",
+     "url": "https://www.eia.gov/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    122.2,
+    30.0
+   ],
+   "positionAccuracy": "exata",
+   "kind": "refinaria",
+   "country": "CHN",
+   "capacity": "800 mil barris/dia",
+   "operator": "Zhejiang Petrochemical"
+  }
+ ]
 }

@@ -41,13 +41,23 @@ jobs:
       - name: Baixar os dados anteriores do mapa
         run: |
           mkdir -p docs/data/map
-          for f in air ships; do
+          for f in air ships satelites navwarns pirataria conflitos navios-fantasma notams; do
             curl -sfL "${{ steps.pages.outputs.base_url }}/data/map/$f.json" -o "docs/data/map/$f.json" || rm -f "docs/data/map/$f.json"
           done
       - name: Mapa (aviões militares e navios, de hora em hora)
         timeout-minutes: 3
         continue-on-error: true
         run: python collector/mapa.py
+      - name: Mapa (satélites, avisos de navegação, ataques a navios, NOTAMs, ACLED, GFW)
+        timeout-minutes: 4
+        continue-on-error: true
+        env:
+          ACLED_EMAIL: ${{ secrets.ACLED_EMAIL }}
+          ACLED_PASSWORD: ${{ secrets.ACLED_PASSWORD }}
+          GFW_TOKEN: ${{ secrets.GFW_TOKEN }}
+          FAA_CLIENT_ID: ${{ secrets.FAA_CLIENT_ID }}
+          FAA_CLIENT_SECRET: ${{ secrets.FAA_CLIENT_SECRET }}
+        run: python collector/mapa_fontes.py
       - uses: actions/upload-pages-artifact@v5
         with:
           path: docs

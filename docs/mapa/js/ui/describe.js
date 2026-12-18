@@ -59,7 +59,46 @@ const GENERIC = [
   ["group", "Grupo"], ["influence", "Influência"], ["exchangeCode", "Código"], ["marketCapUsdT", "Valor de mercado (US$ tri)"], ["iata", "IATA"],
   ["lengthKm", "Extensão (km)"], ["capacityTbps", "Capacidade (Tbps)"], ["rfsYear", "Em operação desde"], ["voltageKv", "Tensão (kV)"], ["program", "Programa"],
   ["dispute", "Disputa"], ["worldShare", "Fatia mundial"], ["ownership", "Controle"], ["scale", "Escala"], ["recurrence", "Recorrência"],
+  ["controlledBy", "Controle de fato"], ["backers", "Apoio externo"], ["actors", "Atores"], ["cargo", "Cargas"], ["sanctionsRelated", "Ligado a sanções"],
+  ["foreignStake", "Participação estrangeira"], ["tonnage", "Toneladas/ano"], ["icao", "ICAO"], ["passengers", "Passageiros/ano"], ["cargoTonnes", "Carga aérea (t/ano)"],
+  ["inclinations", "Inclinações orbitais"], ["firstLaunch", "Primeiro lançamento"], ["purpose", "Finalidade"], ["orbit", "Órbita"], ["altitudeKm", "Altitude (km)"],
+  ["noradId", "Número NORAD"], ["tleEpoch", "Elementos orbitais de"], ["vesselName", "Navio"], ["mmsi", "MMSI"], ["suspected", "Suspeita"], ["gapStart", "Sinal sumiu em"],
+  ["gapEnd", "Sinal voltou em"], ["category", "Categoria"], ["fir", "Região de informação de voo"], ["started", "Início"], ["casualties", "Vítimas"], ["displaced", "Deslocados"],
 ];
+/** Campos que guardam códigos de país. */
+const COUNTRY_KEYS = new Set(["country", "operator", "controlledBy", "backers"]);
+/** Campos numéricos que não levam separador de milhar (anos, identificadores). */
+const PLAIN_NUMBER_KEYS = new Set(["rfsYear", "firstLaunch", "noradId", "mmsi", "rank"]);
+/** Campos de data/hora. */
+const DATE_KEYS = new Set(["tleEpoch", "gapStart", "gapEnd", "started"]);
+/** Tipos com grafia melhor que a do identificador. */
+const KIND_LABEL = {
+  "territorio-disputado": "território disputado", "ilhas-disputadas": "ilhas disputadas", "linha-de-controle": "linha de controle", "fronteira-sensivel": "fronteira sensível",
+  ocupacao: "ocupação", dmz: "zona desmilitarizada", milicia: "milícia", "crime-organizado": "crime organizado", pmc: "empresa militar privada", "ataques-a-navios": "ataques a navios",
+  "assalto-armado": "assalto armado", conteineres: "contêineres", petroleo: "petróleo", gnl: "GNL", "militar-dual": "uso militar e civil", transbordo: "transbordo",
+  "rota-artica": "rota ártica", zee: "zona econômica exclusiva", "desvio-de-rota": "desvio de rota", "rota-polar": "rota polar", "corredor-comercial": "corredor comercial",
+  "corredor-militar": "corredor militar", "teste-misseis": "testes de mísseis", suborbital: "suborbital", "rastreamento-espacial": "rastreamento espacial",
+  "controle-satelites": "controle de satélites", "radar-alerta": "radar de alerta antecipado", "deep-space": "espaço profundo", sigint: "inteligência de sinais",
+  mina: "mina", processamento: "processamento", refino: "refino", reserva: "reserva", "fab-logica": "fábrica de lógica", "fab-memoria": "fábrica de memória",
+  "fab-madura": "fábrica de chips maduros", "encapsulamento-teste": "encapsulamento e teste", "litografia-equipamentos": "equipamentos e litografia", design: "projeto de chips",
+  bolsa: "bolsa de valores", "centro-financeiro": "centro financeiro", "banco-central": "banco central", "camara-compensacao": "câmara de compensação ou liquidação",
+  "estacao-espacial": "estação espacial", reconhecimento: "reconhecimento", "comunicacoes-militares": "comunicações militares", "alerta-antecipado": "alerta antecipado",
+  navegacao: "navegação", "frota-fantasma": "frota fantasma", "pesca-ilegal": "pesca ilegal", "zona-perigosa": "zona perigosa", lancamento: "lançamento", restricao: "restrição",
+  "terras-raras": "terras raras", litio: "lítio", niquel: "níquel", cobalto: "cobalto", grafite: "grafite", galio: "gálio", germanio: "germânio", tungstenio: "tungstênio",
+  uranio: "urânio", niobio: "nióbio", manganes: "manganês", antimonio: "antimônio", outro: "outro",
+};
+/** @param {string} v */
+const kindLabel = (v) => KIND_LABEL[v] || v.replace(/-/g, " ");
+/** Formata o valor de um campo genérico. @param {string} k @param {any} v */
+function genericValue(k, v) {
+  const one = (/** @type {any} */ x) => COUNTRY_KEYS.has(k) ? countryName(String(x)) : typeof x === "string" ? kindLabel(x) : String(x);
+  if (typeof v === "boolean") return v ? "sim" : "não";
+  if (Array.isArray(v)) return v.map(one).join(", ");
+  if (typeof v === "number") return PLAIN_NUMBER_KEYS.has(k) ? String(v) : nf.format(v);
+  if (DATE_KEYS.has(k)) return shortDate(String(v));
+  if (["kind", "status", "purpose", "suspected", "category", "influence", "intensity"].includes(k) || COUNTRY_KEYS.has(k)) return one(v);
+  return String(v);
+}
 
 /**
  * @param {import("../../../../types/mapa").LayerId} layer
@@ -70,7 +109,7 @@ const GENERIC = [
 export function describe(layer, it, ctx = {}) {
   const def = LAYER_BY_ID[layer];
   /** @type {InspectorPayload} */
-  const out = { layer, entityId: itemId(it), title: itemName(it), badges: [], facts: [], sections: [], sources: it.sources || [], links: [...(it.links || [])], relevance: it.relevance,
+  const out = { layer, entityId: itemId(it), title: itemName(it), badges: [], facts: [], sections: [], sources: it.sources || [], links: [...(it.links || [])], relevance: it.relevance, description: it.description,
     newsKeywords: [itemName(it).split(" (")[0], ...(it.aliases || []), ...(it.keywords || [])] };
   if (it.officialName && it.officialName !== it.name) out.subtitle = it.officialName;
   const pos = Array.isArray(it.position) ? formatCoords(it.position[0], it.position[1]) : null;
@@ -121,6 +160,7 @@ export function describe(layer, it, ctx = {}) {
   } else if (layer === "aeronaves-militares") {
     out.badges.push({ text: ROLE_LABELS[it.role] || it.role, color: ROLE_COLORS[it.role] || "#dee2e6" });
     if (it.country) out.badges.push({ text: it.country, color: "#868e96" });
+    delete out.description; // em aviões, description é o modelo
     out.facts.push({ label: "Modelo", value: it.description || it.typeCode || "—" }, { label: "Matrícula", value: it.registration || "—" },
       { label: "Altitude", value: it.altitudeM == null ? "—" : it.altitudeM === 0 ? "no solo" : `${nf.format(it.altitudeM)} m` },
       { label: "Velocidade", value: it.speedKt == null ? "—" : `${nf.format(Math.round(it.speedKt * 1.852))} km/h` },
@@ -153,7 +193,7 @@ export function describe(layer, it, ctx = {}) {
     for (const [k, label] of GENERIC) {
       const v = it[k];
       if (v == null || v === "" || (Array.isArray(v) && !v.length)) continue;
-      out.facts.push({ label, value: Array.isArray(v) ? v.join(", ") : typeof v === "number" ? nf.format(v) : k === "country" || k === "operator" ? countryName(String(v)) : String(v) });
+      out.facts.push({ label, value: genericValue(k, v) });
     }
     if (it.parties?.length) out.facts.push({ label: "Partes", value: it.parties.map(countryName).join(", ") });
     if (it.claimants?.length) out.facts.push({ label: "Reivindicam", value: it.claimants.map(countryName).join(", ") });
@@ -165,7 +205,7 @@ export function describe(layer, it, ctx = {}) {
     if (it.floorM != null) out.facts.push({ label: "Altitudes afetadas", value: `abaixo de ${nf.format(it.floorM)} m para operadores ocidentais` });
     if (it.window) out.facts.push({ label: "Período", value: `${shortDate(it.window.start)} a ${it.window.end ? shortDate(it.window.end) : "sem data de fim"}` });
     if (it.products?.length) out.sections.push({ title: "Produtos", items: it.products.map((p) => ({ primary: p })) });
-    if (it.minerals?.length) out.facts.push({ label: "Minerais", value: it.minerals.join(", ") });
+    if (it.minerals?.length) out.facts.push({ label: "Minerais", value: it.minerals.map(kindLabel).join(", ") });
     if (pos) out.facts.push({ label: "Coordenadas", value: pos });
     out.links.push(...satelliteLinks(it));
   }

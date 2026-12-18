@@ -2,12 +2,689 @@
  "schema": 1,
  "layer": "pirataria",
  "updated": "2026-12-18",
- "note": "Dados entram na Fase 4.",
+ "note": "Zonas de risco curadas. Os ataques individuais do último ano vêm do robô (NGA ASAM).",
  "sources": [
   {
-   "name": "Lista base curada de fontes abertas (Fase 1 do Radar)",
+   "name": "IMB Piracy Reporting Centre",
+   "url": "https://www.icc-ccs.org/piracy-reporting-centre",
+   "checked": "2026-06"
+  },
+  {
+   "name": "UKMTO e JMIC (avisos de segurança marítima)",
+   "url": "https://www.ukmto.org/",
+   "checked": "2026-06"
+  },
+  {
+   "name": "EIA (Administração de Informação de Energia dos EUA)",
+   "url": "https://www.eia.gov/",
+   "checked": "2026-06"
+  },
+  {
+   "name": "Imagens de satélite comerciais e relatos de imprensa (fontes abertas)",
    "checked": "2026-06"
   }
  ],
- "items": []
+ "items": [
+  {
+   "id": "golfo-de-aden-somalia",
+   "name": "Golfo de Áden e Bacia da Somália",
+   "description": "A pirataria somali voltou em 2023, com sequestros de pesqueiros e navios mercantes aproveitando o desvio de navios de guerra para o Mar Vermelho.",
+   "relevance": "Rota obrigatória entre Europa e Ásia pelo Canal de Suez; patrulhada pela Operação Atalanta da UE.",
+   "countries": [
+    "SOM",
+    "YEM",
+    "DJI"
+   ],
+   "confidence": "confirmado",
+   "sources": [
+    {
+     "name": "IMB Piracy Reporting Centre",
+     "url": "https://www.icc-ccs.org/piracy-reporting-centre",
+     "checked": "2026-06"
+    },
+    {
+     "name": "UKMTO e JMIC (avisos de segurança marítima)",
+     "url": "https://www.ukmto.org/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "polygons": [
+    [
+     [
+      [
+       43.4,
+       12.6
+      ],
+      [
+       51.3,
+       11.8
+      ],
+      [
+       52.0,
+       12.5
+      ],
+      [
+       60.0,
+       14.0
+      ],
+      [
+       62.0,
+       8.0
+      ],
+      [
+       55.0,
+       0.0
+      ],
+      [
+       48.0,
+       -2.5
+      ],
+      [
+       42.0,
+       -1.5
+      ],
+      [
+       46.0,
+       2.5
+      ],
+      [
+       49.0,
+       6.0
+      ],
+      [
+       51.2,
+       10.5
+      ],
+      [
+       44.0,
+       10.6
+      ],
+      [
+       43.4,
+       12.6
+      ]
+     ]
+    ]
+   ],
+   "kind": "pirataria",
+   "actors": [
+    "piratas somalis"
+   ]
+  },
+  {
+   "id": "mar-vermelho-bab-el-mandeb",
+   "name": "Mar Vermelho e Bab el-Mandeb",
+   "description": "Os Houthis atacaram navios mercantes com mísseis e drones de novembro de 2023 a 2025, afundando quatro navios e sequestrando o Galaxy Leader.",
+   "relevance": "O tráfego pelo Canal de Suez caiu pela metade; armadores desviaram pelo Cabo da Boa Esperança, encarecendo fretes.",
+   "countries": [
+    "YEM",
+    "SAU",
+    "ERI",
+    "EGY",
+    "SDN"
+   ],
+   "confidence": "confirmado",
+   "sources": [
+    {
+     "name": "IMB Piracy Reporting Centre",
+     "url": "https://www.icc-ccs.org/piracy-reporting-centre",
+     "checked": "2026-06"
+    },
+    {
+     "name": "UKMTO e JMIC (avisos de segurança marítima)",
+     "url": "https://www.ukmto.org/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "polygons": [
+    [
+     [
+      [
+       32.6,
+       29.9
+      ],
+      [
+       35.0,
+       27.5
+      ],
+      [
+       38.5,
+       21.0
+      ],
+      [
+       41.5,
+       15.0
+      ],
+      [
+       43.4,
+       12.6
+      ],
+      [
+       44.0,
+       10.6
+      ],
+      [
+       42.5,
+       12.3
+      ],
+      [
+       39.2,
+       15.5
+      ],
+      [
+       37.2,
+       19.5
+      ],
+      [
+       34.8,
+       24.5
+      ],
+      [
+       32.3,
+       29.5
+      ],
+      [
+       32.6,
+       29.9
+      ]
+     ]
+    ]
+   ],
+   "kind": "ataques-a-navios",
+   "actors": [
+    "Houthis (Ansar Allah)"
+   ]
+  },
+  {
+   "id": "golfo-de-oma-ormuz",
+   "name": "Golfo de Omã e Estreito de Ormuz",
+   "description": "O Irã apreende petroleiros e já atacou navios com minas-lapa e drones nesta área (2019, 2021, 2023, 2024).",
+   "relevance": "Passa por aqui cerca de 20% do petróleo consumido no mundo.",
+   "countries": [
+    "IRN",
+    "OMN",
+    "ARE"
+   ],
+   "confidence": "confirmado",
+   "sources": [
+    {
+     "name": "UKMTO e JMIC (avisos de segurança marítima)",
+     "url": "https://www.ukmto.org/",
+     "checked": "2026-06"
+    },
+    {
+     "name": "EIA (Administração de Informação de Energia dos EUA)",
+     "url": "https://www.eia.gov/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "polygons": [
+    [
+     [
+      [
+       54.5,
+       26.6
+      ],
+      [
+       56.5,
+       27.2
+      ],
+      [
+       58.0,
+       25.8
+      ],
+      [
+       61.5,
+       25.2
+      ],
+      [
+       61.0,
+       22.8
+      ],
+      [
+       58.8,
+       22.6
+      ],
+      [
+       56.6,
+       24.3
+      ],
+      [
+       56.2,
+       25.5
+      ],
+      [
+       54.5,
+       26.6
+      ]
+     ]
+    ]
+   ],
+   "kind": "ataques-a-navios",
+   "actors": [
+    "Guarda Revolucionária do Irã (IRGC)"
+   ]
+  },
+  {
+   "id": "golfo-da-guine",
+   "name": "Golfo da Guiné",
+   "description": "Foi o centro mundial de sequestro de tripulantes até 2021; os casos caíram com patrulhas da Nigéria e de marinhas estrangeiras, mas não sumiram.",
+   "relevance": "Rota do petróleo nigeriano e angolano e de cargas da Europa e da Ásia para a África Ocidental.",
+   "countries": [
+    "NGA",
+    "BEN",
+    "TGO",
+    "GHA",
+    "CMR",
+    "GNQ",
+    "GAB",
+    "STP",
+    "CIV"
+   ],
+   "confidence": "confirmado",
+   "sources": [
+    {
+     "name": "IMB Piracy Reporting Centre",
+     "url": "https://www.icc-ccs.org/piracy-reporting-centre",
+     "checked": "2026-06"
+    },
+    {
+     "name": "UKMTO e JMIC (avisos de segurança marítima)",
+     "url": "https://www.ukmto.org/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "polygons": [
+    [
+     [
+      [
+       -8.0,
+       4.0
+      ],
+      [
+       -3.0,
+       4.5
+      ],
+      [
+       2.0,
+       6.0
+      ],
+      [
+       4.5,
+       6.2
+      ],
+      [
+       8.5,
+       4.5
+      ],
+      [
+       9.8,
+       3.5
+      ],
+      [
+       9.5,
+       -1.5
+      ],
+      [
+       7.0,
+       -2.0
+      ],
+      [
+       3.0,
+       0.0
+      ],
+      [
+       -2.0,
+       1.5
+      ],
+      [
+       -8.0,
+       2.5
+      ],
+      [
+       -8.0,
+       4.0
+      ]
+     ]
+    ]
+   ],
+   "kind": "pirataria",
+   "actors": [
+    "grupos criminosos do Delta do Níger"
+   ]
+  },
+  {
+   "id": "estreito-de-singapura",
+   "name": "Estreitos de Malaca e Singapura",
+   "description": "Recorde de abordagens nos últimos anos: ladrões sobem em navios em movimento à noite, em geral sem violência.",
+   "relevance": "Corredor por onde passa cerca de um quarto do comércio marítimo mundial.",
+   "countries": [
+    "SGP",
+    "MYS",
+    "IDN"
+   ],
+   "confidence": "confirmado",
+   "sources": [
+    {
+     "name": "IMB Piracy Reporting Centre",
+     "url": "https://www.icc-ccs.org/piracy-reporting-centre",
+     "checked": "2026-06"
+    },
+    {
+     "name": "UKMTO e JMIC (avisos de segurança marítima)",
+     "url": "https://www.ukmto.org/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "polygons": [
+    [
+     [
+      [
+       100.2,
+       4.0
+      ],
+      [
+       101.5,
+       2.8
+      ],
+      [
+       103.4,
+       1.15
+      ],
+      [
+       104.6,
+       1.35
+      ],
+      [
+       104.6,
+       0.95
+      ],
+      [
+       103.3,
+       0.8
+      ],
+      [
+       101.2,
+       2.2
+      ],
+      [
+       99.8,
+       3.4
+      ],
+      [
+       100.2,
+       4.0
+      ]
+     ]
+    ]
+   ],
+   "kind": "assalto-armado",
+   "actors": [
+    "assaltantes armados a bordo"
+   ]
+  },
+  {
+   "id": "mar-de-sulu-celebes",
+   "name": "Mares de Sulu e Celebes",
+   "description": "Área de sequestros de tripulantes pelo Abu Sayyaf entre 2016 e 2020; patrulhas trilaterais reduziram muito os ataques.",
+   "relevance": "Rota de carvão da Indonésia para as Filipinas e de navios entre Austrália e Leste Asiático.",
+   "countries": [
+    "PHL",
+    "MYS",
+    "IDN"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "IMB Piracy Reporting Centre",
+     "url": "https://www.icc-ccs.org/piracy-reporting-centre",
+     "checked": "2026-06"
+    },
+    {
+     "name": "UKMTO e JMIC (avisos de segurança marítima)",
+     "url": "https://www.ukmto.org/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "polygons": [
+    [
+     [
+      [
+       118.0,
+       7.8
+      ],
+      [
+       122.5,
+       8.0
+      ],
+      [
+       125.5,
+       6.0
+      ],
+      [
+       125.0,
+       3.5
+      ],
+      [
+       120.0,
+       3.0
+      ],
+      [
+       117.8,
+       4.3
+      ],
+      [
+       117.0,
+       6.5
+      ],
+      [
+       118.0,
+       7.8
+      ]
+     ]
+    ]
+   ],
+   "kind": "pirataria",
+   "actors": [
+    "Abu Sayyaf (remanescentes)"
+   ]
+  },
+  {
+   "id": "mar-negro-ataques",
+   "name": "Mar Negro (área de guerra)",
+   "description": "Mísseis e drones russos atingem portos e navios em Odesa; drones navais ucranianos atacam a Frota do Mar Negro e, desde 2025, petroleiros da frota fantasma russa.",
+   "relevance": "Rota dos grãos ucranianos e do petróleo russo e cazaque (CPC); seguro marítimo de guerra encarece cada viagem.",
+   "countries": [
+    "UKR",
+    "RUS",
+    "TUR",
+    "ROU",
+    "BGR"
+   ],
+   "confidence": "confirmado",
+   "sources": [
+    {
+     "name": "UKMTO e JMIC (avisos de segurança marítima)",
+     "url": "https://www.ukmto.org/",
+     "checked": "2026-06"
+    },
+    {
+     "name": "Imagens de satélite comerciais e relatos de imprensa (fontes abertas)",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "polygons": [
+    [
+     [
+      [
+       28.0,
+       46.5
+      ],
+      [
+       31.0,
+       46.8
+      ],
+      [
+       33.5,
+       46.2
+      ],
+      [
+       36.5,
+       45.4
+      ],
+      [
+       38.5,
+       44.5
+      ],
+      [
+       39.5,
+       43.5
+      ],
+      [
+       36.0,
+       41.6
+      ],
+      [
+       31.0,
+       41.6
+      ],
+      [
+       28.0,
+       42.0
+      ],
+      [
+       27.8,
+       44.0
+      ],
+      [
+       28.0,
+       46.5
+      ]
+     ]
+    ]
+   ],
+   "kind": "ataques-a-navios",
+   "actors": [
+    "Forças Armadas da Rússia",
+    "Forças Armadas da Ucrânia"
+   ]
+  },
+  {
+   "id": "bangladesh-chattogram",
+   "name": "Ancoradouros de Chattogram (Bangladesh)",
+   "description": "Furtos e assaltos a navios fundeados, com frequência desde 2023.",
+   "relevance": "Principal porto de Bangladesh, grande exportador de roupas.",
+   "countries": [
+    "BGD"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "IMB Piracy Reporting Centre",
+     "url": "https://www.icc-ccs.org/piracy-reporting-centre",
+     "checked": "2026-06"
+    },
+    {
+     "name": "UKMTO e JMIC (avisos de segurança marítima)",
+     "url": "https://www.ukmto.org/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "polygons": [
+    [
+     [
+      [
+       91.5,
+       21.6
+      ],
+      [
+       92.0,
+       21.6
+      ],
+      [
+       92.0,
+       22.3
+      ],
+      [
+       91.5,
+       22.3
+      ],
+      [
+       91.5,
+       21.6
+      ]
+     ]
+    ]
+   ],
+   "kind": "assalto-armado",
+   "actors": [
+    "assaltantes em ancoradouros"
+   ]
+  },
+  {
+   "id": "golfo-de-paria-caribe-sul",
+   "name": "Golfo de Paria e costa da Venezuela",
+   "description": "Assaltos a pesqueiros e iates e contrabando entre Venezuela e Trinidad e Tobago.",
+   "relevance": "Área próxima à operação naval dos EUA no Caribe contra o narcotráfico iniciada em 2025.",
+   "countries": [
+    "VEN",
+    "TTO"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "IMB Piracy Reporting Centre",
+     "url": "https://www.icc-ccs.org/piracy-reporting-centre",
+     "checked": "2026-06"
+    },
+    {
+     "name": "Imagens de satélite comerciais e relatos de imprensa (fontes abertas)",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "polygons": [
+    [
+     [
+      [
+       -62.6,
+       10.0
+      ],
+      [
+       -61.5,
+       10.9
+      ],
+      [
+       -60.8,
+       11.2
+      ],
+      [
+       -61.0,
+       10.0
+      ],
+      [
+       -61.8,
+       9.8
+      ],
+      [
+       -62.6,
+       10.0
+      ]
+     ]
+    ]
+   ],
+   "kind": "assalto-armado",
+   "actors": [
+    "gangues criminosas venezuelanas"
+   ]
+  }
+ ]
 }

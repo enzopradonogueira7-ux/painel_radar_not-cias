@@ -44,6 +44,7 @@ export function toFeatures(layer, items, opts = {}) {
     else if (layer === "conflitos") color = CONFLICT_COLORS[it.intensity] || color;
     if (it.forward) extra.forward = true;
     if (it.status === "incerta" || it.status === "inativa") extra.faded = true;
+    if (!icon) icon = `dot:${color}`;
     const props = { id, layer, name: itemName(it), color, icon, ...extra };
 
     // pontos
@@ -53,6 +54,7 @@ export function toFeatures(layer, items, opts = {}) {
 
     // áreas
     if (Array.isArray(it.polygons)) for (const poly of it.polygons) geo.push({ type: "Feature", geometry: { type: "Polygon", coordinates: poly.map((r) => unwrap(r)) }, properties: props });
+    for (const ar of it.extraAreas || []) if (ar?.center && ar?.radiusKm) geo.push({ type: "Feature", geometry: { type: "Polygon", coordinates: [geodesicCircle(ar.center, ar.radiusKm)] }, properties: props });
     if (it.area?.center && it.area?.radiusKm) geo.push({ type: "Feature", geometry: { type: "Polygon", coordinates: [geodesicCircle(it.area.center, it.area.radiusKm)] }, properties: props });
     if (layer === "defesa-aerea" && Array.isArray(p)) {
       const r = engagementRangeKm(it);

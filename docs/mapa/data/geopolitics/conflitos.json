@@ -2,7 +2,7 @@
  "schema": 1,
  "layer": "conflitos",
  "updated": "2026-12-18",
- "note": "Áreas aproximadas (círculos); linhas de frente reais entram na Fase 4.",
+ "note": "Áreas aproximadas. A linha de frente da Ucrânia é aproximada (meados de 2026); para a linha do dia, use o link da ficha. Os pontos de combate dos últimos 30 dias vêm do robô ACLED.",
  "sources": [
   {
    "name": "Lista base curada de fontes abertas (Fase 1 do Radar)",
@@ -339,6 +339,93 @@
    "parties": [
     "UKR",
     "RUS"
+   ],
+   "frontLines": [
+    [
+     [
+      31.5,
+      46.55
+     ],
+     [
+      32.6,
+      46.62
+     ],
+     [
+      33.4,
+      46.77
+     ],
+     [
+      34.5,
+      47.35
+     ],
+     [
+      35.2,
+      47.55
+     ],
+     [
+      35.8,
+      47.5
+     ],
+     [
+      36.3,
+      47.7
+     ],
+     [
+      36.7,
+      47.95
+     ],
+     [
+      37.0,
+      48.15
+     ],
+     [
+      37.4,
+      48.35
+     ],
+     [
+      37.75,
+      48.55
+     ],
+     [
+      38.05,
+      48.85
+     ],
+     [
+      37.85,
+      49.05
+     ],
+     [
+      37.9,
+      49.4
+     ],
+     [
+      37.65,
+      49.7
+     ],
+     [
+      37.2,
+      50.0
+     ],
+     [
+      36.95,
+      50.3
+     ],
+     [
+      36.8,
+      50.42
+     ]
+    ]
+   ],
+   "frontLineDate": "2026-06",
+   "links": [
+    {
+     "label": "Linha de frente atual (DeepStateMap)",
+     "url": "https://deepstatemap.live/"
+    },
+    {
+     "label": "Mapas diários do ISW",
+     "url": "https://understandingwar.org/"
+    }
    ]
   },
   {

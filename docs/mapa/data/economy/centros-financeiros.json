@@ -2,12 +2,742 @@
  "schema": 1,
  "layer": "centros-financeiros",
  "updated": "2026-12-18",
- "note": "Dados entram na Fase 4.",
+ "note": "Valor de mercado em US$ trilhões, aproximado (WFE, fim de 2025).",
  "sources": [
   {
-   "name": "Lista base curada de fontes abertas (Fase 1 do Radar)",
+   "name": "World Federation of Exchanges",
+   "url": "https://www.world-exchanges.org/",
+   "checked": "2026-06"
+  },
+  {
+   "name": "Global Financial Centres Index",
+   "url": "https://www.longfinance.net/programmes/financial-centre-futures/global-financial-centres-index/",
+   "checked": "2026-06"
+  },
+  {
+   "name": "Imagens de satélite comerciais e relatos de imprensa (fontes abertas)",
    "checked": "2026-06"
   }
  ],
- "items": []
+ "items": [
+  {
+   "id": "us-nyse",
+   "name": "Bolsa de Nova York (NYSE)",
+   "description": "Maior bolsa do mundo em valor de mercado, em Wall Street.",
+   "relevance": "O mercado americano é cerca de metade do valor das bolsas do mundo.",
+   "countries": [
+    "USA"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "World Federation of Exchanges",
+     "url": "https://www.world-exchanges.org/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    -74.011,
+    40.707
+   ],
+   "positionAccuracy": "exata",
+   "kind": "bolsa",
+   "country": "USA",
+   "exchangeCode": "NYSE",
+   "marketCapUsdT": 31
+  },
+  {
+   "id": "us-nasdaq",
+   "name": "Nasdaq",
+   "description": "Bolsa eletrônica das gigantes de tecnologia (Nvidia, Apple, Microsoft).",
+   "relevance": "Termômetro do apetite por IA e tecnologia.",
+   "countries": [
+    "USA"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "World Federation of Exchanges",
+     "url": "https://www.world-exchanges.org/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    -73.986,
+    40.757
+   ],
+   "positionAccuracy": "exata",
+   "kind": "bolsa",
+   "country": "USA",
+   "exchangeCode": "NASDAQ",
+   "marketCapUsdT": 30
+  },
+  {
+   "id": "us-fed",
+   "name": "Federal Reserve (Fed)",
+   "description": "Banco central dos EUA, emissor do dólar.",
+   "relevance": "Os juros do Fed movem câmbio e fluxos de capital no mundo todo, inclusive no Brasil; pressão política sobre a instituição aumentou em 2025.",
+   "countries": [
+    "USA"
+   ],
+   "confidence": "confirmado",
+   "sources": [
+    {
+     "name": "Imagens de satélite comerciais e relatos de imprensa (fontes abertas)",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    -77.046,
+    38.893
+   ],
+   "positionAccuracy": "exata",
+   "kind": "banco-central",
+   "country": "USA"
+  },
+  {
+   "id": "us-dtcc",
+   "name": "DTCC",
+   "description": "Câmara que liquida praticamente todas as ações e títulos dos EUA.",
+   "relevance": "Infraestrutura sistêmica do mercado americano.",
+   "countries": [
+    "USA"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Imagens de satélite comerciais e relatos de imprensa (fontes abertas)",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    -74.01,
+    40.71
+   ],
+   "positionAccuracy": "exata",
+   "kind": "camara-compensacao",
+   "country": "USA"
+  },
+  {
+   "id": "gb-lse",
+   "name": "Bolsa de Londres (LSE)",
+   "description": "Principal bolsa do Reino Unido, na City.",
+   "relevance": "Londres é o maior centro de câmbio do mundo.",
+   "countries": [
+    "GBR"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "World Federation of Exchanges",
+     "url": "https://www.world-exchanges.org/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    -0.099,
+    51.515
+   ],
+   "positionAccuracy": "exata",
+   "kind": "bolsa",
+   "country": "GBR",
+   "exchangeCode": "LSE",
+   "marketCapUsdT": 3.2
+  },
+  {
+   "id": "gb-boe",
+   "name": "Banco da Inglaterra",
+   "description": "Banco central do Reino Unido.",
+   "relevance": "Guarda o ouro de vários países, inclusive o venezuelano retido desde 2019.",
+   "countries": [
+    "GBR"
+   ],
+   "confidence": "confirmado",
+   "sources": [
+    {
+     "name": "Imagens de satélite comerciais e relatos de imprensa (fontes abertas)",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    -0.088,
+    51.514
+   ],
+   "positionAccuracy": "exata",
+   "kind": "banco-central",
+   "country": "GBR"
+  },
+  {
+   "id": "eu-bce",
+   "name": "Banco Central Europeu (BCE)",
+   "description": "Banco central da zona do euro, em Frankfurt.",
+   "relevance": "Define os juros de 20 países europeus.",
+   "countries": [
+    "DEU"
+   ],
+   "confidence": "confirmado",
+   "sources": [
+    {
+     "name": "Imagens de satélite comerciais e relatos de imprensa (fontes abertas)",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    8.702,
+    50.11
+   ],
+   "positionAccuracy": "exata",
+   "kind": "banco-central",
+   "country": "DEU"
+  },
+  {
+   "id": "de-deutsche-borse",
+   "name": "Deutsche Börse (Frankfurt)",
+   "description": "Principal bolsa alemã, dona da câmara Clearstream.",
+   "relevance": "Clearstream também guarda ativos russos congelados.",
+   "countries": [
+    "DEU"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "World Federation of Exchanges",
+     "url": "https://www.world-exchanges.org/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    8.57,
+    50.14
+   ],
+   "positionAccuracy": "exata",
+   "kind": "bolsa",
+   "country": "DEU",
+   "exchangeCode": "XETRA",
+   "marketCapUsdT": 2.3
+  },
+  {
+   "id": "eu-euronext",
+   "name": "Euronext (Paris e Amsterdã)",
+   "description": "Maior grupo de bolsas da Europa, com sede em Paris e Amsterdã.",
+   "relevance": "Concentra as gigantes europeias de luxo e semicondutores (ASML).",
+   "countries": [
+    "FRA"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "World Federation of Exchanges",
+     "url": "https://www.world-exchanges.org/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    2.34,
+    48.87
+   ],
+   "positionAccuracy": "exata",
+   "kind": "bolsa",
+   "country": "FRA",
+   "exchangeCode": "EURONEXT",
+   "marketCapUsdT": 6.0
+  },
+  {
+   "id": "be-euroclear",
+   "name": "Euroclear (Bruxelas)",
+   "description": "Depositária que guarda a maior parte dos cerca de € 210 bilhões de ativos do banco central russo congelados na UE.",
+   "relevance": "A UE discute usar esses ativos para financiar a Ucrânia ('empréstimo de reparação').",
+   "countries": [
+    "BEL"
+   ],
+   "confidence": "confirmado",
+   "sources": [
+    {
+     "name": "Imagens de satélite comerciais e relatos de imprensa (fontes abertas)",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    4.37,
+    50.84
+   ],
+   "positionAccuracy": "exata",
+   "kind": "camara-compensacao",
+   "country": "BEL"
+  },
+  {
+   "id": "be-swift",
+   "name": "SWIFT (La Hulpe)",
+   "description": "Rede de mensagens que conecta mais de 11 mil bancos para pagamentos internacionais.",
+   "relevance": "Desligar bancos do SWIFT é uma das sanções mais duras; Rússia e Irã foram excluídos.",
+   "countries": [
+    "BEL"
+   ],
+   "confidence": "confirmado",
+   "sources": [
+    {
+     "name": "Imagens de satélite comerciais e relatos de imprensa (fontes abertas)",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    4.49,
+    50.73
+   ],
+   "positionAccuracy": "exata",
+   "kind": "camara-compensacao",
+   "country": "BEL"
+  },
+  {
+   "id": "ch-bis",
+   "name": "Banco de Compensações Internacionais (BIS)",
+   "description": "O 'banco central dos bancos centrais', em Basileia.",
+   "relevance": "Coordena as regras bancárias globais (Basileia III).",
+   "countries": [
+    "CHE"
+   ],
+   "confidence": "confirmado",
+   "sources": [
+    {
+     "name": "Imagens de satélite comerciais e relatos de imprensa (fontes abertas)",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    7.59,
+    47.55
+   ],
+   "positionAccuracy": "exata",
+   "kind": "banco-central",
+   "country": "CHE"
+  },
+  {
+   "id": "cn-sse",
+   "name": "Bolsa de Xangai",
+   "description": "Maior bolsa da China continental.",
+   "relevance": "Segunda maior do mundo em valor de mercado, com forte presença de estatais.",
+   "countries": [
+    "CHN"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "World Federation of Exchanges",
+     "url": "https://www.world-exchanges.org/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    121.51,
+    31.24
+   ],
+   "positionAccuracy": "exata",
+   "kind": "bolsa",
+   "country": "CHN",
+   "exchangeCode": "SSE",
+   "marketCapUsdT": 7.0
+  },
+  {
+   "id": "cn-szse",
+   "name": "Bolsa de Shenzhen",
+   "description": "Bolsa das empresas privadas e de tecnologia chinesas.",
+   "relevance": "Abriga a ChiNext, a 'Nasdaq chinesa'.",
+   "countries": [
+    "CHN"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "World Federation of Exchanges",
+     "url": "https://www.world-exchanges.org/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    114.05,
+    22.53
+   ],
+   "positionAccuracy": "exata",
+   "kind": "bolsa",
+   "country": "CHN",
+   "exchangeCode": "SZSE",
+   "marketCapUsdT": 4.5
+  },
+  {
+   "id": "cn-pboc",
+   "name": "Banco Popular da China",
+   "description": "Banco central chinês, emissor do yuan.",
+   "relevance": "Opera o sistema CIPS, alternativa chinesa ao SWIFT.",
+   "countries": [
+    "CHN"
+   ],
+   "confidence": "confirmado",
+   "sources": [
+    {
+     "name": "Imagens de satélite comerciais e relatos de imprensa (fontes abertas)",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    116.35,
+    39.91
+   ],
+   "positionAccuracy": "exata",
+   "kind": "banco-central",
+   "country": "CHN"
+  },
+  {
+   "id": "cn-cips",
+   "name": "CIPS (Xangai)",
+   "description": "Sistema chinês de pagamentos internacionais em yuan.",
+   "relevance": "Usado por Rússia e outros países para escapar do dólar e de sanções.",
+   "countries": [
+    "CHN"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Imagens de satélite comerciais e relatos de imprensa (fontes abertas)",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    121.5,
+    31.23
+   ],
+   "positionAccuracy": "exata",
+   "kind": "camara-compensacao",
+   "country": "CHN"
+  },
+  {
+   "id": "hk-hkex",
+   "name": "Bolsa de Hong Kong (HKEX)",
+   "description": "Principal porta de capital estrangeiro para empresas chinesas.",
+   "relevance": "Recuperou ofertas de ações em 2025 com empresas chinesas de tecnologia.",
+   "countries": [
+    "CHN"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "World Federation of Exchanges",
+     "url": "https://www.world-exchanges.org/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    114.16,
+    22.28
+   ],
+   "positionAccuracy": "exata",
+   "kind": "bolsa",
+   "country": "CHN",
+   "exchangeCode": "HKEX",
+   "marketCapUsdT": 4.5
+  },
+  {
+   "id": "jp-jpx",
+   "name": "Bolsa de Tóquio (JPX)",
+   "description": "Maior bolsa da Ásia fora da China.",
+   "relevance": "O índice Nikkei superou o recorde de 1989 em 2024.",
+   "countries": [
+    "JPN"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "World Federation of Exchanges",
+     "url": "https://www.world-exchanges.org/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    139.78,
+    35.68
+   ],
+   "positionAccuracy": "exata",
+   "kind": "bolsa",
+   "country": "JPN",
+   "exchangeCode": "TSE",
+   "marketCapUsdT": 6.5
+  },
+  {
+   "id": "jp-boj",
+   "name": "Banco do Japão",
+   "description": "Banco central japonês.",
+   "relevance": "O fim dos juros negativos (2024) mexeu com o 'carry trade' global.",
+   "countries": [
+    "JPN"
+   ],
+   "confidence": "confirmado",
+   "sources": [
+    {
+     "name": "Imagens de satélite comerciais e relatos de imprensa (fontes abertas)",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    139.772,
+    35.686
+   ],
+   "positionAccuracy": "exata",
+   "kind": "banco-central",
+   "country": "JPN"
+  },
+  {
+   "id": "in-nse",
+   "name": "Bolsa Nacional da Índia (NSE)",
+   "description": "Maior bolsa da Índia, em Mumbai.",
+   "relevance": "Uma das que mais crescem no mundo; maior mercado de derivativos em número de contratos.",
+   "countries": [
+    "IND"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "World Federation of Exchanges",
+     "url": "https://www.world-exchanges.org/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    72.86,
+    19.06
+   ],
+   "positionAccuracy": "exata",
+   "kind": "bolsa",
+   "country": "IND",
+   "exchangeCode": "NSE",
+   "marketCapUsdT": 5.0
+  },
+  {
+   "id": "sg-sgx",
+   "name": "Bolsa de Singapura (SGX)",
+   "description": "Centro financeiro do Sudeste Asiático.",
+   "relevance": "Grande centro de derivativos de minério de ferro e de gestão de fortunas.",
+   "countries": [
+    "SGP"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "World Federation of Exchanges",
+     "url": "https://www.world-exchanges.org/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    103.85,
+    1.28
+   ],
+   "positionAccuracy": "exata",
+   "kind": "bolsa",
+   "country": "SGP",
+   "exchangeCode": "SGX",
+   "marketCapUsdT": 0.6
+  },
+  {
+   "id": "sa-tadawul",
+   "name": "Tadawul (Riad)",
+   "description": "Bolsa saudita, onde está listada a Aramco.",
+   "relevance": "Maior mercado do Oriente Médio.",
+   "countries": [
+    "SAU"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "World Federation of Exchanges",
+     "url": "https://www.world-exchanges.org/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    46.64,
+    24.76
+   ],
+   "positionAccuracy": "exata",
+   "kind": "bolsa",
+   "country": "SAU",
+   "exchangeCode": "TADAWUL",
+   "marketCapUsdT": 2.7
+  },
+  {
+   "id": "ae-difc",
+   "name": "Centro Financeiro Internacional de Dubai (DIFC)",
+   "description": "Zona financeira com leis próprias inspiradas no direito inglês.",
+   "relevance": "Atraiu capital russo após as sanções de 2022.",
+   "countries": [
+    "ARE"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Global Financial Centres Index",
+     "url": "https://www.longfinance.net/programmes/financial-centre-futures/global-financial-centres-index/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    55.28,
+    25.21
+   ],
+   "positionAccuracy": "exata",
+   "kind": "centro-financeiro",
+   "country": "ARE"
+  },
+  {
+   "id": "ca-tsx",
+   "name": "Bolsa de Toronto (TSX)",
+   "description": "Maior bolsa do Canadá e principal bolsa de mineradoras do mundo.",
+   "relevance": "Financia a maior parte das empresas de mineração, inclusive de minerais críticos.",
+   "countries": [
+    "CAN"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "World Federation of Exchanges",
+     "url": "https://www.world-exchanges.org/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    -79.38,
+    43.65
+   ],
+   "positionAccuracy": "exata",
+   "kind": "bolsa",
+   "country": "CAN",
+   "exchangeCode": "TSX",
+   "marketCapUsdT": 3.5
+  },
+  {
+   "id": "br-b3",
+   "name": "B3 (São Paulo)",
+   "description": "Única bolsa do Brasil, no centro de São Paulo.",
+   "relevance": "Concentra a negociação de ações, futuros de juros e dólar do país.",
+   "countries": [
+    "BRA"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "World Federation of Exchanges",
+     "url": "https://www.world-exchanges.org/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    -46.634,
+    -23.546
+   ],
+   "positionAccuracy": "exata",
+   "kind": "bolsa",
+   "country": "BRA",
+   "exchangeCode": "B3",
+   "marketCapUsdT": 0.8
+  },
+  {
+   "id": "br-bcb",
+   "name": "Banco Central do Brasil",
+   "description": "Autoridade monetária do Brasil, em Brasília.",
+   "relevance": "Define a Selic e opera o Pix.",
+   "countries": [
+    "BRA"
+   ],
+   "confidence": "confirmado",
+   "sources": [
+    {
+     "name": "Imagens de satélite comerciais e relatos de imprensa (fontes abertas)",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    -47.88,
+    -15.79
+   ],
+   "positionAccuracy": "exata",
+   "kind": "banco-central",
+   "country": "BRA"
+  },
+  {
+   "id": "ru-moex",
+   "name": "Bolsa de Moscou (MOEX)",
+   "description": "Principal bolsa da Rússia, sancionada pelos EUA em junho de 2024.",
+   "relevance": "Desde as sanções, dólar e euro deixaram de ser negociados nela.",
+   "countries": [
+    "RUS"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "World Federation of Exchanges",
+     "url": "https://www.world-exchanges.org/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    37.62,
+    55.76
+   ],
+   "positionAccuracy": "exata",
+   "kind": "bolsa",
+   "country": "RUS",
+   "exchangeCode": "MOEX",
+   "marketCapUsdT": 0.6
+  },
+  {
+   "id": "ch-zurique",
+   "name": "Zurique",
+   "description": "Centro de gestão de fortunas e sede da UBS.",
+   "relevance": "A Suíça aderiu às sanções contra a Rússia, rompendo a tradição de neutralidade.",
+   "countries": [
+    "CHE"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Global Financial Centres Index",
+     "url": "https://www.longfinance.net/programmes/financial-centre-futures/global-financial-centres-index/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    8.54,
+    47.37
+   ],
+   "positionAccuracy": "exata",
+   "kind": "centro-financeiro",
+   "country": "CHE"
+  }
+ ]
 }

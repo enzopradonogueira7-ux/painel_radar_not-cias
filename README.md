@@ -22,6 +22,9 @@ economia), com busca, filtros, ficha detalhada e botões de câmera por teatro.
 - `docs/mapa/js/`: código em módulos ES, sem build (`config/`, `map/`, `ui/`, `data/`, `dataProviders/`).
 - `docs/mapa/data/<domínio>/<camada>.json`: dados de cada camada, editáveis à mão (formato em `types/mapa.d.ts`).
 - `collector/mapa.py`: aviões militares (ADS-B, adsb.lol) e navios (Open Waters AIS) de hora em hora.
+- `collector/mapa_fontes.py`: satélites (CelesTrak), avisos de navegação e ataques a navios (NGA MSI), sem chave; conflitos (ACLED),
+  navios com AIS desligado (Global Fishing Watch) e NOTAMs (FAA) com chaves grátis guardadas nos segredos do repositório:
+  `ACLED_EMAIL`, `ACLED_PASSWORD`, `GFW_TOKEN`, `FAA_CLIENT_ID`, `FAA_CLIENT_SECRET`. Sem a chave, a camada só fica desligada.
 - Verificação de tipos: `npm ci && npm run typecheck` (também roda no GitHub Actions). Não faz parte da publicação.
 - Plano das fases: `planejamento/mapa-estrategico.md`.
 

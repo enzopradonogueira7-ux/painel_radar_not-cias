@@ -23,6 +23,7 @@ export function showInspector(p, extra = {}) {
       <button class="icon-btn" id="inspClose" aria-label="Fechar ficha">✕</button></div>
     <div class="sheet-body">
       <div class="badges">${badges}</div>
+      ${p.description ? `<p class="desc">${esc(p.description)}</p>` : ""}
       ${p.relevance ? `<p class="relevance">${esc(p.relevance)}</p>` : ""}
       ${facts ? `<dl class="facts">${facts}</dl>` : ""}
       ${sections}${hist}${links}

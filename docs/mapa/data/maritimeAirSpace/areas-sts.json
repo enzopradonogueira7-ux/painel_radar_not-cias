@@ -2,12 +2,425 @@
  "schema": 1,
  "layer": "areas-sts",
  "updated": "2026-12-18",
- "note": "Dados entram na Fase 4.",
+ "note": "Áreas conhecidas de transferência navio-a-navio. Contornos aproximados.",
  "sources": [
   {
-   "name": "Lista base curada de fontes abertas (Fase 1 do Radar)",
+   "name": "Imagens de satélite comerciais e relatos de imprensa (fontes abertas)",
+   "checked": "2026-06"
+  },
+  {
+   "name": "Global Energy Monitor (rastreadores de dutos, usinas e GNL)",
+   "url": "https://globalenergymonitor.org/",
+   "checked": "2026-06"
+  },
+  {
+   "name": "EIA (Administração de Informação de Energia dos EUA)",
+   "url": "https://www.eia.gov/",
    "checked": "2026-06"
   }
  ],
- "items": []
+ "items": [
+  {
+   "id": "johor-leste-de-limites-portuarios",
+   "name": "Leste dos limites portuários de Singapura / Johor",
+   "description": "Maior área de transbordo de petróleo sob sanções do mundo: dezenas de petroleiros velhos trocam carga ao largo da Malásia, com destino a refinarias independentes da China.",
+   "relevance": "Por aqui o petróleo iraniano é 'rebatizado' como malaio antes de chegar à China.",
+   "countries": [
+    "MYS",
+    "SGP",
+    "IRN",
+    "CHN"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Imagens de satélite comerciais e relatos de imprensa (fontes abertas)",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "polygons": [
+    [
+     [
+      [
+       104.2,
+       1.2
+      ],
+      [
+       104.9,
+       1.2
+      ],
+      [
+       104.9,
+       1.7
+      ],
+      [
+       104.2,
+       1.7
+      ],
+      [
+       104.2,
+       1.2
+      ]
+     ]
+    ]
+   ],
+   "cargo": [
+    "petróleo bruto iraniano",
+    "petróleo venezuelano",
+    "óleo combustível"
+   ],
+   "sanctionsRelated": true
+  },
+  {
+   "id": "golfo-laconico",
+   "name": "Golfo Lacônico (Grécia)",
+   "description": "Principal ponto de transbordo de petróleo russo no Mediterrâneo em 2022–2023; a Grécia restringiu as operações com exercícios navais na área.",
+   "relevance": "Mostra como a frota fantasma busca águas de países da UE para escapar de controles.",
+   "countries": [
+    "GRC",
+    "RUS"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Imagens de satélite comerciais e relatos de imprensa (fontes abertas)",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "polygons": [
+    [
+     [
+      [
+       22.5,
+       36.35
+      ],
+      [
+       23.1,
+       36.35
+      ],
+      [
+       23.1,
+       36.8
+      ],
+      [
+       22.5,
+       36.8
+      ],
+      [
+       22.5,
+       36.35
+      ]
+     ]
+    ]
+   ],
+   "cargo": [
+    "petróleo russo",
+    "derivados"
+   ],
+   "sanctionsRelated": true
+  },
+  {
+   "id": "ceuta-gibraltar",
+   "name": "Ceuta e Baía de Gibraltar",
+   "description": "Ancoradouros usados para abastecimento e transbordo, inclusive por navios ligados ao petróleo russo.",
+   "relevance": "Fica na entrada do Mediterrâneo, em uma das rotas mais movimentadas do mundo.",
+   "countries": [
+    "ESP",
+    "GBR",
+    "MAR",
+    "RUS"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Imagens de satélite comerciais e relatos de imprensa (fontes abertas)",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "polygons": [
+    [
+     [
+      [
+       -5.45,
+       35.85
+      ],
+      [
+       -5.2,
+       35.85
+      ],
+      [
+       -5.2,
+       36.15
+      ],
+      [
+       -5.45,
+       36.15
+      ],
+      [
+       -5.45,
+       35.85
+      ]
+     ]
+    ]
+   ],
+   "cargo": [
+    "óleo combustível",
+    "petróleo"
+   ],
+   "sanctionsRelated": true
+  },
+  {
+   "id": "golfo-de-oma-fujairah-khor-fakkan",
+   "name": "Fujairah e Khor Fakkan",
+   "description": "Segundo maior centro de abastecimento naval do mundo; o ancoradouro é usado para transbordos que misturam petróleo iraniano.",
+   "relevance": "Fica fora de Ormuz e recebe o oleoduto ADCOP, que contorna o estreito.",
+   "countries": [
+    "ARE",
+    "IRN"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Imagens de satélite comerciais e relatos de imprensa (fontes abertas)",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "polygons": [
+    [
+     [
+      [
+       56.3,
+       24.9
+      ],
+      [
+       56.9,
+       24.9
+      ],
+      [
+       56.9,
+       25.6
+      ],
+      [
+       56.3,
+       25.6
+      ],
+      [
+       56.3,
+       24.9
+      ]
+     ]
+    ]
+   ],
+   "cargo": [
+    "petróleo iraniano",
+    "derivados",
+    "combustível naval"
+   ],
+   "sanctionsRelated": true
+  },
+  {
+   "id": "lome-togo",
+   "name": "Ancoradouro de Lomé (Togo)",
+   "description": "Área de transbordo de derivados na África Ocidental; navios da frota fantasma passaram a usar bandeiras e águas da região.",
+   "relevance": "Porta para combustível que abastece países africanos sem refino próprio.",
+   "countries": [
+    "TGO",
+    "RUS"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Imagens de satélite comerciais e relatos de imprensa (fontes abertas)",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "polygons": [
+    [
+     [
+      [
+       1.1,
+       5.8
+      ],
+      [
+       1.6,
+       5.8
+      ],
+      [
+       1.6,
+       6.15
+      ],
+      [
+       1.1,
+       6.15
+      ],
+      [
+       1.1,
+       5.8
+      ]
+     ]
+    ]
+   ],
+   "cargo": [
+    "derivados",
+    "petróleo"
+   ],
+   "sanctionsRelated": true
+  },
+  {
+   "id": "kola-murmansk",
+   "name": "Baía de Kola (Murmansk)",
+   "description": "Unidades flutuantes de armazenagem recebem GNL e petróleo vindos de navios quebra-gelo e transferem para navios comuns.",
+   "relevance": "Por aqui escoa o GNL do projeto Arctic LNG 2, sob sanções dos EUA, em navios 'escuros'.",
+   "countries": [
+    "RUS"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Imagens de satélite comerciais e relatos de imprensa (fontes abertas)",
+     "checked": "2026-06"
+    },
+    {
+     "name": "Global Energy Monitor (rastreadores de dutos, usinas e GNL)",
+     "url": "https://globalenergymonitor.org/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "polygons": [
+    [
+     [
+      [
+       33.0,
+       68.9
+      ],
+      [
+       34.0,
+       68.9
+      ],
+      [
+       34.0,
+       69.5
+      ],
+      [
+       33.0,
+       69.5
+      ],
+      [
+       33.0,
+       68.9
+      ]
+     ]
+    ]
+   ],
+   "cargo": [
+    "GNL do Ártico",
+    "petróleo do Ártico"
+   ],
+   "sanctionsRelated": true
+  },
+  {
+   "id": "estreito-de-kerch-taman",
+   "name": "Estreito de Kerch e Taman",
+   "description": "Transbordos de petróleo, derivados e grãos (inclusive de áreas ocupadas da Ucrânia) para navios maiores.",
+   "relevance": "Alvo de ataques ucranianos; dois petroleiros velhos naufragaram em dezembro de 2024 causando derramamento.",
+   "countries": [
+    "RUS",
+    "UKR"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Imagens de satélite comerciais e relatos de imprensa (fontes abertas)",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "polygons": [
+    [
+     [
+      [
+       36.4,
+       44.9
+      ],
+      [
+       37.4,
+       44.9
+      ],
+      [
+       37.4,
+       45.5
+      ],
+      [
+       36.4,
+       45.5
+      ],
+      [
+       36.4,
+       44.9
+      ]
+     ]
+    ]
+   ],
+   "cargo": [
+    "petróleo",
+    "derivados",
+    "grãos"
+   ],
+   "sanctionsRelated": true
+  },
+  {
+   "id": "golfo-do-mexico-lightering",
+   "name": "Áreas de transbordo do Golfo do México",
+   "description": "Áreas oficiais de 'lightering': navios gigantes descarregam parte da carga em petroleiros menores antes de entrar nos portos do Texas.",
+   "relevance": "Exemplo de STS legal, para comparação com as áreas ligadas a sanções.",
+   "countries": [
+    "USA"
+   ],
+   "confidence": "confirmado",
+   "sources": [
+    {
+     "name": "EIA (Administração de Informação de Energia dos EUA)",
+     "url": "https://www.eia.gov/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "polygons": [
+    [
+     [
+      [
+       -94.5,
+       27.6
+      ],
+      [
+       -93.0,
+       27.6
+      ],
+      [
+       -93.0,
+       28.6
+      ],
+      [
+       -94.5,
+       28.6
+      ],
+      [
+       -94.5,
+       27.6
+      ]
+     ]
+    ]
+   ],
+   "cargo": [
+    "petróleo bruto"
+   ],
+   "sanctionsRelated": false
+  }
+ ]
 }

@@ -2,12 +2,448 @@
  "schema": 1,
  "layer": "data-centers-ixp",
  "updated": "2026-12-18",
- "note": "Dados entram na Fase 4.",
+ "note": "Grandes campi de data centers (inclusive os de inteligência artificial) e pontos de troca de tráfego. Potências em MW são estimativas de projetos.",
  "sources": [
   {
-   "name": "Lista base curada de fontes abertas (Fase 1 do Radar)",
+   "name": "PeeringDB e sites dos IXPs",
+   "url": "https://www.peeringdb.com/",
+   "checked": "2026-06"
+  },
+  {
+   "name": "Imagens de satélite comerciais e relatos de imprensa (fontes abertas)",
    "checked": "2026-06"
   }
  ],
- "items": []
+ "items": [
+  {
+   "id": "dc-ashburn",
+   "name": "Data Center Alley (Ashburn, Virgínia)",
+   "description": "Maior concentração de data centers do mundo.",
+   "relevance": "Por aqui passa uma parte enorme do tráfego mundial da internet.",
+   "countries": [
+    "USA"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Imagens de satélite comerciais e relatos de imprensa (fontes abertas)",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    -77.49,
+    39.03
+   ],
+   "positionAccuracy": "aproximada",
+   "kind": "campus-hiperescala",
+   "country": "USA",
+   "operator": "AWS, Microsoft, Google, Equinix e outros",
+   "powerMw": 4000
+  },
+  {
+   "id": "dc-stargate-abilene",
+   "name": "Stargate (Abilene, Texas)",
+   "description": "Primeiro campus do projeto Stargate de inteligência artificial.",
+   "relevance": "Parte do plano de US$ 500 bilhões para infraestrutura de IA nos EUA.",
+   "countries": [
+    "USA"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Imagens de satélite comerciais e relatos de imprensa (fontes abertas)",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    -99.73,
+    32.45
+   ],
+   "positionAccuracy": "aproximada",
+   "kind": "campus-hiperescala",
+   "country": "USA",
+   "operator": "OpenAI, Oracle e SoftBank",
+   "powerMw": 1200,
+   "status": "em expansão"
+  },
+  {
+   "id": "dc-meta-hyperion",
+   "name": "Meta Hyperion (Louisiana)",
+   "description": "Campus de IA da Meta planejado para até 5 GW.",
+   "relevance": "Mostra a escala da corrida por energia para IA.",
+   "countries": [
+    "USA"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Imagens de satélite comerciais e relatos de imprensa (fontes abertas)",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    -91.76,
+    32.42
+   ],
+   "positionAccuracy": "aproximada",
+   "kind": "campus-hiperescala",
+   "country": "USA",
+   "operator": "Meta",
+   "powerMw": 2000,
+   "status": "em construção"
+  },
+  {
+   "id": "dc-xai-colossus",
+   "name": "xAI Colossus (Memphis)",
+   "description": "Supercomputador de IA da xAI.",
+   "relevance": "Um dos maiores clusters de GPUs do mundo.",
+   "countries": [
+    "USA"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Imagens de satélite comerciais e relatos de imprensa (fontes abertas)",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    -90.03,
+    35.07
+   ],
+   "positionAccuracy": "aproximada",
+   "kind": "campus-hiperescala",
+   "country": "USA",
+   "operator": "xAI",
+   "powerMw": 300
+  },
+  {
+   "id": "dc-microsoft-fairwater",
+   "name": "Microsoft Fairwater (Wisconsin)",
+   "description": "Data center de IA da Microsoft, inaugurado em 2025.",
+   "relevance": "Parte da rede de 'superfábricas de IA' da empresa.",
+   "countries": [
+    "USA"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Imagens de satélite comerciais e relatos de imprensa (fontes abertas)",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    -87.9,
+    42.71
+   ],
+   "positionAccuracy": "aproximada",
+   "kind": "campus-hiperescala",
+   "country": "USA",
+   "operator": "Microsoft",
+   "status": "em expansão"
+  },
+  {
+   "id": "dc-stargate-uae",
+   "name": "Stargate UAE (Abu Dhabi)",
+   "description": "Campus de IA de 5 GW anunciado em 2025.",
+   "relevance": "Os Emirados disputam liderança em IA com acesso a chips americanos.",
+   "countries": [
+    "ARE"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Imagens de satélite comerciais e relatos de imprensa (fontes abertas)",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    54.6,
+    24.4
+   ],
+   "positionAccuracy": "aproximada",
+   "kind": "campus-hiperescala",
+   "country": "ARE",
+   "operator": "G42, OpenAI, Oracle, Nvidia",
+   "powerMw": 1000,
+   "status": "em construção"
+  },
+  {
+   "id": "dc-johor",
+   "name": "Johor (Malásia)",
+   "description": "Polo de data centers que cresceu ao lado de Singapura.",
+   "relevance": "Investigações sobre contrabando de chips Nvidia para a China passam pela região.",
+   "countries": [
+    "MYS"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Imagens de satélite comerciais e relatos de imprensa (fontes abertas)",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    103.75,
+    1.55
+   ],
+   "positionAccuracy": "aproximada",
+   "kind": "campus-hiperescala",
+   "country": "MYS",
+   "operator": "vários (ByteDance, Microsoft, Google)",
+   "powerMw": 1500
+  },
+  {
+   "id": "dc-dublin",
+   "name": "Dublin (Irlanda)",
+   "description": "Maior polo europeu de nuvem.",
+   "relevance": "Data centers já usam mais de 20% da eletricidade irlandesa.",
+   "countries": [
+    "IRL"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Imagens de satélite comerciais e relatos de imprensa (fontes abertas)",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    -6.4,
+    53.35
+   ],
+   "positionAccuracy": "aproximada",
+   "kind": "campus-hiperescala",
+   "country": "IRL",
+   "operator": "AWS, Microsoft, Google, Meta",
+   "powerMw": 1500
+  },
+  {
+   "id": "dc-inzai",
+   "name": "Inzai (Tóquio)",
+   "description": "Principal polo de data centers do Japão.",
+   "relevance": "Cobertura de nuvem para o Indo-Pacífico.",
+   "countries": [
+    "JPN"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Imagens de satélite comerciais e relatos de imprensa (fontes abertas)",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    140.15,
+    35.83
+   ],
+   "positionAccuracy": "aproximada",
+   "kind": "campus-hiperescala",
+   "country": "JPN",
+   "operator": "Google, Microsoft, AWS e outros"
+  },
+  {
+   "id": "dc-queretaro",
+   "name": "Querétaro (México)",
+   "description": "Polo de nuvem que cresce no México.",
+   "relevance": "Nearshoring de infraestrutura digital.",
+   "countries": [
+    "MEX"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Imagens de satélite comerciais e relatos de imprensa (fontes abertas)",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    -100.39,
+    20.59
+   ],
+   "positionAccuracy": "aproximada",
+   "kind": "campus-hiperescala",
+   "country": "MEX",
+   "operator": "Microsoft, AWS, Google"
+  },
+  {
+   "id": "dc-tamboré",
+   "name": "São Paulo (Barueri e Santana de Parnaíba)",
+   "description": "Maior polo de data centers da América Latina.",
+   "relevance": "O Brasil criou em 2025 um regime de incentivo fiscal (Redata) para atrair data centers.",
+   "countries": [
+    "BRA"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Imagens de satélite comerciais e relatos de imprensa (fontes abertas)",
+     "checked": "2026-06"
+    },
+    {
+     "name": "Ministério da Defesa do Brasil (gov.br/defesa)",
+     "url": "https://www.gov.br/defesa/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    -46.88,
+    -23.5
+   ],
+   "positionAccuracy": "aproximada",
+   "kind": "campus-hiperescala",
+   "country": "BRA",
+   "operator": "AWS, Microsoft, Google, Ascenty, Scala"
+  },
+  {
+   "id": "ixp-decix-frankfurt",
+   "name": "DE-CIX Frankfurt",
+   "description": "Um dos maiores pontos de troca de tráfego da internet do mundo.",
+   "relevance": "Ponto central da internet europeia.",
+   "countries": [
+    "DEU"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "PeeringDB e sites dos IXPs",
+     "url": "https://www.peeringdb.com/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    8.68,
+    50.11
+   ],
+   "positionAccuracy": "aproximada",
+   "kind": "ixp",
+   "country": "DEU",
+   "operator": "DE-CIX",
+   "networks": 1100
+  },
+  {
+   "id": "ixp-ams-ix",
+   "name": "AMS-IX Amsterdã",
+   "description": "Grande ponto de troca de tráfego na Holanda.",
+   "relevance": "Hub de interconexão da Europa.",
+   "countries": [
+    "NLD"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "PeeringDB e sites dos IXPs",
+     "url": "https://www.peeringdb.com/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    4.9,
+    52.37
+   ],
+   "positionAccuracy": "aproximada",
+   "kind": "ixp",
+   "country": "NLD",
+   "operator": "AMS-IX",
+   "networks": 850
+  },
+  {
+   "id": "ixp-linx",
+   "name": "LINX Londres",
+   "description": "Principal ponto de troca de tráfego do Reino Unido.",
+   "relevance": "Concentra conexões transatlânticas.",
+   "countries": [
+    "GBR"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "PeeringDB e sites dos IXPs",
+     "url": "https://www.peeringdb.com/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    -0.01,
+    51.51
+   ],
+   "positionAccuracy": "aproximada",
+   "kind": "ixp",
+   "country": "GBR",
+   "operator": "LINX",
+   "networks": 950
+  },
+  {
+   "id": "ixp-ixbr-sp",
+   "name": "IX.br São Paulo",
+   "description": "Um dos maiores pontos de troca de tráfego do mundo em volume.",
+   "relevance": "Torna a internet brasileira mais rápida e barata, com milhares de provedores conectados.",
+   "countries": [
+    "BRA"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "PeeringDB e sites dos IXPs",
+     "url": "https://www.peeringdb.com/",
+     "checked": "2026-06"
+    },
+    {
+     "name": "Ministério da Defesa do Brasil (gov.br/defesa)",
+     "url": "https://www.gov.br/defesa/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    -46.63,
+    -23.55
+   ],
+   "positionAccuracy": "aproximada",
+   "kind": "ixp",
+   "country": "BRA",
+   "operator": "NIC.br",
+   "networks": 2400
+  },
+  {
+   "id": "ixp-equinix-sg",
+   "name": "Equinix Singapura",
+   "description": "Ponto de interconexão central do Sudeste Asiático.",
+   "relevance": "Singapura é o hub de cabos e nuvem da região.",
+   "countries": [
+    "SGP"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "PeeringDB e sites dos IXPs",
+     "url": "https://www.peeringdb.com/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    103.85,
+    1.3
+   ],
+   "positionAccuracy": "aproximada",
+   "kind": "ixp",
+   "country": "SGP",
+   "operator": "Equinix"
+  }
+ ]
 }

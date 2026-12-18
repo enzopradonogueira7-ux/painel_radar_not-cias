@@ -2,12 +2,454 @@
  "schema": 1,
  "layer": "zee-rotas-articas",
  "updated": "2026-12-18",
- "note": "Dados entram na Fase 4.",
+ "note": "Rotas árticas e ZEE do Brasil. Contornos simplificados; para limites oficiais, consulte Marine Regions.",
  "sources": [
   {
-   "name": "Lista base curada de fontes abertas (Fase 1 do Radar)",
+   "name": "Marine Regions (VLIZ) e UNCLOS",
+   "url": "https://www.marineregions.org/",
+   "checked": "2026-06"
+  },
+  {
+   "name": "Ministério da Defesa do Brasil (gov.br/defesa)",
+   "url": "https://www.gov.br/defesa/",
+   "checked": "2026-06"
+  },
+  {
+   "name": "Imagens de satélite comerciais e relatos de imprensa (fontes abertas)",
    "checked": "2026-06"
   }
  ],
- "items": []
+ "items": [
+  {
+   "id": "rota-do-mar-do-norte",
+   "name": "Rota do Mar do Norte (Rússia)",
+   "description": "Rota pelo litoral ártico russo entre o Mar de Barents e o Estreito de Bering, controlada por Moscou e navegável sem quebra-gelo só no fim do verão.",
+   "relevance": "Encurta em cerca de 40% a viagem Europa–Ásia; a Rússia usa para exportar GNL e petróleo à China e quer abrir o tráfego a navios chineses.",
+   "countries": [
+    "RUS"
+   ],
+   "confidence": "confirmado",
+   "sources": [
+    {
+     "name": "Marine Regions (VLIZ) e UNCLOS",
+     "url": "https://www.marineregions.org/",
+     "checked": "2026-06"
+    },
+    {
+     "name": "Imagens de satélite comerciais e relatos de imprensa (fontes abertas)",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "polygons": [],
+   "kind": "rota-artica",
+   "claimant": "RUS",
+   "paths": [
+    [
+     [
+      33.1,
+      69.2
+     ],
+     [
+      44.0,
+      70.2
+     ],
+     [
+      58.5,
+      70.4
+     ],
+     [
+      66.0,
+      72.0
+     ],
+     [
+      80.4,
+      73.5
+     ],
+     [
+      92.0,
+      76.0
+     ],
+     [
+      104.0,
+      77.8
+     ],
+     [
+      118.0,
+      76.8
+     ],
+     [
+      130.0,
+      75.7
+     ],
+     [
+      139.5,
+      74.8
+     ],
+     [
+      152.0,
+      72.3
+     ],
+     [
+      163.0,
+      70.8
+     ],
+     [
+      170.3,
+      69.9
+     ],
+     [
+      179.0,
+      68.0
+     ],
+     [
+      -172.0,
+      66.5
+     ],
+     [
+      -169.0,
+      65.8
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "passagem-do-noroeste",
+   "name": "Passagem do Noroeste",
+   "description": "Rota pelo arquipélago ártico canadense entre o Atlântico e o Pacífico; o Canadá diz que são águas internas, os EUA dizem que é estreito internacional.",
+   "relevance": "Com o degelo, ganha valor comercial e militar; disputa jurídica entre aliados.",
+   "countries": [
+    "CAN",
+    "USA"
+   ],
+   "confidence": "confirmado",
+   "sources": [
+    {
+     "name": "Marine Regions (VLIZ) e UNCLOS",
+     "url": "https://www.marineregions.org/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "polygons": [],
+   "kind": "rota-artica",
+   "claimant": "CAN",
+   "paths": [
+    [
+     [
+      -58.0,
+      67.0
+     ],
+     [
+      -66.0,
+      72.0
+     ],
+     [
+      -76.0,
+      74.2
+     ],
+     [
+      -90.0,
+      74.4
+     ],
+     [
+      -95.0,
+      72.0
+     ],
+     [
+      -98.0,
+      68.8
+     ],
+     [
+      -106.0,
+      68.5
+     ],
+     [
+      -114.5,
+      68.6
+     ],
+     [
+      -124.0,
+      70.5
+     ],
+     [
+      -133.0,
+      71.0
+     ],
+     [
+      -145.0,
+      71.0
+     ],
+     [
+      -156.5,
+      71.6
+     ],
+     [
+      -166.0,
+      69.0
+     ],
+     [
+      -169.0,
+      65.8
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "rota-transpolar",
+   "name": "Rota Transpolar (futura)",
+   "description": "Rota direta pelo centro do Oceano Ártico, possível apenas com o gelo marinho muito reduzido; hoje só quebra-gelos e submarinos a usam.",
+   "relevance": "Fora das ZEEs de qualquer país: seria uma rota em águas internacionais, sem controle russo.",
+   "countries": [
+    "NOR",
+    "USA",
+    "RUS",
+    "CAN",
+    "DNK"
+   ],
+   "confidence": "estimado",
+   "sources": [
+    {
+     "name": "Marine Regions (VLIZ) e UNCLOS",
+     "url": "https://www.marineregions.org/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "polygons": [],
+   "kind": "rota-artica",
+   "paths": [
+    [
+     [
+      -169.0,
+      65.8
+     ],
+     [
+      -170.0,
+      75.0
+     ],
+     [
+      -175.0,
+      83.0
+     ],
+     [
+      20.0,
+      84.5
+     ],
+     [
+      5.0,
+      80.0
+     ],
+     [
+      3.0,
+      75.0
+     ],
+     [
+      5.0,
+      70.0
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "amazonia-azul",
+   "name": "Amazônia Azul (ZEE do Brasil)",
+   "description": "Zona Econômica Exclusiva brasileira de cerca de 3,6 milhões de km², incluindo as ilhas oceânicas. Contorno simplificado.",
+   "relevance": "Concentra o pré-sal, a pesca e as rotas de mais de 90% do comércio exterior brasileiro; o Brasil pede à ONU para ampliar a plataforma continental.",
+   "countries": [
+    "BRA"
+   ],
+   "confidence": "estimado",
+   "sources": [
+    {
+     "name": "Marine Regions (VLIZ) e UNCLOS",
+     "url": "https://www.marineregions.org/",
+     "checked": "2026-06"
+    },
+    {
+     "name": "Ministério da Defesa do Brasil (gov.br/defesa)",
+     "url": "https://www.gov.br/defesa/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "kind": "zee",
+   "claimant": "BRA",
+   "keywords": [
+    "pré-sal",
+    "plataforma continental",
+    "Marinha do Brasil"
+   ],
+   "polygons": [
+    [
+     [
+      [
+       -51.6,
+       4.3
+      ],
+      [
+       -50.0,
+       1.8
+      ],
+      [
+       -48.5,
+       -1.0
+      ],
+      [
+       -44.3,
+       -2.5
+      ],
+      [
+       -41.5,
+       -2.9
+      ],
+      [
+       -38.5,
+       -3.7
+      ],
+      [
+       -35.2,
+       -5.5
+      ],
+      [
+       -34.8,
+       -7.5
+      ],
+      [
+       -35.7,
+       -9.7
+      ],
+      [
+       -37.1,
+       -11.2
+      ],
+      [
+       -38.5,
+       -13.0
+      ],
+      [
+       -39.0,
+       -16.0
+      ],
+      [
+       -39.7,
+       -19.5
+      ],
+      [
+       -41.0,
+       -22.0
+      ],
+      [
+       -43.2,
+       -23.0
+      ],
+      [
+       -45.5,
+       -23.9
+      ],
+      [
+       -48.5,
+       -26.5
+      ],
+      [
+       -48.7,
+       -28.5
+      ],
+      [
+       -50.2,
+       -30.5
+      ],
+      [
+       -52.1,
+       -32.2
+      ],
+      [
+       -53.4,
+       -33.7
+      ],
+      [
+       -51.5,
+       -35.8
+      ],
+      [
+       -47.0,
+       -33.0
+      ],
+      [
+       -43.5,
+       -27.5
+      ],
+      [
+       -38.0,
+       -25.0
+      ],
+      [
+       -33.0,
+       -24.0
+      ],
+      [
+       -27.0,
+       -22.0
+      ],
+      [
+       -27.0,
+       -18.5
+      ],
+      [
+       -33.5,
+       -18.5
+      ],
+      [
+       -35.5,
+       -14.0
+      ],
+      [
+       -32.0,
+       -10.0
+      ],
+      [
+       -29.0,
+       -5.5
+      ],
+      [
+       -27.0,
+       -1.5
+      ],
+      [
+       -28.0,
+       3.0
+      ],
+      [
+       -32.0,
+       3.0
+      ],
+      [
+       -35.0,
+       0.0
+      ],
+      [
+       -40.0,
+       1.5
+      ],
+      [
+       -44.0,
+       3.5
+      ],
+      [
+       -48.0,
+       7.2
+      ],
+      [
+       -51.2,
+       5.4
+      ],
+      [
+       -51.6,
+       4.3
+      ]
+     ]
+    ]
+   ]
+  }
+ ]
 }

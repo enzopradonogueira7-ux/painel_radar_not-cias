@@ -2,62 +2,575 @@
  "schema": 1,
  "layer": "estacoes-terrestres",
  "updated": "2026-12-18",
- "note": "Provisório; completo na Fase 4.",
+ "note": "Estações de controle de satélites, radares de alerta e antenas de espaço profundo.",
  "sources": [
   {
-   "name": "Lista base curada de fontes abertas (Fase 1 do Radar)",
+   "name": "Força Aérea dos EUA (af.mil e sites das bases)",
+   "url": "https://www.af.mil/",
+   "checked": "2026-06"
+  },
+  {
+   "name": "Agências espaciais e operadoras",
+   "checked": "2026-06"
+  },
+  {
+   "name": "Imagens de satélite comerciais e relatos de imprensa (fontes abertas)",
+   "checked": "2026-06"
+  },
+  {
+   "name": "Ministério da Defesa do Reino Unido (gov.uk/mod)",
+   "url": "https://www.gov.uk/government/organisations/ministry-of-defence",
    "checked": "2026-06"
   }
  ],
  "items": [
   {
    "id": "us-pituffik-ex-thule",
-   "name": "Pituffik (ex-Thule)",
-   "description": "Alerta de mísseis e vigilância espacial no Ártico.",
+   "name": "Base Espacial de Pituffik (ex-Thule)",
+   "description": "Base americana mais ao norte, na Groenlândia, com radar de alerta de mísseis e controle de satélites.",
+   "relevance": "Primeiro aviso de mísseis russos vindos pelo Polo; peça central do interesse dos EUA na Groenlândia.",
    "countries": [
     "GRL",
-    "USA"
+    "USA",
+    "DNK"
    ],
-   "confidence": "provável",
+   "confidence": "confirmado",
    "sources": [
     {
-     "name": "Lista base curada de fontes abertas (Fase 1 do Radar)",
+     "name": "Força Aérea dos EUA (af.mil e sites das bases)",
+     "url": "https://www.af.mil/",
      "checked": "2026-06"
     }
    ],
    "updated": "2026-12-18",
    "position": [
-    -68.703,
-    76.531
+    -68.7,
+    76.53
    ],
-   "positionAccuracy": "aproximada",
-   "operator": "USA",
+   "positionAccuracy": "exata",
+   "operator": "Força Espacial dos EUA",
    "country": "GRL",
    "kind": "radar-alerta"
   },
   {
    "id": "au-pine-gap",
-   "name": "Pine Gap",
-   "description": "Estação conjunta Austrália-EUA de inteligência por satélite.",
+   "name": "Joint Defence Facility Pine Gap",
+   "description": "Estação conjunta no centro da Austrália que controla satélites de interceptação de sinais e de alerta de mísseis.",
+   "relevance": "Uma das instalações de inteligência mais importantes dos EUA fora do país.",
    "countries": [
-    "AUS"
+    "AUS",
+    "USA"
    ],
    "confidence": "provável",
    "sources": [
     {
-     "name": "Lista base curada de fontes abertas (Fase 1 do Radar)",
+     "name": "Imagens de satélite comerciais e relatos de imprensa (fontes abertas)",
      "checked": "2026-06"
     }
    ],
    "updated": "2026-12-18",
    "position": [
-    133.737,
-    -23.799
+    133.74,
+    -23.8
    ],
-   "positionAccuracy": "aproximada",
-   "operator": "AUS",
+   "positionAccuracy": "exata",
+   "operator": "Austrália e EUA (CIA/NRO/NSA)",
    "country": "AUS",
    "kind": "sigint"
+  },
+  {
+   "id": "us-schriever",
+   "name": "Base da Força Espacial de Schriever",
+   "description": "Centro de controle da constelação GPS e de satélites militares.",
+   "relevance": "Se parar, o GPS militar e civil do mundo perde gestão.",
+   "countries": [
+    "USA"
+   ],
+   "confidence": "confirmado",
+   "sources": [
+    {
+     "name": "Força Aérea dos EUA (af.mil e sites das bases)",
+     "url": "https://www.af.mil/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    -104.53,
+    38.8
+   ],
+   "positionAccuracy": "exata",
+   "operator": "Força Espacial dos EUA",
+   "country": "USA",
+   "kind": "controle-satelites"
+  },
+  {
+   "id": "us-clear",
+   "name": "Estação da Força Espacial de Clear (Alasca)",
+   "description": "Radar de alerta de mísseis no Alasca; abriga também o novo radar de discriminação LRDR.",
+   "relevance": "Defesa contra mísseis da Coreia do Norte e alerta de ataques pelo Polo.",
+   "countries": [
+    "USA"
+   ],
+   "confidence": "confirmado",
+   "sources": [
+    {
+     "name": "Força Aérea dos EUA (af.mil e sites das bases)",
+     "url": "https://www.af.mil/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    -149.19,
+    64.29
+   ],
+   "positionAccuracy": "exata",
+   "operator": "Força Espacial dos EUA",
+   "country": "USA",
+   "kind": "radar-alerta"
+  },
+  {
+   "id": "us-beale-uewr",
+   "name": "Radar de alerta de Beale (Califórnia)",
+   "description": "Radar UEWR de alerta antecipado na costa oeste dos EUA.",
+   "relevance": "Cobre lançamentos de mísseis vindos do Pacífico.",
+   "countries": [
+    "USA"
+   ],
+   "confidence": "confirmado",
+   "sources": [
+    {
+     "name": "Força Aérea dos EUA (af.mil e sites das bases)",
+     "url": "https://www.af.mil/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    -121.35,
+    39.14
+   ],
+   "positionAccuracy": "exata",
+   "operator": "Força Espacial dos EUA",
+   "country": "USA",
+   "kind": "radar-alerta"
+  },
+  {
+   "id": "us-cape-cod-uewr",
+   "name": "Radar de alerta de Cape Cod",
+   "description": "Radar UEWR na costa leste dos EUA.",
+   "relevance": "Cobre lançamentos de submarinos no Atlântico Norte.",
+   "countries": [
+    "USA"
+   ],
+   "confidence": "confirmado",
+   "sources": [
+    {
+     "name": "Força Aérea dos EUA (af.mil e sites das bases)",
+     "url": "https://www.af.mil/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    -70.54,
+    41.75
+   ],
+   "positionAccuracy": "exata",
+   "operator": "Força Espacial dos EUA",
+   "country": "USA",
+   "kind": "radar-alerta"
+  },
+  {
+   "id": "us-shemya-cobra-dane",
+   "name": "Cobra Dane (Ilha Shemya)",
+   "description": "Radar na ponta das Aleutas que observa testes de mísseis russos e norte-coreanos.",
+   "relevance": "Fica a poucas centenas de km da Rússia.",
+   "countries": [
+    "USA"
+   ],
+   "confidence": "confirmado",
+   "sources": [
+    {
+     "name": "Força Aérea dos EUA (af.mil e sites das bases)",
+     "url": "https://www.af.mil/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    174.09,
+    52.74
+   ],
+   "positionAccuracy": "exata",
+   "operator": "Força Espacial dos EUA",
+   "country": "USA",
+   "kind": "radar-alerta"
+  },
+  {
+   "id": "gb-fylingdales",
+   "name": "RAF Fylingdales",
+   "description": "Radar de alerta antecipado e vigilância espacial no norte da Inglaterra.",
+   "relevance": "Parte da rede de alerta de mísseis EUA–Reino Unido.",
+   "countries": [
+    "GBR",
+    "USA"
+   ],
+   "confidence": "confirmado",
+   "sources": [
+    {
+     "name": "Ministério da Defesa do Reino Unido (gov.uk/mod)",
+     "url": "https://www.gov.uk/government/organisations/ministry-of-defence",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    -0.67,
+    54.36
+   ],
+   "positionAccuracy": "exata",
+   "operator": "Força Aérea Real e Força Espacial dos EUA",
+   "country": "GBR",
+   "kind": "radar-alerta"
+  },
+  {
+   "id": "gb-menwith-hill",
+   "name": "RAF Menwith Hill",
+   "description": "Maior estação de interceptação de comunicações dos EUA fora do país, com dezenas de radomes.",
+   "relevance": "Coleta comunicações por satélite para os 'Cinco Olhos'.",
+   "countries": [
+    "GBR",
+    "USA"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Imagens de satélite comerciais e relatos de imprensa (fontes abertas)",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    -1.69,
+    54.01
+   ],
+   "positionAccuracy": "exata",
+   "operator": "NSA e GCHQ",
+   "country": "GBR",
+   "kind": "sigint"
+  },
+  {
+   "id": "io-diego-garcia-geodss",
+   "name": "GEODSS de Diego Garcia",
+   "description": "Telescópios que rastreiam satélites em órbita alta, na base de Diego Garcia.",
+   "relevance": "Vigia satélites chineses e russos sobre o Índico; a soberania do arquipélago foi transferida às Maurícias em 2025 com a base preservada.",
+   "countries": [
+    "IOT",
+    "USA",
+    "GBR",
+    "MUS"
+   ],
+   "confidence": "confirmado",
+   "sources": [
+    {
+     "name": "Força Aérea dos EUA (af.mil e sites das bases)",
+     "url": "https://www.af.mil/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    72.4,
+    -7.41
+   ],
+   "positionAccuracy": "exata",
+   "operator": "Força Espacial dos EUA",
+   "country": "IOT",
+   "kind": "rastreamento-espacial"
+  },
+  {
+   "id": "no-svalsat",
+   "name": "SvalSat (Svalbard)",
+   "description": "Maior estação comercial de recepção de satélites polares do mundo.",
+   "relevance": "Baixa dados de satélites de observação civis e militares a cada órbita; o cabo submarino até o continente foi cortado em 2022.",
+   "countries": [
+    "NOR"
+   ],
+   "confidence": "confirmado",
+   "sources": [
+    {
+     "name": "Imagens de satélite comerciais e relatos de imprensa (fontes abertas)",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    15.39,
+    78.23
+   ],
+   "positionAccuracy": "exata",
+   "operator": "Kongsberg Satellite Services",
+   "country": "NOR",
+   "kind": "controle-satelites"
+  },
+  {
+   "id": "aq-trollsat",
+   "name": "TrollSat (Antártida)",
+   "description": "Estação norueguesa na Antártida que complementa Svalbard.",
+   "relevance": "Permite baixar dados de satélites polares duas vezes por órbita.",
+   "countries": [
+    "ATA",
+    "NOR"
+   ],
+   "confidence": "confirmado",
+   "sources": [
+    {
+     "name": "Imagens de satélite comerciais e relatos de imprensa (fontes abertas)",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    2.54,
+    -72.01
+   ],
+   "positionAccuracy": "exata",
+   "operator": "Kongsberg Satellite Services",
+   "country": "ATA",
+   "kind": "controle-satelites"
+  },
+  {
+   "id": "us-goldstone",
+   "name": "Complexo de Goldstone (Deep Space Network)",
+   "description": "Uma das três estações da rede de espaço profundo da NASA.",
+   "relevance": "Fala com sondas em Marte e além.",
+   "countries": [
+    "USA"
+   ],
+   "confidence": "confirmado",
+   "sources": [
+    {
+     "name": "Agências espaciais e operadoras",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    -116.89,
+    35.43
+   ],
+   "positionAccuracy": "exata",
+   "operator": "NASA/JPL",
+   "country": "USA",
+   "kind": "deep-space"
+  },
+  {
+   "id": "es-robledo",
+   "name": "Complexo de Madri (Deep Space Network)",
+   "description": "Estação da rede de espaço profundo da NASA na Espanha.",
+   "relevance": "Cobertura de 1/3 do céu para missões interplanetárias.",
+   "countries": [
+    "ESP",
+    "USA"
+   ],
+   "confidence": "confirmado",
+   "sources": [
+    {
+     "name": "Agências espaciais e operadoras",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    -4.25,
+    40.43
+   ],
+   "positionAccuracy": "exata",
+   "operator": "NASA e INTA",
+   "country": "ESP",
+   "kind": "deep-space"
+  },
+  {
+   "id": "au-canberra-dsn",
+   "name": "Complexo de Canberra (Deep Space Network)",
+   "description": "Estação da rede de espaço profundo da NASA na Austrália.",
+   "relevance": "Única que vê o hemisfério sul profundo, como as Voyager.",
+   "countries": [
+    "AUS",
+    "USA"
+   ],
+   "confidence": "confirmado",
+   "sources": [
+    {
+     "name": "Agências espaciais e operadoras",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    148.98,
+    -35.4
+   ],
+   "positionAccuracy": "exata",
+   "operator": "NASA e CSIRO",
+   "country": "AUS",
+   "kind": "deep-space"
+  },
+  {
+   "id": "ar-espacio-lejano",
+   "name": "Estação de Espaço Profundo de Neuquén",
+   "description": "Antena chinesa de 35 m na Patagônia argentina, operada por um órgão ligado às Forças Armadas chinesas.",
+   "relevance": "Washington teme uso militar (rastreamento de satélites americanos); a Argentina não tem acesso pleno às operações.",
+   "countries": [
+    "ARG",
+    "CHN"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Imagens de satélite comerciais e relatos de imprensa (fontes abertas)",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    -70.15,
+    -38.19
+   ],
+   "positionAccuracy": "exata",
+   "operator": "Agência de lançamento chinesa (CLTC) / Exército de Libertação Popular",
+   "country": "ARG",
+   "kind": "deep-space"
+  },
+  {
+   "id": "ru-lekhtusi-voronezh",
+   "name": "Radar Voronezh de Lekhtusi",
+   "description": "Radar russo de alerta antecipado perto de São Petersburgo, cobrindo a Europa e o Atlântico.",
+   "relevance": "Parte da rede que avisaria Moscou de um ataque da OTAN.",
+   "countries": [
+    "RUS"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Imagens de satélite comerciais e relatos de imprensa (fontes abertas)",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    30.6,
+    60.27
+   ],
+   "positionAccuracy": "exata",
+   "operator": "Forças Aeroespaciais da Rússia",
+   "country": "RUS",
+   "kind": "radar-alerta"
+  },
+  {
+   "id": "ru-armavir-voronezh",
+   "name": "Radar Voronezh de Armavir",
+   "description": "Radar de alerta no sul da Rússia que cobre o Oriente Médio; atingido por drones ucranianos em maio de 2024.",
+   "relevance": "Primeiro ataque conhecido a um radar de alerta nuclear.",
+   "countries": [
+    "RUS"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Imagens de satélite comerciais e relatos de imprensa (fontes abertas)",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    40.85,
+    44.93
+   ],
+   "positionAccuracy": "exata",
+   "operator": "Forças Aeroespaciais da Rússia",
+   "country": "RUS",
+   "kind": "radar-alerta"
+  },
+  {
+   "id": "ru-pechora",
+   "name": "Radar Daryal de Pechora",
+   "description": "Radar de alerta da era soviética voltado para o Ártico.",
+   "relevance": "Vigia lançamentos vindos do Polo Norte.",
+   "countries": [
+    "RUS"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Imagens de satélite comerciais e relatos de imprensa (fontes abertas)",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    57.29,
+    65.21
+   ],
+   "positionAccuracy": "exata",
+   "operator": "Forças Aeroespaciais da Rússia",
+   "country": "RUS",
+   "kind": "radar-alerta"
+  },
+  {
+   "id": "br-cope",
+   "name": "Centro de Operações Espaciais (COPE)",
+   "description": "Centro que controla o satélite geoestacionário SGDC, de comunicações militares e banda larga.",
+   "relevance": "Garante comunicação segura às Forças Armadas brasileiras.",
+   "countries": [
+    "BRA"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Ministério da Defesa do Brasil (gov.br/defesa)",
+     "url": "https://www.gov.br/defesa/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    -47.92,
+    -15.86
+   ],
+   "positionAccuracy": "aproximada",
+   "operator": "Força Aérea Brasileira",
+   "country": "BRA",
+   "kind": "controle-satelites"
+  },
+  {
+   "id": "sh-ascensao",
+   "name": "Ilha de Ascensão",
+   "description": "Ilha britânica no Atlântico Sul com radares de rastreamento, estação de GPS e base aérea.",
+   "relevance": "Ponto de apoio militar no meio do Atlântico, usado na Guerra das Malvinas.",
+   "countries": [
+    "SHN",
+    "GBR",
+    "USA"
+   ],
+   "confidence": "confirmado",
+   "sources": [
+    {
+     "name": "Imagens de satélite comerciais e relatos de imprensa (fontes abertas)",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    -14.4,
+    -7.97
+   ],
+   "positionAccuracy": "exata",
+   "operator": "Força Aérea Real e Força Espacial dos EUA",
+   "country": "SHN",
+   "kind": "rastreamento-espacial"
   }
  ]
 }

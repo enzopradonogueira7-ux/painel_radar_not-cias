@@ -2,12 +2,1926 @@
  "schema": 1,
  "layer": "disputas",
  "updated": "2026-12-18",
- "note": "Dados entram na Fase 4.",
+ "note": "Contornos e linhas aproximados; não representam posição oficial sobre fronteiras.",
  "sources": [
   {
-   "name": "Lista base curada de fontes abertas (Fase 1 do Radar)",
+   "name": "International Crisis Group e Council on Foreign Relations",
+   "url": "https://www.crisisgroup.org/",
+   "checked": "2026-06"
+  },
+  {
+   "name": "CSIS Asia Maritime Transparency Initiative",
+   "url": "https://amti.csis.org/",
+   "checked": "2026-06"
+  },
+  {
+   "name": "Nações Unidas e relatórios do Conselho de Segurança",
+   "url": "https://www.un.org/",
+   "checked": "2026-06"
+  },
+  {
+   "name": "Imagens de satélite comerciais e relatos de imprensa (fontes abertas)",
    "checked": "2026-06"
   }
  ],
- "items": []
+ "items": [
+  {
+   "id": "coreia-dmz",
+   "name": "Zona Desmilitarizada da Coreia (DMZ)",
+   "description": "Faixa de 4 km ao longo da linha de demarcação do armistício de 1953; a guerra nunca terminou formalmente.",
+   "relevance": "Fronteira mais militarizada do mundo, com cerca de 1 milhão de soldados dos dois lados.",
+   "countries": [
+    "KOR",
+    "PRK"
+   ],
+   "confidence": "confirmado",
+   "sources": [
+    {
+     "name": "International Crisis Group e Council on Foreign Relations",
+     "url": "https://www.crisisgroup.org/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "kind": "dmz",
+   "claimants": [
+    "KOR",
+    "PRK"
+   ],
+   "keywords": [
+    "Panmunjom",
+    "DMZ"
+   ],
+   "lines": [
+    [
+     [
+      126.15,
+      37.73
+     ],
+     [
+      126.68,
+      37.96
+     ],
+     [
+      127.0,
+      38.15
+     ],
+     [
+      127.3,
+      38.27
+     ],
+     [
+      127.7,
+      38.3
+     ],
+     [
+      128.05,
+      38.32
+     ],
+     [
+      128.37,
+      38.61
+     ]
+    ]
+   ],
+   "points": [
+    [
+     126.68,
+     37.96
+    ]
+   ]
+  },
+  {
+   "id": "coreia-nll",
+   "name": "Linha Limite Norte (NLL)",
+   "description": "Fronteira marítima traçada pela ONU em 1953 e nunca aceita pela Coreia do Norte. Traçado aproximado.",
+   "relevance": "Palco de choques navais e do afundamento da corveta Cheonan (2010) e do bombardeio de Yeonpyeong.",
+   "countries": [
+    "KOR",
+    "PRK"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "International Crisis Group e Council on Foreign Relations",
+     "url": "https://www.crisisgroup.org/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "kind": "fronteira-sensivel",
+   "claimants": [
+    "KOR",
+    "PRK"
+   ],
+   "lines": [
+    [
+     [
+      126.15,
+      37.73
+     ],
+     [
+      125.7,
+      37.62
+     ],
+     [
+      125.3,
+      37.65
+     ],
+     [
+      124.85,
+      37.75
+     ],
+     [
+      124.6,
+      37.95
+     ],
+     [
+      124.45,
+      38.05
+     ]
+    ]
+   ],
+   "points": [
+    [
+     125.69,
+     37.66
+    ]
+   ]
+  },
+  {
+   "id": "caxemira-loc",
+   "name": "Linha de Controle da Caxemira",
+   "description": "Linha de cessar-fogo de 1972 que divide a Caxemira entre Índia e Paquistão. Traçado aproximado.",
+   "relevance": "Duas potências nucleares; após o atentado de Pahalgam, trocaram ataques de mísseis e drones em maio de 2025.",
+   "countries": [
+    "IND",
+    "PAK"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "International Crisis Group e Council on Foreign Relations",
+     "url": "https://www.crisisgroup.org/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "kind": "linha-de-controle",
+   "claimants": [
+    "IND",
+    "PAK"
+   ],
+   "keywords": [
+    "Caxemira",
+    "LoC",
+    "Pahalgam"
+   ],
+   "lines": [
+    [
+     [
+      74.7,
+      32.85
+     ],
+     [
+      74.25,
+      33.2
+     ],
+     [
+      74.0,
+      33.6
+     ],
+     [
+      73.85,
+      34.1
+     ],
+     [
+      74.1,
+      34.4
+     ],
+     [
+      74.5,
+      34.68
+     ],
+     [
+      75.2,
+      34.65
+     ],
+     [
+      75.9,
+      34.75
+     ],
+     [
+      76.6,
+      34.85
+     ],
+     [
+      77.32,
+      35.08
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "india-china-lac",
+   "name": "Linha de Controle Real (Índia–China)",
+   "description": "Fronteira de fato de 3.488 km entre Índia e China, sem traçado acordado. A China ocupa Aksai Chin e reivindica Arunachal Pradesh. Traçado aproximado.",
+   "relevance": "Choque de Galwan (2020) deixou mortos dos dois lados; acordo de patrulhas de outubro de 2024 aliviou a tensão.",
+   "countries": [
+    "IND",
+    "CHN"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "International Crisis Group e Council on Foreign Relations",
+     "url": "https://www.crisisgroup.org/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "kind": "linha-de-controle",
+   "claimants": [
+    "IND",
+    "CHN"
+   ],
+   "keywords": [
+    "Galwan",
+    "Ladakh",
+    "Arunachal",
+    "Aksai Chin"
+   ],
+   "lines": [
+    [
+     [
+      77.8,
+      35.5
+     ],
+     [
+      78.2,
+      34.75
+     ],
+     [
+      78.75,
+      33.7
+     ],
+     [
+      79.45,
+      32.7
+     ],
+     [
+      79.3,
+      31.6
+     ],
+     [
+      80.3,
+      30.4
+     ],
+     [
+      81.2,
+      30.0
+     ]
+    ],
+    [
+     [
+      88.6,
+      27.9
+     ],
+     [
+      89.0,
+      27.4
+     ]
+    ],
+    [
+     [
+      91.6,
+      27.85
+     ],
+     [
+      92.5,
+      27.85
+     ],
+     [
+      94.0,
+      28.9
+     ],
+     [
+      95.5,
+      29.2
+     ],
+     [
+      96.4,
+      28.9
+     ],
+     [
+      97.2,
+      28.2
+     ]
+    ]
+   ],
+   "points": [
+    [
+     78.2,
+     34.75
+    ]
+   ]
+  },
+  {
+   "id": "senkaku-diaoyu",
+   "name": "Ilhas Senkaku / Diaoyu",
+   "description": "Ilhas desabitadas administradas pelo Japão e reivindicadas pela China e por Taiwan.",
+   "relevance": "Navios da guarda costeira chinesa entram nas águas quase todo dia; os EUA dizem que o tratado de defesa com o Japão cobre as ilhas.",
+   "countries": [
+    "JPN",
+    "CHN",
+    "TWN"
+   ],
+   "confidence": "confirmado",
+   "sources": [
+    {
+     "name": "International Crisis Group e Council on Foreign Relations",
+     "url": "https://www.crisisgroup.org/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "kind": "ilhas-disputadas",
+   "claimants": [
+    "JPN",
+    "CHN",
+    "TWN"
+   ],
+   "keywords": [
+    "Senkaku",
+    "Diaoyu"
+   ],
+   "controlledBy": "JPN",
+   "points": [
+    [
+     123.47,
+     25.74
+    ]
+   ]
+  },
+  {
+   "id": "spratly",
+   "name": "Ilhas Spratly",
+   "description": "Arquipélago reivindicado no todo ou em parte por seis governos; a China construiu ilhas artificiais com pistas e mísseis.",
+   "relevance": "Atrito constante entre China e Filipinas no Segundo Banco Thomas, onde fuzileiros filipinos vivem num navio encalhado.",
+   "countries": [
+    "CHN",
+    "TWN",
+    "VNM",
+    "PHL",
+    "MYS",
+    "BRN"
+   ],
+   "confidence": "confirmado",
+   "sources": [
+    {
+     "name": "CSIS Asia Maritime Transparency Initiative",
+     "url": "https://amti.csis.org/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "kind": "ilhas-disputadas",
+   "claimants": [
+    "CHN",
+    "TWN",
+    "VNM",
+    "PHL",
+    "MYS",
+    "BRN"
+   ],
+   "keywords": [
+    "Spratly",
+    "Second Thomas Shoal",
+    "Ayungin",
+    "Mischief Reef"
+   ],
+   "polygons": [
+    [
+     [
+      [
+       111.5,
+       7.5
+      ],
+      [
+       117.5,
+       7.5
+      ],
+      [
+       117.5,
+       11.6
+      ],
+      [
+       111.5,
+       11.6
+      ],
+      [
+       111.5,
+       7.5
+      ]
+     ]
+    ]
+   ],
+   "points": [
+    [
+     112.89,
+     9.55
+    ],
+    [
+     114.08,
+     10.92
+    ],
+    [
+     115.53,
+     9.9
+    ],
+    [
+     115.86,
+     9.74
+    ],
+    [
+     114.28,
+     11.05
+    ]
+   ]
+  },
+  {
+   "id": "paracel",
+   "name": "Ilhas Paracel",
+   "description": "Ilhas tomadas pela China do Vietnã do Sul em 1974.",
+   "relevance": "A ilha Woody abriga a capital administrativa chinesa do Mar do Sul da China, com pista e mísseis.",
+   "countries": [
+    "CHN",
+    "VNM",
+    "TWN"
+   ],
+   "confidence": "confirmado",
+   "sources": [
+    {
+     "name": "CSIS Asia Maritime Transparency Initiative",
+     "url": "https://amti.csis.org/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "kind": "ilhas-disputadas",
+   "claimants": [
+    "CHN",
+    "VNM",
+    "TWN"
+   ],
+   "controlledBy": "CHN",
+   "polygons": [
+    [
+     [
+      [
+       111.2,
+       15.7
+      ],
+      [
+       112.9,
+       15.7
+      ],
+      [
+       112.9,
+       17.2
+      ],
+      [
+       111.2,
+       17.2
+      ],
+      [
+       111.2,
+       15.7
+      ]
+     ]
+    ]
+   ],
+   "points": [
+    [
+     112.33,
+     16.83
+    ]
+   ]
+  },
+  {
+   "id": "scarborough",
+   "name": "Banco de Scarborough",
+   "description": "Atol tomado pela China das Filipinas em 2012; a China declarou uma 'reserva natural' na área em 2025.",
+   "relevance": "Fica a 220 km de Luzon, dentro da ZEE filipina reconhecida pelo tribunal de Haia em 2016.",
+   "countries": [
+    "CHN",
+    "PHL",
+    "TWN"
+   ],
+   "confidence": "confirmado",
+   "sources": [
+    {
+     "name": "CSIS Asia Maritime Transparency Initiative",
+     "url": "https://amti.csis.org/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "kind": "ilhas-disputadas",
+   "claimants": [
+    "CHN",
+    "PHL",
+    "TWN"
+   ],
+   "controlledBy": "CHN",
+   "points": [
+    [
+     117.76,
+     15.15
+    ]
+   ]
+  },
+  {
+   "id": "linha-nove-tracos",
+   "name": "Linha dos nove traços (reivindicação chinesa)",
+   "description": "Linha que a China usa para reivindicar quase todo o Mar do Sul da China. Traçado aproximado.",
+   "relevance": "O Tribunal Permanente de Arbitragem decidiu em 2016 que ela não tem base legal; a China ignora a decisão.",
+   "countries": [
+    "CHN",
+    "VNM",
+    "PHL",
+    "MYS",
+    "BRN",
+    "IDN",
+    "TWN"
+   ],
+   "confidence": "estimado",
+   "sources": [
+    {
+     "name": "CSIS Asia Maritime Transparency Initiative",
+     "url": "https://amti.csis.org/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "kind": "territorio-disputado",
+   "claimants": [
+    "CHN",
+    "VNM",
+    "PHL",
+    "MYS",
+    "BRN",
+    "IDN",
+    "TWN"
+   ],
+   "lines": [
+    [
+     [
+      108.3,
+      18.3
+     ],
+     [
+      109.6,
+      15.0
+     ],
+     [
+      109.4,
+      11.4
+     ],
+     [
+      108.4,
+      7.9
+     ],
+     [
+      110.8,
+      4.0
+     ],
+     [
+      112.4,
+      3.4
+     ],
+     [
+      115.0,
+      6.0
+     ],
+     [
+      116.6,
+      7.9
+     ],
+     [
+      118.4,
+      10.9
+     ],
+     [
+      119.0,
+      15.0
+     ],
+     [
+      119.6,
+      18.5
+     ],
+     [
+      121.0,
+      20.8
+     ],
+     [
+      122.4,
+      21.5
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "estreito-taiwan-linha-mediana",
+   "name": "Linha mediana do Estreito de Taiwan",
+   "description": "Linha informal no meio do estreito que os dois lados respeitaram por décadas; aviões chineses passaram a cruzá-la com frequência desde 2022. Inclui as ilhas de Kinmen e Matsu, controladas por Taiwan perto da costa chinesa.",
+   "relevance": "Ponto mais provável de um conflito entre China e EUA.",
+   "countries": [
+    "CHN",
+    "TWN"
+   ],
+   "confidence": "confirmado",
+   "sources": [
+    {
+     "name": "International Crisis Group e Council on Foreign Relations",
+     "url": "https://www.crisisgroup.org/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "kind": "fronteira-sensivel",
+   "claimants": [
+    "CHN",
+    "TWN"
+   ],
+   "keywords": [
+    "Kinmen",
+    "Matsu",
+    "Estreito de Taiwan"
+   ],
+   "controlledBy": "TWN",
+   "lines": [
+    [
+     [
+      122.0,
+      27.0
+     ],
+     [
+      118.0,
+      23.0
+     ]
+    ]
+   ],
+   "points": [
+    [
+     118.38,
+     24.45
+    ],
+    [
+     119.95,
+     26.16
+    ]
+   ]
+  },
+  {
+   "id": "essequibo",
+   "name": "Essequibo",
+   "description": "Região que forma dois terços da Guiana, reivindicada pela Venezuela; Caracas criou em 2024 um 'estado de Guayana Esequiba' e elegeu um governador em 2025. Contorno aproximado.",
+   "relevance": "Faz fronteira com Roraima; o Exército brasileiro reforçou a fronteira. Na costa estão os campos de petróleo da ExxonMobil.",
+   "countries": [
+    "VEN",
+    "GUY",
+    "BRA"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "International Crisis Group e Council on Foreign Relations",
+     "url": "https://www.crisisgroup.org/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "kind": "territorio-disputado",
+   "claimants": [
+    "VEN",
+    "GUY"
+   ],
+   "keywords": [
+    "Essequibo",
+    "Guiana",
+    "Roraima"
+   ],
+   "controlledBy": "GUY",
+   "polygons": [
+    [
+     [
+      [
+       -59.99,
+       8.55
+      ],
+      [
+       -58.45,
+       6.85
+      ],
+      [
+       -58.5,
+       5.0
+      ],
+      [
+       -58.65,
+       3.5
+      ],
+      [
+       -58.8,
+       1.9
+      ],
+      [
+       -59.6,
+       1.3
+      ],
+      [
+       -59.8,
+       2.4
+      ],
+      [
+       -59.55,
+       3.9
+      ],
+      [
+       -60.15,
+       4.5
+      ],
+      [
+       -60.74,
+       5.2
+      ],
+      [
+       -61.37,
+       5.95
+      ],
+      [
+       -61.15,
+       6.7
+      ],
+      [
+       -60.33,
+       7.15
+      ],
+      [
+       -60.6,
+       7.6
+      ],
+      [
+       -59.99,
+       8.55
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "saara-ocidental",
+   "name": "Saara Ocidental",
+   "description": "Ex-colônia espanhola controlada em 80% pelo Marrocos; a Frente Polisário, apoiada pela Argélia, controla o leste além do muro de areia.",
+   "relevance": "O Conselho de Segurança da ONU apoiou em outubro de 2025 o plano de autonomia marroquino; EUA, França e Espanha também.",
+   "countries": [
+    "MAR",
+    "ESH",
+    "DZA"
+   ],
+   "confidence": "confirmado",
+   "sources": [
+    {
+     "name": "International Crisis Group e Council on Foreign Relations",
+     "url": "https://www.crisisgroup.org/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "kind": "territorio-disputado",
+   "claimants": [
+    "MAR",
+    "ESH"
+   ],
+   "controlledBy": "MAR",
+   "polygons": [
+    [
+     [
+      [
+       -8.67,
+       27.66
+      ],
+      [
+       -8.66,
+       27.59
+      ],
+      [
+       -8.69,
+       27.4
+      ],
+      [
+       -8.69,
+       25.88
+      ],
+      [
+       -11.97,
+       25.93
+      ],
+      [
+       -11.94,
+       23.37
+      ],
+      [
+       -12.88,
+       23.29
+      ],
+      [
+       -13.12,
+       22.77
+      ],
+      [
+       -12.93,
+       21.33
+      ],
+      [
+       -16.85,
+       21.33
+      ],
+      [
+       -17.06,
+       21
+      ],
+      [
+       -17.02,
+       21.42
+      ],
+      [
+       -17,
+       21.42
+      ],
+      [
+       -14.75,
+       21.5
+      ],
+      [
+       -14.63,
+       21.86
+      ],
+      [
+       -14.22,
+       22.31
+      ],
+      [
+       -13.89,
+       23.69
+      ],
+      [
+       -12.5,
+       24.77
+      ],
+      [
+       -12.03,
+       26.03
+      ],
+      [
+       -11.72,
+       26.1
+      ],
+      [
+       -11.39,
+       26.88
+      ],
+      [
+       -10.55,
+       26.99
+      ],
+      [
+       -10.19,
+       26.86
+      ],
+      [
+       -9.74,
+       26.86
+      ],
+      [
+       -9.41,
+       27.09
+      ],
+      [
+       -8.79,
+       27.12
+      ],
+      [
+       -8.82,
+       27.66
+      ],
+      [
+       -8.67,
+       27.66
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "kosovo",
+   "name": "Kosovo",
+   "description": "Declarou independência da Sérvia em 2008; reconhecido por cerca de 100 países, mas não por Sérvia, Rússia, China e Brasil.",
+   "relevance": "Tensões no norte de maioria sérvia; tropas da OTAN (KFOR) mantêm a paz.",
+   "countries": [
+    "SRB",
+    "XKX"
+   ],
+   "confidence": "confirmado",
+   "sources": [
+    {
+     "name": "International Crisis Group e Council on Foreign Relations",
+     "url": "https://www.crisisgroup.org/",
+     "checked": "2026-06"
+    },
+    {
+     "name": "OTAN (nato.int)",
+     "url": "https://www.nato.int/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "kind": "territorio-disputado",
+   "claimants": [
+    "SRB",
+    "XKX"
+   ],
+   "controlledBy": "XKX",
+   "polygons": [
+    [
+     [
+      [
+       20.59,
+       41.86
+      ],
+      [
+       20.52,
+       42.22
+      ],
+      [
+       20.28,
+       42.32
+      ],
+      [
+       20.07,
+       42.59
+      ],
+      [
+       20.26,
+       42.81
+      ],
+      [
+       20.5,
+       42.88
+      ],
+      [
+       20.63,
+       43.22
+      ],
+      [
+       20.81,
+       43.27
+      ],
+      [
+       20.96,
+       43.13
+      ],
+      [
+       21.14,
+       43.07
+      ],
+      [
+       21.27,
+       42.91
+      ],
+      [
+       21.44,
+       42.86
+      ],
+      [
+       21.63,
+       42.68
+      ],
+      [
+       21.77,
+       42.68
+      ],
+      [
+       21.66,
+       42.44
+      ],
+      [
+       21.54,
+       42.32
+      ],
+      [
+       21.58,
+       42.25
+      ],
+      [
+       21.35,
+       42.21
+      ],
+      [
+       20.76,
+       42.05
+      ],
+      [
+       20.72,
+       41.85
+      ],
+      [
+       20.59,
+       41.86
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "crimeia",
+   "name": "Crimeia",
+   "description": "Península ucraniana anexada pela Rússia em 2014; sede da Frota do Mar Negro.",
+   "relevance": "Alvo de mísseis e drones ucranianos; a ponte de Kerch foi atacada três vezes.",
+   "countries": [
+    "UKR",
+    "RUS"
+   ],
+   "confidence": "confirmado",
+   "sources": [
+    {
+     "name": "International Crisis Group e Council on Foreign Relations",
+     "url": "https://www.crisisgroup.org/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "kind": "ocupacao",
+   "claimants": [
+    "UKR",
+    "RUS"
+   ],
+   "controlledBy": "RUS",
+   "polygons": [
+    [
+     [
+      [
+       32.5,
+       45.4
+      ],
+      [
+       33.55,
+       44.55
+      ],
+      [
+       34.4,
+       44.45
+      ],
+      [
+       35.4,
+       44.9
+      ],
+      [
+       36.6,
+       45.4
+      ],
+      [
+       35.9,
+       45.55
+      ],
+      [
+       35.2,
+       45.85
+      ],
+      [
+       34.6,
+       46.1
+      ],
+      [
+       33.6,
+       46.15
+      ],
+      [
+       33.1,
+       45.9
+      ],
+      [
+       32.5,
+       45.4
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "ucrania-ocupada",
+   "name": "Territórios ocupados da Ucrânia (continente)",
+   "description": "Partes de Luhansk, Donetsk, Zaporizhzhia e Kherson que a Rússia ocupa e diz ter anexado em 2022. Contorno aproximado de meados de 2026: a linha muda toda semana.",
+   "relevance": "Cerca de 19% do território ucraniano somando a Crimeia; o destino destas áreas é o centro das negociações de paz.",
+   "countries": [
+    "UKR",
+    "RUS"
+   ],
+   "confidence": "estimado",
+   "sources": [
+    {
+     "name": "Imagens de satélite comerciais e relatos de imprensa (fontes abertas)",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "kind": "ocupacao",
+   "claimants": [
+    "UKR",
+    "RUS"
+   ],
+   "keywords": [
+    "Donbas",
+    "Donetsk",
+    "Luhansk",
+    "Zaporizhzhia",
+    "Kherson"
+   ],
+   "controlledBy": "RUS",
+   "polygons": [
+    [
+     [
+      [
+       31.5,
+       46.55
+      ],
+      [
+       32.6,
+       46.62
+      ],
+      [
+       33.4,
+       46.77
+      ],
+      [
+       34.5,
+       47.35
+      ],
+      [
+       35.2,
+       47.55
+      ],
+      [
+       35.8,
+       47.5
+      ],
+      [
+       36.3,
+       47.7
+      ],
+      [
+       36.7,
+       47.95
+      ],
+      [
+       37.0,
+       48.15
+      ],
+      [
+       37.4,
+       48.35
+      ],
+      [
+       37.75,
+       48.55
+      ],
+      [
+       38.05,
+       48.85
+      ],
+      [
+       37.85,
+       49.05
+      ],
+      [
+       37.9,
+       49.4
+      ],
+      [
+       37.65,
+       49.7
+      ],
+      [
+       37.2,
+       50.0
+      ],
+      [
+       36.95,
+       50.3
+      ],
+      [
+       36.8,
+       50.42
+      ],
+      [
+       38.3,
+       49.95
+      ],
+      [
+       40.15,
+       49.6
+      ],
+      [
+       40.2,
+       48.9
+      ],
+      [
+       39.8,
+       47.85
+      ],
+      [
+       38.25,
+       47.1
+      ],
+      [
+       37.5,
+       47.05
+      ],
+      [
+       36.0,
+       46.65
+      ],
+      [
+       35.0,
+       46.27
+      ],
+      [
+       33.6,
+       46.15
+      ],
+      [
+       32.5,
+       46.4
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "golan",
+   "name": "Colinas de Golã",
+   "description": "Planalto sírio ocupado por Israel em 1967 e anexado em 1981; após a queda de Assad (dezembro de 2024), Israel avançou além da zona-tampão da ONU.",
+   "relevance": "Posição de altitude sobre Damasco e o norte de Israel.",
+   "countries": [
+    "SYR",
+    "ISR"
+   ],
+   "confidence": "confirmado",
+   "sources": [
+    {
+     "name": "International Crisis Group e Council on Foreign Relations",
+     "url": "https://www.crisisgroup.org/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "kind": "ocupacao",
+   "claimants": [
+    "SYR",
+    "ISR"
+   ],
+   "controlledBy": "ISR",
+   "polygons": [
+    [
+     [
+      [
+       35.63,
+       32.7
+      ],
+      [
+       35.87,
+       32.73
+      ],
+      [
+       35.95,
+       33.05
+      ],
+      [
+       35.82,
+       33.33
+      ],
+      [
+       35.63,
+       33.25
+      ],
+      [
+       35.63,
+       32.7
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "chipre-linha-verde",
+   "name": "Linha Verde de Chipre",
+   "description": "Zona-tampão da ONU que divide Chipre desde a invasão turca de 1974; o norte é a 'República Turca do Norte de Chipre', reconhecida só pela Turquia.",
+   "relevance": "Fica perto das bases britânicas de Akrotiri e Dhekelia, usadas em operações no Oriente Médio.",
+   "countries": [
+    "CYP",
+    "TUR"
+   ],
+   "confidence": "confirmado",
+   "sources": [
+    {
+     "name": "International Crisis Group e Council on Foreign Relations",
+     "url": "https://www.crisisgroup.org/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "kind": "linha-de-controle",
+   "claimants": [
+    "CYP",
+    "TUR"
+   ],
+   "polygons": [
+    [
+     [
+      [
+       32.73,
+       35.14
+      ],
+      [
+       32.8,
+       35.14
+      ],
+      [
+       32.95,
+       35.39
+      ],
+      [
+       33.67,
+       35.37
+      ],
+      [
+       34.58,
+       35.67
+      ],
+      [
+       33.9,
+       35.25
+      ],
+      [
+       33.98,
+       35.06
+      ],
+      [
+       33.87,
+       35.09
+      ],
+      [
+       33.68,
+       35.02
+      ],
+      [
+       33.53,
+       35.04
+      ],
+      [
+       33.47,
+       35
+      ],
+      [
+       33.46,
+       35.1
+      ],
+      [
+       33.38,
+       35.16
+      ],
+      [
+       33.19,
+       35.17
+      ],
+      [
+       32.92,
+       35.09
+      ],
+      [
+       32.73,
+       35.14
+      ]
+     ]
+    ]
+   ],
+   "lines": [
+    [
+     [
+      32.75,
+      35.15
+     ],
+     [
+      33.0,
+      35.17
+     ],
+     [
+      33.36,
+      35.17
+     ],
+     [
+      33.7,
+      35.1
+     ],
+     [
+      33.95,
+      35.05
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "curilas-do-sul",
+   "name": "Curilas do Sul / Territórios do Norte",
+   "description": "Quatro ilhas tomadas pela URSS em 1945; por isso Japão e Rússia nunca assinaram tratado de paz.",
+   "relevance": "A Rússia instalou mísseis antinavio e caças nas ilhas, que fecham o acesso ao Mar de Okhotsk.",
+   "countries": [
+    "JPN",
+    "RUS"
+   ],
+   "confidence": "confirmado",
+   "sources": [
+    {
+     "name": "International Crisis Group e Council on Foreign Relations",
+     "url": "https://www.crisisgroup.org/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "kind": "ilhas-disputadas",
+   "claimants": [
+    "JPN",
+    "RUS"
+   ],
+   "controlledBy": "RUS",
+   "points": [
+    [
+     147.9,
+     45.0
+    ],
+    [
+     145.9,
+     44.0
+    ],
+    [
+     146.75,
+     43.8
+    ],
+    [
+     145.9,
+     43.43
+    ]
+   ]
+  },
+  {
+   "id": "dokdo-takeshima",
+   "name": "Dokdo / Takeshima",
+   "description": "Rochedos no Mar do Japão controlados pela Coreia do Sul e reivindicados pelo Japão.",
+   "relevance": "Atrapalha a cooperação militar entre os dois aliados dos EUA.",
+   "countries": [
+    "KOR",
+    "JPN"
+   ],
+   "confidence": "confirmado",
+   "sources": [
+    {
+     "name": "International Crisis Group e Council on Foreign Relations",
+     "url": "https://www.crisisgroup.org/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "kind": "ilhas-disputadas",
+   "claimants": [
+    "KOR",
+    "JPN"
+   ],
+   "controlledBy": "KOR",
+   "points": [
+    [
+     131.87,
+     37.24
+    ]
+   ]
+  },
+  {
+   "id": "malvinas",
+   "name": "Ilhas Malvinas / Falklands",
+   "description": "Território britânico reivindicado pela Argentina; guerra de 1982.",
+   "relevance": "O Reino Unido mantém base aérea em Mount Pleasant; há petróleo na bacia ao norte.",
+   "countries": [
+    "ARG",
+    "GBR",
+    "FLK"
+   ],
+   "confidence": "confirmado",
+   "sources": [
+    {
+     "name": "International Crisis Group e Council on Foreign Relations",
+     "url": "https://www.crisisgroup.org/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "kind": "ilhas-disputadas",
+   "claimants": [
+    "ARG",
+    "GBR"
+   ],
+   "controlledBy": "GBR",
+   "polygons": [
+    [
+     [
+      [
+       -61.2,
+       -51.85
+      ],
+      [
+       -60,
+       -51.25
+      ],
+      [
+       -59.15,
+       -51.5
+      ],
+      [
+       -58.55,
+       -51.1
+      ],
+      [
+       -57.75,
+       -51.55
+      ],
+      [
+       -58.05,
+       -51.9
+      ],
+      [
+       -59.4,
+       -52.2
+      ],
+      [
+       -59.85,
+       -51.85
+      ],
+      [
+       -60.7,
+       -52.3
+      ],
+      [
+       -61.2,
+       -51.85
+      ]
+     ]
+    ]
+   ],
+   "points": [
+    [
+     -58.45,
+     -51.82
+    ]
+   ]
+  },
+  {
+   "id": "transnistria",
+   "name": "Transnístria",
+   "description": "Faixa separatista da Moldávia com cerca de 1.500 soldados russos e o maior depósito de munição soviética da Europa (Cobasna). Contorno aproximado.",
+   "relevance": "Ficou sem gás russo em janeiro de 2025, com o fim do trânsito pela Ucrânia.",
+   "countries": [
+    "MDA",
+    "RUS",
+    "UKR"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "International Crisis Group e Council on Foreign Relations",
+     "url": "https://www.crisisgroup.org/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "kind": "territorio-disputado",
+   "claimants": [
+    "MDA"
+   ],
+   "polygons": [
+    [
+     [
+      [
+       28.75,
+       48.12
+      ],
+      [
+       29.25,
+       47.95
+      ],
+      [
+       29.55,
+       47.5
+      ],
+      [
+       29.72,
+       47.05
+      ],
+      [
+       29.98,
+       46.62
+      ],
+      [
+       29.88,
+       46.4
+      ],
+      [
+       29.55,
+       46.55
+      ],
+      [
+       29.4,
+       47.05
+      ],
+      [
+       29.05,
+       47.6
+      ],
+      [
+       28.75,
+       48.12
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "abkhazia-ossetia",
+   "name": "Abkhazia e Ossétia do Sul",
+   "description": "Regiões separatistas da Geórgia reconhecidas pela Rússia após a guerra de 2008, com bases militares russas. Contornos aproximados.",
+   "relevance": "A Rússia usa o porto de Ochamchire, na Abkhazia, para a Frota do Mar Negro.",
+   "countries": [
+    "GEO",
+    "RUS"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "International Crisis Group e Council on Foreign Relations",
+     "url": "https://www.crisisgroup.org/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "kind": "ocupacao",
+   "claimants": [
+    "GEO",
+    "RUS"
+   ],
+   "controlledBy": "RUS",
+   "polygons": [
+    [
+     [
+      [
+       40.0,
+       43.38
+      ],
+      [
+       40.65,
+       43.56
+      ],
+      [
+       41.4,
+       43.35
+      ],
+      [
+       42.15,
+       43.2
+      ],
+      [
+       42.1,
+       42.85
+      ],
+      [
+       41.75,
+       42.7
+      ],
+      [
+       41.62,
+       42.4
+      ],
+      [
+       41.4,
+       42.6
+      ],
+      [
+       40.9,
+       42.9
+      ],
+      [
+       40.3,
+       43.15
+      ],
+      [
+       40.0,
+       43.38
+      ]
+     ]
+    ],
+    [
+     [
+      [
+       43.6,
+       42.6
+      ],
+      [
+       44.2,
+       42.65
+      ],
+      [
+       44.6,
+       42.4
+      ],
+      [
+       44.45,
+       42.08
+      ],
+      [
+       43.95,
+       42.05
+      ],
+      [
+       43.6,
+       42.25
+      ],
+      [
+       43.6,
+       42.6
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "tunbs-abu-musa",
+   "name": "Ilhas Tunb e Abu Musa",
+   "description": "Três ilhas na entrada do Golfo ocupadas pelo Irã em 1971 e reivindicadas pelos Emirados.",
+   "relevance": "Ficam sobre a rota dos petroleiros que saem de Ormuz; o Irã tem mísseis e lanchas nelas.",
+   "countries": [
+    "IRN",
+    "ARE"
+   ],
+   "confidence": "confirmado",
+   "sources": [
+    {
+     "name": "International Crisis Group e Council on Foreign Relations",
+     "url": "https://www.crisisgroup.org/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "kind": "ilhas-disputadas",
+   "claimants": [
+    "IRN",
+    "ARE"
+   ],
+   "controlledBy": "IRN",
+   "points": [
+    [
+     55.3,
+     26.27
+    ],
+    [
+     55.15,
+     26.24
+    ],
+    [
+     55.03,
+     25.88
+    ]
+   ]
+  },
+  {
+   "id": "linha-durand",
+   "name": "Linha Durand (Afeganistão–Paquistão)",
+   "description": "Fronteira colonial que o Afeganistão nunca reconheceu. Traçado aproximado.",
+   "relevance": "Combates entre Paquistão e Talibã em outubro de 2025; o Paquistão acusa Cabul de abrigar o TTP.",
+   "countries": [
+    "AFG",
+    "PAK"
+   ],
+   "confidence": "estimado",
+   "sources": [
+    {
+     "name": "International Crisis Group e Council on Foreign Relations",
+     "url": "https://www.crisisgroup.org/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "kind": "fronteira-sensivel",
+   "claimants": [
+    "AFG",
+    "PAK"
+   ],
+   "lines": [
+    [
+     [
+      71.6,
+      36.45
+     ],
+     [
+      71.15,
+      35.6
+     ],
+     [
+      71.0,
+      34.45
+     ],
+     [
+      71.1,
+      34.12
+     ],
+     [
+      70.0,
+      33.7
+     ],
+     [
+      69.5,
+      33.0
+     ],
+     [
+      69.3,
+      31.9
+     ],
+     [
+      68.2,
+      31.4
+     ],
+     [
+      66.45,
+      30.92
+     ],
+     [
+      66.3,
+      29.9
+     ],
+     [
+      64.0,
+      29.45
+     ],
+     [
+      62.5,
+      29.4
+     ],
+     [
+      60.87,
+      29.85
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "tailandia-camboja",
+   "name": "Fronteira Tailândia–Camboja (templos)",
+   "description": "Disputa por templos antigos na fronteira; combates com artilharia e caças em julho de 2025 e nova escalada em dezembro de 2025.",
+   "relevance": "Dezenas de mortos e centenas de milhares de deslocados; trégua mediada por EUA e Malásia.",
+   "countries": [
+    "THA",
+    "KHM"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "International Crisis Group e Council on Foreign Relations",
+     "url": "https://www.crisisgroup.org/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "kind": "fronteira-sensivel",
+   "claimants": [
+    "THA",
+    "KHM"
+   ],
+   "points": [
+    [
+     104.68,
+     14.39
+    ],
+    [
+     103.27,
+     14.35
+    ]
+   ]
+  }
+ ]
 }

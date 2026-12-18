@@ -8,15 +8,17 @@ import { staticFile } from "./staticFile.js";
 import { adsb } from "./adsb.js";
 import { ais } from "./ais.js";
 import { radarNews } from "./radarNews.js";
+import { collected } from "./collected.js";
 
 /** @type {Record<string, any>} */
-export const PROVIDERS = { "arquivo-estatico": staticFile, adsb, ais, "radar-noticias": radarNews };
+export const PROVIDERS = {
+  "arquivo-estatico": staticFile, adsb, ais, "radar-noticias": radarNews,
+  celestrak: collected("celestrak", "CelesTrak (órbitas de satélites)", { free: true, note: "Grátis, sem chave. Pago: Space-Track/LeoLabs têm catálogo mais completo e alertas." }),
+  "nga-msi": collected("nga-msi", "NGA MSI (NAVWARNs e ataques a navios)", { free: true, note: "Grátis, sem chave." }),
+  "faa-notam": collected("faa-notam", "FAA NOTAM API", { free: true, note: "Grátis, exige cadastro em api.faa.gov." }),
+  acled: collected("acled", "ACLED (eventos de conflito)", { free: true, note: "Grátis para uso não comercial, exige cadastro; licença corporativa é paga." }),
+  gfw: collected("gfw", "Global Fishing Watch (AIS desligado)", { free: true, note: "Grátis para uso não comercial, exige token. Pago: Windward, Kpler, Spire." }),
+};
 
-/** Provedores planejados para a Fase 4, mostrados como "em breve" no painel de fontes. */
-export const PLANNED = [
-  { id: "celestrak", label: "CelesTrak (órbitas de satélites)", cost: "grátis, sem chave" },
-  { id: "nga-msi", label: "NGA MSI (NAVWARNs)", cost: "grátis, sem chave" },
-  { id: "faa-notam", label: "FAA NOTAM API", cost: "grátis, exige cadastro e chave" },
-  { id: "acled", label: "ACLED (conflitos)", cost: "grátis não comercial, exige cadastro" },
-  { id: "gfw", label: "Global Fishing Watch (navios fantasma)", cost: "grátis não comercial, exige token" },
-];
+/** Provedores ainda não implementados (nenhum depois da Fase 4). */
+export const PLANNED = [];

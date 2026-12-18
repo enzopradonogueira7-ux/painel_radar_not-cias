@@ -2,12 +2,1109 @@
  "schema": 1,
  "layer": "cabos-submarinos",
  "updated": "2026-12-18",
- "note": "Dados entram na Fase 4.",
+ "note": "Cabos selecionados por importância estratégica, com traçado simplificado (o caminho real no fundo do mar é mais detalhado). Mapa completo e grátis no TeleGeography.",
  "sources": [
   {
-   "name": "Lista base curada de fontes abertas (Fase 1 do Radar)",
+   "name": "TeleGeography Submarine Cable Map",
+   "url": "https://www.submarinecablemap.com/",
    "checked": "2026-06"
   }
  ],
- "items": []
+ "items": [
+  {
+   "id": "cabo-ellalink",
+   "name": "EllaLink",
+   "description": "Liga Fortaleza (Brasil) a Sines (Portugal), passando por Madeira e Cabo Verde.",
+   "relevance": "Primeira ligação direta Brasil-Europa sem passar pelos EUA.",
+   "countries": [
+    "BRA",
+    "PRT",
+    "CPV"
+   ],
+   "confidence": "confirmado",
+   "sources": [
+    {
+     "name": "TeleGeography Submarine Cable Map",
+     "url": "https://www.submarinecablemap.com/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "paths": [
+    [
+     [
+      -38.54,
+      -3.72
+     ],
+     [
+      -34,
+      0
+     ],
+     [
+      -28,
+      10
+     ],
+     [
+      -22,
+      22
+     ],
+     [
+      -16.9,
+      32.6
+     ],
+     [
+      -12,
+      36.5
+     ],
+     [
+      -8.87,
+      37.95
+     ]
+    ]
+   ],
+   "owners": [
+    "EllaLink"
+   ],
+   "rfsYear": 2021,
+   "landingStationIds": [],
+   "lengthKm": 6200,
+   "capacityTbps": 100
+  },
+  {
+   "id": "cabo-monet",
+   "name": "Monet",
+   "description": "Liga Praia Grande (SP) e Fortaleza a Boca Raton (Flórida).",
+   "relevance": "Uma das principais rotas de internet entre o Brasil e os EUA.",
+   "countries": [
+    "BRA",
+    "USA"
+   ],
+   "confidence": "confirmado",
+   "sources": [
+    {
+     "name": "TeleGeography Submarine Cable Map",
+     "url": "https://www.submarinecablemap.com/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "paths": [
+    [
+     [
+      -46.4,
+      -24.0
+     ],
+     [
+      -41,
+      -24.5
+     ],
+     [
+      -36,
+      -15
+     ],
+     [
+      -38.54,
+      -3.72
+     ],
+     [
+      -45,
+      10
+     ],
+     [
+      -65,
+      24
+     ],
+     [
+      -80.08,
+      26.35
+     ]
+    ]
+   ],
+   "owners": [
+    "Google",
+    "Angola Cables",
+    "Antel",
+    "Algar Telecom"
+   ],
+   "rfsYear": 2017,
+   "landingStationIds": [],
+   "lengthKm": 10556,
+   "capacityTbps": 64
+  },
+  {
+   "id": "cabo-firmina",
+   "name": "Firmina",
+   "description": "Liga a Carolina do Sul a Praia Grande (SP), Punta del Este e Las Toninas (Argentina).",
+   "relevance": "Cabo mais longo do mundo alimentado só por uma ponta.",
+   "countries": [
+    "USA",
+    "BRA",
+    "URY",
+    "ARG"
+   ],
+   "confidence": "confirmado",
+   "sources": [
+    {
+     "name": "TeleGeography Submarine Cable Map",
+     "url": "https://www.submarinecablemap.com/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "paths": [
+    [
+     [
+      -78.89,
+      33.69
+     ],
+     [
+      -70,
+      20
+     ],
+     [
+      -50,
+      0
+     ],
+     [
+      -38,
+      -15
+     ],
+     [
+      -46.4,
+      -24.0
+     ],
+     [
+      -52,
+      -32
+     ],
+     [
+      -56.74,
+      -36.32
+     ]
+    ]
+   ],
+   "owners": [
+    "Google"
+   ],
+   "rfsYear": 2023,
+   "landingStationIds": [],
+   "lengthKm": 14517
+  },
+  {
+   "id": "cabo-sacs",
+   "name": "SACS (Cabo Atlântico Sul)",
+   "description": "Primeiro cabo a cruzar o Atlântico Sul, entre Fortaleza e Luanda.",
+   "relevance": "Liga a América do Sul à África sem passar pela Europa.",
+   "countries": [
+    "BRA",
+    "AGO"
+   ],
+   "confidence": "confirmado",
+   "sources": [
+    {
+     "name": "TeleGeography Submarine Cable Map",
+     "url": "https://www.submarinecablemap.com/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "paths": [
+    [
+     [
+      -38.54,
+      -3.72
+     ],
+     [
+      -20,
+      -6
+     ],
+     [
+      0,
+      -8
+     ],
+     [
+      13.23,
+      -8.84
+     ]
+    ]
+   ],
+   "owners": [
+    "Angola Cables"
+   ],
+   "rfsYear": 2018,
+   "landingStationIds": [],
+   "lengthKm": 6165,
+   "capacityTbps": 40
+  },
+  {
+   "id": "cabo-marea",
+   "name": "MAREA",
+   "description": "Cabo transatlântico entre Virginia Beach e Bilbao.",
+   "relevance": "Um dos cabos de maior capacidade do Atlântico Norte.",
+   "countries": [
+    "USA",
+    "ESP"
+   ],
+   "confidence": "confirmado",
+   "sources": [
+    {
+     "name": "TeleGeography Submarine Cable Map",
+     "url": "https://www.submarinecablemap.com/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "paths": [
+    [
+     [
+      -75.98,
+      36.85
+     ],
+     [
+      -60,
+      40
+     ],
+     [
+      -40,
+      43
+     ],
+     [
+      -20,
+      45
+     ],
+     [
+      -2.93,
+      43.35
+     ]
+    ]
+   ],
+   "owners": [
+    "Microsoft",
+    "Meta",
+    "Telxius"
+   ],
+   "rfsYear": 2017,
+   "landingStationIds": [],
+   "lengthKm": 6605,
+   "capacityTbps": 200
+  },
+  {
+   "id": "cabo-dunant",
+   "name": "Dunant",
+   "description": "Cabo do Google entre os EUA e a França.",
+   "relevance": "Alta capacidade para os data centers europeus.",
+   "countries": [
+    "USA",
+    "FRA"
+   ],
+   "confidence": "confirmado",
+   "sources": [
+    {
+     "name": "TeleGeography Submarine Cable Map",
+     "url": "https://www.submarinecablemap.com/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "paths": [
+    [
+     [
+      -75.98,
+      36.85
+     ],
+     [
+      -55,
+      42
+     ],
+     [
+      -30,
+      46
+     ],
+     [
+      -2.0,
+      46.72
+     ]
+    ]
+   ],
+   "owners": [
+    "Google"
+   ],
+   "rfsYear": 2021,
+   "landingStationIds": [],
+   "lengthKm": 6400,
+   "capacityTbps": 250
+  },
+  {
+   "id": "cabo-grace-hopper",
+   "name": "Grace Hopper",
+   "description": "Liga Nova York ao Reino Unido e à Espanha.",
+   "relevance": "Primeiro cabo novo EUA-Reino Unido desde 2003.",
+   "countries": [
+    "USA",
+    "GBR",
+    "ESP"
+   ],
+   "confidence": "confirmado",
+   "sources": [
+    {
+     "name": "TeleGeography Submarine Cable Map",
+     "url": "https://www.submarinecablemap.com/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "paths": [
+    [
+     [
+      -72.9,
+      40.8
+     ],
+     [
+      -50,
+      45
+     ],
+     [
+      -25,
+      49
+     ],
+     [
+      -4.55,
+      50.83
+     ],
+     [
+      -8,
+      46
+     ],
+     [
+      -2.93,
+      43.35
+     ]
+    ]
+   ],
+   "owners": [
+    "Google"
+   ],
+   "rfsYear": 2022,
+   "landingStationIds": [],
+   "lengthKm": 7191,
+   "capacityTbps": 350
+  },
+  {
+   "id": "cabo-havfrue",
+   "name": "Havfrue / AEC-2",
+   "description": "Liga Nova Jersey à Dinamarca, Irlanda e Noruega.",
+   "relevance": "Rota que passa perto das áreas de submarinos russos no Atlântico Norte.",
+   "countries": [
+    "USA",
+    "DNK",
+    "NOR",
+    "IRL"
+   ],
+   "confidence": "confirmado",
+   "sources": [
+    {
+     "name": "TeleGeography Submarine Cable Map",
+     "url": "https://www.submarinecablemap.com/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "paths": [
+    [
+     [
+      -74.06,
+      40.22
+     ],
+     [
+      -50,
+      50
+     ],
+     [
+      -20,
+      58
+     ],
+     [
+      5.0,
+      58.5
+     ],
+     [
+      8.12,
+      56.37
+     ]
+    ]
+   ],
+   "owners": [
+    "Aqua Comms",
+    "Meta",
+    "Google",
+    "Bulk"
+   ],
+   "rfsYear": 2020,
+   "landingStationIds": [],
+   "lengthKm": 7200,
+   "capacityTbps": 108
+  },
+  {
+   "id": "cabo-c-lion1",
+   "name": "C-Lion1",
+   "description": "Cabo entre Helsinque e Rostock pelo Báltico.",
+   "relevance": "Cortado em novembro de 2024, junto com um cabo Lituânia-Suécia; suspeita recaiu sobre um navio chinês.",
+   "countries": [
+    "FIN",
+    "DEU"
+   ],
+   "confidence": "confirmado",
+   "sources": [
+    {
+     "name": "TeleGeography Submarine Cable Map",
+     "url": "https://www.submarinecablemap.com/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "paths": [
+    [
+     [
+      24.95,
+      60.17
+     ],
+     [
+      22,
+      59.3
+     ],
+     [
+      19,
+      57.5
+     ],
+     [
+      15,
+      55.5
+     ],
+     [
+      12.1,
+      54.18
+     ]
+    ]
+   ],
+   "owners": [
+    "Cinia"
+   ],
+   "rfsYear": 2016,
+   "landingStationIds": [],
+   "lengthKm": 1173,
+   "capacityTbps": 144,
+   "incidents": [
+    {
+     "date": "2024-11-18",
+     "description": "Corte atribuído à âncora arrastada do graneleiro Yi Peng 3"
+    },
+    {
+     "date": "2024-12-25",
+     "description": "Novo dano na mesma época do corte do Estlink 2"
+    }
+   ]
+  },
+  {
+   "id": "cabo-seacom",
+   "name": "SEACOM",
+   "description": "Liga a África do Sul e a costa leste africana à Europa pelo Mar Vermelho.",
+   "relevance": "Danificado no Mar Vermelho em 2024 pela âncora de um navio atingido pelos houthis.",
+   "countries": [
+    "ZAF",
+    "MOZ",
+    "KEN",
+    "DJI",
+    "EGY",
+    "FRA"
+   ],
+   "confidence": "confirmado",
+   "sources": [
+    {
+     "name": "TeleGeography Submarine Cable Map",
+     "url": "https://www.submarinecablemap.com/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "paths": [
+    [
+     [
+      31.62,
+      -28.95
+     ],
+     [
+      41,
+      -15
+     ],
+     [
+      43.15,
+      11.59
+     ],
+     [
+      38.5,
+      20
+     ],
+     [
+      32.3,
+      31.2
+     ],
+     [
+      5.37,
+      43.3
+     ]
+    ]
+   ],
+   "owners": [
+    "SEACOM"
+   ],
+   "rfsYear": 2009,
+   "landingStationIds": [],
+   "lengthKm": 17000,
+   "incidents": [
+    {
+     "date": "2024-02-24",
+     "description": "Danificado pela âncora do Rubymar, afundado após ataque houthi"
+    }
+   ]
+  },
+  {
+   "id": "cabo-aae-1",
+   "name": "AAE-1 (Ásia-África-Europa 1)",
+   "description": "Cabo entre Hong Kong, Sudeste Asiático, Golfo, Mar Vermelho e França.",
+   "relevance": "Também danificado no Mar Vermelho em 2024; a rota concentra boa parte do tráfego Europa-Ásia.",
+   "countries": [
+    "CHN",
+    "SGP",
+    "IND",
+    "PAK",
+    "OMN",
+    "DJI",
+    "EGY",
+    "FRA"
+   ],
+   "confidence": "confirmado",
+   "sources": [
+    {
+     "name": "TeleGeography Submarine Cable Map",
+     "url": "https://www.submarinecablemap.com/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "paths": [
+    [
+     [
+      114.17,
+      22.3
+     ],
+     [
+      103.8,
+      1.3
+     ],
+     [
+      80,
+      6
+     ],
+     [
+      66.98,
+      24.85
+     ],
+     [
+      56.35,
+      25.1
+     ],
+     [
+      43.15,
+      11.59
+     ],
+     [
+      38.5,
+      20
+     ],
+     [
+      32.3,
+      31.2
+     ],
+     [
+      5.37,
+      43.3
+     ]
+    ]
+   ],
+   "owners": [
+    "consórcio de operadoras"
+   ],
+   "rfsYear": 2017,
+   "landingStationIds": [],
+   "lengthKm": 25000,
+   "capacityTbps": 40,
+   "incidents": [
+    {
+     "date": "2024-02-24",
+     "description": "Danificado no Mar Vermelho junto com SEACOM e EIG"
+    }
+   ]
+  },
+  {
+   "id": "cabo-sea-me-we-6",
+   "name": "SEA-ME-WE 6",
+   "description": "Novo cabo Singapura-França, construído pela americana SubCom.",
+   "relevance": "Os EUA pressionaram para que a chinesa HMN Tech perdesse o contrato.",
+   "countries": [
+    "SGP",
+    "IND",
+    "EGY",
+    "FRA"
+   ],
+   "confidence": "confirmado",
+   "sources": [
+    {
+     "name": "TeleGeography Submarine Cable Map",
+     "url": "https://www.submarinecablemap.com/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "paths": [
+    [
+     [
+      103.8,
+      1.3
+     ],
+     [
+      80,
+      6
+     ],
+     [
+      72.8,
+      18.9
+     ],
+     [
+      56.35,
+      25.1
+     ],
+     [
+      43.15,
+      11.59
+     ],
+     [
+      38.5,
+      20
+     ],
+     [
+      32.3,
+      31.2
+     ],
+     [
+      5.37,
+      43.3
+     ]
+    ]
+   ],
+   "owners": [
+    "consórcio liderado por Singtel, Orange e Microsoft"
+   ],
+   "rfsYear": 2025,
+   "landingStationIds": [],
+   "lengthKm": 19200,
+   "capacityTbps": 126
+  },
+  {
+   "id": "cabo-peace",
+   "name": "PEACE",
+   "description": "Cabo de capital chinês ligando Paquistão, África Oriental e França.",
+   "relevance": "Parte da 'Rota da Seda Digital' chinesa.",
+   "countries": [
+    "PAK",
+    "DJI",
+    "KEN",
+    "EGY",
+    "FRA",
+    "CHN"
+   ],
+   "confidence": "confirmado",
+   "sources": [
+    {
+     "name": "TeleGeography Submarine Cable Map",
+     "url": "https://www.submarinecablemap.com/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "paths": [
+    [
+     [
+      66.98,
+      24.85
+     ],
+     [
+      43.15,
+      11.59
+     ],
+     [
+      38.5,
+      20
+     ],
+     [
+      32.3,
+      31.2
+     ],
+     [
+      5.37,
+      43.3
+     ]
+    ]
+   ],
+   "owners": [
+    "PEACE Cable (grupo chinês Hengtong)"
+   ],
+   "rfsYear": 2022,
+   "landingStationIds": [],
+   "lengthKm": 15000,
+   "capacityTbps": 192
+  },
+  {
+   "id": "cabo-2africa",
+   "name": "2Africa",
+   "description": "Um dos maiores cabos do mundo, em volta de toda a África.",
+   "relevance": "Expande o acesso à internet em 33 países.",
+   "countries": [
+    "GBR",
+    "PRT",
+    "SEN",
+    "NGA",
+    "AGO",
+    "ZAF",
+    "KEN",
+    "DJI",
+    "EGY",
+    "FRA"
+   ],
+   "confidence": "confirmado",
+   "sources": [
+    {
+     "name": "TeleGeography Submarine Cable Map",
+     "url": "https://www.submarinecablemap.com/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "paths": [
+    [
+     [
+      -0.13,
+      51.5
+     ],
+     [
+      -9,
+      38
+     ],
+     [
+      -17,
+      14.7
+     ],
+     [
+      3.4,
+      6.4
+     ],
+     [
+      13.2,
+      -8.8
+     ],
+     [
+      18.4,
+      -33.9
+     ],
+     [
+      31.0,
+      -29.9
+     ],
+     [
+      39.7,
+      -4.0
+     ],
+     [
+      43.15,
+      11.59
+     ],
+     [
+      38.5,
+      20
+     ],
+     [
+      32.3,
+      31.2
+     ],
+     [
+      5.37,
+      43.3
+     ]
+    ]
+   ],
+   "owners": [
+    "Meta",
+    "China Mobile",
+    "MTN",
+    "Orange",
+    "Vodafone",
+    "outros"
+   ],
+   "rfsYear": 2024,
+   "landingStationIds": [],
+   "lengthKm": 45000,
+   "capacityTbps": 180
+  },
+  {
+   "id": "cabo-faster",
+   "name": "FASTER",
+   "description": "Cabo transpacífico entre Oregon e Japão.",
+   "relevance": "Rota principal de dados entre a costa oeste americana e a Ásia.",
+   "countries": [
+    "USA",
+    "JPN"
+   ],
+   "confidence": "confirmado",
+   "sources": [
+    {
+     "name": "TeleGeography Submarine Cable Map",
+     "url": "https://www.submarinecablemap.com/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "paths": [
+    [
+     [
+      -123.95,
+      43.4
+     ],
+     [
+      -160,
+      40
+     ],
+     [
+      175,
+      37
+     ],
+     [
+      140.0,
+      35.0
+     ]
+    ]
+   ],
+   "owners": [
+    "Google",
+    "China Mobile",
+    "KDDI",
+    "outros"
+   ],
+   "rfsYear": 2016,
+   "landingStationIds": [],
+   "lengthKm": 11629,
+   "capacityTbps": 60
+  },
+  {
+   "id": "cabo-jupiter",
+   "name": "JUPITER",
+   "description": "Liga Los Angeles ao Japão e às Filipinas.",
+   "relevance": "Ligação de dados com aliados dos EUA no Pacífico.",
+   "countries": [
+    "USA",
+    "JPN",
+    "PHL"
+   ],
+   "confidence": "confirmado",
+   "sources": [
+    {
+     "name": "TeleGeography Submarine Cable Map",
+     "url": "https://www.submarinecablemap.com/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "paths": [
+    [
+     [
+      -118.4,
+      33.9
+     ],
+     [
+      -160,
+      30
+     ],
+     [
+      160,
+      30
+     ],
+     [
+      139.9,
+      34.9
+     ],
+     [
+      125,
+      18
+     ],
+     [
+      122.0,
+      14.5
+     ]
+    ]
+   ],
+   "owners": [
+    "Amazon",
+    "Meta",
+    "NTT",
+    "PLDT",
+    "SoftBank"
+   ],
+   "rfsYear": 2020,
+   "landingStationIds": [],
+   "lengthKm": 14000,
+   "capacityTbps": 60
+  },
+  {
+   "id": "cabo-southern-cross-next",
+   "name": "Southern Cross NEXT",
+   "description": "Liga Austrália e Nova Zelândia aos EUA, passando por ilhas do Pacífico.",
+   "relevance": "Disputa de influência com a China nas ilhas do Pacífico.",
+   "countries": [
+    "AUS",
+    "NZL",
+    "FJI",
+    "USA"
+   ],
+   "confidence": "confirmado",
+   "sources": [
+    {
+     "name": "TeleGeography Submarine Cable Map",
+     "url": "https://www.submarinecablemap.com/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "paths": [
+    [
+     [
+      151.2,
+      -33.9
+     ],
+     [
+      174.8,
+      -36.8
+     ],
+     [
+      -178,
+      -18
+     ],
+     [
+      -160,
+      0
+     ],
+     [
+      -118.4,
+      33.9
+     ]
+    ]
+   ],
+   "owners": [
+    "Southern Cross"
+   ],
+   "rfsYear": 2022,
+   "landingStationIds": [],
+   "lengthKm": 15840,
+   "capacityTbps": 72
+  },
+  {
+   "id": "cabo-taiwan-matsu",
+   "name": "Cabos Taiwan-Matsu e Taiwan-Penghu",
+   "description": "Cabos que ligam Taiwan às suas ilhas Matsu e Penghu.",
+   "relevance": "Cortados várias vezes por navios ligados à China (Matsu em 2023, Penghu em 2025), o que isola as ilhas.",
+   "countries": [
+    "TWN"
+   ],
+   "confidence": "confirmado",
+   "sources": [
+    {
+     "name": "TeleGeography Submarine Cable Map",
+     "url": "https://www.submarinecablemap.com/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "paths": [
+    [
+     [
+      121.3,
+      25.1
+     ],
+     [
+      119.95,
+      26.16
+     ]
+    ]
+   ],
+   "owners": [
+    "Chunghwa Telecom"
+   ],
+   "rfsYear": 2012,
+   "landingStationIds": [],
+   "lengthKm": 200,
+   "incidents": [
+    {
+     "date": "2023-02-02",
+     "description": "Dois cabos de Matsu cortados por navios chineses"
+    },
+    {
+     "date": "2025-02-25",
+     "description": "Cabo Taiwan-Penghu cortado; capitão do Hong Tai 58 condenado"
+    }
+   ]
+  },
+  {
+   "id": "cabo-svalbard",
+   "name": "Cabo de Svalbard",
+   "description": "Liga o norte da Noruega a Svalbard e à estação de satélites SvalSat.",
+   "relevance": "Um dos cabos foi danificado em janeiro de 2022; essencial para satélites polares.",
+   "countries": [
+    "NOR"
+   ],
+   "confidence": "confirmado",
+   "sources": [
+    {
+     "name": "TeleGeography Submarine Cable Map",
+     "url": "https://www.submarinecablemap.com/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "paths": [
+    [
+     [
+      16.0,
+      69.3
+     ],
+     [
+      17,
+      73
+     ],
+     [
+      15.6,
+      78.2
+     ]
+    ]
+   ],
+   "owners": [
+    "Space Norway"
+   ],
+   "rfsYear": 2004,
+   "landingStationIds": [],
+   "lengthKm": 2700,
+   "incidents": [
+    {
+     "date": "2022-01-07",
+     "description": "Um dos dois cabos danificado"
+    }
+   ]
+  }
+ ]
 }
