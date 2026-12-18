@@ -2,212 +2,3061 @@
  "schema": 1,
  "layer": "bases-nucleares",
  "updated": "2026-12-18",
- "note": "Lista provisória migrada do mapa anterior; a lista completa com os ativos de cada base entra na Fase 3.",
+ "note": "Instalações nucleares militares: mísseis, submarinos estratégicos, bombardeiros, depósitos, produção de material físsil e campos de testes. Quantidades de ogivas são estimativas da FAS e de institutos; governos raramente divulgam números.",
  "sources": [
   {
-   "name": "Lista base curada de fontes abertas (Fase 1 do Radar)",
+   "name": "FAS Nuclear Notebook / Status of World Nuclear Forces",
+   "url": "https://fas.org/initiative/status-world-nuclear-forces/",
+   "checked": "2026-06"
+  },
+  {
+   "name": "AIEA (relatórios sobre o Irã e a Coreia do Norte)",
+   "url": "https://www.iaea.org/",
+   "checked": "2026-06"
+  },
+  {
+   "name": "38 North (Stimson Center)",
+   "url": "https://www.38north.org/",
+   "checked": "2026-06"
+  },
+  {
+   "name": "CSIS ChinaPower",
+   "url": "https://chinapower.csis.org/",
    "checked": "2026-06"
   }
  ],
  "items": [
   {
-   "id": "ru-gadzhiyevo",
-   "name": "Gadzhiyevo",
-   "description": "Submarinos nucleares com mísseis balísticos.",
+   "id": "us-malmstrom",
+   "name": "Malmstrom",
+   "description": "Uma das três bases de mísseis balísticos intercontinentais dos EUA, em Montana.",
+   "relevance": "Os silos ficam espalhados por cerca de 35.000 km² ao redor da base.",
+   "countries": [
+    "USA"
+   ],
+   "confidence": "confirmado",
+   "sources": [
+    {
+     "name": "FAS Nuclear Notebook / Status of World Nuclear Forces",
+     "url": "https://fas.org/initiative/status-world-nuclear-forces/",
+     "checked": "2026-06"
+    },
+    {
+     "name": "Força Aérea dos EUA (af.mil e sites das bases)",
+     "url": "https://www.af.mil/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    -111.183,
+    47.505
+   ],
+   "positionAccuracy": "exata",
+   "type": "nuclear",
+   "subtypes": [
+    "silos-icbm"
+   ],
+   "operator": "USA",
+   "host": "USA",
+   "status": "ativa",
+   "branch": "Força Aérea dos EUA",
+   "command": "AFGSC / 20ª Força Aérea",
+   "assets": [
+    {
+     "category": "misseis",
+     "unit": "341ª Ala de Mísseis",
+     "model": "LGM-30G Minuteman III em silos",
+     "quantity": 150,
+     "presence": "permanente"
+    },
+    {
+     "category": "ogivas",
+     "unit": "Ogivas",
+     "model": "W87 e W78 (uma por míssil)",
+     "quantityText": "cerca de 150",
+     "presence": "permanente",
+     "confidence": "estimado"
+    }
+   ]
+  },
+  {
+   "id": "us-minot",
+   "name": "Minot",
+   "description": "Única base dos EUA com duas pernas da tríade nuclear: mísseis em silos e bombardeiros.",
+   "relevance": "Abriga 150 Minuteman III e bombardeiros B-52H com mísseis de cruzeiro nucleares.",
+   "countries": [
+    "USA"
+   ],
+   "confidence": "confirmado",
+   "sources": [
+    {
+     "name": "FAS Nuclear Notebook / Status of World Nuclear Forces",
+     "url": "https://fas.org/initiative/status-world-nuclear-forces/",
+     "checked": "2026-06"
+    },
+    {
+     "name": "Força Aérea dos EUA (af.mil e sites das bases)",
+     "url": "https://www.af.mil/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    -101.358,
+    48.416
+   ],
+   "positionAccuracy": "exata",
+   "type": "nuclear",
+   "subtypes": [
+    "silos-icbm",
+    "bombardeiros-nucleares"
+   ],
+   "operator": "USA",
+   "host": "USA",
+   "status": "ativa",
+   "branch": "Força Aérea dos EUA",
+   "command": "AFGSC",
+   "assets": [
+    {
+     "category": "misseis",
+     "unit": "91ª Ala de Mísseis",
+     "model": "LGM-30G Minuteman III em silos",
+     "quantity": 150,
+     "presence": "permanente"
+    },
+    {
+     "category": "aeronaves",
+     "unit": "5ª Ala de Bombardeio",
+     "model": "B-52H Stratofortress",
+     "quantityText": "cerca de 26",
+     "presence": "permanente"
+    },
+    {
+     "category": "ogivas",
+     "unit": "Mísseis de cruzeiro lançados do ar",
+     "model": "AGM-86B com ogiva W80-1",
+     "quantityText": "estimativa não divulgada",
+     "presence": "permanente",
+     "confidence": "estimado"
+    }
+   ]
+  },
+  {
+   "id": "us-fe-warren",
+   "name": "F. E. Warren",
+   "description": "Base de mísseis intercontinentais no Wyoming e sede da 20ª Força Aérea.",
+   "relevance": "Será a primeira base do novo míssil LGM-35A Sentinel, que substitui o Minuteman III.",
+   "countries": [
+    "USA"
+   ],
+   "confidence": "confirmado",
+   "sources": [
+    {
+     "name": "FAS Nuclear Notebook / Status of World Nuclear Forces",
+     "url": "https://fas.org/initiative/status-world-nuclear-forces/",
+     "checked": "2026-06"
+    },
+    {
+     "name": "Força Aérea dos EUA (af.mil e sites das bases)",
+     "url": "https://www.af.mil/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    -104.867,
+    41.15
+   ],
+   "positionAccuracy": "exata",
+   "type": "nuclear",
+   "subtypes": [
+    "silos-icbm",
+    "comando-nuclear"
+   ],
+   "operator": "USA",
+   "host": "USA",
+   "status": "ativa",
+   "branch": "Força Aérea dos EUA",
+   "command": "AFGSC / 20ª Força Aérea",
+   "assets": [
+    {
+     "category": "misseis",
+     "unit": "90ª Ala de Mísseis",
+     "model": "LGM-30G Minuteman III em silos",
+     "quantity": 150,
+     "presence": "permanente"
+    },
+    {
+     "category": "comando-controle",
+     "unit": "20ª Força Aérea",
+     "model": "comando de todos os ICBM americanos",
+     "presence": "permanente"
+    },
+    {
+     "category": "misseis",
+     "unit": "Programa Sentinel",
+     "model": "LGM-35A (em desenvolvimento)",
+     "presence": "relatada",
+     "confidence": "provável"
+    }
+   ]
+  },
+  {
+   "id": "us-kings-bay",
+   "name": "Kings Bay",
+   "description": "Base de submarinos com mísseis balísticos da costa atlântica, na Geórgia.",
+   "relevance": "Submarinos que patrulham o Atlântico com mísseis Trident II D5.",
+   "countries": [
+    "USA"
+   ],
+   "confidence": "confirmado",
+   "sources": [
+    {
+     "name": "FAS Nuclear Notebook / Status of World Nuclear Forces",
+     "url": "https://fas.org/initiative/status-world-nuclear-forces/",
+     "checked": "2026-06"
+    },
+    {
+     "name": "Marinha dos EUA (navy.mil e cnic.navy.mil)",
+     "url": "https://www.cnic.navy.mil/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    -81.53,
+    30.795
+   ],
+   "positionAccuracy": "exata",
+   "type": "nuclear",
+   "subtypes": [
+    "base-ssbn"
+   ],
+   "operator": "USA",
+   "host": "USA",
+   "status": "ativa",
+   "branch": "Marinha dos EUA",
+   "command": "SUBLANT / STRATCOM",
+   "assets": [
+    {
+     "category": "submarinos",
+     "unit": "Esquadrão de Submarinos 20",
+     "model": "classe Ohio (SSBN)",
+     "quantity": 6,
+     "presence": "permanente"
+    },
+    {
+     "category": "misseis",
+     "unit": "Mísseis balísticos lançados de submarino",
+     "model": "Trident II D5LE",
+     "quantityText": "até 20 por submarino",
+     "presence": "permanente"
+    },
+    {
+     "category": "ogivas",
+     "unit": "Ogivas",
+     "model": "W76-1, W76-2 (baixa potência) e W88",
+     "quantityText": "estimativa FAS",
+     "presence": "permanente",
+     "confidence": "estimado"
+    }
+   ]
+  },
+  {
+   "id": "us-kitsap-bangor",
+   "name": "Kitsap-Bangor",
+   "description": "Base de submarinos com mísseis balísticos do Pacífico, no estado de Washington.",
+   "relevance": "Considerada a maior concentração de armas nucleares dos EUA em um só lugar, por causa do depósito de ogivas SWFPAC.",
+   "countries": [
+    "USA"
+   ],
+   "confidence": "confirmado",
+   "sources": [
+    {
+     "name": "FAS Nuclear Notebook / Status of World Nuclear Forces",
+     "url": "https://fas.org/initiative/status-world-nuclear-forces/",
+     "checked": "2026-06"
+    },
+    {
+     "name": "Marinha dos EUA (navy.mil e cnic.navy.mil)",
+     "url": "https://www.cnic.navy.mil/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    -122.72,
+    47.73
+   ],
+   "positionAccuracy": "exata",
+   "type": "nuclear",
+   "subtypes": [
+    "base-ssbn",
+    "deposito-ogivas"
+   ],
+   "operator": "USA",
+   "host": "USA",
+   "status": "ativa",
+   "branch": "Marinha dos EUA",
+   "command": "SUBPAC / STRATCOM",
+   "assets": [
+    {
+     "category": "submarinos",
+     "unit": "Esquadrões de Submarinos 17 e 19",
+     "model": "classe Ohio (SSBN)",
+     "quantity": 8,
+     "presence": "permanente"
+    },
+    {
+     "category": "submarinos",
+     "unit": "Submarinos de mísseis de cruzeiro e ataque",
+     "model": "classe Ohio (SSGN) e Seawolf",
+     "quantityText": "cerca de 4",
+     "presence": "permanente"
+    },
+    {
+     "category": "ogivas",
+     "unit": "Instalação de Armas Estratégicas do Pacífico (SWFPAC)",
+     "model": "ogivas W76 e W88",
+     "quantityText": "mais de 1.000 (estimativa)",
+     "presence": "permanente",
+     "confidence": "estimado"
+    }
+   ]
+  },
+  {
+   "id": "us-whiteman",
+   "name": "Whiteman",
+   "description": "Única base dos bombardeiros furtivos B-2 Spirit, no Missouri.",
+   "relevance": "Os B-2 daqui atacaram as instalações nucleares iranianas de Fordow e Natanz em junho de 2025 (Operação Martelo da Meia-Noite).",
+   "countries": [
+    "USA"
+   ],
+   "confidence": "confirmado",
+   "sources": [
+    {
+     "name": "FAS Nuclear Notebook / Status of World Nuclear Forces",
+     "url": "https://fas.org/initiative/status-world-nuclear-forces/",
+     "checked": "2026-06"
+    },
+    {
+     "name": "Força Aérea dos EUA (af.mil e sites das bases)",
+     "url": "https://www.af.mil/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "keywords": [
+    "Midnight Hammer",
+    "Martelo da Meia-Noite"
+   ],
+   "position": [
+    -93.548,
+    38.727
+   ],
+   "positionAccuracy": "exata",
+   "type": "nuclear",
+   "subtypes": [
+    "bombardeiros-nucleares"
+   ],
+   "operator": "USA",
+   "host": "USA",
+   "status": "ativa",
+   "branch": "Força Aérea dos EUA",
+   "command": "AFGSC",
+   "assets": [
+    {
+     "category": "aeronaves",
+     "unit": "509ª Ala de Bombardeio",
+     "model": "B-2A Spirit",
+     "quantity": 19,
+     "presence": "permanente"
+    },
+    {
+     "category": "ogivas",
+     "unit": "Bombas nucleares",
+     "model": "B61-7, B61-11, B61-12 e B83-1",
+     "quantityText": "estimativa FAS",
+     "presence": "permanente",
+     "confidence": "estimado"
+    }
+   ]
+  },
+  {
+   "id": "us-barksdale",
+   "name": "Barksdale",
+   "description": "Base de B-52H na Louisiana e sede do Comando de Ataque Global da Força Aérea.",
+   "relevance": "Comanda os bombardeiros e mísseis nucleares da Força Aérea.",
+   "countries": [
+    "USA"
+   ],
+   "confidence": "confirmado",
+   "sources": [
+    {
+     "name": "FAS Nuclear Notebook / Status of World Nuclear Forces",
+     "url": "https://fas.org/initiative/status-world-nuclear-forces/",
+     "checked": "2026-06"
+    },
+    {
+     "name": "Força Aérea dos EUA (af.mil e sites das bases)",
+     "url": "https://www.af.mil/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    -93.663,
+    32.502
+   ],
+   "positionAccuracy": "exata",
+   "type": "nuclear",
+   "subtypes": [
+    "bombardeiros-nucleares",
+    "comando-nuclear"
+   ],
+   "operator": "USA",
+   "host": "USA",
+   "status": "ativa",
+   "branch": "Força Aérea dos EUA",
+   "command": "AFGSC",
+   "assets": [
+    {
+     "category": "aeronaves",
+     "unit": "2ª Ala de Bombardeio",
+     "model": "B-52H Stratofortress",
+     "quantityText": "cerca de 40",
+     "presence": "permanente"
+    },
+    {
+     "category": "comando-controle",
+     "unit": "Comando de Ataque Global (AFGSC) e 8ª Força Aérea",
+     "model": "quartéis-generais",
+     "presence": "permanente"
+    }
+   ]
+  },
+  {
+   "id": "us-kirtland",
+   "name": "Kirtland (Complexo Subterrâneo de Munições)",
+   "description": "Maior depósito de armas nucleares dos EUA, no Novo México.",
+   "relevance": "Guarda ogivas na reserva e em trânsito para desmonte, além do Laboratório Sandia ao lado.",
+   "countries": [
+    "USA"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "FAS Nuclear Notebook / Status of World Nuclear Forces",
+     "url": "https://fas.org/initiative/status-world-nuclear-forces/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    -106.55,
+    35.04
+   ],
+   "positionAccuracy": "exata",
+   "type": "nuclear",
+   "subtypes": [
+    "deposito-ogivas"
+   ],
+   "operator": "USA",
+   "host": "USA",
+   "status": "ativa",
+   "branch": "Força Aérea dos EUA / Departamento de Energia",
+   "assets": [
+    {
+     "category": "ogivas",
+     "unit": "Complexo de Armazenamento de Munições Subterrâneo de Kirtland (KUMMSC)",
+     "model": "ogivas de reserva",
+     "quantityText": "cerca de 2.000 (estimativa)",
+     "presence": "permanente",
+     "confidence": "estimado"
+    },
+    {
+     "category": "outro",
+     "unit": "Laboratórios Nacionais Sandia",
+     "model": "engenharia de armas nucleares",
+     "presence": "permanente"
+    }
+   ]
+  },
+  {
+   "id": "us-pantex",
+   "name": "Pantex",
+   "description": "Única fábrica de montagem e desmontagem de armas nucleares dos EUA, no Texas.",
+   "relevance": "Monta as novas ogivas (B61-12, W88 Alt 370) e guarda milhares de núcleos de plutônio.",
+   "countries": [
+    "USA"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "FAS Nuclear Notebook / Status of World Nuclear Forces",
+     "url": "https://fas.org/initiative/status-world-nuclear-forces/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    -101.562,
+    35.316
+   ],
+   "positionAccuracy": "exata",
+   "type": "nuclear",
+   "subtypes": [
+    "producao-material-fissil"
+   ],
+   "operator": "USA",
+   "host": "USA",
+   "status": "ativa",
+   "branch": "Departamento de Energia (NNSA)",
+   "assets": [
+    {
+     "category": "ogivas",
+     "unit": "Montagem e desmontagem",
+     "model": "todas as ogivas americanas",
+     "presence": "permanente"
+    },
+    {
+     "category": "outro",
+     "unit": "Depósito de núcleos de plutônio (pits)",
+     "model": "cerca de 20.000 pits (estimativa)",
+     "presence": "permanente",
+     "confidence": "estimado"
+    }
+   ]
+  },
+  {
+   "id": "us-los-alamos",
+   "name": "Los Alamos",
+   "description": "Laboratório onde nasceu a bomba atômica e onde voltou a produção de núcleos de plutônio.",
+   "relevance": "Retomou a fabricação de pits para a modernização do arsenal americano.",
+   "countries": [
+    "USA"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "FAS Nuclear Notebook / Status of World Nuclear Forces",
+     "url": "https://fas.org/initiative/status-world-nuclear-forces/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    -106.3,
+    35.88
+   ],
+   "positionAccuracy": "exata",
+   "type": "nuclear",
+   "subtypes": [
+    "pesquisa-enriquecimento",
+    "producao-material-fissil"
+   ],
+   "operator": "USA",
+   "host": "USA",
+   "status": "ativa",
+   "branch": "Departamento de Energia (NNSA)",
+   "assets": [
+    {
+     "category": "outro",
+     "unit": "Planta de plutônio PF-4",
+     "model": "produção de pits",
+     "quantityText": "meta de 30 por ano",
+     "presence": "permanente"
+    },
+    {
+     "category": "outro",
+     "unit": "Projeto de ogivas",
+     "model": "W93 (para submarinos) e outras",
+     "presence": "permanente"
+    }
+   ]
+  },
+  {
+   "id": "us-y12",
+   "name": "Y-12 (Oak Ridge)",
+   "description": "Complexo de segurança nacional que fabrica componentes de urânio das armas.",
+   "relevance": "Guarda o estoque americano de urânio altamente enriquecido.",
+   "countries": [
+    "USA"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "FAS Nuclear Notebook / Status of World Nuclear Forces",
+     "url": "https://fas.org/initiative/status-world-nuclear-forces/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    -84.25,
+    35.985
+   ],
+   "positionAccuracy": "exata",
+   "type": "nuclear",
+   "subtypes": [
+    "producao-material-fissil"
+   ],
+   "operator": "USA",
+   "host": "USA",
+   "status": "ativa",
+   "branch": "Departamento de Energia (NNSA)",
+   "assets": [
+    {
+     "category": "outro",
+     "unit": "Instalação de Materiais de Urânio Altamente Enriquecido",
+     "model": "estoque de urânio para armas",
+     "presence": "permanente"
+    }
+   ]
+  },
+  {
+   "id": "us-nevada-test-site",
+   "name": "Local de Segurança Nacional de Nevada",
+   "description": "Antigo campo de testes nucleares dos EUA.",
+   "relevance": "Faz testes subcríticos e está pronto para retomar testes explosivos se houver decisão política (discutida em 2025).",
+   "countries": [
+    "USA"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "FAS Nuclear Notebook / Status of World Nuclear Forces",
+     "url": "https://fas.org/initiative/status-world-nuclear-forces/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    -116.05,
+    37.12
+   ],
+   "positionAccuracy": "exata",
+   "type": "nuclear",
+   "subtypes": [
+    "teste-nuclear"
+   ],
+   "operator": "USA",
+   "host": "USA",
+   "status": "ativa",
+   "branch": "Departamento de Energia (NNSA)",
+   "assets": [
+    {
+     "category": "outro",
+     "unit": "Laboratório subterrâneo U1a",
+     "model": "experimentos subcríticos com plutônio",
+     "presence": "permanente"
+    }
+   ]
+  },
+  {
+   "id": "nato-kleine-brogel",
+   "name": "Kleine Brogel (Bélgica)",
+   "description": "Base belga com bombas nucleares americanas para a missão de compartilhamento nuclear da OTAN.",
+   "relevance": "Os F-16 belgas, em troca por F-35A, levariam as B61 em uma guerra.",
+   "countries": [
+    "BEL",
+    "USA",
+    "NATO"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "FAS Nuclear Notebook / Status of World Nuclear Forces",
+     "url": "https://fas.org/initiative/status-world-nuclear-forces/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    5.47,
+    51.168
+   ],
+   "positionAccuracy": "exata",
+   "type": "nuclear",
+   "subtypes": [
+    "deposito-ogivas"
+   ],
+   "operator": "BEL",
+   "coOperators": [
+    "USA",
+    "NATO"
+   ],
+   "host": "BEL",
+   "status": "ativa",
+   "branch": "Força Aérea belga / Força Aérea dos EUA",
+   "assets": [
+    {
+     "category": "ogivas",
+     "unit": "Bombas nucleares americanas",
+     "model": "B61-12",
+     "quantityText": "10 a 15 (estimativa FAS)",
+     "presence": "permanente",
+     "confidence": "estimado"
+    },
+    {
+     "category": "esquadrao-aereo",
+     "unit": "10ª Ala Tática",
+     "model": "F-16AM (transição para F-35A)",
+     "quantityText": "cerca de 24",
+     "presence": "permanente"
+    }
+   ]
+  },
+  {
+   "id": "nato-buchel",
+   "name": "Büchel (Alemanha)",
+   "description": "Base alemã com bombas nucleares americanas da OTAN.",
+   "relevance": "Recebe a partir de 2026–2027 os F-35A alemães que substituem os Tornado na missão nuclear.",
+   "countries": [
+    "DEU",
+    "USA",
+    "NATO"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "FAS Nuclear Notebook / Status of World Nuclear Forces",
+     "url": "https://fas.org/initiative/status-world-nuclear-forces/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    7.176,
+    50.174
+   ],
+   "positionAccuracy": "exata",
+   "type": "nuclear",
+   "subtypes": [
+    "deposito-ogivas"
+   ],
+   "operator": "DEU",
+   "coOperators": [
+    "USA",
+    "NATO"
+   ],
+   "host": "DEU",
+   "status": "em expansão",
+   "branch": "Força Aérea alemã / Força Aérea dos EUA",
+   "assets": [
+    {
+     "category": "ogivas",
+     "unit": "Bombas nucleares americanas",
+     "model": "B61-12",
+     "quantityText": "10 a 15 (estimativa FAS)",
+     "presence": "permanente",
+     "confidence": "estimado"
+    },
+    {
+     "category": "esquadrao-aereo",
+     "unit": "Ala Tática 33",
+     "model": "Tornado IDS (transição para F-35A)",
+     "quantityText": "cerca de 20",
+     "presence": "permanente"
+    }
+   ]
+  },
+  {
+   "id": "nato-ghedi",
+   "name": "Ghedi (Itália)",
+   "description": "Base italiana com bombas nucleares americanas da OTAN.",
+   "relevance": "Os F-35A italianos assumem a missão nuclear dos Tornado.",
+   "countries": [
+    "ITA",
+    "USA",
+    "NATO"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "FAS Nuclear Notebook / Status of World Nuclear Forces",
+     "url": "https://fas.org/initiative/status-world-nuclear-forces/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    10.267,
+    45.432
+   ],
+   "positionAccuracy": "exata",
+   "type": "nuclear",
+   "subtypes": [
+    "deposito-ogivas"
+   ],
+   "operator": "ITA",
+   "coOperators": [
+    "USA",
+    "NATO"
+   ],
+   "host": "ITA",
+   "status": "ativa",
+   "branch": "Força Aérea italiana / Força Aérea dos EUA",
+   "assets": [
+    {
+     "category": "ogivas",
+     "unit": "Bombas nucleares americanas",
+     "model": "B61-12",
+     "quantityText": "10 a 15 (estimativa FAS)",
+     "presence": "permanente",
+     "confidence": "estimado"
+    },
+    {
+     "category": "esquadrao-aereo",
+     "unit": "6º Esquadrão",
+     "model": "Tornado e F-35A",
+     "quantityText": "cerca de 20",
+     "presence": "permanente"
+    }
+   ]
+  },
+  {
+   "id": "nato-volkel",
+   "name": "Volkel (Holanda)",
+   "description": "Base holandesa com bombas nucleares americanas da OTAN.",
+   "relevance": "Os F-35A holandeses já foram certificados para a missão nuclear.",
+   "countries": [
+    "NLD",
+    "USA",
+    "NATO"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "FAS Nuclear Notebook / Status of World Nuclear Forces",
+     "url": "https://fas.org/initiative/status-world-nuclear-forces/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    5.709,
+    51.657
+   ],
+   "positionAccuracy": "exata",
+   "type": "nuclear",
+   "subtypes": [
+    "deposito-ogivas"
+   ],
+   "operator": "NLD",
+   "coOperators": [
+    "USA",
+    "NATO"
+   ],
+   "host": "NLD",
+   "status": "ativa",
+   "branch": "Força Aérea Real Holandesa / Força Aérea dos EUA",
+   "assets": [
+    {
+     "category": "ogivas",
+     "unit": "Bombas nucleares americanas",
+     "model": "B61-12",
+     "quantityText": "10 a 15 (estimativa FAS)",
+     "presence": "permanente",
+     "confidence": "estimado"
+    },
+    {
+     "category": "esquadrao-aereo",
+     "unit": "Esquadrões de caça",
+     "model": "F-35A Lightning II",
+     "quantityText": "cerca de 20",
+     "presence": "permanente"
+    }
+   ]
+  },
+  {
+   "id": "ru-kozelsk",
+   "name": "Kozelsk",
+   "description": "Divisão de mísseis em silos na região de Kaluga.",
+   "relevance": "Primeira divisão a receber o RS-24 Yars em silos.",
    "countries": [
     "RUS"
    ],
    "confidence": "provável",
    "sources": [
     {
-     "name": "Lista base curada de fontes abertas (Fase 1 do Radar)",
+     "name": "FAS Nuclear Notebook / Status of World Nuclear Forces",
+     "url": "https://fas.org/initiative/status-world-nuclear-forces/",
      "checked": "2026-06"
     }
    ],
    "updated": "2026-12-18",
    "position": [
-    33.33,
-    69.25
+    35.77,
+    53.97
    ],
    "positionAccuracy": "aproximada",
+   "type": "nuclear",
+   "subtypes": [
+    "silos-icbm"
+   ],
+   "operator": "RUS",
+   "host": "RUS",
+   "status": "ativa",
+   "branch": "Forças de Mísseis Estratégicos da Rússia",
+   "assets": [
+    {
+     "category": "misseis",
+     "unit": "28ª Divisão de Mísseis da Guarda",
+     "model": "RS-24 Yars em silos",
+     "quantityText": "cerca de 10",
+     "presence": "permanente",
+     "confidence": "estimado"
+    },
+    {
+     "category": "ogivas",
+     "unit": "Ogivas",
+     "model": "até 4 por míssil",
+     "quantityText": "cerca de 40 (estimativa)",
+     "presence": "permanente",
+     "confidence": "estimado"
+    }
+   ]
+  },
+  {
+   "id": "ru-tatishchevo",
+   "name": "Tatishchevo",
+   "description": "Divisão de mísseis em silos na região de Saratov.",
+   "relevance": "Maior concentração de Topol-M em silos.",
+   "countries": [
+    "RUS"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "FAS Nuclear Notebook / Status of World Nuclear Forces",
+     "url": "https://fas.org/initiative/status-world-nuclear-forces/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    45.7,
+    51.7
+   ],
+   "positionAccuracy": "aproximada",
+   "type": "nuclear",
+   "subtypes": [
+    "silos-icbm"
+   ],
+   "operator": "RUS",
+   "host": "RUS",
+   "status": "ativa",
+   "branch": "Forças de Mísseis Estratégicos da Rússia",
+   "assets": [
+    {
+     "category": "misseis",
+     "unit": "60ª Divisão de Mísseis",
+     "model": "RS-12M2 Topol-M em silos",
+     "quantityText": "cerca de 60",
+     "presence": "permanente",
+     "confidence": "estimado"
+    }
+   ]
+  },
+  {
+   "id": "ru-dombarovsky",
+   "name": "Dombarovsky (Yasny)",
+   "description": "Divisão de mísseis pesados na região de Orenburg.",
+   "relevance": "Única unidade com o veículo hipersônico Avangard e uma das bases previstas para o novo Sarmat.",
+   "countries": [
+    "RUS"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "FAS Nuclear Notebook / Status of World Nuclear Forces",
+     "url": "https://fas.org/initiative/status-world-nuclear-forces/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "keywords": [
+    "Avangard",
+    "Sarmat"
+   ],
+   "position": [
+    59.85,
+    51.09
+   ],
+   "positionAccuracy": "aproximada",
+   "type": "nuclear",
+   "subtypes": [
+    "silos-icbm"
+   ],
+   "operator": "RUS",
+   "host": "RUS",
+   "status": "ativa",
+   "branch": "Forças de Mísseis Estratégicos da Rússia",
+   "assets": [
+    {
+     "category": "misseis",
+     "unit": "13ª Divisão de Mísseis",
+     "model": "UR-100NUTTKh com planador hipersônico Avangard",
+     "quantityText": "cerca de 6",
+     "presence": "permanente",
+     "confidence": "estimado"
+    },
+    {
+     "category": "misseis",
+     "unit": "13ª Divisão de Mísseis",
+     "model": "R-36M2 Voevoda (SS-18)",
+     "quantityText": "alguns",
+     "presence": "permanente",
+     "confidence": "estimado"
+    },
+    {
+     "category": "misseis",
+     "unit": "Previsão",
+     "model": "RS-28 Sarmat",
+     "presence": "relatada",
+     "confidence": "incerto"
+    }
+   ]
+  },
+  {
+   "id": "ru-uzhur",
+   "name": "Uzhur",
+   "description": "Divisão de mísseis pesados na região de Krasnoyarsk.",
+   "relevance": "Primeira divisão prevista para o RS-28 Sarmat, cujos testes tiveram falhas (incluindo explosão no silo de teste em 2024).",
+   "countries": [
+    "RUS"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "FAS Nuclear Notebook / Status of World Nuclear Forces",
+     "url": "https://fas.org/initiative/status-world-nuclear-forces/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "keywords": [
+    "Sarmat"
+   ],
+   "position": [
+    89.82,
+    55.31
+   ],
+   "positionAccuracy": "aproximada",
+   "type": "nuclear",
+   "subtypes": [
+    "silos-icbm"
+   ],
+   "operator": "RUS",
+   "host": "RUS",
+   "status": "ativa",
+   "branch": "Forças de Mísseis Estratégicos da Rússia",
+   "assets": [
+    {
+     "category": "misseis",
+     "unit": "62ª Divisão de Mísseis",
+     "model": "R-36M2 Voevoda (SS-18)",
+     "quantityText": "cerca de 30",
+     "presence": "permanente",
+     "confidence": "estimado"
+    },
+    {
+     "category": "misseis",
+     "unit": "Transição",
+     "model": "RS-28 Sarmat",
+     "presence": "relatada",
+     "confidence": "incerto"
+    }
+   ]
+  },
+  {
+   "id": "ru-teykovo",
+   "name": "Teykovo",
+   "description": "Divisão de mísseis móveis Yars na região de Ivanovo.",
+   "relevance": "Os lançadores rodoviários se dispersam em florestas, o que os torna difíceis de atingir.",
+   "countries": [
+    "RUS"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "FAS Nuclear Notebook / Status of World Nuclear Forces",
+     "url": "https://fas.org/initiative/status-world-nuclear-forces/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    40.54,
+    56.86
+   ],
+   "positionAccuracy": "aproximada",
+   "type": "nuclear",
+   "subtypes": [
+    "silos-icbm"
+   ],
+   "operator": "RUS",
+   "host": "RUS",
+   "status": "ativa",
+   "branch": "Forças de Mísseis Estratégicos da Rússia",
+   "assets": [
+    {
+     "category": "misseis",
+     "unit": "54ª Divisão de Mísseis da Guarda",
+     "model": "RS-24 Yars móvel",
+     "quantityText": "cerca de 36",
+     "presence": "permanente",
+     "confidence": "estimado"
+    }
+   ]
+  },
+  {
+   "id": "ru-yoshkar-ola",
+   "name": "Yoshkar-Ola",
+   "description": "Divisão de mísseis móveis Yars em Mari El.",
+   "relevance": "Uma das divisões de mísseis rodoviários da Rússia.",
+   "countries": [
+    "RUS"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "FAS Nuclear Notebook / Status of World Nuclear Forces",
+     "url": "https://fas.org/initiative/status-world-nuclear-forces/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    47.89,
+    56.64
+   ],
+   "positionAccuracy": "aproximada",
+   "type": "nuclear",
+   "subtypes": [
+    "silos-icbm"
+   ],
+   "operator": "RUS",
+   "host": "RUS",
+   "status": "ativa",
+   "branch": "Forças de Mísseis Estratégicos da Rússia",
+   "assets": [
+    {
+     "category": "misseis",
+     "unit": "14ª Divisão de Mísseis",
+     "model": "RS-24 Yars móvel",
+     "quantityText": "cerca de 18",
+     "presence": "permanente",
+     "confidence": "estimado"
+    }
+   ]
+  },
+  {
+   "id": "ru-novosibirsk",
+   "name": "Novosibirsk",
+   "description": "Divisão de mísseis móveis Yars na Sibéria.",
+   "relevance": "Fora do alcance da maior parte das armas convencionais ocidentais.",
+   "countries": [
+    "RUS"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "FAS Nuclear Notebook / Status of World Nuclear Forces",
+     "url": "https://fas.org/initiative/status-world-nuclear-forces/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    83.25,
+    55.33
+   ],
+   "positionAccuracy": "aproximada",
+   "type": "nuclear",
+   "subtypes": [
+    "silos-icbm"
+   ],
+   "operator": "RUS",
+   "host": "RUS",
+   "status": "ativa",
+   "branch": "Forças de Mísseis Estratégicos da Rússia",
+   "assets": [
+    {
+     "category": "misseis",
+     "unit": "39ª Divisão de Mísseis da Guarda",
+     "model": "RS-24 Yars móvel",
+     "quantityText": "cerca de 27",
+     "presence": "permanente",
+     "confidence": "estimado"
+    }
+   ]
+  },
+  {
+   "id": "ru-irkutsk",
+   "name": "Irkutsk",
+   "description": "Divisão de mísseis móveis Yars na Sibéria Oriental.",
+   "relevance": "Cobre alvos no Pacífico e na América do Norte.",
+   "countries": [
+    "RUS"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "FAS Nuclear Notebook / Status of World Nuclear Forces",
+     "url": "https://fas.org/initiative/status-world-nuclear-forces/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    104.28,
+    52.29
+   ],
+   "positionAccuracy": "aproximada",
+   "type": "nuclear",
+   "subtypes": [
+    "silos-icbm"
+   ],
+   "operator": "RUS",
+   "host": "RUS",
+   "status": "ativa",
+   "branch": "Forças de Mísseis Estratégicos da Rússia",
+   "assets": [
+    {
+     "category": "misseis",
+     "unit": "29ª Divisão de Mísseis da Guarda",
+     "model": "RS-24 Yars móvel",
+     "quantityText": "cerca de 18",
+     "presence": "permanente",
+     "confidence": "estimado"
+    }
+   ]
+  },
+  {
+   "id": "ru-barnaul",
+   "name": "Barnaul",
+   "description": "Divisão de mísseis móveis Yars em Altai.",
+   "relevance": "Modernizada do Topol para o Yars.",
+   "countries": [
+    "RUS"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "FAS Nuclear Notebook / Status of World Nuclear Forces",
+     "url": "https://fas.org/initiative/status-world-nuclear-forces/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    83.87,
+    53.36
+   ],
+   "positionAccuracy": "aproximada",
+   "type": "nuclear",
+   "subtypes": [
+    "silos-icbm"
+   ],
+   "operator": "RUS",
+   "host": "RUS",
+   "status": "ativa",
+   "branch": "Forças de Mísseis Estratégicos da Rússia",
+   "assets": [
+    {
+     "category": "misseis",
+     "unit": "35ª Divisão de Mísseis",
+     "model": "RS-24 Yars móvel",
+     "quantityText": "cerca de 27",
+     "presence": "permanente",
+     "confidence": "estimado"
+    }
+   ]
+  },
+  {
+   "id": "ru-nizhny-tagil",
+   "name": "Nizhny Tagil",
+   "description": "Divisão de mísseis móveis Yars nos Urais.",
+   "relevance": "Unidade de mísseis rodoviários perto do centro industrial dos Urais.",
+   "countries": [
+    "RUS"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "FAS Nuclear Notebook / Status of World Nuclear Forces",
+     "url": "https://fas.org/initiative/status-world-nuclear-forces/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    60.0,
+    57.82
+   ],
+   "positionAccuracy": "aproximada",
+   "type": "nuclear",
+   "subtypes": [
+    "silos-icbm"
+   ],
+   "operator": "RUS",
+   "host": "RUS",
+   "status": "ativa",
+   "branch": "Forças de Mísseis Estratégicos da Rússia",
+   "assets": [
+    {
+     "category": "misseis",
+     "unit": "42ª Divisão de Mísseis",
+     "model": "RS-24 Yars móvel",
+     "quantityText": "cerca de 27",
+     "presence": "permanente",
+     "confidence": "estimado"
+    }
+   ]
+  },
+  {
+   "id": "ru-vypolzovo",
+   "name": "Vypolzovo (Bologoye)",
+   "description": "Divisão de mísseis móveis Yars na região de Tver.",
+   "relevance": "Entre Moscou e São Petersburgo.",
+   "countries": [
+    "RUS"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "FAS Nuclear Notebook / Status of World Nuclear Forces",
+     "url": "https://fas.org/initiative/status-world-nuclear-forces/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    33.83,
+    57.85
+   ],
+   "positionAccuracy": "aproximada",
+   "type": "nuclear",
+   "subtypes": [
+    "silos-icbm"
+   ],
+   "operator": "RUS",
+   "host": "RUS",
+   "status": "ativa",
+   "branch": "Forças de Mísseis Estratégicos da Rússia",
+   "assets": [
+    {
+     "category": "misseis",
+     "unit": "7ª Divisão de Mísseis da Guarda",
+     "model": "RS-24 Yars móvel",
+     "quantityText": "cerca de 18",
+     "presence": "permanente",
+     "confidence": "estimado"
+    }
+   ]
+  },
+  {
+   "id": "ru-gadzhiyevo",
+   "name": "Gadzhiyevo",
+   "description": "Base dos submarinos com mísseis balísticos da Frota do Norte.",
+   "relevance": "Os submarinos daqui patrulham sob o gelo do Ártico, no 'bastião' do Mar de Barents.",
+   "countries": [
+    "RUS"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "FAS Nuclear Notebook / Status of World Nuclear Forces",
+     "url": "https://fas.org/initiative/status-world-nuclear-forces/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "keywords": [
+    "Poseidon",
+    "Bulava"
+   ],
+   "position": [
+    33.32,
+    69.25
+   ],
+   "positionAccuracy": "exata",
    "type": "nuclear",
    "subtypes": [
     "base-ssbn"
    ],
    "operator": "RUS",
    "host": "RUS",
-   "forward": false,
    "status": "ativa",
-   "assets": []
+   "branch": "Marinha russa",
+   "command": "Frota do Norte",
+   "assets": [
+    {
+     "category": "submarinos",
+     "unit": "31ª Divisão de Submarinos",
+     "model": "classe Borei/Borei-A (SSBN)",
+     "quantityText": "3 a 4",
+     "presence": "permanente",
+     "confidence": "provável"
+    },
+    {
+     "category": "submarinos",
+     "unit": "31ª Divisão de Submarinos",
+     "model": "classe Delta IV (SSBN)",
+     "quantityText": "cerca de 5",
+     "presence": "permanente",
+     "confidence": "provável"
+    },
+    {
+     "category": "misseis",
+     "unit": "Mísseis balísticos lançados de submarino",
+     "model": "RSM-56 Bulava e R-29RMU2 Sineva/Layner",
+     "quantityText": "16 por submarino",
+     "presence": "permanente"
+    },
+    {
+     "category": "submarinos",
+     "unit": "Belgorod e Khabarovsk",
+     "model": "submarinos especiais portadores do torpedo nuclear Poseidon",
+     "quantityText": "1 a 2",
+     "presence": "permanente",
+     "confidence": "incerto"
+    }
+   ]
   },
   {
    "id": "ru-vilyuchinsk",
-   "name": "Vilyuchinsk",
-   "description": "Submarinos nucleares do Pacífico.",
+   "name": "Vilyuchinsk (Kamchatka)",
+   "description": "Base dos submarinos com mísseis balísticos da Frota do Pacífico.",
+   "relevance": "Recebeu a maior parte dos novos Borei-A, apontados para o Pacífico e a América do Norte.",
    "countries": [
     "RUS"
    ],
    "confidence": "provável",
    "sources": [
     {
-     "name": "Lista base curada de fontes abertas (Fase 1 do Radar)",
+     "name": "FAS Nuclear Notebook / Status of World Nuclear Forces",
+     "url": "https://fas.org/initiative/status-world-nuclear-forces/",
      "checked": "2026-06"
     }
    ],
    "updated": "2026-12-18",
    "position": [
     158.4,
-    52.93
+    52.92
    ],
-   "positionAccuracy": "aproximada",
+   "positionAccuracy": "exata",
    "type": "nuclear",
    "subtypes": [
     "base-ssbn"
    ],
    "operator": "RUS",
    "host": "RUS",
-   "forward": false,
    "status": "ativa",
-   "assets": []
+   "branch": "Marinha russa",
+   "command": "Frota do Pacífico",
+   "assets": [
+    {
+     "category": "submarinos",
+     "unit": "25ª Divisão de Submarinos",
+     "model": "classe Borei/Borei-A (SSBN)",
+     "quantityText": "cerca de 5",
+     "presence": "permanente",
+     "confidence": "provável"
+    },
+    {
+     "category": "misseis",
+     "unit": "Mísseis balísticos lançados de submarino",
+     "model": "RSM-56 Bulava",
+     "quantityText": "16 por submarino",
+     "presence": "permanente"
+    },
+    {
+     "category": "submarinos",
+     "unit": "Submarinos de ataque",
+     "model": "classes Yasen-M e Oscar II",
+     "quantityText": "cerca de 4",
+     "presence": "permanente",
+     "confidence": "provável"
+    }
+   ]
   },
   {
-   "id": "uk-faslane",
-   "name": "Faslane",
-   "description": "Submarinos nucleares Trident.",
+   "id": "ru-engels-2",
+   "name": "Engels-2",
+   "description": "Principal base dos bombardeiros estratégicos russos, na região de Saratov.",
+   "relevance": "Os Tu-160 e Tu-95 daqui lançam mísseis de cruzeiro contra a Ucrânia; a base e um depósito de combustível vizinho foram atacados por drones ucranianos.",
    "countries": [
-    "GBR"
+    "RUS"
    ],
    "confidence": "provável",
    "sources": [
     {
-     "name": "Lista base curada de fontes abertas (Fase 1 do Radar)",
+     "name": "FAS Nuclear Notebook / Status of World Nuclear Forces",
+     "url": "https://fas.org/initiative/status-world-nuclear-forces/",
+     "checked": "2026-06"
+    },
+    {
+     "name": "Oryx e imprensa especializada (perdas e danos confirmados por imagem)",
+     "url": "https://www.oryxspioenkop.com/",
      "checked": "2026-06"
     }
    ],
    "updated": "2026-12-18",
    "position": [
-    -4.82,
-    56.07
+    46.21,
+    51.48
+   ],
+   "positionAccuracy": "exata",
+   "type": "nuclear",
+   "subtypes": [
+    "bombardeiros-nucleares"
+   ],
+   "operator": "RUS",
+   "host": "RUS",
+   "status": "ativa",
+   "branch": "Força Aeroespacial Russa",
+   "command": "Aviação de Longo Alcance",
+   "assets": [
+    {
+     "category": "aeronaves",
+     "unit": "121º Regimento de Bombardeiros Pesados",
+     "model": "Tu-160/Tu-160M Blackjack",
+     "quantityText": "cerca de 16",
+     "presence": "permanente",
+     "confidence": "estimado"
+    },
+    {
+     "category": "aeronaves",
+     "unit": "184º Regimento de Bombardeiros Pesados",
+     "model": "Tu-95MS Bear-H",
+     "quantityText": "cerca de 14",
+     "presence": "permanente",
+     "confidence": "estimado"
+    },
+    {
+     "category": "misseis",
+     "unit": "Mísseis de cruzeiro lançados do ar",
+     "model": "Kh-101/Kh-102 (Kh-102 com ogiva nuclear)",
+     "quantityText": "estimativa FAS",
+     "presence": "permanente",
+     "confidence": "estimado"
+    }
+   ]
+  },
+  {
+   "id": "ru-ukrainka",
+   "name": "Ukrainka (Amur)",
+   "description": "Base de bombardeiros estratégicos no Extremo Oriente russo.",
+   "relevance": "Ponto de partida de patrulhas conjuntas russo-chinesas perto do Japão e do Alasca.",
+   "countries": [
+    "RUS"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "FAS Nuclear Notebook / Status of World Nuclear Forces",
+     "url": "https://fas.org/initiative/status-world-nuclear-forces/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    128.45,
+    51.17
+   ],
+   "positionAccuracy": "exata",
+   "type": "nuclear",
+   "subtypes": [
+    "bombardeiros-nucleares"
+   ],
+   "operator": "RUS",
+   "host": "RUS",
+   "status": "ativa",
+   "branch": "Força Aeroespacial Russa",
+   "command": "Aviação de Longo Alcance",
+   "assets": [
+    {
+     "category": "aeronaves",
+     "unit": "182º Regimento de Bombardeiros Pesados",
+     "model": "Tu-95MS Bear-H",
+     "quantityText": "cerca de 20",
+     "presence": "permanente",
+     "confidence": "estimado"
+    }
+   ]
+  },
+  {
+   "id": "ru-belarus-asipovichy",
+   "name": "Depósito russo na Belarus (Asipovichy)",
+   "description": "Local onde imagens de satélite indicam depósito de armas nucleares táticas russas na Belarus.",
+   "relevance": "A Rússia anunciou em 2023 o envio de armas nucleares táticas à Belarus; em 2025 prometeu também o míssil Oreshnik.",
+   "countries": [
+    "BLR",
+    "RUS"
+   ],
+   "confidence": "incerto",
+   "sources": [
+    {
+     "name": "FAS Nuclear Notebook / Status of World Nuclear Forces",
+     "url": "https://fas.org/initiative/status-world-nuclear-forces/",
+     "checked": "2026-06"
+    },
+    {
+     "name": "Imagens de satélite comerciais e relatos de imprensa (fontes abertas)",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "keywords": [
+    "Oreshnik"
+   ],
+   "position": [
+    28.65,
+    53.3
    ],
    "positionAccuracy": "aproximada",
+   "type": "nuclear",
+   "subtypes": [
+    "deposito-ogivas"
+   ],
+   "operator": "RUS",
+   "coOperators": [
+    "BLR"
+   ],
+   "host": "BLR",
+   "forward": true,
+   "status": "ativa",
+   "branch": "Forças Armadas russas e da Belarus",
+   "assets": [
+    {
+     "category": "ogivas",
+     "unit": "Armas nucleares táticas russas",
+     "model": "ogivas para Iskander e bombas para Su-25",
+     "quantityText": "não divulgado",
+     "presence": "relatada",
+     "confidence": "incerto"
+    },
+    {
+     "category": "misseis",
+     "unit": "Mísseis com capacidade nuclear da Belarus",
+     "model": "Iskander-M",
+     "quantityText": "1 brigada",
+     "presence": "permanente",
+     "confidence": "provável"
+    },
+    {
+     "category": "misseis",
+     "unit": "Míssil de alcance intermediário anunciado",
+     "model": "Oreshnik",
+     "presence": "relatada",
+     "confidence": "incerto"
+    }
+   ]
+  },
+  {
+   "id": "ru-novaya-zemlya",
+   "name": "Novaya Zemlya",
+   "description": "Campo de testes nucleares russo no Ártico.",
+   "relevance": "Onde a URSS detonou a Tsar Bomba (1961); a Rússia mantém o local pronto para testes e testou ali o míssil Burevestnik.",
+   "countries": [
+    "RUS"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "FAS Nuclear Notebook / Status of World Nuclear Forces",
+     "url": "https://fas.org/initiative/status-world-nuclear-forces/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "keywords": [
+    "Burevestnik"
+   ],
+   "position": [
+    54.78,
+    73.37
+   ],
+   "positionAccuracy": "exata",
+   "type": "nuclear",
+   "subtypes": [
+    "teste-nuclear"
+   ],
+   "operator": "RUS",
+   "host": "RUS",
+   "status": "ativa",
+   "branch": "Ministério da Defesa da Rússia / Rosatom",
+   "assets": [
+    {
+     "category": "outro",
+     "unit": "Túneis de testes subterrâneos",
+     "model": "infraestrutura em manutenção",
+     "presence": "permanente"
+    },
+    {
+     "category": "misseis",
+     "unit": "Testes do míssil de cruzeiro nuclear",
+     "model": "9M730 Burevestnik",
+     "presence": "relatada",
+     "confidence": "provável"
+    }
+   ]
+  },
+  {
+   "id": "ru-sarov",
+   "name": "Sarov (VNIIEF)",
+   "description": "Principal centro russo de projeto de armas nucleares, cidade fechada.",
+   "relevance": "Equivalente russo de Los Alamos.",
+   "countries": [
+    "RUS"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "FAS Nuclear Notebook / Status of World Nuclear Forces",
+     "url": "https://fas.org/initiative/status-world-nuclear-forces/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    43.34,
+    54.93
+   ],
+   "positionAccuracy": "exata",
+   "type": "nuclear",
+   "subtypes": [
+    "pesquisa-enriquecimento"
+   ],
+   "operator": "RUS",
+   "host": "RUS",
+   "status": "ativa",
+   "branch": "Rosatom",
+   "assets": [
+    {
+     "category": "outro",
+     "unit": "Instituto Russo de Pesquisa em Física Experimental",
+     "model": "projeto e montagem de ogivas",
+     "presence": "permanente"
+    }
+   ]
+  },
+  {
+   "id": "ru-snezhinsk",
+   "name": "Snezhinsk (VNIITF)",
+   "description": "Segundo centro russo de projeto de armas nucleares, nos Urais.",
+   "relevance": "Projeta ogivas para mísseis e torpedos.",
+   "countries": [
+    "RUS"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "FAS Nuclear Notebook / Status of World Nuclear Forces",
+     "url": "https://fas.org/initiative/status-world-nuclear-forces/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    60.73,
+    56.08
+   ],
+   "positionAccuracy": "exata",
+   "type": "nuclear",
+   "subtypes": [
+    "pesquisa-enriquecimento"
+   ],
+   "operator": "RUS",
+   "host": "RUS",
+   "status": "ativa",
+   "branch": "Rosatom",
+   "assets": [
+    {
+     "category": "outro",
+     "unit": "Instituto Russo de Pesquisa em Física Técnica",
+     "model": "projeto de ogivas",
+     "presence": "permanente"
+    }
+   ]
+  },
+  {
+   "id": "cn-yumen-silos",
+   "name": "Campo de silos de Yumen",
+   "description": "Um dos três grandes campos de silos de mísseis descobertos em 2021 por imagens de satélite.",
+   "relevance": "Parte da expansão que leva o arsenal chinês a cerca de 600 ogivas em 2025 e mais de 1.000 em 2030 (estimativas).",
+   "countries": [
+    "CHN"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "FAS Nuclear Notebook / Status of World Nuclear Forces",
+     "url": "https://fas.org/initiative/status-world-nuclear-forces/",
+     "checked": "2026-06"
+    },
+    {
+     "name": "CSIS ChinaPower",
+     "url": "https://chinapower.csis.org/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    97.03,
+    40.37
+   ],
+   "positionAccuracy": "aproximada",
+   "type": "nuclear",
+   "subtypes": [
+    "silos-icbm"
+   ],
+   "operator": "CHN",
+   "host": "CHN",
+   "status": "ativa",
+   "branch": "Força de Foguetes do Exército de Libertação Popular",
+   "command": "Base 64",
+   "assets": [
+    {
+     "category": "misseis",
+     "unit": "Silos de mísseis",
+     "model": "DF-41 (provável)",
+     "quantityText": "cerca de 120 silos",
+     "presence": "permanente",
+     "confidence": "estimado"
+    }
+   ]
+  },
+  {
+   "id": "cn-hami-silos",
+   "name": "Campo de silos de Hami",
+   "description": "Campo de silos de mísseis em Xinjiang.",
+   "relevance": "Um dos três campos que somam cerca de 320 silos.",
+   "countries": [
+    "CHN"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "FAS Nuclear Notebook / Status of World Nuclear Forces",
+     "url": "https://fas.org/initiative/status-world-nuclear-forces/",
+     "checked": "2026-06"
+    },
+    {
+     "name": "CSIS ChinaPower",
+     "url": "https://chinapower.csis.org/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    92.97,
+    42.32
+   ],
+   "positionAccuracy": "aproximada",
+   "type": "nuclear",
+   "subtypes": [
+    "silos-icbm"
+   ],
+   "operator": "CHN",
+   "host": "CHN",
+   "status": "ativa",
+   "branch": "Força de Foguetes do Exército de Libertação Popular",
+   "command": "Base 64",
+   "assets": [
+    {
+     "category": "misseis",
+     "unit": "Silos de mísseis",
+     "model": "DF-41 (provável)",
+     "quantityText": "cerca de 110 silos",
+     "presence": "permanente",
+     "confidence": "estimado"
+    }
+   ]
+  },
+  {
+   "id": "cn-ordos-silos",
+   "name": "Campo de silos de Ordos (Hanggin)",
+   "description": "Campo de silos de mísseis na Mongólia Interior.",
+   "relevance": "Terceiro campo descoberto em 2021.",
+   "countries": [
+    "CHN"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "FAS Nuclear Notebook / Status of World Nuclear Forces",
+     "url": "https://fas.org/initiative/status-world-nuclear-forces/",
+     "checked": "2026-06"
+    },
+    {
+     "name": "CSIS ChinaPower",
+     "url": "https://chinapower.csis.org/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    107.6,
+    40.0
+   ],
+   "positionAccuracy": "aproximada",
+   "type": "nuclear",
+   "subtypes": [
+    "silos-icbm"
+   ],
+   "operator": "CHN",
+   "host": "CHN",
+   "status": "ativa",
+   "branch": "Força de Foguetes do Exército de Libertação Popular",
+   "command": "Base 66",
+   "assets": [
+    {
+     "category": "misseis",
+     "unit": "Silos de mísseis",
+     "model": "DF-41 (provável)",
+     "quantityText": "cerca de 90 silos",
+     "presence": "permanente",
+     "confidence": "estimado"
+    }
+   ]
+  },
+  {
+   "id": "cn-longpo-ssbn",
+   "name": "Longpo (Hainan)",
+   "description": "Base dos submarinos chineses com mísseis balísticos, com túnel escavado na montanha.",
+   "relevance": "Os submarinos Jin podem sair direto para águas profundas do Mar do Sul da China.",
+   "countries": [
+    "CHN"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "FAS Nuclear Notebook / Status of World Nuclear Forces",
+     "url": "https://fas.org/initiative/status-world-nuclear-forces/",
+     "checked": "2026-06"
+    },
+    {
+     "name": "CSIS ChinaPower",
+     "url": "https://chinapower.csis.org/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    109.68,
+    18.22
+   ],
+   "positionAccuracy": "aproximada",
+   "type": "nuclear",
+   "subtypes": [
+    "base-ssbn"
+   ],
+   "operator": "CHN",
+   "host": "CHN",
+   "status": "ativa",
+   "branch": "Marinha do Exército de Libertação Popular",
+   "command": "Comando do Teatro Sul",
+   "assets": [
+    {
+     "category": "submarinos",
+     "unit": "Submarinos com mísseis balísticos",
+     "model": "Type 094/094A Jin",
+     "quantity": 6,
+     "presence": "permanente"
+    },
+    {
+     "category": "misseis",
+     "unit": "Mísseis balísticos lançados de submarino",
+     "model": "JL-3",
+     "quantityText": "12 por submarino",
+     "presence": "permanente",
+     "confidence": "provável"
+    }
+   ]
+  },
+  {
+   "id": "cn-base-61-huangshan",
+   "name": "Huangshan (Base 61)",
+   "description": "Comando de mísseis da Força de Foguetes voltado para Taiwan e o leste da Ásia.",
+   "relevance": "Controla brigadas de mísseis balísticos convencionais e nucleares de alcance médio, incluindo o DF-26, que alcança Guam.",
+   "countries": [
+    "CHN"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "FAS Nuclear Notebook / Status of World Nuclear Forces",
+     "url": "https://fas.org/initiative/status-world-nuclear-forces/",
+     "checked": "2026-06"
+    },
+    {
+     "name": "CSIS ChinaPower",
+     "url": "https://chinapower.csis.org/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "keywords": [
+    "Taiwan",
+    "DF-26",
+    "DF-17"
+   ],
+   "position": [
+    118.34,
+    29.71
+   ],
+   "positionAccuracy": "aproximada",
+   "type": "nuclear",
+   "subtypes": [
+    "comando-nuclear"
+   ],
+   "operator": "CHN",
+   "host": "CHN",
+   "status": "ativa",
+   "branch": "Força de Foguetes do Exército de Libertação Popular",
+   "command": "Base 61",
+   "assets": [
+    {
+     "category": "misseis",
+     "unit": "Brigadas de mísseis",
+     "model": "DF-15, DF-16, DF-17 (hipersônico), DF-21 e DF-26",
+     "quantityText": "cerca de 8 brigadas",
+     "presence": "permanente",
+     "confidence": "estimado"
+    }
+   ]
+  },
+  {
+   "id": "cn-base-67-taibai",
+   "name": "Taibai (Base 67)",
+   "description": "Base central de armazenamento de ogivas nucleares da China, nas montanhas Qinling.",
+   "relevance": "Guarda e distribui as ogivas para as brigadas de mísseis.",
+   "countries": [
+    "CHN"
+   ],
+   "confidence": "estimado",
+   "sources": [
+    {
+     "name": "FAS Nuclear Notebook / Status of World Nuclear Forces",
+     "url": "https://fas.org/initiative/status-world-nuclear-forces/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    107.15,
+    34.27
+   ],
+   "positionAccuracy": "aproximada",
+   "type": "nuclear",
+   "subtypes": [
+    "deposito-ogivas"
+   ],
+   "operator": "CHN",
+   "host": "CHN",
+   "status": "ativa",
+   "branch": "Força de Foguetes do Exército de Libertação Popular",
+   "command": "Base 67",
+   "assets": [
+    {
+     "category": "ogivas",
+     "unit": "Depósito central",
+     "model": "ogivas nucleares",
+     "quantityText": "maior parte do arsenal (estimativa)",
+     "presence": "permanente",
+     "confidence": "estimado"
+    }
+   ]
+  },
+  {
+   "id": "cn-lop-nur",
+   "name": "Lop Nur",
+   "description": "Campo de testes nucleares chinês em Xinjiang.",
+   "relevance": "Imagens mostram obras e novos túneis, sugerindo preparação para eventuais testes.",
+   "countries": [
+    "CHN"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "FAS Nuclear Notebook / Status of World Nuclear Forces",
+     "url": "https://fas.org/initiative/status-world-nuclear-forces/",
+     "checked": "2026-06"
+    },
+    {
+     "name": "Imagens de satélite comerciais e relatos de imprensa (fontes abertas)",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    88.4,
+    41.7
+   ],
+   "positionAccuracy": "aproximada",
+   "type": "nuclear",
+   "subtypes": [
+    "teste-nuclear"
+   ],
+   "operator": "CHN",
+   "host": "CHN",
+   "status": "em expansão",
+   "branch": "Exército de Libertação Popular",
+   "assets": [
+    {
+     "category": "outro",
+     "unit": "Túneis de testes e instalações de apoio",
+     "model": "em expansão",
+     "presence": "permanente"
+    }
+   ]
+  },
+  {
+   "id": "cn-mianyang-caep",
+   "name": "Mianyang (CAEP)",
+   "description": "Academia Chinesa de Física da Engenharia, centro de projeto de armas nucleares.",
+   "relevance": "Equivalente chinês de Los Alamos, em expansão.",
+   "countries": [
+    "CHN"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "FAS Nuclear Notebook / Status of World Nuclear Forces",
+     "url": "https://fas.org/initiative/status-world-nuclear-forces/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    104.73,
+    31.46
+   ],
+   "positionAccuracy": "aproximada",
+   "type": "nuclear",
+   "subtypes": [
+    "pesquisa-enriquecimento"
+   ],
+   "operator": "CHN",
+   "host": "CHN",
+   "status": "ativa",
+   "branch": "Governo chinês",
+   "assets": [
+    {
+     "category": "outro",
+     "unit": "Academia Chinesa de Física da Engenharia",
+     "model": "projeto de ogivas e laser de fusão",
+     "presence": "permanente"
+    }
+   ]
+  },
+  {
+   "id": "uk-faslane",
+   "name": "Faslane (HMNB Clyde)",
+   "description": "Base dos submarinos nucleares britânicos na Escócia.",
+   "relevance": "Todo o arsenal nuclear britânico está nos submarinos Vanguard, sempre com um em patrulha.",
+   "countries": [
+    "GBR"
+   ],
+   "confidence": "confirmado",
+   "sources": [
+    {
+     "name": "FAS Nuclear Notebook / Status of World Nuclear Forces",
+     "url": "https://fas.org/initiative/status-world-nuclear-forces/",
+     "checked": "2026-06"
+    },
+    {
+     "name": "Ministério da Defesa do Reino Unido (gov.uk/mod)",
+     "url": "https://www.gov.uk/government/organisations/ministry-of-defence",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    -4.818,
+    56.066
+   ],
+   "positionAccuracy": "exata",
    "type": "nuclear",
    "subtypes": [
     "base-ssbn"
    ],
    "operator": "GBR",
    "host": "GBR",
-   "forward": false,
    "status": "ativa",
-   "assets": []
+   "branch": "Marinha Real",
+   "command": "Comando da Frota",
+   "assets": [
+    {
+     "category": "submarinos",
+     "unit": "Vanguard, Victorious, Vigilant e Vengeance",
+     "model": "classe Vanguard (SSBN)",
+     "quantity": 4,
+     "presence": "permanente"
+    },
+    {
+     "category": "misseis",
+     "unit": "Mísseis balísticos lançados de submarino",
+     "model": "Trident II D5 (do estoque compartilhado com os EUA)",
+     "quantityText": "até 8 por submarino",
+     "presence": "permanente"
+    },
+    {
+     "category": "submarinos",
+     "unit": "Submarinos de ataque",
+     "model": "classe Astute",
+     "quantityText": "cerca de 6",
+     "presence": "permanente"
+    }
+   ]
   },
   {
-   "id": "fr-ile-longue",
-   "name": "Île Longue",
-   "description": "Submarinos nucleares franceses.",
+   "id": "uk-coulport",
+   "name": "Coulport (RNAD)",
+   "description": "Depósito de armas nucleares britânico, ao lado de Faslane.",
+   "relevance": "Guarda as ogivas e carrega os mísseis Trident nos submarinos.",
    "countries": [
-    "FRA"
+    "GBR"
    ],
    "confidence": "provável",
    "sources": [
     {
-     "name": "Lista base curada de fontes abertas (Fase 1 do Radar)",
+     "name": "FAS Nuclear Notebook / Status of World Nuclear Forces",
+     "url": "https://fas.org/initiative/status-world-nuclear-forces/",
      "checked": "2026-06"
     }
    ],
    "updated": "2026-12-18",
    "position": [
-    -4.52,
-    48.3
+    -4.88,
+    56.06
    ],
-   "positionAccuracy": "aproximada",
+   "positionAccuracy": "exata",
+   "type": "nuclear",
+   "subtypes": [
+    "deposito-ogivas"
+   ],
+   "operator": "GBR",
+   "host": "GBR",
+   "status": "ativa",
+   "branch": "Marinha Real",
+   "assets": [
+    {
+     "category": "ogivas",
+     "unit": "Ogivas",
+     "model": "Holbrook (Mk4A) e futura Astraea (A21)",
+     "quantityText": "cerca de 225 no total do arsenal (estimativa)",
+     "presence": "permanente",
+     "confidence": "estimado"
+    }
+   ]
+  },
+  {
+   "id": "uk-awe-aldermaston",
+   "name": "AWE Aldermaston e Burghfield",
+   "description": "Estabelecimento de Armas Atômicas do Reino Unido.",
+   "relevance": "Projeta e monta as ogivas britânicas, incluindo a nova ogiva Astraea.",
+   "countries": [
+    "GBR"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "FAS Nuclear Notebook / Status of World Nuclear Forces",
+     "url": "https://fas.org/initiative/status-world-nuclear-forces/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    -1.19,
+    51.365
+   ],
+   "positionAccuracy": "exata",
+   "type": "nuclear",
+   "subtypes": [
+    "pesquisa-enriquecimento"
+   ],
+   "operator": "GBR",
+   "host": "GBR",
+   "status": "ativa",
+   "branch": "Ministério da Defesa do Reino Unido",
+   "assets": [
+    {
+     "category": "outro",
+     "unit": "Projeto e montagem de ogivas",
+     "model": "Aldermaston e Burghfield",
+     "presence": "permanente"
+    }
+   ]
+  },
+  {
+   "id": "fr-ile-longue",
+   "name": "Île Longue",
+   "description": "Base dos submarinos nucleares estratégicos franceses, perto de Brest.",
+   "relevance": "Garante a dissuasão oceânica francesa, com um submarino sempre em patrulha.",
+   "countries": [
+    "FRA"
+   ],
+   "confidence": "confirmado",
+   "sources": [
+    {
+     "name": "FAS Nuclear Notebook / Status of World Nuclear Forces",
+     "url": "https://fas.org/initiative/status-world-nuclear-forces/",
+     "checked": "2026-06"
+    },
+    {
+     "name": "Ministério das Forças Armadas da França (defense.gouv.fr)",
+     "url": "https://www.defense.gouv.fr/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    -4.51,
+    48.31
+   ],
+   "positionAccuracy": "exata",
    "type": "nuclear",
    "subtypes": [
     "base-ssbn"
    ],
    "operator": "FRA",
    "host": "FRA",
-   "forward": false,
    "status": "ativa",
-   "assets": []
+   "branch": "Marinha Nacional francesa",
+   "command": "Força Oceânica Estratégica (FOST)",
+   "assets": [
+    {
+     "category": "submarinos",
+     "unit": "Le Triomphant, Le Téméraire, Le Vigilant e Le Terrible",
+     "model": "classe Triomphant (SNLE)",
+     "quantity": 4,
+     "presence": "permanente"
+    },
+    {
+     "category": "misseis",
+     "unit": "Mísseis balísticos lançados de submarino",
+     "model": "M51.2 e M51.3",
+     "quantityText": "16 por submarino",
+     "presence": "permanente"
+    },
+    {
+     "category": "ogivas",
+     "unit": "Ogivas",
+     "model": "TNO",
+     "quantityText": "cerca de 240 (estimativa)",
+     "presence": "permanente",
+     "confidence": "estimado"
+    }
+   ]
   },
   {
-   "id": "il-dimona",
-   "name": "Dimona",
-   "description": "Centro de pesquisa nuclear.",
+   "id": "fr-saint-dizier",
+   "name": "Saint-Dizier",
+   "description": "Base dos Rafale das Forças Aéreas Estratégicas francesas.",
+   "relevance": "Os Rafale B daqui levam o míssil de cruzeiro nuclear ASMP-A.",
    "countries": [
-    "ISR"
+    "FRA"
    ],
    "confidence": "provável",
    "sources": [
     {
-     "name": "Lista base curada de fontes abertas (Fase 1 do Radar)",
+     "name": "FAS Nuclear Notebook / Status of World Nuclear Forces",
+     "url": "https://fas.org/initiative/status-world-nuclear-forces/",
+     "checked": "2026-06"
+    },
+    {
+     "name": "Ministério das Forças Armadas da França (defense.gouv.fr)",
+     "url": "https://www.defense.gouv.fr/",
      "checked": "2026-06"
     }
    ],
    "updated": "2026-12-18",
    "position": [
-    35.14,
-    31.0
+    4.893,
+    48.636
+   ],
+   "positionAccuracy": "exata",
+   "type": "nuclear",
+   "subtypes": [
+    "bombardeiros-nucleares"
+   ],
+   "operator": "FRA",
+   "host": "FRA",
+   "status": "ativa",
+   "branch": "Força Aérea e Espacial francesa",
+   "command": "Forças Aéreas Estratégicas (FAS)",
+   "assets": [
+    {
+     "category": "esquadrao-aereo",
+     "unit": "Esquadrões de Caça 1/4 Gascogne e 2/4 La Fayette",
+     "model": "Rafale B",
+     "quantityText": "cerca de 40",
+     "presence": "permanente"
+    },
+    {
+     "category": "misseis",
+     "unit": "Mísseis de cruzeiro nucleares",
+     "model": "ASMP-A",
+     "quantityText": "cerca de 50 (estimativa)",
+     "presence": "permanente",
+     "confidence": "estimado"
+    }
+   ]
+  },
+  {
+   "id": "fr-istres",
+   "name": "Istres",
+   "description": "Base dos aviões-tanque da dissuasão nuclear francesa.",
+   "relevance": "Os A330 MRTT Phénix dão alcance aos Rafale nucleares; a base também guarda armas, segundo a FAS.",
+   "countries": [
+    "FRA"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "FAS Nuclear Notebook / Status of World Nuclear Forces",
+     "url": "https://fas.org/initiative/status-world-nuclear-forces/",
+     "checked": "2026-06"
+    },
+    {
+     "name": "Ministério das Forças Armadas da França (defense.gouv.fr)",
+     "url": "https://www.defense.gouv.fr/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    4.924,
+    43.523
+   ],
+   "positionAccuracy": "exata",
+   "type": "nuclear",
+   "subtypes": [
+    "bombardeiros-nucleares"
+   ],
+   "operator": "FRA",
+   "host": "FRA",
+   "status": "ativa",
+   "branch": "Força Aérea e Espacial francesa",
+   "command": "Forças Aéreas Estratégicas (FAS)",
+   "assets": [
+    {
+     "category": "aeronaves",
+     "unit": "Grupo de Reabastecimento 1/31 Bretagne",
+     "model": "A330 MRTT Phénix",
+     "quantityText": "cerca de 12",
+     "presence": "permanente"
+    },
+    {
+     "category": "ogivas",
+     "unit": "Depósito de armas",
+     "model": "ASMP-A",
+     "quantityText": "estimativa",
+     "presence": "relatada",
+     "confidence": "estimado"
+    }
+   ]
+  },
+  {
+   "id": "fr-luxeuil",
+   "name": "Luxeuil",
+   "description": "Futura segunda base nuclear aérea francesa.",
+   "relevance": "A França anunciou em 2025 a volta da missão nuclear a Luxeuil, com Rafale F5 e o míssil ASN4G a partir de 2035.",
+   "countries": [
+    "FRA"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Ministério das Forças Armadas da França (defense.gouv.fr)",
+     "url": "https://www.defense.gouv.fr/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    6.364,
+    47.787
+   ],
+   "positionAccuracy": "exata",
+   "type": "nuclear",
+   "subtypes": [
+    "bombardeiros-nucleares"
+   ],
+   "operator": "FRA",
+   "host": "FRA",
+   "status": "em construção",
+   "branch": "Força Aérea e Espacial francesa",
+   "assets": [
+    {
+     "category": "outro",
+     "unit": "Obras de infraestrutura",
+     "model": "preparação para esquadrões nucleares",
+     "presence": "relatada"
+    }
+   ]
+  },
+  {
+   "id": "in-ins-varsha",
+   "name": "INS Varsha (Rambilli)",
+   "description": "Nova base de submarinos nucleares indianos em construção, com túneis subterrâneos.",
+   "relevance": "Abrigará a frota de submarinos com mísseis balísticos da classe Arihant.",
+   "countries": [
+    "IND"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "FAS Nuclear Notebook / Status of World Nuclear Forces",
+     "url": "https://fas.org/initiative/status-world-nuclear-forces/",
+     "checked": "2026-06"
+    },
+    {
+     "name": "Ministério da Defesa da Índia (mod.gov.in) e imprensa indiana",
+     "url": "https://www.mod.gov.in/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    82.9,
+    17.54
    ],
    "positionAccuracy": "aproximada",
    "type": "nuclear",
    "subtypes": [
+    "base-ssbn"
+   ],
+   "operator": "IND",
+   "host": "IND",
+   "status": "em construção",
+   "branch": "Marinha indiana",
+   "assets": [
+    {
+     "category": "submarinos",
+     "unit": "Futuros SSBN",
+     "model": "classe Arihant (INS Aridhaman e sucessores)",
+     "presence": "relatada",
+     "confidence": "provável"
+    },
+    {
+     "category": "misseis",
+     "unit": "Mísseis balísticos lançados de submarino",
+     "model": "K-4 e K-15",
+     "presence": "permanente",
+     "confidence": "provável"
+    }
+   ]
+  },
+  {
+   "id": "in-barc-trombay",
+   "name": "BARC Trombay",
+   "description": "Centro de Pesquisa Atômica Bhabha, perto de Mumbai.",
+   "relevance": "O reator Dhruva produz o plutônio para as armas indianas.",
+   "countries": [
+    "IND"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "FAS Nuclear Notebook / Status of World Nuclear Forces",
+     "url": "https://fas.org/initiative/status-world-nuclear-forces/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    72.92,
+    19.01
+   ],
+   "positionAccuracy": "exata",
+   "type": "nuclear",
+   "subtypes": [
+    "producao-material-fissil"
+   ],
+   "operator": "IND",
+   "host": "IND",
+   "status": "ativa",
+   "branch": "Departamento de Energia Atômica da Índia",
+   "assets": [
+    {
+     "category": "outro",
+     "unit": "Reator Dhruva",
+     "model": "produção de plutônio para armas",
+     "presence": "permanente"
+    },
+    {
+     "category": "outro",
+     "unit": "Planta de reprocessamento",
+     "model": "separação de plutônio",
+     "presence": "permanente"
+    }
+   ]
+  },
+  {
+   "id": "in-pokhran",
+   "name": "Pokhran",
+   "description": "Campo de testes nucleares indiano no Rajastão.",
+   "relevance": "Local dos testes de 1974 e 1998.",
+   "countries": [
+    "IND"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "FAS Nuclear Notebook / Status of World Nuclear Forces",
+     "url": "https://fas.org/initiative/status-world-nuclear-forces/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    71.75,
+    27.08
+   ],
+   "positionAccuracy": "exata",
+   "type": "nuclear",
+   "subtypes": [
+    "teste-nuclear"
+   ],
+   "operator": "IND",
+   "host": "IND",
+   "status": "inativa",
+   "branch": "Exército indiano",
+   "assets": [
+    {
+     "category": "outro",
+     "unit": "Campo de testes",
+     "model": "inativo desde 1998",
+     "presence": "permanente"
+    }
+   ]
+  },
+  {
+   "id": "pk-kahuta",
+   "name": "Kahuta (KRL)",
+   "description": "Laboratórios Khan, centro de enriquecimento de urânio do Paquistão.",
+   "relevance": "Origem do programa nuclear paquistanês e da rede de proliferação de A. Q. Khan.",
+   "countries": [
+    "PAK"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "FAS Nuclear Notebook / Status of World Nuclear Forces",
+     "url": "https://fas.org/initiative/status-world-nuclear-forces/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    73.38,
+    33.59
+   ],
+   "positionAccuracy": "exata",
+   "type": "nuclear",
+   "subtypes": [
+    "producao-material-fissil",
     "pesquisa-enriquecimento"
+   ],
+   "operator": "PAK",
+   "host": "PAK",
+   "status": "ativa",
+   "branch": "Governo do Paquistão",
+   "assets": [
+    {
+     "category": "outro",
+     "unit": "Centrífugas de enriquecimento",
+     "model": "urânio altamente enriquecido para armas",
+     "presence": "permanente"
+    }
+   ]
+  },
+  {
+   "id": "pk-khushab",
+   "name": "Khushab",
+   "description": "Complexo com quatro reatores que produzem plutônio para armas.",
+   "relevance": "Permite ao Paquistão fazer ogivas menores para mísseis de cruzeiro e táticos.",
+   "countries": [
+    "PAK"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "FAS Nuclear Notebook / Status of World Nuclear Forces",
+     "url": "https://fas.org/initiative/status-world-nuclear-forces/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    72.21,
+    32.02
+   ],
+   "positionAccuracy": "exata",
+   "type": "nuclear",
+   "subtypes": [
+    "producao-material-fissil"
+   ],
+   "operator": "PAK",
+   "host": "PAK",
+   "status": "ativa",
+   "branch": "Comissão de Energia Atômica do Paquistão",
+   "assets": [
+    {
+     "category": "outro",
+     "unit": "Reatores de produção",
+     "model": "4 reatores de plutônio",
+     "quantity": 4,
+     "presence": "permanente"
+    }
+   ]
+  },
+  {
+   "id": "pk-chagai",
+   "name": "Chagai",
+   "description": "Local dos testes nucleares paquistaneses de 1998, no Baluchistão.",
+   "relevance": "Resposta aos testes indianos do mesmo ano.",
+   "countries": [
+    "PAK"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "FAS Nuclear Notebook / Status of World Nuclear Forces",
+     "url": "https://fas.org/initiative/status-world-nuclear-forces/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    64.95,
+    28.8
+   ],
+   "positionAccuracy": "aproximada",
+   "type": "nuclear",
+   "subtypes": [
+    "teste-nuclear"
+   ],
+   "operator": "PAK",
+   "host": "PAK",
+   "status": "inativa",
+   "branch": "Governo do Paquistão",
+   "assets": [
+    {
+     "category": "outro",
+     "unit": "Montanhas de Ras Koh",
+     "model": "local dos testes",
+     "presence": "permanente"
+    }
+   ]
+  },
+  {
+   "id": "il-dimona",
+   "name": "Dimona",
+   "description": "Centro de Pesquisa Nuclear do Negev.",
+   "relevance": "Israel nunca confirmou ter armas nucleares; a FAS estima cerca de 90 ogivas. Imagens mostram grande obra nova no local.",
+   "countries": [
+    "ISR"
+   ],
+   "confidence": "estimado",
+   "sources": [
+    {
+     "name": "FAS Nuclear Notebook / Status of World Nuclear Forces",
+     "url": "https://fas.org/initiative/status-world-nuclear-forces/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    35.145,
+    31.0
+   ],
+   "positionAccuracy": "exata",
+   "type": "nuclear",
+   "subtypes": [
+    "producao-material-fissil"
    ],
    "operator": "ISR",
    "host": "ISR",
-   "forward": false,
    "status": "ativa",
-   "assets": []
+   "branch": "Comissão de Energia Atômica de Israel",
+   "assets": [
+    {
+     "category": "outro",
+     "unit": "Reator e planta de reprocessamento",
+     "model": "produção de plutônio",
+     "presence": "permanente"
+    },
+    {
+     "category": "outro",
+     "unit": "Nova construção",
+     "model": "obra de grande porte iniciada por volta de 2021",
+     "presence": "permanente",
+     "confidence": "provável"
+    }
+   ]
+  },
+  {
+   "id": "il-sdot-micha",
+   "name": "Sdot Micha",
+   "description": "Base de mísseis balísticos Jericho, segundo fontes abertas.",
+   "relevance": "Mísseis com capacidade nuclear alegada; Israel não confirma.",
+   "countries": [
+    "ISR"
+   ],
+   "confidence": "estimado",
+   "sources": [
+    {
+     "name": "FAS Nuclear Notebook / Status of World Nuclear Forces",
+     "url": "https://fas.org/initiative/status-world-nuclear-forces/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    34.92,
+    31.75
+   ],
+   "positionAccuracy": "aproximada",
+   "type": "nuclear",
+   "subtypes": [
+    "silos-icbm"
+   ],
+   "operator": "ISR",
+   "host": "ISR",
+   "status": "ativa",
+   "branch": "Força Aérea de Israel",
+   "assets": [
+    {
+     "category": "misseis",
+     "unit": "Mísseis balísticos",
+     "model": "Jericho II e Jericho III",
+     "quantityText": "cerca de 50 (estimativa)",
+     "presence": "permanente",
+     "confidence": "estimado"
+    }
+   ]
   },
   {
    "id": "ir-natanz",
    "name": "Natanz",
-   "description": "Enriquecimento de urânio; atacada em 2025.",
+   "description": "Principal planta de enriquecimento de urânio do Irã.",
+   "relevance": "Atingida por Israel e pelos EUA em junho de 2025; a AIEA perdeu acesso ao estoque de urânio enriquecido a 60%.",
    "countries": [
     "IRN"
    ],
    "confidence": "provável",
    "sources": [
     {
-     "name": "Lista base curada de fontes abertas (Fase 1 do Radar)",
+     "name": "AIEA (relatórios sobre o Irã e a Coreia do Norte)",
+     "url": "https://www.iaea.org/",
+     "checked": "2026-06"
+    },
+    {
+     "name": "Imagens de satélite comerciais e relatos de imprensa (fontes abertas)",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    51.727,
+    33.725
+   ],
+   "positionAccuracy": "exata",
+   "type": "nuclear",
+   "subtypes": [
+    "pesquisa-enriquecimento"
+   ],
+   "operator": "IRN",
+   "host": "IRN",
+   "status": "destruída/danificada",
+   "branch": "Organização de Energia Atômica do Irã",
+   "assets": [
+    {
+     "category": "outro",
+     "unit": "Planta de Enriquecimento de Combustível (subterrânea)",
+     "model": "centrífugas IR-1, IR-2m e IR-6",
+     "presence": "permanente",
+     "notes": "Danos graves em junho de 2025."
+    },
+    {
+     "category": "outro",
+     "unit": "Planta Piloto (superfície)",
+     "model": "destruída em junho de 2025",
+     "presence": "permanente"
+    }
+   ]
+  },
+  {
+   "id": "ir-fordow",
+   "name": "Fordow",
+   "description": "Planta de enriquecimento escavada dentro de uma montanha perto de Qom.",
+   "relevance": "Atacada por bombardeiros B-2 com bombas antibunker GBU-57 em 22 de junho de 2025; a extensão real dos danos é debatida.",
+   "countries": [
+    "IRN"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "AIEA (relatórios sobre o Irã e a Coreia do Norte)",
+     "url": "https://www.iaea.org/",
+     "checked": "2026-06"
+    },
+    {
+     "name": "Imagens de satélite comerciais e relatos de imprensa (fontes abertas)",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    50.997,
+    34.885
+   ],
+   "positionAccuracy": "exata",
+   "type": "nuclear",
+   "subtypes": [
+    "pesquisa-enriquecimento"
+   ],
+   "operator": "IRN",
+   "host": "IRN",
+   "status": "destruída/danificada",
+   "branch": "Organização de Energia Atômica do Irã",
+   "assets": [
+    {
+     "category": "outro",
+     "unit": "Salões de centrífugas subterrâneos",
+     "model": "centrífugas IR-6",
+     "presence": "permanente",
+     "notes": "Atingidos por 12 bombas GBU-57 em junho de 2025."
+    }
+   ]
+  },
+  {
+   "id": "ir-isfahan",
+   "name": "Isfahan (Centro de Tecnologia Nuclear)",
+   "description": "Complexo de conversão de urânio e fabricação de combustível.",
+   "relevance": "Atingido em junho de 2025; túneis do local guardariam parte do urânio enriquecido.",
+   "countries": [
+    "IRN"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "AIEA (relatórios sobre o Irã e a Coreia do Norte)",
+     "url": "https://www.iaea.org/",
+     "checked": "2026-06"
+    },
+    {
+     "name": "Imagens de satélite comerciais e relatos de imprensa (fontes abertas)",
      "checked": "2026-06"
     }
    ],
    "updated": "2026-12-18",
    "position": [
     51.73,
-    33.72
+    32.56
    ],
-   "positionAccuracy": "aproximada",
+   "positionAccuracy": "exata",
    "type": "nuclear",
    "subtypes": [
-    "pesquisa-enriquecimento"
+    "producao-material-fissil"
    ],
    "operator": "IRN",
    "host": "IRN",
-   "forward": false,
-   "status": "ativa",
-   "assets": []
+   "status": "destruída/danificada",
+   "branch": "Organização de Energia Atômica do Irã",
+   "assets": [
+    {
+     "category": "outro",
+     "unit": "Planta de Conversão de Urânio",
+     "model": "produção de UF6",
+     "presence": "permanente",
+     "notes": "Danificada em junho de 2025."
+    },
+    {
+     "category": "outro",
+     "unit": "Túneis de armazenamento",
+     "model": "estoque de urânio enriquecido relatado",
+     "presence": "permanente",
+     "confidence": "incerto"
+    }
+   ]
   },
   {
-   "id": "ir-fordow",
-   "name": "Fordow",
-   "description": "Instalação subterrânea; atacada em 2025.",
+   "id": "ir-arak",
+   "name": "Arak (Khondab)",
+   "description": "Reator de água pesada de Arak.",
+   "relevance": "Poderia produzir plutônio; atingido por Israel em junho de 2025.",
    "countries": [
     "IRN"
    ],
    "confidence": "provável",
    "sources": [
     {
-     "name": "Lista base curada de fontes abertas (Fase 1 do Radar)",
+     "name": "AIEA (relatórios sobre o Irã e a Coreia do Norte)",
+     "url": "https://www.iaea.org/",
+     "checked": "2026-06"
+    },
+    {
+     "name": "Imagens de satélite comerciais e relatos de imprensa (fontes abertas)",
      "checked": "2026-06"
     }
    ],
    "updated": "2026-12-18",
    "position": [
-    50.99,
-    34.88
+    49.24,
+    34.37
+   ],
+   "positionAccuracy": "exata",
+   "type": "nuclear",
+   "subtypes": [
+    "producao-material-fissil"
+   ],
+   "operator": "IRN",
+   "host": "IRN",
+   "status": "destruída/danificada",
+   "branch": "Organização de Energia Atômica do Irã",
+   "assets": [
+    {
+     "category": "outro",
+     "unit": "Reator IR-20 (antigo IR-40)",
+     "model": "em reconstrução antes do ataque",
+     "presence": "permanente"
+    }
+   ]
+  },
+  {
+   "id": "ir-pickaxe-mountain",
+   "name": "Montanha Pickaxe (Kuh-e Kolang Gaz La)",
+   "description": "Complexo de túneis profundos em construção ao sul de Natanz.",
+   "relevance": "Pode ser mais profundo que Fordow; analistas acompanham as obras após os ataques de 2025.",
+   "countries": [
+    "IRN"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Imagens de satélite comerciais e relatos de imprensa (fontes abertas)",
+     "checked": "2026-06"
+    },
+    {
+     "name": "AIEA (relatórios sobre o Irã e a Coreia do Norte)",
+     "url": "https://www.iaea.org/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    51.77,
+    33.66
    ],
    "positionAccuracy": "aproximada",
    "type": "nuclear",
@@ -216,28 +3065,103 @@
    ],
    "operator": "IRN",
    "host": "IRN",
-   "forward": false,
-   "status": "ativa",
-   "assets": []
+   "status": "em construção",
+   "branch": "Organização de Energia Atômica do Irã",
+   "assets": [
+    {
+     "category": "outro",
+     "unit": "Túneis profundos",
+     "model": "função não declarada à AIEA",
+     "presence": "permanente",
+     "confidence": "incerto"
+    }
+   ]
   },
   {
    "id": "kp-yongbyon",
    "name": "Yongbyon",
-   "description": "Principal complexo nuclear norte-coreano.",
+   "description": "Principal complexo nuclear da Coreia do Norte.",
+   "relevance": "Produz plutônio e urânio enriquecido; novo prédio de enriquecimento observado em 2024–2025.",
    "countries": [
     "PRK"
    ],
    "confidence": "provável",
    "sources": [
     {
-     "name": "Lista base curada de fontes abertas (Fase 1 do Radar)",
+     "name": "38 North (Stimson Center)",
+     "url": "https://www.38north.org/",
+     "checked": "2026-06"
+    },
+    {
+     "name": "AIEA (relatórios sobre o Irã e a Coreia do Norte)",
+     "url": "https://www.iaea.org/",
+     "checked": "2026-06"
+    },
+    {
+     "name": "FAS Nuclear Notebook / Status of World Nuclear Forces",
+     "url": "https://fas.org/initiative/status-world-nuclear-forces/",
      "checked": "2026-06"
     }
    ],
    "updated": "2026-12-18",
    "position": [
-    125.76,
-    39.8
+    125.755,
+    39.795
+   ],
+   "positionAccuracy": "exata",
+   "type": "nuclear",
+   "subtypes": [
+    "producao-material-fissil",
+    "pesquisa-enriquecimento"
+   ],
+   "operator": "PRK",
+   "host": "PRK",
+   "status": "ativa",
+   "branch": "Governo norte-coreano",
+   "assets": [
+    {
+     "category": "outro",
+     "unit": "Reator de 5 MWe",
+     "model": "produção de plutônio",
+     "presence": "permanente"
+    },
+    {
+     "category": "outro",
+     "unit": "Reator de água leve experimental",
+     "model": "em operação desde 2023",
+     "presence": "permanente",
+     "confidence": "provável"
+    },
+    {
+     "category": "outro",
+     "unit": "Plantas de enriquecimento de urânio",
+     "model": "centrífugas",
+     "quantityText": "ao menos 2 prédios",
+     "presence": "permanente",
+     "confidence": "provável"
+    }
+   ]
+  },
+  {
+   "id": "kp-kangson",
+   "name": "Kangson",
+   "description": "Planta clandestina de enriquecimento de urânio perto de Pyongyang.",
+   "relevance": "Kim Jong Un visitou uma sala de centrífugas em 2024; seria Kangson segundo analistas.",
+   "countries": [
+    "PRK"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "38 North (Stimson Center)",
+     "url": "https://www.38north.org/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    125.62,
+    38.96
    ],
    "positionAccuracy": "aproximada",
    "type": "nuclear",
@@ -246,9 +3170,111 @@
    ],
    "operator": "PRK",
    "host": "PRK",
-   "forward": false,
    "status": "ativa",
-   "assets": []
+   "branch": "Governo norte-coreano",
+   "assets": [
+    {
+     "category": "outro",
+     "unit": "Salão de centrífugas",
+     "model": "enriquecimento de urânio",
+     "presence": "permanente",
+     "confidence": "provável"
+    }
+   ]
+  },
+  {
+   "id": "kp-punggye-ri",
+   "name": "Punggye-ri",
+   "description": "Campo de testes nucleares norte-coreano.",
+   "relevance": "Local dos seis testes (2006–2017); o túnel 3 foi reparado e está pronto para novo teste, segundo analistas.",
+   "countries": [
+    "PRK"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "38 North (Stimson Center)",
+     "url": "https://www.38north.org/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    129.08,
+    41.28
+   ],
+   "positionAccuracy": "exata",
+   "type": "nuclear",
+   "subtypes": [
+    "teste-nuclear"
+   ],
+   "operator": "PRK",
+   "host": "PRK",
+   "status": "ativa",
+   "branch": "Governo norte-coreano",
+   "assets": [
+    {
+     "category": "outro",
+     "unit": "Túneis de teste",
+     "model": "túnel 3 restaurado",
+     "presence": "permanente",
+     "confidence": "provável"
+    }
+   ]
+  },
+  {
+   "id": "kp-sinpo",
+   "name": "Sinpo",
+   "description": "Estaleiro e base de submarinos de mísseis balísticos da Coreia do Norte.",
+   "relevance": "Lançou em 2023 o submarino 'Herói Kim Kun Ok', capaz de levar mísseis nucleares.",
+   "countries": [
+    "PRK"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "38 North (Stimson Center)",
+     "url": "https://www.38north.org/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    128.18,
+    40.03
+   ],
+   "positionAccuracy": "exata",
+   "type": "nuclear",
+   "subtypes": [
+    "base-ssbn"
+   ],
+   "operator": "PRK",
+   "host": "PRK",
+   "status": "ativa",
+   "branch": "Marinha do Exército Popular da Coreia",
+   "assets": [
+    {
+     "category": "submarinos",
+     "unit": "Herói Kim Kun Ok",
+     "model": "submarino de mísseis balísticos",
+     "quantity": 1,
+     "presence": "permanente"
+    },
+    {
+     "category": "misseis",
+     "unit": "Mísseis balísticos lançados de submarino",
+     "model": "Pukguksong",
+     "presence": "permanente",
+     "confidence": "provável"
+    },
+    {
+     "category": "submarinos",
+     "unit": "Submarino nuclear em construção",
+     "model": "projeto revelado em 2025",
+     "presence": "relatada",
+     "confidence": "incerto"
+    }
+   ]
   }
  ]
 }

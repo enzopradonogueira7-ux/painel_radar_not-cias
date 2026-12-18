@@ -2,12 +2,813 @@
  "schema": 1,
  "layer": "exercicios",
  "updated": "2026-12-18",
- "note": "Dados entram na Fase 3.",
+ "note": "Exercícios recentes e recorrentes. Datas de 2026 marcadas como 'estimado' seguem o calendário habitual e devem ser conferidas; áreas são aproximadas.",
  "sources": [
   {
-   "name": "Lista base curada de fontes abertas (Fase 1 do Radar)",
+   "name": "OTAN (nato.int)",
+   "url": "https://www.nato.int/",
+   "checked": "2026-06"
+  },
+  {
+   "name": "CSIS ChinaPower",
+   "url": "https://chinapower.csis.org/",
+   "checked": "2026-06"
+  },
+  {
+   "name": "Imagens de satélite comerciais e relatos de imprensa (fontes abertas)",
    "checked": "2026-06"
   }
  ],
- "items": []
+ "items": [
+  {
+   "id": "ex-justice-mission-2025",
+   "name": "Justice Mission 2025 (cerco a Taiwan)",
+   "description": "Exercício chinês de cerco a Taiwan com áreas de fogo real em volta da ilha.",
+   "relevance": "Mais recente de uma série que ensaia bloqueio e ataque a Taiwan.",
+   "countries": [
+    "CHN"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "CSIS ChinaPower",
+     "url": "https://chinapower.csis.org/",
+     "checked": "2026-06"
+    },
+    {
+     "name": "Imagens de satélite comerciais e relatos de imprensa (fontes abertas)",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "polygons": [
+    [
+     [
+      [
+       118.6,
+       26.6
+      ],
+      [
+       123.6,
+       26.6
+      ],
+      [
+       123.6,
+       21.4
+      ],
+      [
+       118.6,
+       21.4
+      ],
+      [
+       118.6,
+       26.6
+      ]
+     ]
+    ]
+   ],
+   "participants": [
+    "CHN"
+   ],
+   "lead": "CHN",
+   "window": {
+    "start": "2025-12-29",
+    "end": "2025-12-30"
+   },
+   "recurrence": "irregular (após eventos políticos em Taiwan)",
+   "domain": [
+    "mar",
+    "ar",
+    "terra"
+   ],
+   "scale": "Marinha, Força Aérea, Força de Foguetes e Guarda Costeira"
+  },
+  {
+   "id": "ex-strait-thunder-2025a",
+   "name": "Strait Thunder-2025A",
+   "description": "Exercício chinês de bloqueio no Estreito de Taiwan.",
+   "relevance": "Ensaio de controle de portos e ataques a alvos de energia.",
+   "countries": [
+    "CHN"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "CSIS ChinaPower",
+     "url": "https://chinapower.csis.org/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "area": {
+    "center": [
+     121.0,
+     24.0
+    ],
+    "radiusKm": 300
+   },
+   "participants": [
+    "CHN"
+   ],
+   "lead": "CHN",
+   "window": {
+    "start": "2025-04-01",
+    "end": "2025-04-02"
+   },
+   "recurrence": "irregular",
+   "domain": [
+    "mar",
+    "ar"
+   ],
+   "scale": "Marinha, porta-aviões Shandong e Guarda Costeira"
+  },
+  {
+   "id": "ex-joint-sword-2024b",
+   "name": "Joint Sword-2024B",
+   "description": "Exercício de cerco a Taiwan após discurso do presidente Lai Ching-te.",
+   "relevance": "Marcou recorde de aeronaves chinesas perto de Taiwan.",
+   "countries": [
+    "CHN"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "CSIS ChinaPower",
+     "url": "https://chinapower.csis.org/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "area": {
+    "center": [
+     121.0,
+     23.8
+    ],
+    "radiusKm": 330
+   },
+   "participants": [
+    "CHN"
+   ],
+   "lead": "CHN",
+   "window": {
+    "start": "2024-10-14",
+    "end": "2024-10-14"
+   },
+   "recurrence": "irregular",
+   "domain": [
+    "mar",
+    "ar"
+   ],
+   "scale": "Recorde de 153 aeronaves em um dia"
+  },
+  {
+   "id": "ex-freedom-shield-2026",
+   "name": "Freedom Shield 2026",
+   "description": "Exercício anual EUA-Coreia do Sul de defesa contra a Coreia do Norte.",
+   "relevance": "Pyongyang costuma responder com testes de mísseis.",
+   "countries": [
+    "KOR",
+    "USA"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Exército dos EUA (army.mil e sites das guarnições)",
+     "url": "https://www.army.mil/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "area": {
+    "center": [
+     127.5,
+     37.0
+    ],
+    "radiusKm": 250
+   },
+   "participants": [
+    "USA",
+    "KOR"
+   ],
+   "lead": "USA",
+   "window": {
+    "start": "2026-03-09",
+    "end": "2026-03-19"
+   },
+   "recurrence": "anual (março)",
+   "domain": [
+    "terra",
+    "mar",
+    "ar",
+    "ciber"
+   ],
+   "scale": "Dezenas de milhares de militares"
+  },
+  {
+   "id": "ex-ulchi-freedom-shield-2026",
+   "name": "Ulchi Freedom Shield 2026",
+   "description": "Segundo grande exercício anual na península coreana.",
+   "relevance": "Testa a defesa contra uma invasão norte-coreana.",
+   "countries": [
+    "KOR",
+    "USA"
+   ],
+   "confidence": "estimado",
+   "sources": [
+    {
+     "name": "Exército dos EUA (army.mil e sites das guarnições)",
+     "url": "https://www.army.mil/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "area": {
+    "center": [
+     127.5,
+     37.0
+    ],
+    "radiusKm": 250
+   },
+   "participants": [
+    "USA",
+    "KOR"
+   ],
+   "lead": "USA",
+   "window": {
+    "start": "2026-08-17",
+    "end": "2026-08-27"
+   },
+   "recurrence": "anual (agosto)",
+   "domain": [
+    "terra",
+    "mar",
+    "ar",
+    "ciber"
+   ],
+   "scale": "Exercício de comando e campo"
+  },
+  {
+   "id": "ex-balikatan-2026",
+   "name": "Balikatan 2026",
+   "description": "Maior exercício EUA-Filipinas, no norte de Luzon e no Mar do Sul da China.",
+   "relevance": "Ensaia a defesa do Estreito de Luzon, perto de Taiwan, com mísseis antinavio.",
+   "countries": [
+    "AUS",
+    "JPN",
+    "PHL",
+    "USA"
+   ],
+   "confidence": "estimado",
+   "sources": [
+    {
+     "name": "Exército dos EUA (army.mil e sites das guarnições)",
+     "url": "https://www.army.mil/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "area": {
+    "center": [
+     120.5,
+     16.5
+    ],
+    "radiusKm": 450
+   },
+   "participants": [
+    "USA",
+    "PHL",
+    "JPN",
+    "AUS"
+   ],
+   "lead": "USA",
+   "window": {
+    "start": "2026-04-20",
+    "end": "2026-05-08"
+   },
+   "recurrence": "anual (abril-maio)",
+   "domain": [
+    "terra",
+    "mar",
+    "ar"
+   ],
+   "scale": "Mais de 15.000 militares"
+  },
+  {
+   "id": "ex-rimpac-2026",
+   "name": "RIMPAC 2026",
+   "description": "Exercício naval multinacional em volta do Havaí.",
+   "relevance": "Reúne marinhas aliadas do Pacífico, incluindo o Brasil.",
+   "countries": [
+    "AUS",
+    "BRA",
+    "CAN",
+    "CHL",
+    "FRA",
+    "GBR",
+    "IND",
+    "JPN",
+    "KOR",
+    "MEX",
+    "NLD",
+    "NZL",
+    "PER",
+    "PHL",
+    "USA"
+   ],
+   "confidence": "estimado",
+   "sources": [
+    {
+     "name": "Marinha dos EUA (navy.mil e cnic.navy.mil)",
+     "url": "https://www.cnic.navy.mil/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "area": {
+    "center": [
+     -158.0,
+     21.3
+    ],
+    "radiusKm": 600
+   },
+   "participants": [
+    "USA",
+    "AUS",
+    "CAN",
+    "CHL",
+    "FRA",
+    "IND",
+    "JPN",
+    "KOR",
+    "MEX",
+    "NLD",
+    "NZL",
+    "PER",
+    "PHL",
+    "GBR",
+    "BRA"
+   ],
+   "lead": "USA",
+   "window": {
+    "start": "2026-06-25",
+    "end": "2026-08-01"
+   },
+   "recurrence": "bienal (anos pares)",
+   "domain": [
+    "mar",
+    "ar"
+   ],
+   "scale": "Maior exercício naval do mundo (cerca de 25.000 militares)"
+  },
+  {
+   "id": "ex-pitch-black-2026",
+   "name": "Pitch Black 2026",
+   "description": "Exercício aéreo multinacional no norte da Austrália.",
+   "relevance": "Integra forças aéreas do Indo-Pacífico.",
+   "countries": [
+    "AUS",
+    "FRA",
+    "IDN",
+    "IND",
+    "JPN",
+    "SGP",
+    "USA"
+   ],
+   "confidence": "estimado",
+   "sources": [
+    {
+     "name": "IISS The Military Balance 2026",
+     "url": "https://www.iiss.org/publications/the-military-balance/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "area": {
+    "center": [
+     131.0,
+     -13.0
+    ],
+    "radiusKm": 400
+   },
+   "participants": [
+    "AUS",
+    "USA",
+    "JPN",
+    "IND",
+    "FRA",
+    "IDN",
+    "SGP"
+   ],
+   "lead": "AUS",
+   "window": {
+    "start": "2026-07-10",
+    "end": "2026-08-01"
+   },
+   "recurrence": "bienal (anos pares)",
+   "domain": [
+    "ar"
+   ],
+   "scale": "Cerca de 140 aeronaves"
+  },
+  {
+   "id": "ex-baltops-2026",
+   "name": "BALTOPS 2026",
+   "description": "Exercício naval anual da OTAN no Mar Báltico.",
+   "relevance": "Desde a adesão de Finlândia e Suécia, o Báltico é chamado de 'lago da OTAN'.",
+   "countries": [
+    "DEU",
+    "DNK",
+    "EST",
+    "FIN",
+    "FRA",
+    "GBR",
+    "LTU",
+    "LVA",
+    "NLD",
+    "NOR",
+    "POL",
+    "SWE",
+    "USA"
+   ],
+   "confidence": "estimado",
+   "sources": [
+    {
+     "name": "OTAN (nato.int)",
+     "url": "https://www.nato.int/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "area": {
+    "center": [
+     18.0,
+     56.0
+    ],
+    "radiusKm": 350
+   },
+   "participants": [
+    "USA",
+    "DEU",
+    "POL",
+    "SWE",
+    "FIN",
+    "DNK",
+    "EST",
+    "LVA",
+    "LTU",
+    "NOR",
+    "GBR",
+    "FRA",
+    "NLD"
+   ],
+   "lead": "USA",
+   "window": {
+    "start": "2026-06-03",
+    "end": "2026-06-20"
+   },
+   "recurrence": "anual (junho)",
+   "domain": [
+    "mar",
+    "ar"
+   ],
+   "scale": "Cerca de 50 navios"
+  },
+  {
+   "id": "ex-cold-response-2026",
+   "name": "Cold Response 2026",
+   "description": "Exercício de guerra no Ártico na Noruega e na Finlândia.",
+   "relevance": "Ensaia a defesa do norte da Europa perto da Península de Kola.",
+   "countries": [
+    "DEU",
+    "DNK",
+    "FIN",
+    "FRA",
+    "GBR",
+    "NLD",
+    "NOR",
+    "SWE",
+    "USA"
+   ],
+   "confidence": "estimado",
+   "sources": [
+    {
+     "name": "OTAN (nato.int)",
+     "url": "https://www.nato.int/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "area": {
+    "center": [
+     18.0,
+     69.0
+    ],
+    "radiusKm": 350
+   },
+   "participants": [
+    "NOR",
+    "USA",
+    "GBR",
+    "FIN",
+    "SWE",
+    "DNK",
+    "NLD",
+    "FRA",
+    "DEU"
+   ],
+   "lead": "NOR",
+   "window": {
+    "start": "2026-03-09",
+    "end": "2026-03-20"
+   },
+   "recurrence": "bienal (anos pares)",
+   "domain": [
+    "terra",
+    "mar",
+    "ar"
+   ],
+   "scale": "Cerca de 25.000 militares"
+  },
+  {
+   "id": "ex-steadfast-noon-2026",
+   "name": "Steadfast Noon 2026",
+   "description": "Exercício anual de dissuasão nuclear da OTAN, sem armas reais.",
+   "relevance": "Treina o uso das bombas B61 americanas guardadas na Europa.",
+   "countries": [
+    "BEL",
+    "DEU",
+    "GBR",
+    "ITA",
+    "NATO",
+    "NLD",
+    "POL",
+    "USA"
+   ],
+   "confidence": "estimado",
+   "sources": [
+    {
+     "name": "OTAN (nato.int)",
+     "url": "https://www.nato.int/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "area": {
+    "center": [
+     3.5,
+     54.5
+    ],
+    "radiusKm": 400
+   },
+   "participants": [
+    "USA",
+    "BEL",
+    "DEU",
+    "ITA",
+    "NLD",
+    "GBR",
+    "POL"
+   ],
+   "lead": "NATO",
+   "window": {
+    "start": "2026-10-12",
+    "end": "2026-10-26"
+   },
+   "recurrence": "anual (outubro)",
+   "domain": [
+    "ar",
+    "nuclear"
+   ],
+   "scale": "Cerca de 60 aeronaves"
+  },
+  {
+   "id": "ex-zapad-2025",
+   "name": "Zapad 2025",
+   "description": "Exercício estratégico russo-bielorrusso na Belarus e no oeste da Rússia.",
+   "relevance": "Ocorreu junto com a incursão de drones russos na Polônia, que levou à operação Eastern Sentry da OTAN.",
+   "countries": [
+    "BLR",
+    "RUS"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "IISS The Military Balance 2026",
+     "url": "https://www.iiss.org/publications/the-military-balance/",
+     "checked": "2026-06"
+    },
+    {
+     "name": "Imagens de satélite comerciais e relatos de imprensa (fontes abertas)",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "area": {
+    "center": [
+     27.0,
+     53.5
+    ],
+    "radiusKm": 400
+   },
+   "participants": [
+    "RUS",
+    "BLR"
+   ],
+   "lead": "RUS",
+   "window": {
+    "start": "2025-09-12",
+    "end": "2025-09-16"
+   },
+   "recurrence": "a cada 4 anos (estratégico)",
+   "domain": [
+    "terra",
+    "ar",
+    "nuclear"
+   ],
+   "scale": "Inclui planejamento de uso de armas nucleares táticas e do míssil Oreshnik"
+  },
+  {
+   "id": "ex-security-belt-2026",
+   "name": "Cinturão de Segurança Marítima 2026",
+   "description": "Exercício naval de Irã, Rússia e China perto de Chabahar, no Golfo de Omã.",
+   "relevance": "Mostra a aproximação militar dos três países.",
+   "countries": [
+    "CHN",
+    "IRN",
+    "RUS"
+   ],
+   "confidence": "incerto",
+   "sources": [
+    {
+     "name": "Imagens de satélite comerciais e relatos de imprensa (fontes abertas)",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "area": {
+    "center": [
+     60.0,
+     25.0
+    ],
+    "radiusKm": 250
+   },
+   "participants": [
+    "IRN",
+    "RUS",
+    "CHN"
+   ],
+   "lead": "IRN",
+   "window": {
+    "start": "2026-03",
+    "end": "2026-03"
+   },
+   "recurrence": "anual",
+   "domain": [
+    "mar"
+   ],
+   "scale": "Alguns navios"
+  },
+  {
+   "id": "ex-malabar-2025",
+   "name": "Malabar 2025",
+   "description": "Exercício naval de Índia, EUA, Japão e Austrália (o 'Quad').",
+   "relevance": "Coordenação naval do Quad no Indo-Pacífico.",
+   "countries": [
+    "AUS",
+    "IND",
+    "JPN",
+    "USA"
+   ],
+   "confidence": "estimado",
+   "sources": [
+    {
+     "name": "Ministério da Defesa da Índia (mod.gov.in) e imprensa indiana",
+     "url": "https://www.mod.gov.in/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "area": {
+    "center": [
+     144.8,
+     13.5
+    ],
+    "radiusKm": 400
+   },
+   "participants": [
+    "IND",
+    "USA",
+    "JPN",
+    "AUS"
+   ],
+   "lead": "IND",
+   "window": {
+    "start": "2025-11-10",
+    "end": "2025-11-18"
+   },
+   "recurrence": "anual",
+   "domain": [
+    "mar",
+    "ar"
+   ],
+   "scale": "Marinhas do Quad"
+  },
+  {
+   "id": "ex-unitas-2026",
+   "name": "UNITAS 2026",
+   "description": "Exercício naval das Américas, o mais antigo do mundo, com participação brasileira.",
+   "relevance": "Interoperabilidade das marinhas do hemisfério.",
+   "countries": [
+    "ARG",
+    "BRA",
+    "CHL",
+    "COL",
+    "ECU",
+    "MEX",
+    "PER",
+    "URY",
+    "USA"
+   ],
+   "confidence": "incerto",
+   "sources": [
+    {
+     "name": "Marinha dos EUA (navy.mil e cnic.navy.mil)",
+     "url": "https://www.cnic.navy.mil/",
+     "checked": "2026-06"
+    },
+    {
+     "name": "Ministério da Defesa do Brasil (gov.br/defesa)",
+     "url": "https://www.gov.br/defesa/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "area": {
+    "center": [
+     -45.0,
+     -24.0
+    ],
+    "radiusKm": 450
+   },
+   "participants": [
+    "USA",
+    "BRA",
+    "ARG",
+    "CHL",
+    "COL",
+    "PER",
+    "ECU",
+    "URY",
+    "MEX"
+   ],
+   "lead": "USA",
+   "window": {
+    "start": "2026-09",
+    "end": "2026-09"
+   },
+   "recurrence": "anual",
+   "domain": [
+    "mar"
+   ],
+   "scale": "Cerca de 20 navios"
+  },
+  {
+   "id": "ex-sahand-iran",
+   "name": "Exercícios iranianos no Estreito de Ormuz",
+   "description": "A Guarda Revolucionária faz exercícios frequentes com lanchas, drones e mísseis em Ormuz.",
+   "relevance": "Demonstra a capacidade de ameaçar o tráfego de petróleo.",
+   "countries": [
+    "IRN"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Imagens de satélite comerciais e relatos de imprensa (fontes abertas)",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "area": {
+    "center": [
+     56.3,
+     26.5
+    ],
+    "radiusKm": 150
+   },
+   "participants": [
+    "IRN"
+   ],
+   "lead": "IRN",
+   "window": {
+    "start": "2026-01",
+    "end": "2026-12"
+   },
+   "recurrence": "várias vezes por ano",
+   "domain": [
+    "mar",
+    "ar"
+   ],
+   "scale": "Guarda Revolucionária e Marinha"
+  }
+ ]
 }

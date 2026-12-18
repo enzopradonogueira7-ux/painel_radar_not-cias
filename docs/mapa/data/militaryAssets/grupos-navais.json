@@ -2,12 +2,880 @@
  "schema": 1,
  "layer": "grupos-navais",
  "updated": "2026-12-18",
- "note": "Dados entram na Fase 3.",
+ "note": "Posições semanais de fontes abertas, não ao vivo. Navios americanos conforme o USNI Fleet and Marine Tracker de 14/12/2026; demais porta-aviões exibidos no porto-base quando a posição não é divulgada.",
  "sources": [
   {
-   "name": "Lista base curada de fontes abertas (Fase 1 do Radar)",
+   "name": "USNI News Fleet and Marine Tracker",
+   "url": "https://news.usni.org/category/fleet-tracker",
+   "checked": "2026-12-14"
+  },
+  {
+   "name": "CSIS ChinaPower",
+   "url": "https://chinapower.csis.org/",
    "checked": "2026-06"
   }
  ],
- "items": []
+ "items": [
+  {
+   "id": "csg-10-bush",
+   "name": "Grupo de Ataque do USS George H.W. Bush (CSG 10)",
+   "description": "Grupo de porta-aviões destacado no Mar da Arábia.",
+   "relevance": "Um de dois porta-aviões americanos no Mar da Arábia em dezembro de 2026, em apoio a operações dos EUA no Oriente Médio.",
+   "countries": [
+    "USA"
+   ],
+   "confidence": "confirmado",
+   "sources": [
+    {
+     "name": "USNI News Fleet and Marine Tracker",
+     "url": "https://news.usni.org/category/fleet-tracker",
+     "checked": "2026-12-14"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    62.0,
+    19.5
+   ],
+   "positionAccuracy": "aproximada",
+   "kind": "grupo-porta-avioes",
+   "operator": "USA",
+   "flagship": "USS George H.W. Bush (CVN-77)",
+   "composition": [
+    {
+     "role": "porta-avioes",
+     "name": "USS George H.W. Bush",
+     "class": "classe Nimitz",
+     "hull": "CVN-77"
+    },
+    {
+     "role": "ala-aerea",
+     "name": "Ala Aérea Embarcada 7",
+     "class": "F/A-18E/F, EA-18G, E-2D, CMV-22B, MH-60"
+    },
+    {
+     "role": "destroier",
+     "name": "Esquadrão de Destróieres 22",
+     "class": "classe Arleigh Burke (navios não divulgados)"
+    }
+   ],
+   "operatingArea": "Mar da Arábia",
+   "positionDate": "2026-12-14",
+   "mission": "Apoio às operações dos EUA no Oriente Médio",
+   "homeport": "Norfolk, Virgínia"
+  },
+  {
+   "id": "csg-9-roosevelt",
+   "name": "Grupo de Ataque do USS Theodore Roosevelt (CSG 9)",
+   "description": "Grupo de porta-aviões da costa oeste destacado no Mar da Arábia.",
+   "relevance": "Segundo porta-aviões na região, sinal de concentração de força americana perto do Irã e do Iêmen.",
+   "countries": [
+    "USA"
+   ],
+   "confidence": "confirmado",
+   "sources": [
+    {
+     "name": "USNI News Fleet and Marine Tracker",
+     "url": "https://news.usni.org/category/fleet-tracker",
+     "checked": "2026-12-14"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    64.5,
+    17.5
+   ],
+   "positionAccuracy": "aproximada",
+   "kind": "grupo-porta-avioes",
+   "operator": "USA",
+   "flagship": "USS Theodore Roosevelt (CVN-71)",
+   "composition": [
+    {
+     "role": "porta-avioes",
+     "name": "USS Theodore Roosevelt",
+     "class": "classe Nimitz",
+     "hull": "CVN-71"
+    },
+    {
+     "role": "ala-aerea",
+     "name": "Ala Aérea Embarcada 11",
+     "class": "F/A-18E/F, F-35C, EA-18G, E-2D, MH-60"
+    },
+    {
+     "role": "cruzador",
+     "name": "USS Chosin",
+     "class": "classe Ticonderoga",
+     "hull": "CG-65"
+    },
+    {
+     "role": "destroier",
+     "name": "USS Paul Hamilton",
+     "class": "classe Arleigh Burke",
+     "hull": "DDG-60"
+    },
+    {
+     "role": "destroier",
+     "name": "USS Decatur",
+     "class": "classe Arleigh Burke",
+     "hull": "DDG-73"
+    },
+    {
+     "role": "apoio-logistico",
+     "name": "Seahawk",
+     "class": "embarcação de superfície não tripulada (MUSV)"
+    }
+   ],
+   "operatingArea": "Mar da Arábia",
+   "positionDate": "2026-12-14",
+   "homeport": "San Diego (North Island), Califórnia"
+  },
+  {
+   "id": "arg-makin-island",
+   "name": "Grupo Anfíbio do USS Makin Island (13ª MEU)",
+   "description": "Grupo anfíbio com fuzileiros navais no Mar da Arábia.",
+   "relevance": "Capacidade de desembarque e evacuação de civis na região do Golfo.",
+   "countries": [
+    "USA"
+   ],
+   "confidence": "confirmado",
+   "sources": [
+    {
+     "name": "USNI News Fleet and Marine Tracker",
+     "url": "https://news.usni.org/category/fleet-tracker",
+     "checked": "2026-12-14"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    60.5,
+    21.0
+   ],
+   "positionAccuracy": "aproximada",
+   "kind": "grupo-anfibio",
+   "operator": "USA",
+   "flagship": "USS Makin Island (LHD-8)",
+   "composition": [
+    {
+     "role": "anfibio",
+     "name": "USS Makin Island",
+     "class": "classe Wasp",
+     "hull": "LHD-8"
+    },
+    {
+     "role": "anfibio",
+     "name": "USS John P. Murtha",
+     "class": "classe San Antonio",
+     "hull": "LPD-26"
+    },
+    {
+     "role": "anfibio",
+     "name": "USS Anchorage",
+     "class": "classe San Antonio",
+     "hull": "LPD-23"
+    },
+    {
+     "role": "ala-aerea",
+     "name": "13ª Unidade Expedicionária de Fuzileiros",
+     "class": "F-35B, MV-22B, AH-1Z e cerca de 2.200 fuzileiros"
+    }
+   ],
+   "operatingArea": "Mar da Arábia",
+   "positionDate": "2026-12-14",
+   "homeport": "San Diego, Califórnia"
+  },
+  {
+   "id": "arg-boxer",
+   "name": "Grupo Anfíbio do USS Boxer (11ª MEU)",
+   "description": "Grupo anfíbio operando no Oceano Índico.",
+   "relevance": "Reserva móvel entre o Oriente Médio e o Indo-Pacífico.",
+   "countries": [
+    "USA"
+   ],
+   "confidence": "confirmado",
+   "sources": [
+    {
+     "name": "USNI News Fleet and Marine Tracker",
+     "url": "https://news.usni.org/category/fleet-tracker",
+     "checked": "2026-12-14"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    72.0,
+    6.0
+   ],
+   "positionAccuracy": "aproximada",
+   "kind": "grupo-anfibio",
+   "operator": "USA",
+   "flagship": "USS Boxer (LHD-4)",
+   "composition": [
+    {
+     "role": "anfibio",
+     "name": "USS Boxer",
+     "class": "classe Wasp",
+     "hull": "LHD-4"
+    },
+    {
+     "role": "anfibio",
+     "name": "USS Comstock",
+     "class": "classe Whidbey Island",
+     "hull": "LSD-45"
+    },
+    {
+     "role": "anfibio",
+     "name": "USS Portland",
+     "class": "classe San Antonio",
+     "hull": "LPD-27"
+    },
+    {
+     "role": "ala-aerea",
+     "name": "11ª Unidade Expedicionária de Fuzileiros",
+     "class": "F-35B, MV-22B e fuzileiros"
+    }
+   ],
+   "operatingArea": "Oceano Índico",
+   "positionDate": "2026-12-14",
+   "homeport": "San Diego, Califórnia"
+  },
+  {
+   "id": "csg-5-washington",
+   "name": "USS George Washington em Yokosuka (CSG 5)",
+   "description": "Único porta-aviões americano baseado no exterior, em porto após patrulha de 7 meses.",
+   "relevance": "Em manutenção de inverno; normalmente volta ao mar na primavera.",
+   "countries": [
+    "USA"
+   ],
+   "confidence": "confirmado",
+   "sources": [
+    {
+     "name": "USNI News Fleet and Marine Tracker",
+     "url": "https://news.usni.org/category/fleet-tracker",
+     "checked": "2026-12-14"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    139.665,
+    35.293
+   ],
+   "positionAccuracy": "exata",
+   "kind": "grupo-porta-avioes",
+   "operator": "USA",
+   "flagship": "USS George Washington (CVN-73)",
+   "composition": [
+    {
+     "role": "porta-avioes",
+     "name": "USS George Washington",
+     "class": "classe Nimitz",
+     "hull": "CVN-73"
+    },
+    {
+     "role": "ala-aerea",
+     "name": "Ala Aérea Embarcada 5",
+     "class": "F/A-18E/F, EA-18G, E-2D"
+    },
+    {
+     "role": "destroier",
+     "name": "USS John Finn",
+     "class": "classe Arleigh Burke",
+     "hull": "DDG-113"
+    },
+    {
+     "role": "destroier",
+     "name": "USS Milius",
+     "class": "classe Arleigh Burke",
+     "hull": "DDG-69"
+    },
+    {
+     "role": "destroier",
+     "name": "USS Higgins",
+     "class": "classe Arleigh Burke",
+     "hull": "DDG-76"
+    }
+   ],
+   "operatingArea": "Yokosuka, Japão (em porto)",
+   "positionDate": "2026-12-14",
+   "homeport": "Yokosuka, Japão"
+  },
+  {
+   "id": "usn-6a-frota-destroieres",
+   "name": "Destróieres da 6ª Frota no Mediterrâneo",
+   "description": "Destróieres antimísseis baseados em Rota (Espanha) operando no Mediterrâneo.",
+   "relevance": "Defesa antimíssil de Israel e da Europa e presença perto da Líbia e do Líbano.",
+   "countries": [
+    "USA"
+   ],
+   "confidence": "confirmado",
+   "sources": [
+    {
+     "name": "USNI News Fleet and Marine Tracker",
+     "url": "https://news.usni.org/category/fleet-tracker",
+     "checked": "2026-12-14"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    20.0,
+    34.5
+   ],
+   "positionAccuracy": "aproximada",
+   "kind": "flotilha",
+   "operator": "USA",
+   "composition": [
+    {
+     "role": "destroier",
+     "name": "USS Bulkeley",
+     "class": "classe Arleigh Burke",
+     "hull": "DDG-84"
+    },
+    {
+     "role": "destroier",
+     "name": "USS Oscar Austin",
+     "class": "classe Arleigh Burke",
+     "hull": "DDG-79"
+    },
+    {
+     "role": "destroier",
+     "name": "USS Paul Ignatius",
+     "class": "classe Arleigh Burke",
+     "hull": "DDG-117"
+    }
+   ],
+   "operatingArea": "Mar Mediterrâneo",
+   "positionDate": "2026-12-14",
+   "homeport": "Rota, Espanha"
+  },
+  {
+   "id": "usn-mar-vermelho",
+   "name": "Destróieres no Mar Vermelho",
+   "description": "Destróieres americanos no Mar Vermelho.",
+   "relevance": "Proteção da navegação contra ataques dos houthis do Iêmen.",
+   "countries": [
+    "USA"
+   ],
+   "confidence": "confirmado",
+   "sources": [
+    {
+     "name": "USNI News Fleet and Marine Tracker",
+     "url": "https://news.usni.org/category/fleet-tracker",
+     "checked": "2026-12-14"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    38.5,
+    20.5
+   ],
+   "positionAccuracy": "aproximada",
+   "kind": "flotilha",
+   "operator": "USA",
+   "composition": [
+    {
+     "role": "destroier",
+     "name": "USS Jason Dunham",
+     "class": "classe Arleigh Burke",
+     "hull": "DDG-109"
+    },
+    {
+     "role": "destroier",
+     "name": "USS Gonzalez",
+     "class": "classe Arleigh Burke",
+     "hull": "DDG-66"
+    }
+   ],
+   "operatingArea": "Mar Vermelho",
+   "positionDate": "2026-12-14",
+   "mission": "Segurança marítima no Mar Vermelho"
+  },
+  {
+   "id": "usn-mar-da-arabia-escoltas",
+   "name": "Navios de guerra adicionais no Mar da Arábia",
+   "description": "Onze navios de superfície listados pelo USNI na região do Mar da Arábia, além dos grupos de porta-aviões.",
+   "relevance": "Concentração incomum: somando os grupos, mais de 20 navios americanos na região.",
+   "countries": [
+    "USA"
+   ],
+   "confidence": "confirmado",
+   "sources": [
+    {
+     "name": "USNI News Fleet and Marine Tracker",
+     "url": "https://news.usni.org/category/fleet-tracker",
+     "checked": "2026-12-14"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    63.0,
+    22.5
+   ],
+   "positionAccuracy": "aproximada",
+   "kind": "flotilha",
+   "operator": "USA",
+   "composition": [
+    {
+     "role": "destroier",
+     "name": "USS John Paul Jones",
+     "class": "classe Arleigh Burke",
+     "hull": "DDG-53"
+    },
+    {
+     "role": "destroier",
+     "name": "USS Rafael Peralta",
+     "class": "classe Arleigh Burke",
+     "hull": "DDG-115"
+    },
+    {
+     "role": "destroier",
+     "name": "USS Carl M. Levin",
+     "class": "classe Arleigh Burke",
+     "hull": "DDG-120"
+    },
+    {
+     "role": "destroier",
+     "name": "USS Mason",
+     "class": "classe Arleigh Burke",
+     "hull": "DDG-87"
+    },
+    {
+     "role": "destroier",
+     "name": "USS Donald Cook",
+     "class": "classe Arleigh Burke",
+     "hull": "DDG-75"
+    },
+    {
+     "role": "destroier",
+     "name": "USS Shoup",
+     "class": "classe Arleigh Burke",
+     "hull": "DDG-86"
+    },
+    {
+     "role": "destroier",
+     "name": "USS Ross",
+     "class": "classe Arleigh Burke",
+     "hull": "DDG-71"
+    },
+    {
+     "role": "destroier",
+     "name": "USS Wayne E. Meyer",
+     "class": "classe Arleigh Burke",
+     "hull": "DDG-108"
+    },
+    {
+     "role": "cruzador",
+     "name": "USS Princeton",
+     "class": "classe Ticonderoga",
+     "hull": "CG-59"
+    },
+    {
+     "role": "corveta",
+     "name": "USS Charleston",
+     "class": "LCS classe Independence",
+     "hull": "LCS-18"
+    },
+    {
+     "role": "corveta",
+     "name": "USS Santa Barbara",
+     "class": "LCS classe Independence",
+     "hull": "LCS-32"
+    }
+   ],
+   "operatingArea": "Mar da Arábia e Golfo de Omã",
+   "positionDate": "2026-12-14",
+   "mission": "Apoio às operações dos EUA no Oriente Médio"
+  },
+  {
+   "id": "usn-oceano-indico",
+   "name": "Navios no Oceano Índico",
+   "description": "Destróier e base flutuante no Oceano Índico.",
+   "relevance": "Apoio a operações especiais e contraminagem.",
+   "countries": [
+    "USA"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "USNI News Fleet and Marine Tracker",
+     "url": "https://news.usni.org/category/fleet-tracker",
+     "checked": "2026-12-14"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    75.0,
+    -2.0
+   ],
+   "positionAccuracy": "aproximada",
+   "kind": "flotilha",
+   "operator": "USA",
+   "composition": [
+    {
+     "role": "destroier",
+     "name": "USS Mustin",
+     "class": "classe Arleigh Burke",
+     "hull": "DDG-89"
+    },
+    {
+     "role": "apoio-logistico",
+     "name": "USS Miguel Keith",
+     "class": "base marítima expedicionária",
+     "hull": "ESB-5"
+    }
+   ],
+   "operatingArea": "Oceano Índico",
+   "positionDate": "2026-12-14"
+  },
+  {
+   "id": "cvn-lincoln-bremerton",
+   "name": "USS Abraham Lincoln em Bremerton",
+   "description": "Porta-aviões chegou ao novo porto-base em 12 de dezembro de 2026.",
+   "relevance": "Fora de destacamento.",
+   "countries": [
+    "USA"
+   ],
+   "confidence": "confirmado",
+   "sources": [
+    {
+     "name": "USNI News Fleet and Marine Tracker",
+     "url": "https://news.usni.org/category/fleet-tracker",
+     "checked": "2026-12-14"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    -122.63,
+    47.56
+   ],
+   "positionAccuracy": "exata",
+   "kind": "grupo-porta-avioes",
+   "operator": "USA",
+   "composition": [
+    {
+     "role": "porta-avioes",
+     "name": "USS Abraham Lincoln",
+     "class": "classe Nimitz",
+     "hull": "CVN-72"
+    }
+   ],
+   "operatingArea": "Puget Sound (em porto)",
+   "positionDate": "2026-12-14",
+   "homeport": "Bremerton, Washington"
+  },
+  {
+   "id": "cvn-nimitz-norfolk",
+   "name": "USS Nimitz em Norfolk",
+   "description": "Porta-aviões mais antigo da Marinha, em fim de serviço.",
+   "relevance": "Retorno a Norfolk para preparação da desativação.",
+   "countries": [
+    "USA"
+   ],
+   "confidence": "confirmado",
+   "sources": [
+    {
+     "name": "USNI News Fleet and Marine Tracker",
+     "url": "https://news.usni.org/category/fleet-tracker",
+     "checked": "2026-12-14"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    -76.303,
+    36.946
+   ],
+   "positionAccuracy": "exata",
+   "kind": "grupo-porta-avioes",
+   "operator": "USA",
+   "composition": [
+    {
+     "role": "porta-avioes",
+     "name": "USS Nimitz",
+     "class": "classe Nimitz",
+     "hull": "CVN-68"
+    }
+   ],
+   "operatingArea": "Norfolk (em porto)",
+   "positionDate": "2026-12-14",
+   "homeport": "Norfolk, Virgínia"
+  },
+  {
+   "id": "uk-queen-elizabeth",
+   "name": "HMS Queen Elizabeth em Portsmouth",
+   "description": "Porta-aviões britânico de volta após três meses de treinamento.",
+   "relevance": "O Reino Unido mantém um porta-aviões pronto de cada vez.",
+   "countries": [
+    "GBR"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "USNI News Fleet and Marine Tracker",
+     "url": "https://news.usni.org/category/fleet-tracker",
+     "checked": "2026-12-14"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    -1.108,
+    50.8
+   ],
+   "positionAccuracy": "exata",
+   "kind": "grupo-porta-avioes",
+   "operator": "GBR",
+   "composition": [
+    {
+     "role": "porta-avioes",
+     "name": "HMS Queen Elizabeth",
+     "class": "classe Queen Elizabeth",
+     "hull": "R08"
+    }
+   ],
+   "operatingArea": "Portsmouth (em porto)",
+   "positionDate": "2026-12-12",
+   "homeport": "Portsmouth"
+  },
+  {
+   "id": "cn-liaoning",
+   "name": "Porta-aviões Liaoning",
+   "description": "Primeiro porta-aviões chinês.",
+   "relevance": "Fontes abertas não informam a posição semanal; exibido no porto-base.",
+   "countries": [
+    "CHN"
+   ],
+   "confidence": "incerto",
+   "sources": [
+    {
+     "name": "CSIS ChinaPower",
+     "url": "https://chinapower.csis.org/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    120.36,
+    36.08
+   ],
+   "positionAccuracy": "aproximada",
+   "kind": "grupo-porta-avioes",
+   "operator": "CHN",
+   "composition": [
+    {
+     "role": "porta-avioes",
+     "name": "Liaoning",
+     "class": "Type 001",
+     "hull": "16"
+    },
+    {
+     "role": "ala-aerea",
+     "name": "Ala aérea embarcada",
+     "class": "J-15 e helicópteros Z-18/Z-9"
+    }
+   ],
+   "operatingArea": "Mar Amarelo (porto-base, posição não rastreada)",
+   "positionDate": "2026-12",
+   "homeport": "Qingdao"
+  },
+  {
+   "id": "cn-shandong",
+   "name": "Porta-aviões Shandong",
+   "description": "Primeiro porta-aviões construído na China.",
+   "relevance": "Opera em exercícios em volta de Taiwan e no Pacífico Ocidental.",
+   "countries": [
+    "CHN"
+   ],
+   "confidence": "incerto",
+   "sources": [
+    {
+     "name": "CSIS ChinaPower",
+     "url": "https://chinapower.csis.org/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    109.56,
+    18.22
+   ],
+   "positionAccuracy": "aproximada",
+   "kind": "grupo-porta-avioes",
+   "operator": "CHN",
+   "composition": [
+    {
+     "role": "porta-avioes",
+     "name": "Shandong",
+     "class": "Type 002",
+     "hull": "17"
+    },
+    {
+     "role": "ala-aerea",
+     "name": "Ala aérea embarcada",
+     "class": "J-15 e helicópteros"
+    }
+   ],
+   "operatingArea": "Mar do Sul da China (porto-base, posição não rastreada)",
+   "positionDate": "2026-12",
+   "homeport": "Sanya, Hainan"
+  },
+  {
+   "id": "cn-fujian",
+   "name": "Porta-aviões Fujian",
+   "description": "Porta-aviões chinês mais moderno, em serviço desde novembro de 2025.",
+   "relevance": "Primeiro porta-aviões fora dos EUA com catapultas eletromagnéticas; prontidão completa prevista para 2026.",
+   "countries": [
+    "CHN"
+   ],
+   "confidence": "incerto",
+   "sources": [
+    {
+     "name": "CSIS ChinaPower",
+     "url": "https://chinapower.csis.org/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    109.6,
+    18.2
+   ],
+   "positionAccuracy": "aproximada",
+   "kind": "grupo-porta-avioes",
+   "operator": "CHN",
+   "composition": [
+    {
+     "role": "porta-avioes",
+     "name": "Fujian",
+     "class": "Type 003 com catapultas eletromagnéticas",
+     "hull": "18"
+    },
+    {
+     "role": "ala-aerea",
+     "name": "Ala aérea embarcada",
+     "class": "J-15T, J-35 e KJ-600"
+    }
+   ],
+   "operatingArea": "Mar do Sul da China (porto-base, posição não rastreada)",
+   "positionDate": "2026-12",
+   "homeport": "Sanya, Hainan"
+  },
+  {
+   "id": "fr-charles-de-gaulle",
+   "name": "Porta-aviões Charles de Gaulle",
+   "description": "Único porta-aviões nuclear fora dos EUA.",
+   "relevance": "Posição não divulgada semanalmente; exibido no porto-base.",
+   "countries": [
+    "FRA"
+   ],
+   "confidence": "incerto",
+   "sources": [
+    {
+     "name": "Ministério das Forças Armadas da França (defense.gouv.fr)",
+     "url": "https://www.defense.gouv.fr/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    5.92,
+    43.11
+   ],
+   "positionAccuracy": "aproximada",
+   "kind": "grupo-porta-avioes",
+   "operator": "FRA",
+   "composition": [
+    {
+     "role": "porta-avioes",
+     "name": "Charles de Gaulle",
+     "class": "porta-aviões nuclear",
+     "hull": "R91"
+    },
+    {
+     "role": "ala-aerea",
+     "name": "Grupo Aéreo Embarcado",
+     "class": "Rafale M e E-2C/D"
+    }
+   ],
+   "operatingArea": "Toulon (porto-base, posição não rastreada)",
+   "positionDate": "2026-12",
+   "homeport": "Toulon"
+  },
+  {
+   "id": "in-vikrant",
+   "name": "Porta-aviões INS Vikrant",
+   "description": "Primeiro porta-aviões construído na Índia.",
+   "relevance": "Foi posicionado no Mar da Arábia durante o conflito com o Paquistão em maio de 2025.",
+   "countries": [
+    "IND"
+   ],
+   "confidence": "incerto",
+   "sources": [
+    {
+     "name": "Ministério da Defesa da Índia (mod.gov.in) e imprensa indiana",
+     "url": "https://www.mod.gov.in/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    74.15,
+    14.8
+   ],
+   "positionAccuracy": "aproximada",
+   "kind": "grupo-porta-avioes",
+   "operator": "IND",
+   "composition": [
+    {
+     "role": "porta-avioes",
+     "name": "INS Vikrant",
+     "class": "porta-aviões construído na Índia",
+     "hull": "R11"
+    },
+    {
+     "role": "ala-aerea",
+     "name": "Ala aérea embarcada",
+     "class": "MiG-29K e MH-60R"
+    }
+   ],
+   "operatingArea": "Mar da Arábia (porto-base, posição não rastreada)",
+   "positionDate": "2026-12",
+   "homeport": "Karwar"
+  },
+  {
+   "id": "ru-kuznetsov",
+   "name": "Porta-aviões Admiral Kuznetsov",
+   "description": "Único porta-aviões russo, em reparo desde 2017.",
+   "relevance": "Relatos indicam que o reparo pode ser abandonado.",
+   "countries": [
+    "RUS"
+   ],
+   "confidence": "incerto",
+   "sources": [
+    {
+     "name": "IISS The Military Balance 2026",
+     "url": "https://www.iiss.org/publications/the-military-balance/",
+     "checked": "2026-06"
+    },
+    {
+     "name": "Imagens de satélite comerciais e relatos de imprensa (fontes abertas)",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    33.07,
+    68.97
+   ],
+   "positionAccuracy": "aproximada",
+   "kind": "grupo-porta-avioes",
+   "operator": "RUS",
+   "composition": [
+    {
+     "role": "porta-avioes",
+     "name": "Admiral Kuznetsov",
+     "class": "Projeto 1143.5",
+     "hull": "063"
+    }
+   ],
+   "operatingArea": "Murmansk (em reparo)",
+   "positionDate": "2026-06",
+   "homeport": "Severomorsk"
+  }
+ ]
 }

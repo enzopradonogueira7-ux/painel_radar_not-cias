@@ -2,18 +2,910 @@
  "schema": 1,
  "layer": "bases-aereas",
  "updated": "2026-12-18",
- "note": "Lista provisória migrada do mapa anterior; a lista completa com os ativos de cada base entra na Fase 3.",
+ "note": "Bases aéreas com esquadrões e aeronaves conforme fontes abertas até meados de 2026. Quantidades em texto são aproximadas; presença rotacional muda com frequência.",
  "sources": [
   {
-   "name": "Lista base curada de fontes abertas (Fase 1 do Radar)",
+   "name": "IISS The Military Balance 2026",
+   "url": "https://www.iiss.org/publications/the-military-balance/",
+   "checked": "2026-06"
+  },
+  {
+   "name": "Força Aérea dos EUA (af.mil e sites das bases)",
+   "url": "https://www.af.mil/",
+   "checked": "2026-06"
+  },
+  {
+   "name": "FAS Nuclear Notebook / Status of World Nuclear Forces",
+   "url": "https://fas.org/initiative/status-world-nuclear-forces/",
+   "checked": "2026-06"
+  },
+  {
+   "name": "Oryx e imprensa especializada (perdas e danos confirmados por imagem)",
+   "url": "https://www.oryxspioenkop.com/",
+   "checked": "2026-06"
+  },
+  {
+   "name": "Imagens de satélite comerciais e relatos de imprensa (fontes abertas)",
    "checked": "2026-06"
   }
  ],
  "items": [
   {
+   "id": "us-langley",
+   "name": "Langley (Base Conjunta Langley-Eustis)",
+   "aliases": [
+    "JB Langley-Eustis"
+   ],
+   "description": "Base de caças furtivos F-22 na Virgínia.",
+   "relevance": "Defesa aérea da costa leste e unidade de caças de superioridade aérea de pronto emprego.",
+   "countries": [
+    "USA"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Força Aérea dos EUA (af.mil e sites das bases)",
+     "url": "https://www.af.mil/",
+     "checked": "2026-06"
+    },
+    {
+     "name": "IISS The Military Balance 2026",
+     "url": "https://www.iiss.org/publications/the-military-balance/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    -76.36,
+    37.083
+   ],
+   "positionAccuracy": "exata",
+   "type": "aerea",
+   "subtypes": [
+    "base-cacas"
+   ],
+   "operator": "USA",
+   "host": "USA",
+   "status": "ativa",
+   "branch": "Força Aérea dos EUA",
+   "command": "ACC",
+   "assets": [
+    {
+     "category": "esquadrao-aereo",
+     "unit": "1ª Ala de Caça",
+     "model": "F-22A Raptor",
+     "quantityText": "cerca de 30",
+     "presence": "permanente"
+    },
+    {
+     "category": "comando-controle",
+     "unit": "Comando de Combate Aéreo (ACC)",
+     "model": "quartel-general",
+     "presence": "permanente"
+    }
+   ]
+  },
+  {
+   "id": "us-nellis",
+   "name": "Nellis",
+   "description": "Centro de guerra aérea da Força Aérea americana, em Nevada, sede do exercício Red Flag.",
+   "relevance": "Escola de armas e campo de testes onde se desenvolvem as táticas de combate aéreo dos EUA e aliados.",
+   "countries": [
+    "USA"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Força Aérea dos EUA (af.mil e sites das bases)",
+     "url": "https://www.af.mil/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "keywords": [
+    "Red Flag"
+   ],
+   "position": [
+    -115.034,
+    36.236
+   ],
+   "positionAccuracy": "exata",
+   "type": "aerea",
+   "subtypes": [
+    "base-cacas"
+   ],
+   "operator": "USA",
+   "host": "USA",
+   "status": "ativa",
+   "branch": "Força Aérea dos EUA",
+   "command": "ACC / Centro de Guerra da USAF",
+   "assets": [
+    {
+     "category": "esquadrao-aereo",
+     "unit": "57ª Ala (Escola de Armas e esquadrões agressores)",
+     "model": "F-35A, F-22A, F-15E, F-16",
+     "quantityText": "cerca de 100",
+     "presence": "permanente"
+    },
+    {
+     "category": "esquadrao-aereo",
+     "unit": "Centro de Guerra da Força Aérea",
+     "model": "aeronaves de teste e avaliação",
+     "presence": "permanente"
+    },
+    {
+     "category": "outro",
+     "unit": "Campo de Testes e Treinamento de Nevada (NTTR)",
+     "model": "área de treinamento",
+     "presence": "permanente"
+    }
+   ]
+  },
+  {
+   "id": "us-eglin",
+   "name": "Eglin",
+   "description": "Maior base da Força Aérea em área, centro de testes de armamentos e treinamento do F-35.",
+   "relevance": "Desenvolve e testa os armamentos aéreos americanos.",
+   "countries": [
+    "USA"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Força Aérea dos EUA (af.mil e sites das bases)",
+     "url": "https://www.af.mil/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    -86.525,
+    30.483
+   ],
+   "positionAccuracy": "exata",
+   "type": "aerea",
+   "subtypes": [
+    "base-cacas"
+   ],
+   "operator": "USA",
+   "host": "USA",
+   "status": "ativa",
+   "branch": "Força Aérea dos EUA",
+   "command": "AFMC / AETC",
+   "assets": [
+    {
+     "category": "esquadrao-aereo",
+     "unit": "33ª Ala de Caça (treinamento)",
+     "model": "F-35A e F-35C",
+     "quantityText": "cerca de 50",
+     "presence": "permanente"
+    },
+    {
+     "category": "esquadrao-aereo",
+     "unit": "96ª Ala de Testes",
+     "model": "aeronaves de teste",
+     "quantityText": "várias",
+     "presence": "permanente"
+    },
+    {
+     "category": "unidade-terrestre",
+     "unit": "7º Grupo de Forças Especiais",
+     "model": "Boinas Verdes",
+     "quantityText": "1 grupo",
+     "presence": "permanente"
+    }
+   ]
+  },
+  {
+   "id": "us-hill",
+   "name": "Hill",
+   "description": "Primeira base operacional de F-35A, em Utah.",
+   "relevance": "Concentra os esquadrões de F-35A de pronto emprego e o centro de manutenção do caça.",
+   "countries": [
+    "USA"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Força Aérea dos EUA (af.mil e sites das bases)",
+     "url": "https://www.af.mil/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    -111.973,
+    41.124
+   ],
+   "positionAccuracy": "exata",
+   "type": "aerea",
+   "subtypes": [
+    "base-cacas"
+   ],
+   "operator": "USA",
+   "host": "USA",
+   "status": "ativa",
+   "branch": "Força Aérea dos EUA",
+   "command": "ACC",
+   "assets": [
+    {
+     "category": "esquadrao-aereo",
+     "unit": "388ª e 419ª Alas de Caça",
+     "model": "F-35A Lightning II",
+     "quantityText": "cerca de 78",
+     "presence": "permanente"
+    },
+    {
+     "category": "outro",
+     "unit": "Complexo Logístico Ogden",
+     "model": "manutenção de F-35, F-16 e A-10; gestão dos mísseis Minuteman III",
+     "presence": "permanente"
+    }
+   ]
+  },
+  {
+   "id": "us-elmendorf",
+   "name": "Elmendorf-Richardson (Alasca)",
+   "aliases": [
+    "JBER"
+   ],
+   "description": "Base conjunta no Alasca com F-22 que interceptam bombardeiros russos.",
+   "relevance": "Sede do NORAD no Alasca; interceptações frequentes de Tu-95 russos e patrulhas conjuntas sino-russas.",
+   "countries": [
+    "USA"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Força Aérea dos EUA (af.mil e sites das bases)",
+     "url": "https://www.af.mil/",
+     "checked": "2026-06"
+    },
+    {
+     "name": "Exército dos EUA (army.mil e sites das guarnições)",
+     "url": "https://www.army.mil/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "keywords": [
+    "Ártico",
+    "NORAD"
+   ],
+   "position": [
+    -149.806,
+    61.251
+   ],
+   "positionAccuracy": "exata",
+   "type": "aerea",
+   "subtypes": [
+    "base-cacas"
+   ],
+   "operator": "USA",
+   "host": "USA",
+   "status": "ativa",
+   "branch": "Força Aérea e Exército dos EUA",
+   "command": "NORAD Alasca / 11ª Força Aérea",
+   "assets": [
+    {
+     "category": "esquadrao-aereo",
+     "unit": "3ª Ala",
+     "model": "F-22A Raptor",
+     "quantityText": "cerca de 40",
+     "presence": "permanente"
+    },
+    {
+     "category": "aeronaves",
+     "unit": "3ª Ala",
+     "model": "C-17A e E-3 Sentry",
+     "quantityText": "cerca de 10",
+     "presence": "permanente"
+    },
+    {
+     "category": "unidade-terrestre",
+     "unit": "11ª Divisão Aerotransportada",
+     "model": "infantaria paraquedista ártica",
+     "quantityText": "1 divisão",
+     "presence": "permanente"
+    }
+   ]
+  },
+  {
+   "id": "us-eielson",
+   "name": "Eielson (Alasca)",
+   "description": "Base no interior do Alasca com dois esquadrões de F-35A.",
+   "relevance": "Posição para alcançar o Ártico, a Rússia e o norte do Pacífico.",
+   "countries": [
+    "USA"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Força Aérea dos EUA (af.mil e sites das bases)",
+     "url": "https://www.af.mil/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "keywords": [
+    "Ártico"
+   ],
+   "position": [
+    -147.102,
+    64.666
+   ],
+   "positionAccuracy": "exata",
+   "type": "aerea",
+   "subtypes": [
+    "base-cacas"
+   ],
+   "operator": "USA",
+   "host": "USA",
+   "status": "ativa",
+   "branch": "Força Aérea dos EUA",
+   "command": "PACAF / 11ª Força Aérea",
+   "assets": [
+    {
+     "category": "esquadrao-aereo",
+     "unit": "354ª Ala de Caça",
+     "model": "F-35A Lightning II",
+     "quantity": 54,
+     "presence": "permanente"
+    },
+    {
+     "category": "esquadrao-aereo",
+     "unit": "18º Esquadrão Agressor",
+     "model": "F-16C/D",
+     "quantityText": "cerca de 18",
+     "presence": "permanente"
+    },
+    {
+     "category": "aeronaves",
+     "unit": "168ª Ala (Guarda Aérea)",
+     "model": "KC-135R",
+     "quantityText": "cerca de 8",
+     "presence": "permanente"
+    }
+   ]
+  },
+  {
+   "id": "us-travis",
+   "name": "Travis",
+   "description": "Maior base de transporte aéreo da costa oeste.",
+   "relevance": "Ponte aérea para o Pacífico e a Ásia.",
+   "countries": [
+    "USA"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Força Aérea dos EUA (af.mil e sites das bases)",
+     "url": "https://www.af.mil/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    -121.928,
+    38.263
+   ],
+   "positionAccuracy": "exata",
+   "type": "aerea",
+   "subtypes": [
+    "transporte-estrategico",
+    "reabastecimento"
+   ],
+   "operator": "USA",
+   "host": "USA",
+   "status": "ativa",
+   "branch": "Força Aérea dos EUA",
+   "command": "AMC",
+   "assets": [
+    {
+     "category": "aeronaves",
+     "unit": "60ª Ala de Mobilidade Aérea",
+     "model": "C-5M Super Galaxy",
+     "quantityText": "cerca de 16",
+     "presence": "permanente"
+    },
+    {
+     "category": "aeronaves",
+     "unit": "60ª Ala de Mobilidade Aérea",
+     "model": "C-17A",
+     "quantityText": "cerca de 13",
+     "presence": "permanente"
+    },
+    {
+     "category": "aeronaves",
+     "unit": "60ª Ala de Mobilidade Aérea",
+     "model": "KC-46A Pegasus",
+     "quantityText": "cerca de 24",
+     "presence": "permanente"
+    }
+   ]
+  },
+  {
+   "id": "us-dover",
+   "name": "Dover",
+   "description": "Base de transporte estratégico em Delaware.",
+   "relevance": "Principal porta de saída de cargas pesadas para a Europa e o Oriente Médio.",
+   "countries": [
+    "USA"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Força Aérea dos EUA (af.mil e sites das bases)",
+     "url": "https://www.af.mil/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    -75.466,
+    39.13
+   ],
+   "positionAccuracy": "exata",
+   "type": "aerea",
+   "subtypes": [
+    "transporte-estrategico"
+   ],
+   "operator": "USA",
+   "host": "USA",
+   "status": "ativa",
+   "branch": "Força Aérea dos EUA",
+   "command": "AMC",
+   "assets": [
+    {
+     "category": "aeronaves",
+     "unit": "436ª Ala de Transporte",
+     "model": "C-5M Super Galaxy",
+     "quantityText": "cerca de 18",
+     "presence": "permanente"
+    },
+    {
+     "category": "aeronaves",
+     "unit": "436ª Ala de Transporte",
+     "model": "C-17A",
+     "quantityText": "cerca de 13",
+     "presence": "permanente"
+    }
+   ]
+  },
+  {
+   "id": "us-mcconnell",
+   "name": "McConnell",
+   "description": "Maior base de aviões-tanque dos EUA, no Kansas.",
+   "relevance": "Primeira base do KC-46; os aviões-tanque são essenciais para bombardeiros e caças operarem longe.",
+   "countries": [
+    "USA"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Força Aérea dos EUA (af.mil e sites das bases)",
+     "url": "https://www.af.mil/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    -97.268,
+    37.622
+   ],
+   "positionAccuracy": "exata",
+   "type": "aerea",
+   "subtypes": [
+    "reabastecimento"
+   ],
+   "operator": "USA",
+   "host": "USA",
+   "status": "ativa",
+   "branch": "Força Aérea dos EUA",
+   "command": "AMC",
+   "assets": [
+    {
+     "category": "aeronaves",
+     "unit": "22ª Ala de Reabastecimento",
+     "model": "KC-46A Pegasus",
+     "quantityText": "cerca de 36",
+     "presence": "permanente"
+    },
+    {
+     "category": "aeronaves",
+     "unit": "184ª Ala (Guarda Aérea)",
+     "model": "KC-135R",
+     "quantityText": "cerca de 8",
+     "presence": "permanente"
+    }
+   ]
+  },
+  {
+   "id": "us-tinker",
+   "name": "Tinker",
+   "description": "Base em Oklahoma com aviões-radar E-3 e os aviões de comando nuclear E-6B da Marinha.",
+   "relevance": "Os E-6B Mercury garantem a comunicação com os submarinos nucleares em caso de guerra.",
+   "countries": [
+    "USA"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Força Aérea dos EUA (af.mil e sites das bases)",
+     "url": "https://www.af.mil/",
+     "checked": "2026-06"
+    },
+    {
+     "name": "FAS Nuclear Notebook / Status of World Nuclear Forces",
+     "url": "https://fas.org/initiative/status-world-nuclear-forces/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    -97.387,
+    35.414
+   ],
+   "positionAccuracy": "exata",
+   "type": "aerea",
+   "subtypes": [
+    "base-isr"
+   ],
+   "nuclearRole": true,
+   "operator": "USA",
+   "host": "USA",
+   "status": "ativa",
+   "branch": "Força Aérea e Marinha dos EUA",
+   "command": "ACC / STRATCOM",
+   "assets": [
+    {
+     "category": "aeronaves",
+     "unit": "552ª Ala de Controle Aéreo",
+     "model": "E-3G Sentry (AWACS)",
+     "quantityText": "cerca de 16",
+     "presence": "permanente",
+     "notes": "Em substituição pelo E-7 Wedgetail.",
+     "confidence": "provável"
+    },
+    {
+     "category": "aeronaves",
+     "unit": "Ala de Comunicações Estratégicas 1 (Marinha)",
+     "model": "E-6B Mercury (TACAMO)",
+     "quantity": 16,
+     "presence": "permanente"
+    },
+    {
+     "category": "outro",
+     "unit": "Complexo Logístico de Oklahoma City",
+     "model": "manutenção de B-52, B-1 e KC-135",
+     "presence": "permanente"
+    }
+   ]
+  },
+  {
+   "id": "us-beale",
+   "name": "Beale",
+   "description": "Base dos aviões espiões U-2 na Califórnia.",
+   "relevance": "Reconhecimento de grande altitude em zonas de crise.",
+   "countries": [
+    "USA"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Força Aérea dos EUA (af.mil e sites das bases)",
+     "url": "https://www.af.mil/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    -121.437,
+    39.136
+   ],
+   "positionAccuracy": "exata",
+   "type": "aerea",
+   "subtypes": [
+    "base-isr"
+   ],
+   "operator": "USA",
+   "host": "USA",
+   "status": "ativa",
+   "branch": "Força Aérea dos EUA",
+   "command": "ACC",
+   "assets": [
+    {
+     "category": "aeronaves",
+     "unit": "9ª Ala de Reconhecimento",
+     "model": "U-2S Dragon Lady",
+     "quantityText": "cerca de 25",
+     "presence": "permanente",
+     "notes": "Aposentadoria prevista a partir de 2026.",
+     "confidence": "provável"
+    }
+   ]
+  },
+  {
+   "id": "us-offutt",
+   "name": "Offutt",
+   "description": "Base em Nebraska com aviões de reconhecimento eletrônico RC-135 e sede do Comando Estratégico.",
+   "relevance": "Os RC-135 interceptam comunicações e radares; o STRATCOM comanda o arsenal nuclear americano.",
+   "countries": [
+    "USA"
+   ],
+   "confidence": "confirmado",
+   "sources": [
+    {
+     "name": "Força Aérea dos EUA (af.mil e sites das bases)",
+     "url": "https://www.af.mil/",
+     "checked": "2026-06"
+    },
+    {
+     "name": "FAS Nuclear Notebook / Status of World Nuclear Forces",
+     "url": "https://fas.org/initiative/status-world-nuclear-forces/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    -95.912,
+    41.118
+   ],
+   "positionAccuracy": "exata",
+   "type": "aerea",
+   "subtypes": [
+    "base-isr"
+   ],
+   "nuclearRole": true,
+   "operator": "USA",
+   "host": "USA",
+   "status": "ativa",
+   "branch": "Força Aérea dos EUA",
+   "command": "USSTRATCOM / ACC",
+   "assets": [
+    {
+     "category": "aeronaves",
+     "unit": "55ª Ala",
+     "model": "RC-135V/W Rivet Joint",
+     "quantityText": "cerca de 17",
+     "presence": "permanente"
+    },
+    {
+     "category": "aeronaves",
+     "unit": "55ª Ala",
+     "model": "RC-135S Cobra Ball e RC-135U Combat Sent",
+     "quantityText": "cerca de 5",
+     "presence": "permanente"
+    },
+    {
+     "category": "aeronaves",
+     "unit": "Centro Nacional de Operações Aerotransportadas",
+     "model": "E-4B Nightwatch",
+     "quantity": 4,
+     "presence": "permanente"
+    },
+    {
+     "category": "comando-controle",
+     "unit": "Comando Estratégico dos EUA (USSTRATCOM)",
+     "model": "quartel-general das forças nucleares",
+     "presence": "permanente"
+    }
+   ]
+  },
+  {
+   "id": "us-ellsworth",
+   "name": "Ellsworth",
+   "description": "Base de bombardeiros B-1B em Dakota do Sul e primeira base do novo bombardeiro furtivo B-21.",
+   "relevance": "Recebe a partir de 2026–2027 o B-21 Raider, que terá papel nuclear.",
+   "countries": [
+    "USA"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Força Aérea dos EUA (af.mil e sites das bases)",
+     "url": "https://www.af.mil/",
+     "checked": "2026-06"
+    },
+    {
+     "name": "FAS Nuclear Notebook / Status of World Nuclear Forces",
+     "url": "https://fas.org/initiative/status-world-nuclear-forces/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    -103.103,
+    44.145
+   ],
+   "positionAccuracy": "exata",
+   "type": "aerea",
+   "subtypes": [
+    "base-bombardeiros"
+   ],
+   "operator": "USA",
+   "host": "USA",
+   "status": "em expansão",
+   "branch": "Força Aérea dos EUA",
+   "command": "AFGSC",
+   "assets": [
+    {
+     "category": "aeronaves",
+     "unit": "28ª Ala de Bombardeio",
+     "model": "B-1B Lancer",
+     "quantityText": "cerca de 24",
+     "presence": "permanente"
+    },
+    {
+     "category": "aeronaves",
+     "unit": "Primeiros B-21 Raider",
+     "model": "bombardeiro furtivo B-21",
+     "quantityText": "primeiras unidades",
+     "presence": "relatada",
+     "confidence": "provável"
+    }
+   ]
+  },
+  {
+   "id": "us-dyess",
+   "name": "Dyess",
+   "description": "Base de bombardeiros B-1B no Texas.",
+   "relevance": "Fornece bombardeiros para as Forças-Tarefa de Bombardeiros na Europa e no Pacífico.",
+   "countries": [
+    "USA"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Força Aérea dos EUA (af.mil e sites das bases)",
+     "url": "https://www.af.mil/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    -99.855,
+    32.421
+   ],
+   "positionAccuracy": "exata",
+   "type": "aerea",
+   "subtypes": [
+    "base-bombardeiros"
+   ],
+   "operator": "USA",
+   "host": "USA",
+   "status": "ativa",
+   "branch": "Força Aérea dos EUA",
+   "command": "AFGSC",
+   "assets": [
+    {
+     "category": "aeronaves",
+     "unit": "7ª Ala de Bombardeio",
+     "model": "B-1B Lancer",
+     "quantityText": "cerca de 24",
+     "presence": "permanente"
+    },
+    {
+     "category": "aeronaves",
+     "unit": "317ª Ala de Transporte",
+     "model": "C-130J",
+     "quantityText": "cerca de 28",
+     "presence": "permanente"
+    }
+   ]
+  },
+  {
+   "id": "us-creech",
+   "name": "Creech",
+   "description": "Centro de operação remota dos drones MQ-9 Reaper, em Nevada.",
+   "relevance": "Pilotos daqui operam drones sobre o Oriente Médio e a África via satélite.",
+   "countries": [
+    "USA"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Força Aérea dos EUA (af.mil e sites das bases)",
+     "url": "https://www.af.mil/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    -115.673,
+    36.587
+   ],
+   "positionAccuracy": "exata",
+   "type": "aerea",
+   "subtypes": [
+    "base-drones"
+   ],
+   "operator": "USA",
+   "host": "USA",
+   "status": "ativa",
+   "branch": "Força Aérea dos EUA",
+   "command": "ACC",
+   "assets": [
+    {
+     "category": "aeronaves",
+     "unit": "432ª Ala",
+     "model": "MQ-9A Reaper",
+     "quantityText": "dezenas (operados remotamente)",
+     "presence": "permanente",
+     "confidence": "estimado"
+    }
+   ]
+  },
+  {
    "id": "us-ramstein-forca-aerea",
-   "name": "Ramstein (Força Aérea)",
-   "description": "Maior base aérea dos EUA na Europa; centro logístico da OTAN.",
+   "name": "Ramstein",
+   "description": "Maior base aérea americana fora dos EUA e sede das Forças Aéreas dos EUA na Europa e África.",
+   "relevance": "Hub logístico de todas as operações americanas na Europa, África e Oriente Médio, e centro de coordenação da ajuda à Ucrânia.",
+   "countries": [
+    "DEU",
+    "USA"
+   ],
+   "confidence": "confirmado",
+   "sources": [
+    {
+     "name": "Força Aérea dos EUA (af.mil e sites das bases)",
+     "url": "https://www.af.mil/",
+     "checked": "2026-06"
+    },
+    {
+     "name": "OTAN (nato.int)",
+     "url": "https://www.nato.int/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "keywords": [
+    "Grupo de Contato de Defesa da Ucrânia"
+   ],
+   "position": [
+    7.6,
+    49.437
+   ],
+   "positionAccuracy": "exata",
+   "type": "aerea",
+   "subtypes": [
+    "transporte-estrategico"
+   ],
+   "operator": "USA",
+   "host": "DEU",
+   "forward": true,
+   "status": "ativa",
+   "branch": "Força Aérea dos EUA",
+   "command": "USEUCOM / USAFE-AFAFRICA",
+   "established": 1953,
+   "personnel": 16000,
+   "assets": [
+    {
+     "category": "aeronaves",
+     "unit": "86ª Ala de Transporte",
+     "model": "C-130J Super Hercules",
+     "quantityText": "cerca de 14",
+     "presence": "permanente"
+    },
+    {
+     "category": "comando-controle",
+     "unit": "USAFE-AFAFRICA e Comando Aéreo Aliado da OTAN (AIRCOM)",
+     "model": "quartéis-generais",
+     "presence": "permanente"
+    },
+    {
+     "category": "aeronaves",
+     "unit": "Escala de transporte estratégico",
+     "model": "C-17 e C-5 em trânsito",
+     "presence": "temporária"
+    }
+   ]
+  },
+  {
+   "id": "us-spangdahlem",
+   "name": "Spangdahlem",
+   "description": "Base americana na Alemanha especializada em supressão de defesas antiaéreas.",
+   "relevance": "Os F-16 'Wild Weasel' daqui atacam radares e mísseis terra-ar inimigos.",
    "countries": [
     "DEU",
     "USA"
@@ -21,16 +913,17 @@
    "confidence": "provável",
    "sources": [
     {
-     "name": "Lista base curada de fontes abertas (Fase 1 do Radar)",
+     "name": "Força Aérea dos EUA (af.mil e sites das bases)",
+     "url": "https://www.af.mil/",
      "checked": "2026-06"
     }
    ],
    "updated": "2026-12-18",
    "position": [
-    7.6,
-    49.437
+    6.692,
+    49.973
    ],
-   "positionAccuracy": "aproximada",
+   "positionAccuracy": "exata",
    "type": "aerea",
    "subtypes": [
     "base-cacas"
@@ -39,12 +932,23 @@
    "host": "DEU",
    "forward": true,
    "status": "ativa",
-   "assets": []
+   "branch": "Força Aérea dos EUA",
+   "command": "USAFE",
+   "assets": [
+    {
+     "category": "esquadrao-aereo",
+     "unit": "52ª Ala de Caça",
+     "model": "F-16C/D Block 50",
+     "quantityText": "cerca de 24",
+     "presence": "permanente"
+    }
+   ]
   },
   {
    "id": "us-aviano",
    "name": "Aviano",
-   "description": "Caças F-16; armas nucleares da OTAN segundo fontes abertas.",
+   "description": "Base americana no norte da Itália com F-16 e bombas nucleares B61.",
+   "relevance": "Um dos locais de armazenamento das armas nucleares americanas na Europa.",
    "countries": [
     "ITA",
     "USA"
@@ -52,30 +956,56 @@
    "confidence": "provável",
    "sources": [
     {
-     "name": "Lista base curada de fontes abertas (Fase 1 do Radar)",
+     "name": "Força Aérea dos EUA (af.mil e sites das bases)",
+     "url": "https://www.af.mil/",
+     "checked": "2026-06"
+    },
+    {
+     "name": "FAS Nuclear Notebook / Status of World Nuclear Forces",
+     "url": "https://fas.org/initiative/status-world-nuclear-forces/",
      "checked": "2026-06"
     }
    ],
    "updated": "2026-12-18",
    "position": [
     12.596,
-    46.031
+    46.032
    ],
-   "positionAccuracy": "aproximada",
+   "positionAccuracy": "exata",
    "type": "aerea",
    "subtypes": [
     "base-cacas"
    ],
+   "nuclearRole": true,
    "operator": "USA",
    "host": "ITA",
    "forward": true,
    "status": "ativa",
-   "assets": []
+   "branch": "Força Aérea dos EUA",
+   "command": "USAFE",
+   "assets": [
+    {
+     "category": "esquadrao-aereo",
+     "unit": "31ª Ala de Caça",
+     "model": "F-16C/D Block 40",
+     "quantityText": "cerca de 42",
+     "presence": "permanente"
+    },
+    {
+     "category": "ogivas",
+     "unit": "Bombas nucleares B61-12",
+     "model": "bomba de gravidade",
+     "quantityText": "20 a 30 (estimativa FAS)",
+     "presence": "permanente",
+     "confidence": "estimado"
+    }
+   ]
   },
   {
    "id": "us-raf-lakenheath",
    "name": "RAF Lakenheath",
-   "description": "Caças F-35 e F-15 dos EUA.",
+   "description": "Maior base de caças americana na Europa, no Reino Unido.",
+   "relevance": "Primeira base de F-35A americano na Europa; relatos de 2025 indicam o retorno de armas nucleares B61 ao Reino Unido.",
    "countries": [
     "GBR",
     "USA"
@@ -83,7 +1013,13 @@
    "confidence": "provável",
    "sources": [
     {
-     "name": "Lista base curada de fontes abertas (Fase 1 do Radar)",
+     "name": "Força Aérea dos EUA (af.mil e sites das bases)",
+     "url": "https://www.af.mil/",
+     "checked": "2026-06"
+    },
+    {
+     "name": "FAS Nuclear Notebook / Status of World Nuclear Forces",
+     "url": "https://fas.org/initiative/status-world-nuclear-forces/",
      "checked": "2026-06"
     }
    ],
@@ -92,21 +1028,48 @@
     0.561,
     52.409
    ],
-   "positionAccuracy": "aproximada",
+   "positionAccuracy": "exata",
    "type": "aerea",
    "subtypes": [
     "base-cacas"
    ],
+   "nuclearRole": true,
    "operator": "USA",
    "host": "GBR",
    "forward": true,
    "status": "ativa",
-   "assets": []
+   "branch": "Força Aérea dos EUA",
+   "command": "USAFE",
+   "assets": [
+    {
+     "category": "esquadrao-aereo",
+     "unit": "48ª Ala de Caça",
+     "model": "F-15E Strike Eagle",
+     "quantityText": "cerca de 45",
+     "presence": "permanente"
+    },
+    {
+     "category": "esquadrao-aereo",
+     "unit": "48ª Ala de Caça (495º e 493º Esquadrões)",
+     "model": "F-35A Lightning II",
+     "quantityText": "cerca de 48",
+     "presence": "permanente"
+    },
+    {
+     "category": "ogivas",
+     "unit": "Instalação de armazenamento de armas nucleares",
+     "model": "B61-12",
+     "quantityText": "relatado em 2025",
+     "presence": "relatada",
+     "confidence": "incerto"
+    }
+   ]
   },
   {
    "id": "us-raf-mildenhall",
    "name": "RAF Mildenhall",
-   "description": "Aviões-tanque e operações especiais.",
+   "description": "Base americana no Reino Unido com aviões-tanque, operações especiais e reconhecimento.",
+   "relevance": "Apoia praticamente toda missão de longo alcance americana na Europa.",
    "countries": [
     "GBR",
     "USA"
@@ -114,7 +1077,8 @@
    "confidence": "provável",
    "sources": [
     {
-     "name": "Lista base curada de fontes abertas (Fase 1 do Radar)",
+     "name": "Força Aérea dos EUA (af.mil e sites das bases)",
+     "url": "https://www.af.mil/",
      "checked": "2026-06"
     }
    ],
@@ -123,21 +1087,159 @@
     0.486,
     52.362
    ],
-   "positionAccuracy": "aproximada",
+   "positionAccuracy": "exata",
    "type": "aerea",
    "subtypes": [
-    "base-cacas"
+    "reabastecimento",
+    "base-isr"
    ],
    "operator": "USA",
    "host": "GBR",
    "forward": true,
    "status": "ativa",
-   "assets": []
+   "branch": "Força Aérea dos EUA",
+   "command": "USAFE",
+   "assets": [
+    {
+     "category": "aeronaves",
+     "unit": "100ª Ala de Reabastecimento",
+     "model": "KC-135R Stratotanker",
+     "quantityText": "cerca de 15",
+     "presence": "permanente"
+    },
+    {
+     "category": "aeronaves",
+     "unit": "352ª Ala de Operações Especiais",
+     "model": "MC-130J Commando II",
+     "quantityText": "cerca de 8",
+     "presence": "permanente"
+    },
+    {
+     "category": "aeronaves",
+     "unit": "95º Esquadrão de Reconhecimento",
+     "model": "RC-135 Rivet Joint",
+     "quantityText": "rotacional",
+     "presence": "rotacional"
+    }
+   ]
+  },
+  {
+   "id": "us-raf-fairford",
+   "name": "RAF Fairford",
+   "description": "Base avançada de bombardeiros americanos na Europa.",
+   "relevance": "Recebe as Forças-Tarefa de Bombardeiros (B-52, B-1, B-2) em demonstrações de força perto da Rússia.",
+   "countries": [
+    "GBR",
+    "USA"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Força Aérea dos EUA (af.mil e sites das bases)",
+     "url": "https://www.af.mil/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    -1.79,
+    51.682
+   ],
+   "positionAccuracy": "exata",
+   "type": "aerea",
+   "subtypes": [
+    "base-bombardeiros"
+   ],
+   "nuclearRole": true,
+   "operator": "USA",
+   "host": "GBR",
+   "forward": true,
+   "status": "ativa",
+   "branch": "Força Aérea dos EUA",
+   "command": "USAFE",
+   "assets": [
+    {
+     "category": "aeronaves",
+     "unit": "Força-Tarefa de Bombardeiros Europa",
+     "model": "B-52H, B-1B ou B-2A",
+     "quantityText": "4 a 6 por rodízio",
+     "presence": "rotacional"
+    }
+   ]
+  },
+  {
+   "id": "us-sigonella",
+   "name": "Sigonella",
+   "aliases": [
+    "NAS Sigonella"
+   ],
+   "description": "Estação aeronaval americana na Sicília com patrulha marítima e drones.",
+   "relevance": "Vigia o Mediterrâneo, a Líbia e o Norte da África; base dos drones Global Hawk da OTAN.",
+   "countries": [
+    "ITA",
+    "USA"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Marinha dos EUA (navy.mil e cnic.navy.mil)",
+     "url": "https://www.cnic.navy.mil/",
+     "checked": "2026-06"
+    },
+    {
+     "name": "OTAN (nato.int)",
+     "url": "https://www.nato.int/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    14.922,
+    37.401
+   ],
+   "positionAccuracy": "exata",
+   "type": "aerea",
+   "subtypes": [
+    "base-isr"
+   ],
+   "operator": "USA",
+   "coOperators": [
+    "ITA"
+   ],
+   "host": "ITA",
+   "forward": true,
+   "status": "ativa",
+   "branch": "Marinha dos EUA",
+   "command": "USEUCOM / 6ª Frota",
+   "assets": [
+    {
+     "category": "aeronaves",
+     "unit": "Patrulha marítima",
+     "model": "P-8A Poseidon",
+     "quantityText": "rotacional",
+     "presence": "rotacional"
+    },
+    {
+     "category": "aeronaves",
+     "unit": "Força de Vigilância Terrestre da OTAN (NAGSF)",
+     "model": "RQ-4D Phoenix",
+     "quantity": 5,
+     "presence": "permanente"
+    },
+    {
+     "category": "aeronaves",
+     "unit": "Drones da Marinha dos EUA",
+     "model": "MQ-4C Triton",
+     "quantityText": "alguns",
+     "presence": "rotacional"
+    }
+   ]
   },
   {
    "id": "us-incirlik",
    "name": "Incirlik",
-   "description": "Base turca usada pelos EUA e pela OTAN.",
+   "description": "Base aérea turca usada pelos EUA, com bombas nucleares B61.",
+   "relevance": "Ponto de apoio para operações no Oriente Médio; armazena armas nucleares americanas segundo a FAS.",
    "countries": [
     "TUR",
     "USA"
@@ -145,7 +1247,13 @@
    "confidence": "provável",
    "sources": [
     {
-     "name": "Lista base curada de fontes abertas (Fase 1 do Radar)",
+     "name": "Força Aérea dos EUA (af.mil e sites das bases)",
+     "url": "https://www.af.mil/",
+     "checked": "2026-06"
+    },
+    {
+     "name": "FAS Nuclear Notebook / Status of World Nuclear Forces",
+     "url": "https://fas.org/initiative/status-world-nuclear-forces/",
      "checked": "2026-06"
     }
    ],
@@ -154,21 +1262,43 @@
     35.426,
     37.002
    ],
-   "positionAccuracy": "aproximada",
+   "positionAccuracy": "exata",
    "type": "aerea",
    "subtypes": [
     "base-cacas"
    ],
+   "nuclearRole": true,
    "operator": "USA",
+   "coOperators": [
+    "TUR"
+   ],
    "host": "TUR",
    "forward": true,
    "status": "ativa",
-   "assets": []
+   "branch": "Força Aérea dos EUA",
+   "command": "USAFE",
+   "assets": [
+    {
+     "category": "outro",
+     "unit": "39ª Ala de Base Aérea",
+     "model": "apoio à presença americana",
+     "presence": "permanente"
+    },
+    {
+     "category": "ogivas",
+     "unit": "Bombas nucleares B61-12",
+     "model": "bomba de gravidade",
+     "quantityText": "cerca de 20 a 30 (estimativa FAS)",
+     "presence": "permanente",
+     "confidence": "estimado"
+    }
+   ]
   },
   {
    "id": "us-mihail-kogalniceanu",
-   "name": "Mihail Kogălniceanu",
-   "description": "Flanco leste da OTAN, perto do Mar Negro.",
+   "name": "Mihail Kogălniceanu (Romênia)",
+   "description": "Base aérea romena perto do Mar Negro em expansão para se tornar a maior base da OTAN na Europa.",
+   "relevance": "Recebe tropas americanas rotacionais e aeronaves aliadas no flanco leste.",
    "countries": [
     "ROU",
     "USA"
@@ -176,7 +1306,13 @@
    "confidence": "provável",
    "sources": [
     {
-     "name": "Lista base curada de fontes abertas (Fase 1 do Radar)",
+     "name": "OTAN (nato.int)",
+     "url": "https://www.nato.int/",
+     "checked": "2026-06"
+    },
+    {
+     "name": "Exército dos EUA (army.mil e sites das guarnições)",
+     "url": "https://www.army.mil/",
      "checked": "2026-06"
     }
    ],
@@ -185,408 +1321,1696 @@
     28.488,
     44.362
    ],
-   "positionAccuracy": "aproximada",
+   "positionAccuracy": "exata",
    "type": "aerea",
    "subtypes": [
-    "base-cacas"
+    "transporte-estrategico"
    ],
    "operator": "USA",
+   "coOperators": [
+    "ROU"
+   ],
    "host": "ROU",
    "forward": true,
-   "status": "ativa",
-   "assets": []
+   "status": "em expansão",
+   "branch": "Forças Armadas dos EUA e Romênia",
+   "command": "USEUCOM / OTAN",
+   "assets": [
+    {
+     "category": "unidade-terrestre",
+     "unit": "Brigada americana rotacional",
+     "model": "infantaria",
+     "quantityText": "1 brigada",
+     "presence": "rotacional",
+     "notes": "Efetivo reduzido em 2025.",
+     "confidence": "provável"
+    },
+    {
+     "category": "esquadrao-aereo",
+     "unit": "Policiamento aéreo reforçado da OTAN",
+     "model": "caças aliados",
+     "presence": "rotacional"
+    },
+    {
+     "category": "outro",
+     "unit": "Obras de expansão",
+     "model": "investimento de cerca de 2,5 bilhões de euros",
+     "presence": "permanente"
+    }
+   ]
   },
   {
-   "id": "nato-keflavik",
-   "name": "Keflavík",
-   "description": "Patrulha antissubmarino na passagem GIUK.",
+   "id": "us-lask",
+   "name": "Łask (Polônia)",
+   "description": "Base aérea polonesa com caças F-16 e drones americanos MQ-9.",
+   "relevance": "Os MQ-9 vigiam a fronteira com Belarus e a Ucrânia.",
    "countries": [
-    "ISL",
+    "POL",
+    "USA"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "OTAN (nato.int)",
+     "url": "https://www.nato.int/",
+     "checked": "2026-06"
+    },
+    {
+     "name": "Força Aérea dos EUA (af.mil e sites das bases)",
+     "url": "https://www.af.mil/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    19.179,
+    51.552
+   ],
+   "positionAccuracy": "exata",
+   "type": "aerea",
+   "subtypes": [
+    "base-cacas",
+    "base-drones"
+   ],
+   "operator": "POL",
+   "coOperators": [
+    "USA"
+   ],
+   "host": "POL",
+   "status": "ativa",
+   "branch": "Força Aérea polonesa",
+   "assets": [
+    {
+     "category": "esquadrao-aereo",
+     "unit": "32ª Base Aérea Tática",
+     "model": "F-16C/D Block 52+",
+     "quantityText": "cerca de 16",
+     "presence": "permanente"
+    },
+    {
+     "category": "aeronaves",
+     "unit": "Destacamento americano",
+     "model": "MQ-9A Reaper",
+     "quantityText": "alguns",
+     "presence": "rotacional"
+    }
+   ]
+  },
+  {
+   "id": "pl-rzeszow-jasionka",
+   "name": "Rzeszów-Jasionka",
+   "description": "Aeroporto no sudeste da Polônia que virou o principal hub de envio de armas à Ucrânia.",
+   "relevance": "Por aqui passa grande parte da ajuda militar ocidental; protegido por baterias Patriot.",
+   "countries": [
+    "POL",
+    "USA",
     "NATO"
    ],
    "confidence": "provável",
    "sources": [
     {
-     "name": "Lista base curada de fontes abertas (Fase 1 do Radar)",
+     "name": "OTAN (nato.int)",
+     "url": "https://www.nato.int/",
+     "checked": "2026-06"
+    },
+    {
+     "name": "Imagens de satélite comerciais e relatos de imprensa (fontes abertas)",
      "checked": "2026-06"
     }
    ],
    "updated": "2026-12-18",
    "position": [
-    -22.605,
+    22.019,
+    50.11
+   ],
+   "positionAccuracy": "exata",
+   "type": "aerea",
+   "subtypes": [
+    "transporte-estrategico"
+   ],
+   "operator": "POL",
+   "coOperators": [
+    "USA",
+    "NATO"
+   ],
+   "host": "POL",
+   "status": "ativa",
+   "branch": "Polônia / OTAN",
+   "assets": [
+    {
+     "category": "defesa-aerea",
+     "unit": "Baterias Patriot",
+     "model": "Patriot PAC-3",
+     "quantityText": "relatadas",
+     "presence": "rotacional"
+    },
+    {
+     "category": "aeronaves",
+     "unit": "Escala de cargueiros militares",
+     "model": "C-17, C-130, An-124",
+     "presence": "temporária"
+    },
+    {
+     "category": "outro",
+     "unit": "Missão de apoio da OTAN à Ucrânia (NSATU)",
+     "model": "logística",
+     "presence": "permanente"
+    }
+   ]
+  },
+  {
+   "id": "nato-keflavik",
+   "name": "Keflavík (Islândia)",
+   "description": "Antiga base americana reativada para patrulha antissubmarino da OTAN.",
+   "relevance": "Controla o 'GIUK Gap' (Groenlândia–Islândia–Reino Unido), passagem dos submarinos russos para o Atlântico.",
+   "countries": [
+    "ISL",
+    "USA",
+    "NATO"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "OTAN (nato.int)",
+     "url": "https://www.nato.int/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "keywords": [
+    "GIUK"
+   ],
+   "position": [
+    -22.606,
     63.985
    ],
-   "positionAccuracy": "aproximada",
+   "positionAccuracy": "exata",
+   "type": "aerea",
+   "subtypes": [
+    "base-isr"
+   ],
+   "operator": "ISL",
+   "coOperators": [
+    "USA",
+    "NATO"
+   ],
+   "host": "ISL",
+   "status": "ativa",
+   "branch": "OTAN / Marinha dos EUA",
+   "assets": [
+    {
+     "category": "aeronaves",
+     "unit": "Patrulha marítima americana",
+     "model": "P-8A Poseidon",
+     "quantityText": "rotacional",
+     "presence": "rotacional"
+    },
+    {
+     "category": "esquadrao-aereo",
+     "unit": "Policiamento aéreo da Islândia (OTAN)",
+     "model": "caças aliados",
+     "presence": "rotacional"
+    }
+   ]
+  },
+  {
+   "id": "us-pituffik",
+   "name": "Pituffik (Groenlândia)",
+   "aliases": [
+    "Thule Air Base"
+   ],
+   "description": "Base espacial americana no norte da Groenlândia, antes chamada Thule.",
+   "relevance": "Radar de alerta antecipado contra mísseis balísticos que cruzariam o Polo Norte; a Groenlândia virou foco de disputa diplomática em 2025.",
+   "countries": [
+    "GRL",
+    "USA",
+    "DNK"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Força Aérea dos EUA (af.mil e sites das bases)",
+     "url": "https://www.af.mil/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "keywords": [
+    "Ártico",
+    "Groenlândia"
+   ],
+   "position": [
+    -68.703,
+    76.531
+   ],
+   "positionAccuracy": "exata",
+   "type": "aerea",
+   "subtypes": [
+    "base-isr"
+   ],
+   "operator": "USA",
+   "coOperators": [
+    "DNK"
+   ],
+   "host": "GRL",
+   "forward": true,
+   "status": "ativa",
+   "branch": "Força Espacial dos EUA",
+   "command": "NORAD / USNORTHCOM",
+   "assets": [
+    {
+     "category": "radar-sensores",
+     "unit": "Radar de alerta antecipado (UEWR)",
+     "model": "AN/FPS-132",
+     "quantity": 1,
+     "presence": "permanente"
+    },
+    {
+     "category": "outro",
+     "unit": "Rastreamento de satélites",
+     "model": "estação de controle de satélites",
+     "presence": "permanente"
+    }
+   ]
+  },
+  {
+   "id": "uk-raf-lossiemouth",
+   "name": "RAF Lossiemouth",
+   "description": "Base escocesa com patrulha marítima P-8 e caças Typhoon.",
+   "relevance": "Caça submarinos russos no Atlântico Norte e intercepta bombardeiros que se aproximam do Reino Unido.",
+   "countries": [
+    "GBR"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Ministério da Defesa do Reino Unido (gov.uk/mod)",
+     "url": "https://www.gov.uk/government/organisations/ministry-of-defence",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    -3.339,
+    57.705
+   ],
+   "positionAccuracy": "exata",
+   "type": "aerea",
+   "subtypes": [
+    "base-cacas",
+    "base-isr"
+   ],
+   "operator": "GBR",
+   "host": "GBR",
+   "status": "ativa",
+   "branch": "Real Força Aérea",
+   "assets": [
+    {
+     "category": "aeronaves",
+     "unit": "120º e 201º Esquadrões",
+     "model": "P-8A Poseidon MRA1",
+     "quantity": 9,
+     "presence": "permanente"
+    },
+    {
+     "category": "esquadrao-aereo",
+     "unit": "Ala de Reação Rápida (Norte)",
+     "model": "Typhoon FGR4",
+     "quantityText": "cerca de 4 esquadrões",
+     "presence": "permanente"
+    }
+   ]
+  },
+  {
+   "id": "uk-raf-coningsby",
+   "name": "RAF Coningsby",
+   "description": "Principal base de caças Typhoon do Reino Unido.",
+   "relevance": "Alerta de reação rápida no sul do Reino Unido.",
+   "countries": [
+    "GBR"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Ministério da Defesa do Reino Unido (gov.uk/mod)",
+     "url": "https://www.gov.uk/government/organisations/ministry-of-defence",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    -0.166,
+    53.093
+   ],
+   "positionAccuracy": "exata",
    "type": "aerea",
    "subtypes": [
     "base-cacas"
+   ],
+   "operator": "GBR",
+   "host": "GBR",
+   "status": "ativa",
+   "branch": "Real Força Aérea",
+   "assets": [
+    {
+     "category": "esquadrao-aereo",
+     "unit": "3º, 11º, 12º e 29º Esquadrões",
+     "model": "Typhoon FGR4",
+     "quantityText": "cerca de 50",
+     "presence": "permanente"
+    }
+   ]
+  },
+  {
+   "id": "uk-raf-marham",
+   "name": "RAF Marham",
+   "description": "Base dos caças F-35B britânicos.",
+   "relevance": "Fornece os caças embarcados nos porta-aviões Queen Elizabeth e Prince of Wales; o Reino Unido anunciou em 2025 a compra de F-35A para a missão nuclear da OTAN.",
+   "countries": [
+    "GBR"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Ministério da Defesa do Reino Unido (gov.uk/mod)",
+     "url": "https://www.gov.uk/government/organisations/ministry-of-defence",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    0.55,
+    52.648
+   ],
+   "positionAccuracy": "exata",
+   "type": "aerea",
+   "subtypes": [
+    "base-cacas"
+   ],
+   "operator": "GBR",
+   "host": "GBR",
+   "status": "ativa",
+   "branch": "Real Força Aérea",
+   "assets": [
+    {
+     "category": "esquadrao-aereo",
+     "unit": "617º e 809º Esquadrões",
+     "model": "F-35B Lightning",
+     "quantityText": "cerca de 35",
+     "presence": "permanente"
+    },
+    {
+     "category": "esquadrao-aereo",
+     "unit": "Futuros F-35A (missão nuclear da OTAN)",
+     "model": "F-35A",
+     "quantity": 12,
+     "presence": "relatada",
+     "confidence": "provável"
+    }
+   ]
+  },
+  {
+   "id": "uk-raf-brize-norton",
+   "name": "RAF Brize Norton",
+   "description": "Maior base da Real Força Aérea, centro de transporte e reabastecimento.",
+   "relevance": "Leva tropas e material britânicos para qualquer lugar do mundo.",
+   "countries": [
+    "GBR"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Ministério da Defesa do Reino Unido (gov.uk/mod)",
+     "url": "https://www.gov.uk/government/organisations/ministry-of-defence",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    -1.584,
+    51.75
+   ],
+   "positionAccuracy": "exata",
+   "type": "aerea",
+   "subtypes": [
+    "transporte-estrategico",
+    "reabastecimento"
+   ],
+   "operator": "GBR",
+   "host": "GBR",
+   "status": "ativa",
+   "branch": "Real Força Aérea",
+   "assets": [
+    {
+     "category": "aeronaves",
+     "unit": "Transporte estratégico",
+     "model": "A400M Atlas",
+     "quantityText": "cerca de 22",
+     "presence": "permanente"
+    },
+    {
+     "category": "aeronaves",
+     "unit": "Transporte pesado",
+     "model": "C-17A Globemaster III",
+     "quantity": 8,
+     "presence": "permanente"
+    },
+    {
+     "category": "aeronaves",
+     "unit": "Reabastecimento",
+     "model": "Voyager KC2/KC3",
+     "quantity": 14,
+     "presence": "permanente"
+    }
+   ]
+  },
+  {
+   "id": "uk-akrotiri",
+   "name": "RAF Akrotiri (Chipre)",
+   "description": "Base britânica soberana em Chipre.",
+   "relevance": "Ponto de partida de ataques contra o Estado Islâmico e os houthis e de apoio à defesa de Israel.",
+   "countries": [
+    "GBR"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Ministério da Defesa do Reino Unido (gov.uk/mod)",
+     "url": "https://www.gov.uk/government/organisations/ministry-of-defence",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    32.987,
+    34.59
+   ],
+   "positionAccuracy": "exata",
+   "type": "aerea",
+   "subtypes": [
+    "base-cacas"
+   ],
+   "operator": "GBR",
+   "host": "GBR",
+   "status": "ativa",
+   "branch": "Real Força Aérea",
+   "assets": [
+    {
+     "category": "esquadrao-aereo",
+     "unit": "Destacamento Typhoon",
+     "model": "Typhoon FGR4",
+     "quantityText": "cerca de 6 a 10",
+     "presence": "rotacional"
+    },
+    {
+     "category": "aeronaves",
+     "unit": "Reabastecimento",
+     "model": "Voyager",
+     "quantityText": "1 a 2",
+     "presence": "rotacional"
+    }
+   ]
+  },
+  {
+   "id": "uk-mount-pleasant",
+   "name": "Mount Pleasant (Malvinas)",
+   "description": "Base britânica nas Ilhas Malvinas (Falklands).",
+   "relevance": "Garante a defesa do arquipélago reivindicado pela Argentina.",
+   "countries": [
+    "GBR"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Ministério da Defesa do Reino Unido (gov.uk/mod)",
+     "url": "https://www.gov.uk/government/organisations/ministry-of-defence",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "keywords": [
+    "Malvinas",
+    "Falklands",
+    "Argentina"
+   ],
+   "position": [
+    -58.447,
+    -51.823
+   ],
+   "positionAccuracy": "exata",
+   "type": "aerea",
+   "subtypes": [
+    "base-cacas"
+   ],
+   "operator": "GBR",
+   "host": "GBR",
+   "status": "ativa",
+   "branch": "Forças Armadas Britânicas",
+   "command": "Forças Britânicas no Atlântico Sul",
+   "assets": [
+    {
+     "category": "esquadrao-aereo",
+     "unit": "1435º Voo",
+     "model": "Typhoon FGR4",
+     "quantity": 4,
+     "presence": "permanente"
+    },
+    {
+     "category": "aeronaves",
+     "unit": "Reabastecimento e transporte",
+     "model": "Voyager e A400M",
+     "quantityText": "1 a 2",
+     "presence": "permanente"
+    },
+    {
+     "category": "defesa-aerea",
+     "unit": "Defesa antiaérea",
+     "model": "Sky Sabre (CAMM)",
+     "quantityText": "1 bateria",
+     "presence": "permanente"
+    }
+   ]
+  },
+  {
+   "id": "uk-ilha-de-ascensao",
+   "name": "Ilha de Ascensão",
+   "description": "Pista britânica e americana no meio do Atlântico Sul.",
+   "relevance": "Escala obrigatória entre o Reino Unido e as Malvinas; estação de rastreamento espacial.",
+   "countries": [
+    "GBR",
+    "USA"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Ministério da Defesa do Reino Unido (gov.uk/mod)",
+     "url": "https://www.gov.uk/government/organisations/ministry-of-defence",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    -14.394,
+    -7.969
+   ],
+   "positionAccuracy": "exata",
+   "type": "aerea",
+   "subtypes": [
+    "transporte-estrategico"
+   ],
+   "operator": "GBR",
+   "coOperators": [
+    "USA"
+   ],
+   "host": "GBR",
+   "status": "ativa",
+   "branch": "Real Força Aérea",
+   "assets": [
+    {
+     "category": "outro",
+     "unit": "Pista Wideawake",
+     "model": "escala de transporte e reabastecimento",
+     "presence": "permanente"
+    },
+    {
+     "category": "radar-sensores",
+     "unit": "Estações de rastreamento e comunicações",
+     "model": "EUA e Reino Unido",
+     "presence": "permanente"
+    }
+   ]
+  },
+  {
+   "id": "fr-mont-de-marsan",
+   "name": "Mont-de-Marsan",
+   "description": "Base de caças Rafale e centro de testes da Força Aérea francesa.",
+   "relevance": "Desenvolve as táticas do Rafale.",
+   "countries": [
+    "FRA"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Ministério das Forças Armadas da França (defense.gouv.fr)",
+     "url": "https://www.defense.gouv.fr/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    -0.507,
+    43.912
+   ],
+   "positionAccuracy": "exata",
+   "type": "aerea",
+   "subtypes": [
+    "base-cacas"
+   ],
+   "operator": "FRA",
+   "host": "FRA",
+   "status": "ativa",
+   "branch": "Força Aérea e Espacial francesa",
+   "assets": [
+    {
+     "category": "esquadrao-aereo",
+     "unit": "Esquadrão de Caça 3/30 Lorraine",
+     "model": "Rafale B/C",
+     "quantityText": "cerca de 20",
+     "presence": "permanente"
+    },
+    {
+     "category": "aeronaves",
+     "unit": "Centro de Especialização Aérea Militar",
+     "model": "aeronaves de teste",
+     "presence": "permanente"
+    }
+   ]
+  },
+  {
+   "id": "fr-avord",
+   "name": "Avord",
+   "description": "Base dos aviões-radar E-3F franceses.",
+   "relevance": "Vigilância aérea para operações francesas e da OTAN.",
+   "countries": [
+    "FRA"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Ministério das Forças Armadas da França (defense.gouv.fr)",
+     "url": "https://www.defense.gouv.fr/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    2.633,
+    47.053
+   ],
+   "positionAccuracy": "exata",
+   "type": "aerea",
+   "subtypes": [
+    "base-isr"
+   ],
+   "operator": "FRA",
+   "host": "FRA",
+   "status": "ativa",
+   "branch": "Força Aérea e Espacial francesa",
+   "assets": [
+    {
+     "category": "aeronaves",
+     "unit": "36ª Esquadra de Comando e Controle",
+     "model": "E-3F Sentry",
+     "quantity": 4,
+     "presence": "permanente"
+    }
+   ]
+  },
+  {
+   "id": "de-noervenich",
+   "name": "Nörvenich",
+   "description": "Base de caças Eurofighter da Luftwaffe.",
+   "relevance": "Defesa aérea do oeste da Alemanha.",
+   "countries": [
+    "DEU"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "OTAN (nato.int)",
+     "url": "https://www.nato.int/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    6.658,
+    50.831
+   ],
+   "positionAccuracy": "exata",
+   "type": "aerea",
+   "subtypes": [
+    "base-cacas"
+   ],
+   "operator": "DEU",
+   "host": "DEU",
+   "status": "ativa",
+   "branch": "Força Aérea alemã",
+   "assets": [
+    {
+     "category": "esquadrao-aereo",
+     "unit": "Ala Tática 31 Boelcke",
+     "model": "Eurofighter Typhoon",
+     "quantityText": "cerca de 30",
+     "presence": "permanente"
+    }
+   ]
+  },
+  {
+   "id": "nato-geilenkirchen",
+   "name": "Geilenkirchen (AWACS da OTAN)",
+   "aliases": [
+    "NAEW&C Force"
+   ],
+   "description": "Base dos aviões-radar da própria OTAN.",
+   "relevance": "Os E-3A vigiam o espaço aéreo do flanco leste, da Polônia à Romênia.",
+   "countries": [
+    "DEU",
+    "NATO"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "OTAN (nato.int)",
+     "url": "https://www.nato.int/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    6.042,
+    50.961
+   ],
+   "positionAccuracy": "exata",
+   "type": "aerea",
+   "subtypes": [
+    "base-isr"
    ],
    "operator": "NATO",
-   "host": "ISL",
-   "forward": false,
+   "host": "DEU",
+   "forward": true,
    "status": "ativa",
-   "assets": []
+   "branch": "OTAN",
+   "command": "SHAPE / AIRCOM",
+   "assets": [
+    {
+     "category": "aeronaves",
+     "unit": "Força de Alerta Antecipado e Controle da OTAN",
+     "model": "E-3A Sentry",
+     "quantityText": "cerca de 14",
+     "presence": "permanente",
+     "notes": "Substituição pelo E-7 cancelada em 2025; solução em estudo.",
+     "confidence": "provável"
+    }
+   ]
   },
   {
-   "id": "us-al-udeid",
-   "name": "Al Udeid",
-   "description": "Maior base dos EUA no Oriente Médio; comando aéreo do CENTCOM.",
+   "id": "it-amendola",
+   "name": "Amendola",
+   "description": "Base dos F-35A italianos.",
+   "relevance": "Primeira base de F-35 da Europa continental.",
    "countries": [
-    "QAT",
-    "USA"
+    "ITA"
    ],
    "confidence": "provável",
    "sources": [
     {
-     "name": "Lista base curada de fontes abertas (Fase 1 do Radar)",
+     "name": "OTAN (nato.int)",
+     "url": "https://www.nato.int/",
      "checked": "2026-06"
     }
    ],
    "updated": "2026-12-18",
    "position": [
-    51.315,
-    25.117
+    15.718,
+    41.541
    ],
-   "positionAccuracy": "aproximada",
+   "positionAccuracy": "exata",
    "type": "aerea",
    "subtypes": [
     "base-cacas"
    ],
-   "operator": "USA",
-   "host": "QAT",
-   "forward": true,
+   "operator": "ITA",
+   "host": "ITA",
    "status": "ativa",
-   "assets": []
+   "branch": "Força Aérea italiana",
+   "assets": [
+    {
+     "category": "esquadrao-aereo",
+     "unit": "32ª Ala",
+     "model": "F-35A Lightning II",
+     "quantityText": "cerca de 20",
+     "presence": "permanente"
+    },
+    {
+     "category": "aeronaves",
+     "unit": "32ª Ala",
+     "model": "MQ-9 Reaper",
+     "quantityText": "alguns",
+     "presence": "permanente"
+    }
+   ]
   },
   {
-   "id": "us-al-dhafra",
-   "name": "Al Dhafra",
-   "description": "Aviões de vigilância, tanques e caças.",
+   "id": "no-orland",
+   "name": "Ørland",
+   "description": "Principal base de F-35A da Noruega.",
+   "relevance": "Recebe também bombardeiros americanos em rodízio e vigia o Mar da Noruega.",
    "countries": [
-    "ARE",
+    "NOR",
     "USA"
    ],
    "confidence": "provável",
    "sources": [
     {
-     "name": "Lista base curada de fontes abertas (Fase 1 do Radar)",
+     "name": "OTAN (nato.int)",
+     "url": "https://www.nato.int/",
      "checked": "2026-06"
     }
    ],
    "updated": "2026-12-18",
    "position": [
-    54.547,
-    24.248
+    9.604,
+    63.699
    ],
-   "positionAccuracy": "aproximada",
+   "positionAccuracy": "exata",
    "type": "aerea",
    "subtypes": [
     "base-cacas"
    ],
-   "operator": "USA",
-   "host": "ARE",
-   "forward": true,
+   "operator": "NOR",
+   "coOperators": [
+    "USA"
+   ],
+   "host": "NOR",
    "status": "ativa",
-   "assets": []
+   "branch": "Força Aérea Real Norueguesa",
+   "assets": [
+    {
+     "category": "esquadrao-aereo",
+     "unit": "132ª Ala Aérea",
+     "model": "F-35A Lightning II",
+     "quantityText": "cerca de 40",
+     "presence": "permanente"
+    },
+    {
+     "category": "aeronaves",
+     "unit": "Bombardeiros americanos",
+     "model": "B-1B",
+     "quantityText": "4",
+     "presence": "rotacional"
+    }
+   ]
   },
   {
-   "id": "us-prince-sultan",
-   "name": "Prince Sultan",
-   "description": "Presença aérea dos EUA reforçada desde 2019.",
+   "id": "fi-rovaniemi",
+   "name": "Rovaniemi",
+   "description": "Base de caças finlandesa no Círculo Polar Ártico.",
+   "relevance": "Fica a cerca de 400 km da Península de Kola; deve receber F-35A a partir de 2026.",
    "countries": [
-    "SAU",
-    "USA"
+    "FIN"
    ],
    "confidence": "provável",
    "sources": [
     {
-     "name": "Lista base curada de fontes abertas (Fase 1 do Radar)",
+     "name": "OTAN (nato.int)",
+     "url": "https://www.nato.int/",
      "checked": "2026-06"
     }
    ],
    "updated": "2026-12-18",
    "position": [
-    47.58,
-    24.062
+    25.83,
+    66.565
    ],
-   "positionAccuracy": "aproximada",
+   "positionAccuracy": "exata",
    "type": "aerea",
    "subtypes": [
     "base-cacas"
    ],
-   "operator": "USA",
-   "host": "SAU",
-   "forward": true,
+   "operator": "FIN",
+   "host": "FIN",
    "status": "ativa",
-   "assets": []
+   "branch": "Força Aérea finlandesa",
+   "assets": [
+    {
+     "category": "esquadrao-aereo",
+     "unit": "Ala Aérea da Lapônia",
+     "model": "F/A-18C/D Hornet",
+     "quantityText": "cerca de 20",
+     "presence": "permanente"
+    },
+    {
+     "category": "esquadrao-aereo",
+     "unit": "Transição para F-35A",
+     "model": "F-35A Lightning II",
+     "presence": "relatada",
+     "confidence": "provável"
+    }
+   ]
   },
   {
-   "id": "us-erbil",
-   "name": "Erbil",
-   "description": "Coalizão contra o Estado Islâmico; presença em redução.",
+   "id": "lt-siauliai",
+   "name": "Šiauliai (Lituânia)",
+   "description": "Base do Policiamento Aéreo do Báltico da OTAN.",
+   "relevance": "Caças aliados daqui interceptam aeronaves russas sobre o Mar Báltico.",
    "countries": [
-    "IRQ",
-    "USA"
+    "LTU",
+    "NATO"
    ],
    "confidence": "provável",
    "sources": [
     {
-     "name": "Lista base curada de fontes abertas (Fase 1 do Radar)",
+     "name": "OTAN (nato.int)",
+     "url": "https://www.nato.int/",
      "checked": "2026-06"
     }
    ],
    "updated": "2026-12-18",
    "position": [
-    43.963,
-    36.237
+    23.395,
+    55.894
    ],
-   "positionAccuracy": "aproximada",
+   "positionAccuracy": "exata",
    "type": "aerea",
    "subtypes": [
     "base-cacas"
    ],
-   "operator": "USA",
-   "host": "IRQ",
-   "forward": true,
+   "operator": "LTU",
+   "coOperators": [
+    "NATO"
+   ],
+   "host": "LTU",
    "status": "ativa",
-   "assets": []
+   "branch": "OTAN",
+   "assets": [
+    {
+     "category": "esquadrao-aereo",
+     "unit": "Policiamento Aéreo do Báltico",
+     "model": "caças aliados em rodízio de 4 meses",
+     "quantityText": "4 a 8",
+     "presence": "rotacional"
+    }
+   ]
   },
   {
-   "id": "us-kadena",
-   "name": "Kadena",
-   "description": "Maior base aérea dos EUA no Pacífico, perto de Taiwan.",
+   "id": "ee-amari",
+   "name": "Ämari (Estônia)",
+   "description": "Base aérea estoniana usada pelo Policiamento Aéreo do Báltico.",
+   "relevance": "Segundo ponto de alerta da OTAN no Báltico, perto de São Petersburgo.",
    "countries": [
-    "JPN",
-    "USA"
+    "EST",
+    "NATO"
    ],
    "confidence": "provável",
    "sources": [
     {
-     "name": "Lista base curada de fontes abertas (Fase 1 do Radar)",
+     "name": "OTAN (nato.int)",
+     "url": "https://www.nato.int/",
      "checked": "2026-06"
     }
    ],
    "updated": "2026-12-18",
    "position": [
-    127.768,
-    26.356
+    24.208,
+    59.26
    ],
-   "positionAccuracy": "aproximada",
+   "positionAccuracy": "exata",
    "type": "aerea",
    "subtypes": [
     "base-cacas"
    ],
-   "operator": "USA",
-   "host": "JPN",
-   "forward": true,
+   "operator": "EST",
+   "coOperators": [
+    "NATO"
+   ],
+   "host": "EST",
    "status": "ativa",
-   "assets": []
+   "branch": "OTAN",
+   "assets": [
+    {
+     "category": "esquadrao-aereo",
+     "unit": "Policiamento Aéreo do Báltico",
+     "model": "caças aliados em rodízio",
+     "quantityText": "4",
+     "presence": "rotacional"
+    }
+   ]
   },
   {
-   "id": "us-misawa",
-   "name": "Misawa",
-   "description": "Caças e inteligência de sinais no norte do Pacífico.",
+   "id": "tr-konya",
+   "name": "Konya",
+   "description": "3ª Base Principal de Jatos turca e base avançada dos AWACS da OTAN.",
+   "relevance": "Sede do exercício Anatolian Eagle e dos aviões-radar turcos.",
    "countries": [
-    "JPN",
-    "USA"
+    "TUR",
+    "NATO"
    ],
    "confidence": "provável",
    "sources": [
     {
-     "name": "Lista base curada de fontes abertas (Fase 1 do Radar)",
+     "name": "OTAN (nato.int)",
+     "url": "https://www.nato.int/",
+     "checked": "2026-06"
+    },
+    {
+     "name": "IISS The Military Balance 2026",
+     "url": "https://www.iiss.org/publications/the-military-balance/",
      "checked": "2026-06"
     }
    ],
    "updated": "2026-12-18",
    "position": [
-    141.368,
-    40.703
+    32.562,
+    37.979
    ],
-   "positionAccuracy": "aproximada",
+   "positionAccuracy": "exata",
    "type": "aerea",
    "subtypes": [
-    "base-cacas"
+    "base-cacas",
+    "base-isr"
    ],
-   "operator": "USA",
-   "host": "JPN",
-   "forward": true,
+   "operator": "TUR",
+   "coOperators": [
+    "NATO"
+   ],
+   "host": "TUR",
    "status": "ativa",
-   "assets": []
+   "branch": "Força Aérea turca",
+   "assets": [
+    {
+     "category": "aeronaves",
+     "unit": "131º Esquadrão",
+     "model": "E-7T Peace Eagle (AEW&C)",
+     "quantity": 4,
+     "presence": "permanente"
+    },
+    {
+     "category": "esquadrao-aereo",
+     "unit": "Caças",
+     "model": "F-16C/D",
+     "quantityText": "cerca de 20",
+     "presence": "permanente"
+    },
+    {
+     "category": "aeronaves",
+     "unit": "Base avançada dos AWACS da OTAN",
+     "model": "E-3A",
+     "presence": "rotacional"
+    }
+   ]
   },
   {
-   "id": "us-osan",
-   "name": "Osan",
-   "description": "Força Aérea dos EUA perto da zona desmilitarizada.",
+   "id": "tr-murted",
+   "name": "Mürted (Akıncı)",
+   "description": "Base perto de Ancara com F-16 e drones de ataque; sede de baterias S-400.",
+   "relevance": "Base dos drones Akıncı e local de armazenamento dos S-400 russos comprados pela Turquia.",
    "countries": [
-    "KOR",
-    "USA"
+    "TUR"
    ],
    "confidence": "provável",
    "sources": [
     {
-     "name": "Lista base curada de fontes abertas (Fase 1 do Radar)",
+     "name": "IISS The Military Balance 2026",
+     "url": "https://www.iiss.org/publications/the-military-balance/",
      "checked": "2026-06"
-    }
-   ],
-   "updated": "2026-12-18",
-   "position": [
-    127.03,
-    37.09
-   ],
-   "positionAccuracy": "aproximada",
-   "type": "aerea",
-   "subtypes": [
-    "base-cacas"
-   ],
-   "operator": "USA",
-   "host": "KOR",
-   "forward": true,
-   "status": "ativa",
-   "assets": []
-  },
-  {
-   "id": "us-andersen",
-   "name": "Andersen",
-   "description": "Bombardeiros no Pacífico ocidental.",
-   "countries": [
-    "GUM",
-    "USA"
-   ],
-   "confidence": "provável",
-   "sources": [
+    },
     {
-     "name": "Lista base curada de fontes abertas (Fase 1 do Radar)",
+     "name": "Imagens de satélite comerciais e relatos de imprensa (fontes abertas)",
      "checked": "2026-06"
     }
    ],
    "updated": "2026-12-18",
    "position": [
-    144.93,
-    13.584
+    32.565,
+    40.079
    ],
-   "positionAccuracy": "aproximada",
+   "positionAccuracy": "exata",
    "type": "aerea",
    "subtypes": [
-    "base-cacas"
+    "base-cacas",
+    "base-drones"
    ],
-   "operator": "USA",
-   "host": "GUM",
-   "forward": true,
+   "operator": "TUR",
+   "host": "TUR",
    "status": "ativa",
-   "assets": []
-  },
-  {
-   "id": "us-soto-cano",
-   "name": "Soto Cano",
-   "description": "Força-tarefa dos EUA na América Central.",
-   "countries": [
-    "HND",
-    "USA"
-   ],
-   "confidence": "provável",
-   "sources": [
+   "branch": "Força Aérea turca",
+   "assets": [
     {
-     "name": "Lista base curada de fontes abertas (Fase 1 do Radar)",
-     "checked": "2026-06"
+     "category": "esquadrao-aereo",
+     "unit": "4ª Base Principal de Jatos",
+     "model": "F-16C/D",
+     "quantityText": "cerca de 30",
+     "presence": "permanente"
+    },
+    {
+     "category": "aeronaves",
+     "unit": "Drones de ataque",
+     "model": "Bayraktar Akıncı e TB2",
+     "quantityText": "vários",
+     "presence": "permanente"
+    },
+    {
+     "category": "defesa-aerea",
+     "unit": "Sistema russo",
+     "model": "S-400 Triumf",
+     "quantityText": "2 baterias (estado operacional incerto)",
+     "presence": "permanente",
+     "confidence": "incerto"
     }
-   ],
-   "updated": "2026-12-18",
-   "position": [
-    -87.621,
-    14.382
-   ],
-   "positionAccuracy": "aproximada",
-   "type": "aerea",
-   "subtypes": [
-    "base-cacas"
-   ],
-   "operator": "USA",
-   "host": "HND",
-   "forward": true,
-   "status": "ativa",
-   "assets": []
+   ]
   },
   {
    "id": "ru-olenya",
-   "name": "Olenya",
-   "description": "Bombardeiros estratégicos no Ártico.",
+   "name": "Olenya (Olenegorsk)",
+   "description": "Base de bombardeiros na Península de Kola.",
+   "relevance": "Atingida pela operação ucraniana 'Teia de Aranha' (1º de junho de 2025), com drones lançados de caminhões, que destruiu bombardeiros estratégicos.",
    "countries": [
     "RUS"
    ],
    "confidence": "provável",
    "sources": [
     {
-     "name": "Lista base curada de fontes abertas (Fase 1 do Radar)",
+     "name": "Oryx e imprensa especializada (perdas e danos confirmados por imagem)",
+     "url": "https://www.oryxspioenkop.com/",
+     "checked": "2026-06"
+    },
+    {
+     "name": "Imagens de satélite comerciais e relatos de imprensa (fontes abertas)",
      "checked": "2026-06"
     }
    ],
    "updated": "2026-12-18",
    "position": [
-    33.46,
-    68.15
+    33.463,
+    68.152
    ],
-   "positionAccuracy": "aproximada",
+   "positionAccuracy": "exata",
    "type": "aerea",
    "subtypes": [
-    "base-cacas"
+    "base-bombardeiros"
    ],
+   "nuclearRole": true,
    "operator": "RUS",
    "host": "RUS",
-   "forward": false,
    "status": "ativa",
-   "assets": []
+   "branch": "Força Aeroespacial Russa",
+   "command": "Aviação de Longo Alcance",
+   "assets": [
+    {
+     "category": "aeronaves",
+     "unit": "Bombardeiros",
+     "model": "Tu-95MS e Tu-22M3 em rodízio",
+     "quantityText": "variável",
+     "presence": "rotacional"
+    },
+    {
+     "category": "outro",
+     "unit": "Perdas",
+     "model": "vários Tu-95 e Tu-22M3 destruídos ou danificados em junho de 2025",
+     "presence": "permanente",
+     "confidence": "provável"
+    }
+   ]
   },
   {
-   "id": "ru-engels-2",
-   "name": "Engels-2",
-   "description": "Bombardeiros estratégicos Tu-95 e Tu-160.",
+   "id": "ru-shaykovka",
+   "name": "Shaykovka",
+   "description": "Base de bombardeiros Tu-22M3 na região de Kaluga.",
+   "relevance": "Os Tu-22M3 daqui lançam mísseis Kh-22/Kh-32 contra a Ucrânia.",
    "countries": [
     "RUS"
    ],
    "confidence": "provável",
    "sources": [
     {
-     "name": "Lista base curada de fontes abertas (Fase 1 do Radar)",
+     "name": "IISS The Military Balance 2026",
+     "url": "https://www.iiss.org/publications/the-military-balance/",
+     "checked": "2026-06"
+    },
+    {
+     "name": "Imagens de satélite comerciais e relatos de imprensa (fontes abertas)",
      "checked": "2026-06"
     }
    ],
    "updated": "2026-12-18",
    "position": [
-    46.2,
-    51.48
+    34.04,
+    54.225
    ],
-   "positionAccuracy": "aproximada",
+   "positionAccuracy": "exata",
+   "type": "aerea",
+   "subtypes": [
+    "base-bombardeiros"
+   ],
+   "nuclearRole": true,
+   "operator": "RUS",
+   "host": "RUS",
+   "status": "ativa",
+   "branch": "Força Aeroespacial Russa",
+   "command": "Aviação de Longo Alcance",
+   "assets": [
+    {
+     "category": "aeronaves",
+     "unit": "52º Regimento de Bombardeiros Pesados",
+     "model": "Tu-22M3 Backfire",
+     "quantityText": "cerca de 20",
+     "presence": "permanente",
+     "confidence": "estimado"
+    }
+   ]
+  },
+  {
+   "id": "ru-belaya",
+   "name": "Belaya",
+   "description": "Base de bombardeiros na Sibéria, região de Irkutsk.",
+   "relevance": "Também atingida na operação 'Teia de Aranha' em 2025, a mais de 4.000 km da Ucrânia.",
+   "countries": [
+    "RUS"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Oryx e imprensa especializada (perdas e danos confirmados por imagem)",
+     "url": "https://www.oryxspioenkop.com/",
+     "checked": "2026-06"
+    },
+    {
+     "name": "Imagens de satélite comerciais e relatos de imprensa (fontes abertas)",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    103.575,
+    52.915
+   ],
+   "positionAccuracy": "exata",
+   "type": "aerea",
+   "subtypes": [
+    "base-bombardeiros"
+   ],
+   "nuclearRole": true,
+   "operator": "RUS",
+   "host": "RUS",
+   "status": "ativa",
+   "branch": "Força Aeroespacial Russa",
+   "command": "Aviação de Longo Alcance",
+   "assets": [
+    {
+     "category": "aeronaves",
+     "unit": "200º Regimento de Bombardeiros Pesados",
+     "model": "Tu-22M3 Backfire",
+     "quantityText": "cerca de 20",
+     "presence": "permanente",
+     "confidence": "estimado"
+    },
+    {
+     "category": "outro",
+     "unit": "Perdas",
+     "model": "aeronaves destruídas em junho de 2025",
+     "presence": "permanente",
+     "confidence": "provável"
+    }
+   ]
+  },
+  {
+   "id": "ru-savasleyka",
+   "name": "Savasleyka",
+   "description": "Base de MiG-31, incluindo os que levam o míssil hipersônico Kinzhal.",
+   "relevance": "Os MiG-31K daqui lançam mísseis Kinzhal contra a Ucrânia; disparos de alerta aéreo em toda a Ucrânia são associados às decolagens.",
+   "countries": [
+    "RUS"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "IISS The Military Balance 2026",
+     "url": "https://www.iiss.org/publications/the-military-balance/",
+     "checked": "2026-06"
+    },
+    {
+     "name": "Imagens de satélite comerciais e relatos de imprensa (fontes abertas)",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "keywords": [
+    "Kinzhal"
+   ],
+   "position": [
+    42.317,
+    55.45
+   ],
+   "positionAccuracy": "exata",
+   "type": "aerea",
+   "subtypes": [
+    "base-cacas"
+   ],
+   "nuclearRole": true,
+   "operator": "RUS",
+   "host": "RUS",
+   "status": "ativa",
+   "branch": "Força Aeroespacial Russa",
+   "assets": [
+    {
+     "category": "aeronaves",
+     "unit": "Caças-interceptadores",
+     "model": "MiG-31BM e MiG-31K/I (Kinzhal)",
+     "quantityText": "cerca de 20",
+     "presence": "permanente",
+     "confidence": "estimado"
+    },
+    {
+     "category": "outro",
+     "unit": "Centro de Treinamento de Aviação",
+     "model": "conversão de tripulações",
+     "presence": "permanente"
+    }
+   ]
+  },
+  {
+   "id": "ru-morozovsk",
+   "name": "Morozovsk",
+   "description": "Base de caças-bombardeiros Su-34 perto da Ucrânia.",
+   "relevance": "Origem de ataques com bombas planadoras guiadas (KAB) contra cidades ucranianas; alvo frequente de drones.",
+   "countries": [
+    "RUS"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Oryx e imprensa especializada (perdas e danos confirmados por imagem)",
+     "url": "https://www.oryxspioenkop.com/",
+     "checked": "2026-06"
+    },
+    {
+     "name": "Imagens de satélite comerciais e relatos de imprensa (fontes abertas)",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "keywords": [
+    "KAB",
+    "bombas planadoras"
+   ],
+   "position": [
+    41.797,
+    48.313
+   ],
+   "positionAccuracy": "exata",
    "type": "aerea",
    "subtypes": [
     "base-cacas"
    ],
    "operator": "RUS",
    "host": "RUS",
-   "forward": false,
    "status": "ativa",
-   "assets": []
+   "branch": "Força Aeroespacial Russa",
+   "command": "4º Exército Aéreo",
+   "assets": [
+    {
+     "category": "esquadrao-aereo",
+     "unit": "559º Regimento de Bombardeiros",
+     "model": "Su-34 Fullback",
+     "quantityText": "cerca de 24",
+     "presence": "permanente",
+     "confidence": "estimado"
+    }
+   ]
+  },
+  {
+   "id": "ru-millerovo",
+   "name": "Millerovo",
+   "description": "Base de caças russa a cerca de 30 km da fronteira ucraniana.",
+   "relevance": "Atacada logo no início da invasão de 2022.",
+   "countries": [
+    "RUS"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Oryx e imprensa especializada (perdas e danos confirmados por imagem)",
+     "url": "https://www.oryxspioenkop.com/",
+     "checked": "2026-06"
+    },
+    {
+     "name": "Imagens de satélite comerciais e relatos de imprensa (fontes abertas)",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    40.368,
+    48.952
+   ],
+   "positionAccuracy": "exata",
+   "type": "aerea",
+   "subtypes": [
+    "base-cacas"
+   ],
+   "operator": "RUS",
+   "host": "RUS",
+   "status": "ativa",
+   "branch": "Força Aeroespacial Russa",
+   "command": "4º Exército Aéreo",
+   "assets": [
+    {
+     "category": "esquadrao-aereo",
+     "unit": "31º Regimento de Caça",
+     "model": "Su-30SM",
+     "quantityText": "cerca de 20",
+     "presence": "permanente",
+     "confidence": "estimado"
+    }
+   ]
+  },
+  {
+   "id": "ru-saky",
+   "name": "Saky (Crimeia)",
+   "description": "Base da aviação naval russa na Crimeia ocupada.",
+   "relevance": "Alvo de vários ataques ucranianos desde 2022.",
+   "countries": [
+    "UKR",
+    "RUS"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Oryx e imprensa especializada (perdas e danos confirmados por imagem)",
+     "url": "https://www.oryxspioenkop.com/",
+     "checked": "2026-06"
+    },
+    {
+     "name": "Imagens de satélite comerciais e relatos de imprensa (fontes abertas)",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "keywords": [
+    "Crimeia"
+   ],
+   "position": [
+    33.595,
+    45.093
+   ],
+   "positionAccuracy": "exata",
+   "type": "aerea",
+   "subtypes": [
+    "base-cacas"
+   ],
+   "operator": "RUS",
+   "host": "UKR",
+   "forward": true,
+   "status": "destruída/danificada",
+   "branch": "Aviação Naval Russa",
+   "command": "Frota do Mar Negro",
+   "assets": [
+    {
+     "category": "esquadrao-aereo",
+     "unit": "43º Regimento de Aviação Naval",
+     "model": "Su-24M e Su-30SM",
+     "quantityText": "variável",
+     "presence": "permanente",
+     "confidence": "estimado"
+    }
+   ]
+  },
+  {
+   "id": "ru-belbek",
+   "name": "Belbek (Crimeia)",
+   "description": "Base de caças russa perto de Sebastopol.",
+   "relevance": "Defende o espaço aéreo da Crimeia; atingida por mísseis ATACMS e drones.",
+   "countries": [
+    "UKR",
+    "RUS"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Oryx e imprensa especializada (perdas e danos confirmados por imagem)",
+     "url": "https://www.oryxspioenkop.com/",
+     "checked": "2026-06"
+    },
+    {
+     "name": "Imagens de satélite comerciais e relatos de imprensa (fontes abertas)",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "keywords": [
+    "Crimeia"
+   ],
+   "position": [
+    33.576,
+    44.689
+   ],
+   "positionAccuracy": "exata",
+   "type": "aerea",
+   "subtypes": [
+    "base-cacas"
+   ],
+   "operator": "RUS",
+   "host": "UKR",
+   "forward": true,
+   "status": "destruída/danificada",
+   "branch": "Força Aeroespacial Russa",
+   "assets": [
+    {
+     "category": "esquadrao-aereo",
+     "unit": "38º Regimento de Caça",
+     "model": "Su-27SM e Su-30M2",
+     "quantityText": "variável",
+     "presence": "permanente",
+     "confidence": "estimado"
+    },
+    {
+     "category": "aeronaves",
+     "unit": "Interceptadores",
+     "model": "MiG-31BM",
+     "quantityText": "alguns",
+     "presence": "permanente",
+     "confidence": "estimado"
+    }
+   ]
+  },
+  {
+   "id": "ru-chkalovsk-kaliningrado",
+   "name": "Chkalovsk (Kaliningrado)",
+   "description": "Base da aviação naval da Frota do Báltico.",
+   "relevance": "Caças que se aproximam com frequência do espaço aéreo da OTAN sobre o Báltico.",
+   "countries": [
+    "RUS"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "IISS The Military Balance 2026",
+     "url": "https://www.iiss.org/publications/the-military-balance/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    20.4,
+    54.767
+   ],
+   "positionAccuracy": "exata",
+   "type": "aerea",
+   "subtypes": [
+    "base-cacas"
+   ],
+   "operator": "RUS",
+   "host": "RUS",
+   "status": "ativa",
+   "branch": "Aviação Naval Russa",
+   "command": "Frota do Báltico",
+   "assets": [
+    {
+     "category": "esquadrao-aereo",
+     "unit": "689º Regimento de Caça",
+     "model": "Su-27 e Su-30SM",
+     "quantityText": "cerca de 20",
+     "presence": "permanente",
+     "confidence": "estimado"
+    },
+    {
+     "category": "esquadrao-aereo",
+     "unit": "4º Regimento de Assalto Naval",
+     "model": "Su-24M",
+     "quantityText": "alguns",
+     "presence": "permanente",
+     "confidence": "estimado"
+    }
+   ]
+  },
+  {
+   "id": "ru-ivanovo",
+   "name": "Ivanovo-Severny",
+   "description": "Base dos aviões-radar A-50 russos.",
+   "relevance": "A Rússia perdeu pelo menos dois A-50 em 2024 e um foi danificado em solo na Belarus; restam poucos.",
+   "countries": [
+    "RUS"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Oryx e imprensa especializada (perdas e danos confirmados por imagem)",
+     "url": "https://www.oryxspioenkop.com/",
+     "checked": "2026-06"
+    },
+    {
+     "name": "Imagens de satélite comerciais e relatos de imprensa (fontes abertas)",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    40.94,
+    57.058
+   ],
+   "positionAccuracy": "exata",
+   "type": "aerea",
+   "subtypes": [
+    "base-isr"
+   ],
+   "operator": "RUS",
+   "host": "RUS",
+   "status": "ativa",
+   "branch": "Força Aeroespacial Russa",
+   "assets": [
+    {
+     "category": "aeronaves",
+     "unit": "144º Regimento de Alerta Antecipado",
+     "model": "A-50/A-50U Mainstay",
+     "quantityText": "cerca de 6 a 8",
+     "presence": "permanente",
+     "confidence": "estimado"
+    },
+    {
+     "category": "aeronaves",
+     "unit": "Transporte",
+     "model": "Il-76MD",
+     "quantityText": "vários",
+     "presence": "permanente"
+    }
+   ]
   },
   {
    "id": "ru-hmeimim",
-   "name": "Hmeimim",
-   "description": "Situação incerta desde a queda de Assad (dez/2024).",
-   "countries": [
-    "RUS",
-    "SYR"
+   "name": "Hmeimim (Síria)",
+   "aliases": [
+    "Khmeimim"
    ],
-   "confidence": "provável",
+   "description": "Base aérea russa na Síria desde 2015.",
+   "relevance": "Após a queda de Assad, a Rússia reduziu fortemente a presença; o futuro depende de acordo com o governo de Damasco.",
+   "countries": [
+    "SYR",
+    "RUS"
+   ],
+   "confidence": "incerto",
    "sources": [
     {
-     "name": "Lista base curada de fontes abertas (Fase 1 do Radar)",
+     "name": "Imagens de satélite comerciais e relatos de imprensa (fontes abertas)",
      "checked": "2026-06"
     }
    ],
    "updated": "2026-12-18",
    "position": [
-    35.95,
-    35.4
+    35.948,
+    35.401
    ],
-   "positionAccuracy": "aproximada",
+   "positionAccuracy": "exata",
    "type": "aerea",
    "subtypes": [
     "base-cacas"
@@ -595,12 +3019,23 @@
    "host": "SYR",
    "forward": true,
    "status": "incerta",
-   "assets": []
+   "branch": "Força Aeroespacial Russa",
+   "assets": [
+    {
+     "category": "aeronaves",
+     "unit": "Presença residual",
+     "model": "transporte e helicópteros",
+     "quantityText": "reduzida",
+     "presence": "relatada",
+     "confidence": "incerto"
+    }
+   ]
   },
   {
    "id": "ru-kant",
-   "name": "Kant",
-   "description": "Base aérea da OTSC.",
+   "name": "Kant (Quirguistão)",
+   "description": "Base aérea russa da Organização do Tratado de Segurança Coletiva (OTSC).",
+   "relevance": "Presença militar russa na Ásia Central.",
    "countries": [
     "KGZ",
     "RUS"
@@ -608,16 +3043,17 @@
    "confidence": "provável",
    "sources": [
     {
-     "name": "Lista base curada de fontes abertas (Fase 1 do Radar)",
+     "name": "IISS The Military Balance 2026",
+     "url": "https://www.iiss.org/publications/the-military-balance/",
      "checked": "2026-06"
     }
    ],
    "updated": "2026-12-18",
    "position": [
-    74.85,
-    42.85
+    74.846,
+    42.853
    ],
-   "positionAccuracy": "aproximada",
+   "positionAccuracy": "exata",
    "type": "aerea",
    "subtypes": [
     "base-cacas"
@@ -626,29 +3062,45 @@
    "host": "KGZ",
    "forward": true,
    "status": "ativa",
-   "assets": []
+   "branch": "Força Aeroespacial Russa",
+   "assets": [
+    {
+     "category": "esquadrao-aereo",
+     "unit": "999ª Base Aérea",
+     "model": "Su-25, Su-27 e helicópteros",
+     "quantityText": "cerca de 15",
+     "presence": "permanente",
+     "confidence": "estimado"
+    }
+   ]
   },
   {
    "id": "ru-al-jufra",
-   "name": "Al Jufra",
-   "description": "Presença russa relatada (antigo Grupo Wagner / Africa Corps).",
+   "name": "Al Jufra (Líbia)",
+   "description": "Base aérea líbia usada por forças russas (Africa Corps, antigo Grupo Wagner).",
+   "relevance": "Após a saída da Síria, a Rússia ampliou a presença na Líbia para manter acesso ao Mediterrâneo e ao Sahel.",
    "countries": [
     "LBY",
     "RUS"
    ],
-   "confidence": "provável",
+   "confidence": "incerto",
    "sources": [
     {
-     "name": "Lista base curada de fontes abertas (Fase 1 do Radar)",
+     "name": "Imagens de satélite comerciais e relatos de imprensa (fontes abertas)",
      "checked": "2026-06"
     }
    ],
    "updated": "2026-12-18",
+   "keywords": [
+    "Wagner",
+    "Africa Corps",
+    "Haftar"
+   ],
    "position": [
-    16.0,
+    16.01,
     29.198
    ],
-   "positionAccuracy": "aproximada",
+   "positionAccuracy": "exata",
    "type": "aerea",
    "subtypes": [
     "base-cacas"
@@ -656,117 +3108,329 @@
    "operator": "RUS",
    "host": "LBY",
    "forward": true,
-   "status": "ativa",
-   "assets": []
+   "status": "em expansão",
+   "branch": "Ministério da Defesa da Rússia (Africa Corps)",
+   "assets": [
+    {
+     "category": "aeronaves",
+     "unit": "Caças e transporte",
+     "model": "MiG-29, Su-24 e Il-76 relatados",
+     "quantityText": "variável",
+     "presence": "relatada",
+     "confidence": "incerto"
+    },
+    {
+     "category": "unidade-terrestre",
+     "unit": "Africa Corps",
+     "model": "mercenários e militares russos",
+     "presence": "relatada",
+     "confidence": "incerto"
+    }
+   ]
   },
   {
    "id": "cn-recife-fiery-cross",
-   "name": "Recife Fiery Cross",
-   "description": "Pista e radares em ilha artificial disputada.",
+   "name": "Recife Fiery Cross (Spratly)",
+   "aliases": [
+    "Yongshu"
+   ],
+   "description": "Ilha artificial chinesa com pista de 3 km nas Spratly.",
+   "relevance": "Uma das 'três grandes' bases militarizadas que dão à China controle aéreo sobre o Mar do Sul da China; território reivindicado também por Filipinas, Vietnã e Taiwan.",
    "countries": [
-    "CHN"
+    "CHN",
+    "PHL",
+    "VNM",
+    "TWN"
    ],
    "confidence": "provável",
    "sources": [
     {
-     "name": "Lista base curada de fontes abertas (Fase 1 do Radar)",
+     "name": "CSIS Asia Maritime Transparency Initiative",
+     "url": "https://amti.csis.org/",
+     "checked": "2026-06"
+    },
+    {
+     "name": "Imagens de satélite comerciais e relatos de imprensa (fontes abertas)",
      "checked": "2026-06"
     }
    ],
    "updated": "2026-12-18",
+   "keywords": [
+    "Spratly",
+    "Mar do Sul da China"
+   ],
    "position": [
     112.89,
-    9.55
+    9.549
    ],
-   "positionAccuracy": "aproximada",
+   "positionAccuracy": "exata",
    "type": "aerea",
    "subtypes": [
     "base-cacas"
    ],
    "operator": "CHN",
+   "coOperators": [
+    "PHL",
+    "VNM",
+    "TWN"
+   ],
    "host": "CHN",
-   "forward": false,
    "status": "ativa",
-   "assets": []
+   "branch": "Exército de Libertação Popular",
+   "command": "Comando do Teatro Sul",
+   "assets": [
+    {
+     "category": "outro",
+     "unit": "Pista de 3.000 m e hangares",
+     "model": "capacidade para 24 caças e aeronaves maiores",
+     "presence": "permanente"
+    },
+    {
+     "category": "defesa-aerea",
+     "unit": "Mísseis terra-ar",
+     "model": "HQ-9B",
+     "quantityText": "relatados",
+     "presence": "relatada",
+     "confidence": "provável"
+    },
+    {
+     "category": "misseis",
+     "unit": "Mísseis antinavio",
+     "model": "YJ-12B",
+     "quantityText": "relatados",
+     "presence": "relatada",
+     "confidence": "provável"
+    },
+    {
+     "category": "radar-sensores",
+     "unit": "Radares e sistemas de interferência",
+     "model": "radares de vigilância",
+     "presence": "permanente"
+    }
+   ]
   },
   {
    "id": "cn-recife-subi",
-   "name": "Recife Subi",
-   "description": "Ilha artificial militarizada.",
+   "name": "Recife Subi (Spratly)",
+   "aliases": [
+    "Zhubi"
+   ],
+   "description": "Ilha artificial chinesa com pista de 3 km, perto da ilha filipina de Thitu (Pag-asa).",
+   "relevance": "Ponto de pressão constante sobre as Filipinas.",
    "countries": [
-    "CHN"
+    "CHN",
+    "PHL",
+    "VNM",
+    "TWN"
    ],
    "confidence": "provável",
    "sources": [
     {
-     "name": "Lista base curada de fontes abertas (Fase 1 do Radar)",
+     "name": "CSIS Asia Maritime Transparency Initiative",
+     "url": "https://amti.csis.org/",
      "checked": "2026-06"
     }
    ],
    "updated": "2026-12-18",
-   "position": [
-    114.08,
-    10.92
+   "keywords": [
+    "Spratly"
    ],
-   "positionAccuracy": "aproximada",
+   "position": [
+    114.083,
+    10.923
+   ],
+   "positionAccuracy": "exata",
    "type": "aerea",
    "subtypes": [
     "base-cacas"
    ],
    "operator": "CHN",
+   "coOperators": [
+    "PHL",
+    "VNM",
+    "TWN"
+   ],
    "host": "CHN",
-   "forward": false,
    "status": "ativa",
-   "assets": []
+   "branch": "Exército de Libertação Popular",
+   "command": "Comando do Teatro Sul",
+   "assets": [
+    {
+     "category": "outro",
+     "unit": "Pista de 3.000 m e hangares",
+     "model": "capacidade para 24 caças",
+     "presence": "permanente"
+    },
+    {
+     "category": "defesa-aerea",
+     "unit": "Mísseis terra-ar",
+     "model": "HQ-9B",
+     "quantityText": "relatados",
+     "presence": "relatada",
+     "confidence": "provável"
+    },
+    {
+     "category": "radar-sensores",
+     "unit": "Radares",
+     "model": "radares de vigilância",
+     "presence": "permanente"
+    }
+   ]
   },
   {
    "id": "cn-recife-mischief",
-   "name": "Recife Mischief",
-   "description": "Reivindicado pelas Filipinas; decisão de Haia (2016).",
+   "name": "Recife Mischief (Spratly)",
+   "aliases": [
+    "Meiji"
+   ],
+   "description": "Ilha artificial chinesa dentro da zona econômica exclusiva das Filipinas.",
+   "relevance": "A Corte de Haia decidiu em 2016 que o recife pertence à plataforma filipina; a China não reconhece.",
    "countries": [
-    "CHN"
+    "CHN",
+    "PHL"
    ],
    "confidence": "provável",
    "sources": [
     {
-     "name": "Lista base curada de fontes abertas (Fase 1 do Radar)",
+     "name": "CSIS Asia Maritime Transparency Initiative",
+     "url": "https://amti.csis.org/",
      "checked": "2026-06"
     }
    ],
    "updated": "2026-12-18",
-   "position": [
-    115.53,
-    9.9
+   "keywords": [
+    "Spratly"
    ],
-   "positionAccuracy": "aproximada",
+   "position": [
+    115.535,
+    9.903
+   ],
+   "positionAccuracy": "exata",
    "type": "aerea",
    "subtypes": [
     "base-cacas"
    ],
    "operator": "CHN",
+   "coOperators": [
+    "PHL"
+   ],
    "host": "CHN",
-   "forward": false,
    "status": "ativa",
-   "assets": []
+   "branch": "Exército de Libertação Popular",
+   "command": "Comando do Teatro Sul",
+   "assets": [
+    {
+     "category": "outro",
+     "unit": "Pista de 2.600 m e hangares",
+     "model": "capacidade para 24 caças",
+     "presence": "permanente"
+    },
+    {
+     "category": "defesa-aerea",
+     "unit": "Mísseis terra-ar",
+     "model": "HQ-9B",
+     "quantityText": "relatados",
+     "presence": "relatada",
+     "confidence": "provável"
+    },
+    {
+     "category": "misseis",
+     "unit": "Mísseis antinavio",
+     "model": "YJ-12B",
+     "quantityText": "relatados",
+     "presence": "relatada",
+     "confidence": "provável"
+    }
+   ]
   },
   {
    "id": "cn-ilha-woody",
-   "name": "Ilha Woody",
-   "description": "Mísseis antiaéreos e pista nas Paracel.",
+   "name": "Ilha Woody (Paracel)",
+   "aliases": [
+    "Yongxing"
+   ],
+   "description": "Maior ilha das Paracel, sede administrativa chinesa do Mar do Sul da China.",
+   "relevance": "Recebe caças J-11 e mísseis HQ-9 periodicamente; reivindicada pelo Vietnã.",
+   "countries": [
+    "CHN",
+    "VNM",
+    "TWN"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "CSIS Asia Maritime Transparency Initiative",
+     "url": "https://amti.csis.org/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "keywords": [
+    "Paracel"
+   ],
+   "position": [
+    112.334,
+    16.834
+   ],
+   "positionAccuracy": "exata",
+   "type": "aerea",
+   "subtypes": [
+    "base-cacas"
+   ],
+   "operator": "CHN",
+   "coOperators": [
+    "VNM",
+    "TWN"
+   ],
+   "host": "CHN",
+   "status": "ativa",
+   "branch": "Exército de Libertação Popular",
+   "command": "Comando do Teatro Sul",
+   "assets": [
+    {
+     "category": "esquadrao-aereo",
+     "unit": "Caças em rodízio",
+     "model": "J-11B e JH-7",
+     "quantityText": "variável",
+     "presence": "rotacional"
+    },
+    {
+     "category": "defesa-aerea",
+     "unit": "Mísseis terra-ar",
+     "model": "HQ-9",
+     "quantityText": "1 bateria",
+     "presence": "rotacional",
+     "confidence": "provável"
+    }
+   ]
+  },
+  {
+   "id": "cn-longtian",
+   "name": "Longtian (Fujian)",
+   "description": "Base aérea chinesa reativada de frente para Taiwan, a cerca de 200 km da ilha.",
+   "relevance": "Uma das bases mais próximas de Taiwan; abriga caças em rodízio durante exercícios de cerco.",
    "countries": [
     "CHN"
    ],
    "confidence": "provável",
    "sources": [
     {
-     "name": "Lista base curada de fontes abertas (Fase 1 do Radar)",
+     "name": "Imagens de satélite comerciais e relatos de imprensa (fontes abertas)",
+     "checked": "2026-06"
+    },
+    {
+     "name": "CSIS ChinaPower",
+     "url": "https://chinapower.csis.org/",
      "checked": "2026-06"
     }
    ],
    "updated": "2026-12-18",
+   "keywords": [
+    "Taiwan"
+   ],
    "position": [
-    112.34,
-    16.83
+    119.43,
+    25.64
    ],
    "positionAccuracy": "aproximada",
    "type": "aerea",
@@ -775,223 +3439,2344 @@
    ],
    "operator": "CHN",
    "host": "CHN",
-   "forward": false,
    "status": "ativa",
-   "assets": []
+   "branch": "Força Aérea do Exército de Libertação Popular",
+   "command": "Comando do Teatro Leste",
+   "assets": [
+    {
+     "category": "esquadrao-aereo",
+     "unit": "Caças em rodízio",
+     "model": "J-16 e J-10C",
+     "quantityText": "variável",
+     "presence": "rotacional",
+     "confidence": "provável"
+    },
+    {
+     "category": "defesa-aerea",
+     "unit": "Defesa antiaérea",
+     "model": "HQ-9",
+     "quantityText": "relatada",
+     "presence": "relatada",
+     "confidence": "provável"
+    }
+   ]
   },
   {
-   "id": "uk-akrotiri",
-   "name": "Akrotiri",
-   "description": "Operações britânicas no Oriente Médio.",
+   "id": "cn-wuhu",
+   "name": "Wuhu",
+   "description": "Base de caças furtivos J-20 no leste da China.",
+   "relevance": "Unidade de J-20 que cobre o Estreito de Taiwan.",
    "countries": [
-    "CYP",
-    "GBR"
+    "CHN"
    ],
    "confidence": "provável",
    "sources": [
     {
-     "name": "Lista base curada de fontes abertas (Fase 1 do Radar)",
+     "name": "CSIS ChinaPower",
+     "url": "https://chinapower.csis.org/",
+     "checked": "2026-06"
+    },
+    {
+     "name": "Imagens de satélite comerciais e relatos de imprensa (fontes abertas)",
      "checked": "2026-06"
     }
    ],
    "updated": "2026-12-18",
    "position": [
-    32.988,
-    34.59
+    118.408,
+    31.391
    ],
-   "positionAccuracy": "aproximada",
+   "positionAccuracy": "exata",
    "type": "aerea",
    "subtypes": [
     "base-cacas"
    ],
-   "operator": "GBR",
-   "host": "CYP",
-   "forward": true,
+   "operator": "CHN",
+   "host": "CHN",
    "status": "ativa",
-   "assets": []
+   "branch": "Força Aérea do Exército de Libertação Popular",
+   "command": "Comando do Teatro Leste",
+   "assets": [
+    {
+     "category": "esquadrao-aereo",
+     "unit": "9ª Brigada Aérea",
+     "model": "J-20 Mighty Dragon",
+     "quantityText": "cerca de 24",
+     "presence": "permanente",
+     "confidence": "estimado"
+    }
+   ]
   },
   {
-   "id": "uk-mount-pleasant",
-   "name": "Mount Pleasant",
-   "description": "Território disputado com a Argentina.",
+   "id": "cn-neixiang",
+   "name": "Neixiang",
+   "description": "Base de bombardeiros H-6N, a versão chinesa com papel nuclear.",
+   "relevance": "O H-6N pode ser reabastecido em voo e levar míssil balístico lançado do ar, completando a tríade nuclear chinesa.",
    "countries": [
-    "FLK",
-    "GBR"
+    "CHN"
    ],
    "confidence": "provável",
    "sources": [
     {
-     "name": "Lista base curada de fontes abertas (Fase 1 do Radar)",
+     "name": "FAS Nuclear Notebook / Status of World Nuclear Forces",
+     "url": "https://fas.org/initiative/status-world-nuclear-forces/",
+     "checked": "2026-06"
+    },
+    {
+     "name": "CSIS ChinaPower",
+     "url": "https://chinapower.csis.org/",
      "checked": "2026-06"
     }
    ],
    "updated": "2026-12-18",
    "position": [
-    -58.447,
-    -51.823
+    111.8,
+    33.05
    ],
    "positionAccuracy": "aproximada",
    "type": "aerea",
    "subtypes": [
-    "base-cacas"
+    "base-bombardeiros"
    ],
-   "operator": "GBR",
-   "host": "FLK",
-   "forward": true,
+   "nuclearRole": true,
+   "operator": "CHN",
+   "host": "CHN",
    "status": "ativa",
-   "assets": []
+   "branch": "Força Aérea do Exército de Libertação Popular",
+   "command": "Comando do Teatro Central",
+   "assets": [
+    {
+     "category": "aeronaves",
+     "unit": "106ª Brigada de Bombardeiros",
+     "model": "H-6N",
+     "quantityText": "cerca de 18",
+     "presence": "permanente",
+     "confidence": "estimado"
+    }
+   ]
   },
   {
-   "id": "uk-ilha-de-ascensao",
-   "name": "Ilha de Ascensão",
-   "description": "Ponto de apoio no meio do Atlântico Sul.",
+   "id": "cn-hotan",
+   "name": "Hotan (Xinjiang)",
+   "description": "Base aérea chinesa perto da fronteira com a Índia (Ladakh/Aksai Chin).",
+   "relevance": "Recebe caças J-20, aviões-radar e drones durante tensões na fronteira com a Índia.",
    "countries": [
-    "GBR",
-    "SHN"
+    "CHN"
    ],
    "confidence": "provável",
    "sources": [
     {
-     "name": "Lista base curada de fontes abertas (Fase 1 do Radar)",
+     "name": "Imagens de satélite comerciais e relatos de imprensa (fontes abertas)",
      "checked": "2026-06"
     }
    ],
    "updated": "2026-12-18",
-   "position": [
-    -14.39,
-    -7.97
+   "keywords": [
+    "Ladakh",
+    "Aksai Chin"
    ],
-   "positionAccuracy": "aproximada",
+   "position": [
+    79.865,
+    37.038
+   ],
+   "positionAccuracy": "exata",
    "type": "aerea",
    "subtypes": [
     "base-cacas"
    ],
-   "operator": "GBR",
-   "host": "SHN",
-   "forward": true,
+   "operator": "CHN",
+   "host": "CHN",
    "status": "ativa",
-   "assets": []
+   "branch": "Força Aérea do Exército de Libertação Popular",
+   "command": "Comando do Teatro Oeste",
+   "assets": [
+    {
+     "category": "esquadrao-aereo",
+     "unit": "Caças em rodízio",
+     "model": "J-20, J-16 e J-11",
+     "quantityText": "variável",
+     "presence": "rotacional"
+    },
+    {
+     "category": "aeronaves",
+     "unit": "Drones",
+     "model": "Wing Loong e GJ-2",
+     "quantityText": "relatados",
+     "presence": "relatada"
+    }
+   ]
   },
   {
-   "id": "in-agalega",
-   "name": "Agaléga",
-   "description": "Pista e cais construídos pela Índia no Oceano Índico.",
+   "id": "cn-lhasa-gonggar",
+   "name": "Lhasa-Gonggar (Tibete)",
+   "description": "Aeroporto de uso duplo no Tibete, ampliado para operações militares.",
+   "relevance": "Permite à China projetar poder aéreo sobre a fronteira oriental da Índia (Arunachal Pradesh).",
    "countries": [
-    "IND",
-    "MUS"
+    "CHN"
    ],
    "confidence": "provável",
    "sources": [
     {
-     "name": "Lista base curada de fontes abertas (Fase 1 do Radar)",
+     "name": "Imagens de satélite comerciais e relatos de imprensa (fontes abertas)",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "keywords": [
+    "Arunachal"
+   ],
+   "position": [
+    90.912,
+    29.298
+   ],
+   "positionAccuracy": "exata",
+   "type": "aerea",
+   "subtypes": [
+    "base-cacas"
+   ],
+   "operator": "CHN",
+   "host": "CHN",
+   "status": "ativa",
+   "branch": "Força Aérea do Exército de Libertação Popular",
+   "command": "Comando do Teatro Oeste",
+   "assets": [
+    {
+     "category": "esquadrao-aereo",
+     "unit": "Caças em rodízio",
+     "model": "J-11 e J-16",
+     "quantityText": "variável",
+     "presence": "rotacional"
+    },
+    {
+     "category": "outro",
+     "unit": "Abrigos reforçados e nova pista",
+     "model": "obras de ampliação",
+     "presence": "permanente"
+    }
+   ]
+  },
+  {
+   "id": "in-ambala",
+   "name": "Ambala",
+   "description": "Base dos primeiros caças Rafale indianos, perto da fronteira com o Paquistão.",
+   "relevance": "Participou dos ataques da Operação Sindoor contra o Paquistão em maio de 2025; os Jaguar daqui têm papel nuclear.",
+   "countries": [
+    "IND"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Ministério da Defesa da Índia (mod.gov.in) e imprensa indiana",
+     "url": "https://www.mod.gov.in/",
+     "checked": "2026-06"
+    },
+    {
+     "name": "FAS Nuclear Notebook / Status of World Nuclear Forces",
+     "url": "https://fas.org/initiative/status-world-nuclear-forces/",
      "checked": "2026-06"
     }
    ],
    "updated": "2026-12-18",
    "position": [
-    56.65,
-    -10.43
+    76.787,
+    30.369
    ],
-   "positionAccuracy": "aproximada",
+   "positionAccuracy": "exata",
+   "type": "aerea",
+   "subtypes": [
+    "base-cacas"
+   ],
+   "nuclearRole": true,
+   "operator": "IND",
+   "host": "IND",
+   "status": "ativa",
+   "branch": "Força Aérea Indiana",
+   "command": "Comando Aéreo Ocidental",
+   "assets": [
+    {
+     "category": "esquadrao-aereo",
+     "unit": "17º Esquadrão 'Golden Arrows'",
+     "model": "Rafale",
+     "quantityText": "18",
+     "presence": "permanente"
+    },
+    {
+     "category": "esquadrao-aereo",
+     "unit": "Esquadrões de ataque",
+     "model": "Jaguar IS",
+     "quantityText": "cerca de 18",
+     "presence": "permanente",
+     "confidence": "provável"
+    }
+   ]
+  },
+  {
+   "id": "in-hasimara",
+   "name": "Hasimara",
+   "description": "Segunda base de Rafale da Índia, perto do Butão e da China.",
+   "relevance": "Cobre a fronteira oriental com a China e o 'corredor de Siliguri'.",
+   "countries": [
+    "IND"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Ministério da Defesa da Índia (mod.gov.in) e imprensa indiana",
+     "url": "https://www.mod.gov.in/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "keywords": [
+    "Siliguri",
+    "Doklam"
+   ],
+   "position": [
+    89.36,
+    26.682
+   ],
+   "positionAccuracy": "exata",
    "type": "aerea",
    "subtypes": [
     "base-cacas"
    ],
    "operator": "IND",
+   "host": "IND",
+   "status": "ativa",
+   "branch": "Força Aérea Indiana",
+   "command": "Comando Aéreo Oriental",
+   "assets": [
+    {
+     "category": "esquadrao-aereo",
+     "unit": "101º Esquadrão 'Falcons'",
+     "model": "Rafale",
+     "quantityText": "18",
+     "presence": "permanente"
+    }
+   ]
+  },
+  {
+   "id": "in-adampur",
+   "name": "Adampur",
+   "description": "Base de MiG-29 no Punjab, com defesa S-400.",
+   "relevance": "O Paquistão afirmou tê-la atingido em maio de 2025; o primeiro-ministro indiano visitou a base logo depois para negar danos.",
+   "countries": [
+    "IND"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Ministério da Defesa da Índia (mod.gov.in) e imprensa indiana",
+     "url": "https://www.mod.gov.in/",
+     "checked": "2026-06"
+    },
+    {
+     "name": "Imagens de satélite comerciais e relatos de imprensa (fontes abertas)",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "keywords": [
+    "Operação Sindoor"
+   ],
+   "position": [
+    75.758,
+    31.433
+   ],
+   "positionAccuracy": "exata",
+   "type": "aerea",
+   "subtypes": [
+    "base-cacas"
+   ],
+   "operator": "IND",
+   "host": "IND",
+   "status": "ativa",
+   "branch": "Força Aérea Indiana",
+   "command": "Comando Aéreo Ocidental",
+   "assets": [
+    {
+     "category": "esquadrao-aereo",
+     "unit": "Caças",
+     "model": "MiG-29UPG",
+     "quantityText": "cerca de 18",
+     "presence": "permanente"
+    },
+    {
+     "category": "defesa-aerea",
+     "unit": "Defesa antiaérea",
+     "model": "S-400 Sudarshan Chakra",
+     "quantityText": "1 esquadrão",
+     "presence": "relatada",
+     "confidence": "provável"
+    }
+   ]
+  },
+  {
+   "id": "in-gwalior",
+   "name": "Gwalior (Maharajpur)",
+   "description": "Base dos Mirage 2000 indianos, com papel nuclear.",
+   "relevance": "Os Mirage 2000 são vetores de bombas nucleares indianas segundo a FAS.",
+   "countries": [
+    "IND"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "FAS Nuclear Notebook / Status of World Nuclear Forces",
+     "url": "https://fas.org/initiative/status-world-nuclear-forces/",
+     "checked": "2026-06"
+    },
+    {
+     "name": "Ministério da Defesa da Índia (mod.gov.in) e imprensa indiana",
+     "url": "https://www.mod.gov.in/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    78.227,
+    26.293
+   ],
+   "positionAccuracy": "exata",
+   "type": "aerea",
+   "subtypes": [
+    "base-cacas"
+   ],
+   "nuclearRole": true,
+   "operator": "IND",
+   "host": "IND",
+   "status": "ativa",
+   "branch": "Força Aérea Indiana",
+   "command": "Comando Aéreo Central",
+   "assets": [
+    {
+     "category": "esquadrao-aereo",
+     "unit": "40ª Ala",
+     "model": "Mirage 2000H/I",
+     "quantityText": "cerca de 40",
+     "presence": "permanente"
+    },
+    {
+     "category": "ogivas",
+     "unit": "Bombas nucleares",
+     "model": "bomba de gravidade",
+     "quantityText": "estimativa não divulgada",
+     "presence": "relatada",
+     "confidence": "estimado"
+    }
+   ]
+  },
+  {
+   "id": "in-leh",
+   "name": "Leh (Ladakh)",
+   "description": "Base aérea a 3.250 m de altitude no Ladakh.",
+   "relevance": "Linha de frente com a China depois do choque no vale de Galwan (2020).",
+   "countries": [
+    "IND"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Ministério da Defesa da Índia (mod.gov.in) e imprensa indiana",
+     "url": "https://www.mod.gov.in/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "keywords": [
+    "Galwan",
+    "Ladakh"
+   ],
+   "position": [
+    77.546,
+    34.136
+   ],
+   "positionAccuracy": "exata",
+   "type": "aerea",
+   "subtypes": [
+    "base-cacas"
+   ],
+   "operator": "IND",
+   "host": "IND",
+   "status": "ativa",
+   "branch": "Força Aérea Indiana",
+   "command": "Comando Aéreo Ocidental",
+   "assets": [
+    {
+     "category": "esquadrao-aereo",
+     "unit": "Caças em rodízio",
+     "model": "Su-30MKI e MiG-29",
+     "quantityText": "variável",
+     "presence": "rotacional"
+    },
+    {
+     "category": "aeronaves",
+     "unit": "Helicópteros",
+     "model": "Apache, Chinook e Prachand",
+     "quantityText": "vários",
+     "presence": "rotacional"
+    }
+   ]
+  },
+  {
+   "id": "in-tezpur",
+   "name": "Tezpur",
+   "description": "Base de Su-30MKI em Assam, voltada para a China.",
+   "relevance": "Cobre Arunachal Pradesh, região que a China chama de 'Tibete do Sul'.",
+   "countries": [
+    "IND"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Ministério da Defesa da Índia (mod.gov.in) e imprensa indiana",
+     "url": "https://www.mod.gov.in/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    92.785,
+    26.709
+   ],
+   "positionAccuracy": "exata",
+   "type": "aerea",
+   "subtypes": [
+    "base-cacas"
+   ],
+   "operator": "IND",
+   "host": "IND",
+   "status": "ativa",
+   "branch": "Força Aérea Indiana",
+   "command": "Comando Aéreo Oriental",
+   "assets": [
+    {
+     "category": "esquadrao-aereo",
+     "unit": "2º e 106º Esquadrões",
+     "model": "Su-30MKI",
+     "quantityText": "cerca de 36",
+     "presence": "permanente"
+    }
+   ]
+  },
+  {
+   "id": "in-agalega",
+   "name": "Agaléga (Maurício)",
+   "description": "Pista e cais construídos pela Índia em uma ilha de Maurício.",
+   "relevance": "Permite patrulha marítima indiana no sudoeste do Oceano Índico.",
+   "countries": [
+    "MUS",
+    "IND"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Imagens de satélite comerciais e relatos de imprensa (fontes abertas)",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    56.61,
+    -10.44
+   ],
+   "positionAccuracy": "exata",
+   "type": "aerea",
+   "subtypes": [
+    "base-isr"
+   ],
+   "operator": "IND",
    "host": "MUS",
    "forward": true,
    "status": "ativa",
-   "assets": []
+   "branch": "Índia / Guarda Costeira de Maurício",
+   "assets": [
+    {
+     "category": "outro",
+     "unit": "Pista de 3.000 m e cais",
+     "model": "infraestrutura construída pela Índia",
+     "presence": "permanente"
+    },
+    {
+     "category": "aeronaves",
+     "unit": "Patrulha marítima",
+     "model": "P-8I e Dornier",
+     "presence": "relatada",
+     "confidence": "provável"
+    }
+   ]
+  },
+  {
+   "id": "pk-sargodha",
+   "name": "Sargodha (Mushaf)",
+   "description": "Principal base de caças do Paquistão e sede do comando aéreo central.",
+   "relevance": "Abriga F-16 e, segundo relatos, depósitos ligados ao arsenal nuclear; a Índia afirmou ter atingido a base em maio de 2025.",
+   "countries": [
+    "PAK"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "FAS Nuclear Notebook / Status of World Nuclear Forces",
+     "url": "https://fas.org/initiative/status-world-nuclear-forces/",
+     "checked": "2026-06"
+    },
+    {
+     "name": "IISS The Military Balance 2026",
+     "url": "https://www.iiss.org/publications/the-military-balance/",
+     "checked": "2026-06"
+    },
+    {
+     "name": "Imagens de satélite comerciais e relatos de imprensa (fontes abertas)",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "keywords": [
+    "Operação Sindoor"
+   ],
+   "position": [
+    72.665,
+    32.049
+   ],
+   "positionAccuracy": "exata",
+   "type": "aerea",
+   "subtypes": [
+    "base-cacas"
+   ],
+   "nuclearRole": true,
+   "operator": "PAK",
+   "host": "PAK",
+   "status": "ativa",
+   "branch": "Força Aérea do Paquistão",
+   "assets": [
+    {
+     "category": "esquadrao-aereo",
+     "unit": "Caças",
+     "model": "F-16A/B e JF-17",
+     "quantityText": "cerca de 40",
+     "presence": "permanente",
+     "confidence": "estimado"
+    },
+    {
+     "category": "outro",
+     "unit": "Escola de Táticas Aéreas (CCS)",
+     "model": "centro de treinamento",
+     "presence": "permanente"
+    }
+   ]
+  },
+  {
+   "id": "pk-jacobabad",
+   "name": "Jacobabad (Shahbaz)",
+   "description": "Base dos F-16 Block 52 paquistaneses.",
+   "relevance": "Os F-16 são considerados vetores nucleares pela FAS; base atingida pela Índia em maio de 2025.",
+   "countries": [
+    "PAK"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "FAS Nuclear Notebook / Status of World Nuclear Forces",
+     "url": "https://fas.org/initiative/status-world-nuclear-forces/",
+     "checked": "2026-06"
+    },
+    {
+     "name": "Imagens de satélite comerciais e relatos de imprensa (fontes abertas)",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    68.449,
+    28.284
+   ],
+   "positionAccuracy": "exata",
+   "type": "aerea",
+   "subtypes": [
+    "base-cacas"
+   ],
+   "nuclearRole": true,
+   "operator": "PAK",
+   "host": "PAK",
+   "status": "ativa",
+   "branch": "Força Aérea do Paquistão",
+   "assets": [
+    {
+     "category": "esquadrao-aereo",
+     "unit": "Caças",
+     "model": "F-16C/D Block 52+",
+     "quantityText": "18",
+     "presence": "permanente"
+    }
+   ]
+  },
+  {
+   "id": "pk-masroor",
+   "name": "Masroor (Karachi)",
+   "description": "Base aérea em Karachi com Mirage armados com o míssil de cruzeiro nuclear Ra'ad.",
+   "relevance": "Os Mirage III/V são o principal vetor nuclear aéreo do Paquistão segundo a FAS.",
+   "countries": [
+    "PAK"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "FAS Nuclear Notebook / Status of World Nuclear Forces",
+     "url": "https://fas.org/initiative/status-world-nuclear-forces/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    66.939,
+    24.894
+   ],
+   "positionAccuracy": "exata",
+   "type": "aerea",
+   "subtypes": [
+    "base-cacas"
+   ],
+   "nuclearRole": true,
+   "operator": "PAK",
+   "host": "PAK",
+   "status": "ativa",
+   "branch": "Força Aérea do Paquistão",
+   "assets": [
+    {
+     "category": "esquadrao-aereo",
+     "unit": "32ª Ala",
+     "model": "Mirage III/V com Ra'ad (ALCM)",
+     "quantityText": "cerca de 30",
+     "presence": "permanente",
+     "confidence": "estimado"
+    },
+    {
+     "category": "ogivas",
+     "unit": "Depósito de armas",
+     "model": "instalação subterrânea relatada",
+     "presence": "relatada",
+     "confidence": "incerto"
+    }
+   ]
+  },
+  {
+   "id": "pk-minhas-kamra",
+   "name": "Minhas (Kamra)",
+   "description": "Base aérea com o complexo aeronáutico que fabrica o JF-17 e aviões-radar.",
+   "relevance": "Sede dos J-10C, usados contra caças indianos em maio de 2025.",
+   "countries": [
+    "PAK"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "IISS The Military Balance 2026",
+     "url": "https://www.iiss.org/publications/the-military-balance/",
+     "checked": "2026-06"
+    },
+    {
+     "name": "Imagens de satélite comerciais e relatos de imprensa (fontes abertas)",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    72.4,
+    33.869
+   ],
+   "positionAccuracy": "exata",
+   "type": "aerea",
+   "subtypes": [
+    "base-cacas",
+    "base-isr"
+   ],
+   "operator": "PAK",
+   "host": "PAK",
+   "status": "ativa",
+   "branch": "Força Aérea do Paquistão",
+   "assets": [
+    {
+     "category": "esquadrao-aereo",
+     "unit": "15º Esquadrão",
+     "model": "J-10CE",
+     "quantityText": "cerca de 20",
+     "presence": "permanente",
+     "confidence": "provável"
+    },
+    {
+     "category": "aeronaves",
+     "unit": "Alerta antecipado",
+     "model": "Saab 2000 Erieye",
+     "quantityText": "alguns",
+     "presence": "permanente"
+    },
+    {
+     "category": "outro",
+     "unit": "Complexo Aeronáutico do Paquistão",
+     "model": "fabricação do JF-17",
+     "presence": "permanente"
+    }
+   ]
+  },
+  {
+   "id": "pk-nur-khan",
+   "name": "Nur Khan (Rawalpindi)",
+   "description": "Base de transporte ao lado do quartel-general do Exército.",
+   "relevance": "Atingida por mísseis indianos em 10 de maio de 2025, um dos ataques mais sensíveis do conflito.",
+   "countries": [
+    "PAK"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Imagens de satélite comerciais e relatos de imprensa (fontes abertas)",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    73.099,
+    33.616
+   ],
+   "positionAccuracy": "exata",
+   "type": "aerea",
+   "subtypes": [
+    "transporte-estrategico"
+   ],
+   "operator": "PAK",
+   "host": "PAK",
+   "status": "ativa",
+   "branch": "Força Aérea do Paquistão",
+   "assets": [
+    {
+     "category": "aeronaves",
+     "unit": "Transporte e reabastecimento",
+     "model": "C-130, Il-78 e aviões VIP",
+     "quantityText": "vários",
+     "presence": "permanente"
+    }
+   ]
+  },
+  {
+   "id": "us-al-udeid",
+   "name": "Al Udeid (Catar)",
+   "description": "Maior base americana no Oriente Médio e sede do comando aéreo do CENTCOM.",
+   "relevance": "Alvo de mísseis iranianos em junho de 2025, em resposta aos ataques americanos às instalações nucleares do Irã.",
+   "countries": [
+    "QAT",
+    "USA"
+   ],
+   "confidence": "confirmado",
+   "sources": [
+    {
+     "name": "Força Aérea dos EUA (af.mil e sites das bases)",
+     "url": "https://www.af.mil/",
+     "checked": "2026-06"
+    },
+    {
+     "name": "Imagens de satélite comerciais e relatos de imprensa (fontes abertas)",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    51.315,
+    25.117
+   ],
+   "positionAccuracy": "exata",
+   "type": "aerea",
+   "subtypes": [
+    "reabastecimento",
+    "base-isr"
+   ],
+   "operator": "USA",
+   "coOperators": [
+    "QAT"
+   ],
+   "host": "QAT",
+   "forward": true,
+   "status": "ativa",
+   "branch": "Força Aérea dos EUA",
+   "command": "USCENTCOM / AFCENT",
+   "personnel": 10000,
+   "assets": [
+    {
+     "category": "comando-controle",
+     "unit": "Centro Combinado de Operações Aéreas (CAOC)",
+     "model": "comando aéreo do CENTCOM",
+     "presence": "permanente"
+    },
+    {
+     "category": "aeronaves",
+     "unit": "379ª Ala Aérea Expedicionária",
+     "model": "KC-135R e KC-46A",
+     "quantityText": "cerca de 20",
+     "presence": "rotacional"
+    },
+    {
+     "category": "aeronaves",
+     "unit": "Reconhecimento",
+     "model": "RC-135 e E-3",
+     "quantityText": "alguns",
+     "presence": "rotacional"
+    },
+    {
+     "category": "aeronaves",
+     "unit": "Força Aérea do Catar",
+     "model": "F-15QA, Rafale e Typhoon",
+     "quantityText": "cerca de 90",
+     "presence": "permanente"
+    }
+   ]
+  },
+  {
+   "id": "us-al-dhafra",
+   "name": "Al Dhafra (Emirados)",
+   "description": "Base emiradense com caças, drones e aviões de reconhecimento americanos.",
+   "relevance": "Uma das bases de onde partem as missões americanas sobre o Golfo e o Mar Vermelho.",
+   "countries": [
+    "ARE",
+    "USA",
+    "FRA"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Força Aérea dos EUA (af.mil e sites das bases)",
+     "url": "https://www.af.mil/",
+     "checked": "2026-06"
+    },
+    {
+     "name": "Ministério das Forças Armadas da França (defense.gouv.fr)",
+     "url": "https://www.defense.gouv.fr/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    54.548,
+    24.248
+   ],
+   "positionAccuracy": "exata",
+   "type": "aerea",
+   "subtypes": [
+    "base-cacas",
+    "base-isr"
+   ],
+   "operator": "USA",
+   "coOperators": [
+    "ARE",
+    "FRA"
+   ],
+   "host": "ARE",
+   "forward": true,
+   "status": "ativa",
+   "branch": "Força Aérea dos EUA",
+   "command": "USCENTCOM / AFCENT",
+   "assets": [
+    {
+     "category": "aeronaves",
+     "unit": "380ª Ala Aérea Expedicionária",
+     "model": "F-16, F-35A, MQ-9 e KC-135 em rodízio",
+     "quantityText": "variável",
+     "presence": "rotacional"
+    },
+    {
+     "category": "esquadrao-aereo",
+     "unit": "Força Aérea francesa (BA 104)",
+     "model": "Rafale",
+     "quantityText": "cerca de 6",
+     "presence": "permanente"
+    }
+   ]
+  },
+  {
+   "id": "us-prince-sultan",
+   "name": "Príncipe Sultan (Arábia Saudita)",
+   "description": "Base saudita reativada para forças americanas em 2019.",
+   "relevance": "Fora do alcance de muitos mísseis iranianos de curto alcance; protegida por Patriot e THAAD.",
+   "countries": [
+    "SAU",
+    "USA"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Força Aérea dos EUA (af.mil e sites das bases)",
+     "url": "https://www.af.mil/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    47.58,
+    24.063
+   ],
+   "positionAccuracy": "exata",
+   "type": "aerea",
+   "subtypes": [
+    "base-cacas"
+   ],
+   "operator": "USA",
+   "coOperators": [
+    "SAU"
+   ],
+   "host": "SAU",
+   "forward": true,
+   "status": "ativa",
+   "branch": "Força Aérea dos EUA",
+   "command": "USCENTCOM / AFCENT",
+   "assets": [
+    {
+     "category": "aeronaves",
+     "unit": "378ª Ala Aérea Expedicionária",
+     "model": "F-16, F-15E e KC-135 em rodízio",
+     "quantityText": "variável",
+     "presence": "rotacional"
+    },
+    {
+     "category": "defesa-aerea",
+     "unit": "Defesa antimíssil",
+     "model": "Patriot e THAAD",
+     "quantityText": "relatadas",
+     "presence": "rotacional"
+    }
+   ]
+  },
+  {
+   "id": "us-muwaffaq-salti",
+   "name": "Muwaffaq Salti (Jordânia)",
+   "aliases": [
+    "Tower 22"
+   ],
+   "description": "Base jordaniana com caças americanos.",
+   "relevance": "Caças daqui ajudaram a derrubar drones e mísseis iranianos lançados contra Israel em 2024 e 2025.",
+   "countries": [
+    "JOR",
+    "USA"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Força Aérea dos EUA (af.mil e sites das bases)",
+     "url": "https://www.af.mil/",
+     "checked": "2026-06"
+    },
+    {
+     "name": "Imagens de satélite comerciais e relatos de imprensa (fontes abertas)",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    36.783,
+    31.827
+   ],
+   "positionAccuracy": "exata",
+   "type": "aerea",
+   "subtypes": [
+    "base-cacas"
+   ],
+   "operator": "USA",
+   "coOperators": [
+    "JOR"
+   ],
+   "host": "JOR",
+   "forward": true,
+   "status": "ativa",
+   "branch": "Força Aérea dos EUA",
+   "command": "USCENTCOM / AFCENT",
+   "assets": [
+    {
+     "category": "esquadrao-aereo",
+     "unit": "332ª Ala Aérea Expedicionária",
+     "model": "F-15E e F-16",
+     "quantityText": "variável",
+     "presence": "rotacional"
+    },
+    {
+     "category": "esquadrao-aereo",
+     "unit": "Força Aérea jordaniana",
+     "model": "F-16AM/BM",
+     "quantityText": "cerca de 40",
+     "presence": "permanente"
+    }
+   ]
+  },
+  {
+   "id": "us-ali-al-salem",
+   "name": "Ali Al Salem (Kuwait)",
+   "description": "Base aérea kuwaitiana com transporte e drones americanos.",
+   "relevance": "Hub logístico da região norte do Golfo.",
+   "countries": [
+    "KWT",
+    "USA"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Força Aérea dos EUA (af.mil e sites das bases)",
+     "url": "https://www.af.mil/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    47.521,
+    29.347
+   ],
+   "positionAccuracy": "exata",
+   "type": "aerea",
+   "subtypes": [
+    "transporte-estrategico"
+   ],
+   "operator": "USA",
+   "coOperators": [
+    "KWT"
+   ],
+   "host": "KWT",
+   "forward": true,
+   "status": "ativa",
+   "branch": "Força Aérea dos EUA",
+   "command": "USCENTCOM / AFCENT",
+   "assets": [
+    {
+     "category": "aeronaves",
+     "unit": "386ª Ala Aérea Expedicionária",
+     "model": "C-130J e MQ-9",
+     "quantityText": "variável",
+     "presence": "rotacional"
+    }
+   ]
+  },
+  {
+   "id": "us-erbil",
+   "name": "Erbil (Iraque)",
+   "description": "Base da coalizão no Curdistão iraquiano.",
+   "relevance": "Pelo acordo EUA-Iraque, a coalizão contra o Estado Islâmico encerra a missão em 2026 e mantém presença reduzida no Curdistão.",
+   "countries": [
+    "IRQ",
+    "USA"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Imagens de satélite comerciais e relatos de imprensa (fontes abertas)",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "keywords": [
+    "Curdistão",
+    "Estado Islâmico"
+   ],
+   "position": [
+    43.963,
+    36.237
+   ],
+   "positionAccuracy": "exata",
+   "type": "aerea",
+   "subtypes": [
+    "base-drones"
+   ],
+   "operator": "USA",
+   "coOperators": [
+    "IRQ"
+   ],
+   "host": "IRQ",
+   "forward": true,
+   "status": "reduzida",
+   "branch": "Forças Armadas dos EUA",
+   "command": "CJTF-OIR",
+   "assets": [
+    {
+     "category": "unidade-terrestre",
+     "unit": "Forças da coalizão",
+     "model": "assessoria e operações especiais",
+     "quantityText": "reduzida",
+     "presence": "rotacional",
+     "confidence": "provável"
+    },
+    {
+     "category": "aeronaves",
+     "unit": "Drones e helicópteros",
+     "model": "MQ-9 e helicópteros",
+     "quantityText": "alguns",
+     "presence": "rotacional"
+    }
+   ]
   },
   {
    "id": "il-nevatim",
    "name": "Nevatim",
-   "description": "Caças F-35I israelenses.",
+   "description": "Base dos caças furtivos F-35I israelenses, no deserto do Negev.",
+   "relevance": "Alvo de mísseis iranianos em abril e outubro de 2024 e em junho de 2025.",
    "countries": [
     "ISR"
    ],
    "confidence": "provável",
    "sources": [
     {
-     "name": "Lista base curada de fontes abertas (Fase 1 do Radar)",
+     "name": "IISS The Military Balance 2026",
+     "url": "https://www.iiss.org/publications/the-military-balance/",
+     "checked": "2026-06"
+    },
+    {
+     "name": "Imagens de satélite comerciais e relatos de imprensa (fontes abertas)",
      "checked": "2026-06"
     }
    ],
    "updated": "2026-12-18",
    "position": [
-    35.01,
-    31.21
+    34.946,
+    31.208
    ],
-   "positionAccuracy": "aproximada",
+   "positionAccuracy": "exata",
    "type": "aerea",
    "subtypes": [
     "base-cacas"
    ],
    "operator": "ISR",
    "host": "ISR",
-   "forward": false,
    "status": "ativa",
-   "assets": []
+   "branch": "Força Aérea de Israel",
+   "assets": [
+    {
+     "category": "esquadrao-aereo",
+     "unit": "140º, 116º e 117º Esquadrões",
+     "model": "F-35I Adir",
+     "quantityText": "cerca de 45",
+     "presence": "permanente"
+    },
+    {
+     "category": "aeronaves",
+     "unit": "Transporte e reabastecimento",
+     "model": "C-130J e KC-707",
+     "quantityText": "vários",
+     "presence": "permanente"
+    }
+   ]
+  },
+  {
+   "id": "il-hatzerim",
+   "name": "Hatzerim",
+   "description": "Base dos caças de ataque de longo alcance F-15I israelenses.",
+   "relevance": "Os F-15I têm alcance para atingir o Irã com reabastecimento.",
+   "countries": [
+    "ISR"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "IISS The Military Balance 2026",
+     "url": "https://www.iiss.org/publications/the-military-balance/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    34.667,
+    31.234
+   ],
+   "positionAccuracy": "exata",
+   "type": "aerea",
+   "subtypes": [
+    "base-cacas"
+   ],
+   "operator": "ISR",
+   "host": "ISR",
+   "status": "ativa",
+   "branch": "Força Aérea de Israel",
+   "assets": [
+    {
+     "category": "esquadrao-aereo",
+     "unit": "69º Esquadrão 'Martelos'",
+     "model": "F-15I Ra'am",
+     "quantity": 25,
+     "presence": "permanente"
+    },
+    {
+     "category": "esquadrao-aereo",
+     "unit": "Esquadrões de F-16I",
+     "model": "F-16I Sufa",
+     "quantityText": "cerca de 25",
+     "presence": "permanente"
+    }
+   ]
+  },
+  {
+   "id": "il-ramat-david",
+   "name": "Ramat David",
+   "description": "Principal base aérea do norte de Israel.",
+   "relevance": "Alvo de foguetes do Hezbollah em 2024.",
+   "countries": [
+    "ISR"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "IISS The Military Balance 2026",
+     "url": "https://www.iiss.org/publications/the-military-balance/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    35.179,
+    32.665
+   ],
+   "positionAccuracy": "exata",
+   "type": "aerea",
+   "subtypes": [
+    "base-cacas"
+   ],
+   "operator": "ISR",
+   "host": "ISR",
+   "status": "ativa",
+   "branch": "Força Aérea de Israel",
+   "assets": [
+    {
+     "category": "esquadrao-aereo",
+     "unit": "Esquadrões de caça",
+     "model": "F-16C/D Barak",
+     "quantityText": "cerca de 40",
+     "presence": "permanente"
+    }
+   ]
+  },
+  {
+   "id": "ir-isfahan-8a-base",
+   "name": "Isfahan (8ª Base de Caça Tática)",
+   "description": "Base dos últimos F-14 Tomcat iranianos.",
+   "relevance": "Fica perto do complexo nuclear de Isfahan; atingida durante a guerra de junho de 2025.",
+   "countries": [
+    "IRN"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "IISS The Military Balance 2026",
+     "url": "https://www.iiss.org/publications/the-military-balance/",
+     "checked": "2026-06"
+    },
+    {
+     "name": "Imagens de satélite comerciais e relatos de imprensa (fontes abertas)",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    51.861,
+    32.751
+   ],
+   "positionAccuracy": "exata",
+   "type": "aerea",
+   "subtypes": [
+    "base-cacas"
+   ],
+   "operator": "IRN",
+   "host": "IRN",
+   "status": "destruída/danificada",
+   "branch": "Força Aérea da República Islâmica do Irã",
+   "assets": [
+    {
+     "category": "esquadrao-aereo",
+     "unit": "Caças",
+     "model": "F-14A Tomcat",
+     "quantityText": "cerca de 10 operacionais",
+     "presence": "permanente",
+     "confidence": "incerto"
+    }
+   ]
+  },
+  {
+   "id": "ir-hamadan",
+   "name": "Hamadan (Nojeh)",
+   "description": "3ª Base de Caça Tática do Irã.",
+   "relevance": "Foi usada por bombardeiros russos para atacar a Síria em 2016.",
+   "countries": [
+    "IRN"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "IISS The Military Balance 2026",
+     "url": "https://www.iiss.org/publications/the-military-balance/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    48.654,
+    35.211
+   ],
+   "positionAccuracy": "exata",
+   "type": "aerea",
+   "subtypes": [
+    "base-cacas"
+   ],
+   "operator": "IRN",
+   "host": "IRN",
+   "status": "ativa",
+   "branch": "Força Aérea da República Islâmica do Irã",
+   "assets": [
+    {
+     "category": "esquadrao-aereo",
+     "unit": "Caças-bombardeiros",
+     "model": "F-4E Phantom II",
+     "quantityText": "cerca de 20",
+     "presence": "permanente",
+     "confidence": "estimado"
+    }
+   ]
+  },
+  {
+   "id": "ir-tabriz",
+   "name": "Tabriz",
+   "description": "2ª Base de Caça Tática do Irã, no noroeste.",
+   "relevance": "Atingida por Israel em junho de 2025, junto com depósitos de mísseis da região.",
+   "countries": [
+    "IRN"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Imagens de satélite comerciais e relatos de imprensa (fontes abertas)",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    46.235,
+    38.134
+   ],
+   "positionAccuracy": "exata",
+   "type": "aerea",
+   "subtypes": [
+    "base-cacas"
+   ],
+   "operator": "IRN",
+   "host": "IRN",
+   "status": "destruída/danificada",
+   "branch": "Força Aérea da República Islâmica do Irã",
+   "assets": [
+    {
+     "category": "esquadrao-aereo",
+     "unit": "Caças",
+     "model": "F-5E e MiG-29",
+     "quantityText": "poucos",
+     "presence": "permanente",
+     "confidence": "estimado"
+    }
+   ]
+  },
+  {
+   "id": "us-kadena",
+   "name": "Kadena (Okinawa)",
+   "description": "Maior base aérea americana no Pacífico, a cerca de 600 km de Taiwan.",
+   "relevance": "Os F-15C saíram em 2024; caças em rodízio cobrem a base até a chegada de 36 F-15EX.",
+   "countries": [
+    "JPN",
+    "USA"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Força Aérea dos EUA (af.mil e sites das bases)",
+     "url": "https://www.af.mil/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "keywords": [
+    "Okinawa",
+    "Taiwan"
+   ],
+   "position": [
+    127.768,
+    26.356
+   ],
+   "positionAccuracy": "exata",
+   "type": "aerea",
+   "subtypes": [
+    "base-cacas",
+    "reabastecimento"
+   ],
+   "operator": "USA",
+   "host": "JPN",
+   "forward": true,
+   "status": "ativa",
+   "branch": "Força Aérea dos EUA",
+   "command": "USINDOPACOM / 5ª Força Aérea",
+   "assets": [
+    {
+     "category": "esquadrao-aereo",
+     "unit": "18ª Ala",
+     "model": "F-15EX Eagle II (chegada a partir de 2026)",
+     "quantity": 36,
+     "presence": "relatada",
+     "confidence": "provável"
+    },
+    {
+     "category": "esquadrao-aereo",
+     "unit": "Caças em rodízio",
+     "model": "F-22A, F-35A e F-16",
+     "quantityText": "variável",
+     "presence": "rotacional"
+    },
+    {
+     "category": "aeronaves",
+     "unit": "909º Esquadrão de Reabastecimento",
+     "model": "KC-135R",
+     "quantity": 15,
+     "presence": "permanente"
+    },
+    {
+     "category": "aeronaves",
+     "unit": "961º Esquadrão",
+     "model": "E-3G Sentry",
+     "quantity": 2,
+     "presence": "permanente"
+    },
+    {
+     "category": "aeronaves",
+     "unit": "Reconhecimento",
+     "model": "RC-135 e drones MQ-4C/MQ-9",
+     "quantityText": "alguns",
+     "presence": "rotacional"
+    }
+   ]
+  },
+  {
+   "id": "us-misawa",
+   "name": "Misawa",
+   "description": "Base aérea conjunta EUA-Japão no norte de Honshu.",
+   "relevance": "Cobre a Rússia e a Coreia do Norte; a 35ª Ala troca os F-16 por 48 F-35A.",
+   "countries": [
+    "JPN",
+    "USA"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Força Aérea dos EUA (af.mil e sites das bases)",
+     "url": "https://www.af.mil/",
+     "checked": "2026-06"
+    },
+    {
+     "name": "Ministério da Defesa do Japão (mod.go.jp)",
+     "url": "https://www.mod.go.jp/en/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    141.368,
+    40.703
+   ],
+   "positionAccuracy": "exata",
+   "type": "aerea",
+   "subtypes": [
+    "base-cacas"
+   ],
+   "operator": "USA",
+   "coOperators": [
+    "JPN"
+   ],
+   "host": "JPN",
+   "forward": true,
+   "status": "ativa",
+   "branch": "Força Aérea dos EUA",
+   "command": "USINDOPACOM / 5ª Força Aérea",
+   "assets": [
+    {
+     "category": "esquadrao-aereo",
+     "unit": "35ª Ala de Caça",
+     "model": "F-16CM Block 50 (em troca por F-35A)",
+     "quantityText": "cerca de 36",
+     "presence": "permanente"
+    },
+    {
+     "category": "esquadrao-aereo",
+     "unit": "Força Aérea de Autodefesa do Japão",
+     "model": "F-35A",
+     "quantityText": "cerca de 40",
+     "presence": "permanente"
+    },
+    {
+     "category": "aeronaves",
+     "unit": "Força Aérea de Autodefesa do Japão",
+     "model": "E-2D",
+     "quantityText": "alguns",
+     "presence": "permanente"
+    }
+   ]
+  },
+  {
+   "id": "us-yokota",
+   "name": "Yokota",
+   "description": "Sede das Forças dos EUA no Japão e da 5ª Força Aérea, perto de Tóquio.",
+   "relevance": "Comando de todas as forças americanas no Japão, em transformação para comando conjunto de combate.",
+   "countries": [
+    "JPN",
+    "USA"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Força Aérea dos EUA (af.mil e sites das bases)",
+     "url": "https://www.af.mil/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    139.348,
+    35.748
+   ],
+   "positionAccuracy": "exata",
+   "type": "aerea",
+   "subtypes": [
+    "transporte-estrategico"
+   ],
+   "operator": "USA",
+   "coOperators": [
+    "JPN"
+   ],
+   "host": "JPN",
+   "forward": true,
+   "status": "ativa",
+   "branch": "Força Aérea dos EUA",
+   "command": "USINDOPACOM / USFJ",
+   "assets": [
+    {
+     "category": "comando-controle",
+     "unit": "Forças dos EUA no Japão (USFJ) e 5ª Força Aérea",
+     "model": "quartéis-generais",
+     "presence": "permanente"
+    },
+    {
+     "category": "aeronaves",
+     "unit": "374ª Ala de Transporte",
+     "model": "C-130J",
+     "quantityText": "cerca de 14",
+     "presence": "permanente"
+    },
+    {
+     "category": "aeronaves",
+     "unit": "Operações especiais",
+     "model": "CV-22B Osprey",
+     "quantityText": "cerca de 10",
+     "presence": "permanente"
+    }
+   ]
+  },
+  {
+   "id": "us-iwakuni",
+   "name": "Iwakuni",
+   "description": "Estação aérea dos fuzileiros navais e base da ala aérea do porta-aviões de Yokosuka.",
+   "relevance": "Uma das maiores concentrações de caças furtivos americanos fora dos EUA.",
+   "countries": [
+    "JPN",
+    "USA"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Corpo de Fuzileiros Navais dos EUA (marines.mil)",
+     "url": "https://www.marines.mil/",
+     "checked": "2026-06"
+    },
+    {
+     "name": "Marinha dos EUA (navy.mil e cnic.navy.mil)",
+     "url": "https://www.cnic.navy.mil/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    132.236,
+    34.144
+   ],
+   "positionAccuracy": "exata",
+   "type": "aerea",
+   "subtypes": [
+    "base-cacas"
+   ],
+   "operator": "USA",
+   "coOperators": [
+    "JPN"
+   ],
+   "host": "JPN",
+   "forward": true,
+   "status": "ativa",
+   "branch": "Corpo de Fuzileiros Navais e Marinha dos EUA",
+   "command": "III MEF / 7ª Frota",
+   "assets": [
+    {
+     "category": "esquadrao-aereo",
+     "unit": "Grupo Aéreo de Fuzileiros 12",
+     "model": "F-35B Lightning II",
+     "quantityText": "cerca de 32",
+     "presence": "permanente"
+    },
+    {
+     "category": "esquadrao-aereo",
+     "unit": "Ala Aérea Embarcada 5",
+     "model": "F/A-18E/F, EA-18G e E-2D",
+     "quantityText": "cerca de 60",
+     "presence": "permanente"
+    },
+    {
+     "category": "aeronaves",
+     "unit": "Força de Autodefesa Marítima do Japão",
+     "model": "P-1 e US-2",
+     "quantityText": "alguns",
+     "presence": "permanente"
+    }
+   ]
+  },
+  {
+   "id": "us-osan",
+   "name": "Osan (Coreia do Sul)",
+   "description": "Base aérea americana mais próxima da Coreia do Norte, sede da 7ª Força Aérea.",
+   "relevance": "Os A-10 foram retirados em 2025 e substituídos por mais F-16.",
+   "countries": [
+    "KOR",
+    "USA"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Força Aérea dos EUA (af.mil e sites das bases)",
+     "url": "https://www.af.mil/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    127.03,
+    37.09
+   ],
+   "positionAccuracy": "exata",
+   "type": "aerea",
+   "subtypes": [
+    "base-cacas"
+   ],
+   "operator": "USA",
+   "coOperators": [
+    "KOR"
+   ],
+   "host": "KOR",
+   "forward": true,
+   "status": "ativa",
+   "branch": "Força Aérea dos EUA",
+   "command": "USFK / 7ª Força Aérea",
+   "assets": [
+    {
+     "category": "esquadrao-aereo",
+     "unit": "51ª Ala de Caça",
+     "model": "F-16C/D",
+     "quantityText": "cerca de 36",
+     "presence": "permanente"
+    },
+    {
+     "category": "aeronaves",
+     "unit": "Reconhecimento",
+     "model": "U-2S",
+     "quantityText": "alguns",
+     "presence": "permanente",
+     "confidence": "provável"
+    },
+    {
+     "category": "defesa-aerea",
+     "unit": "Defesa antimíssil",
+     "model": "Patriot PAC-3",
+     "quantityText": "1 bateria",
+     "presence": "permanente"
+    }
+   ]
+  },
+  {
+   "id": "us-kunsan",
+   "name": "Kunsan (Coreia do Sul)",
+   "description": "Base de caças americana no oeste da Coreia do Sul.",
+   "relevance": "Linha de frente da defesa aérea contra a Coreia do Norte.",
+   "countries": [
+    "KOR",
+    "USA"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Força Aérea dos EUA (af.mil e sites das bases)",
+     "url": "https://www.af.mil/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    126.616,
+    35.904
+   ],
+   "positionAccuracy": "exata",
+   "type": "aerea",
+   "subtypes": [
+    "base-cacas"
+   ],
+   "operator": "USA",
+   "coOperators": [
+    "KOR"
+   ],
+   "host": "KOR",
+   "forward": true,
+   "status": "ativa",
+   "branch": "Força Aérea dos EUA",
+   "command": "USFK / 7ª Força Aérea",
+   "assets": [
+    {
+     "category": "esquadrao-aereo",
+     "unit": "8ª Ala de Caça 'Wolf Pack'",
+     "model": "F-16C/D",
+     "quantityText": "cerca de 30",
+     "presence": "permanente"
+    }
+   ]
+  },
+  {
+   "id": "us-andersen",
+   "name": "Andersen (Guam)",
+   "description": "Base de bombardeiros e depósito de munições em Guam.",
+   "relevance": "Bombardeiros daqui alcançam Taiwan, o Mar do Sul da China e a Coreia; recebe a Força-Tarefa de Bombardeiros do Pacífico.",
+   "countries": [
+    "USA"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Força Aérea dos EUA (af.mil e sites das bases)",
+     "url": "https://www.af.mil/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    144.93,
+    13.584
+   ],
+   "positionAccuracy": "exata",
+   "type": "aerea",
+   "subtypes": [
+    "base-bombardeiros"
+   ],
+   "nuclearRole": true,
+   "operator": "USA",
+   "host": "USA",
+   "status": "ativa",
+   "branch": "Força Aérea dos EUA",
+   "command": "PACAF / 36ª Ala",
+   "assets": [
+    {
+     "category": "aeronaves",
+     "unit": "Força-Tarefa de Bombardeiros",
+     "model": "B-52H, B-1B ou B-2A",
+     "quantityText": "4 a 6 por rodízio",
+     "presence": "rotacional"
+    },
+    {
+     "category": "aeronaves",
+     "unit": "Reconhecimento",
+     "model": "RQ-4B Global Hawk",
+     "quantityText": "alguns",
+     "presence": "permanente"
+    },
+    {
+     "category": "defesa-aerea",
+     "unit": "Defesa antimíssil de Guam",
+     "model": "THAAD e Aegis em instalação",
+     "quantityText": "1 bateria THAAD",
+     "presence": "permanente"
+    }
+   ]
+  },
+  {
+   "id": "au-tindal",
+   "name": "RAAF Tindal",
+   "description": "Base australiana no norte com F-35A e instalações para bombardeiros americanos.",
+   "relevance": "Ampliada para receber até seis B-52 americanos de cada vez.",
+   "countries": [
+    "AUS",
+    "USA"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "IISS The Military Balance 2026",
+     "url": "https://www.iiss.org/publications/the-military-balance/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    132.378,
+    -14.521
+   ],
+   "positionAccuracy": "exata",
+   "type": "aerea",
+   "subtypes": [
+    "base-cacas",
+    "base-bombardeiros"
+   ],
+   "operator": "AUS",
+   "coOperators": [
+    "USA"
+   ],
+   "host": "AUS",
+   "status": "em expansão",
+   "branch": "Real Força Aérea Australiana",
+   "assets": [
+    {
+     "category": "esquadrao-aereo",
+     "unit": "75º Esquadrão",
+     "model": "F-35A",
+     "quantityText": "cerca de 16",
+     "presence": "permanente"
+    },
+    {
+     "category": "outro",
+     "unit": "Instalações para bombardeiros americanos",
+     "model": "pátio para 6 B-52",
+     "presence": "rotacional"
+    }
+   ]
+  },
+  {
+   "id": "jp-naha",
+   "name": "Naha (Okinawa)",
+   "description": "Base da Força Aérea de Autodefesa do Japão em Okinawa.",
+   "relevance": "Faz a maior parte das interceptações japonesas de aviões chineses perto das ilhas Senkaku e de Taiwan.",
+   "countries": [
+    "JPN"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Ministério da Defesa do Japão (mod.go.jp)",
+     "url": "https://www.mod.go.jp/en/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "keywords": [
+    "Senkaku"
+   ],
+   "position": [
+    127.646,
+    26.196
+   ],
+   "positionAccuracy": "exata",
+   "type": "aerea",
+   "subtypes": [
+    "base-cacas"
+   ],
+   "operator": "JPN",
+   "host": "JPN",
+   "status": "ativa",
+   "branch": "Força Aérea de Autodefesa do Japão",
+   "assets": [
+    {
+     "category": "esquadrao-aereo",
+     "unit": "9ª Ala Aérea",
+     "model": "F-15J",
+     "quantityText": "cerca de 40",
+     "presence": "permanente"
+    },
+    {
+     "category": "aeronaves",
+     "unit": "Alerta antecipado",
+     "model": "E-2C/D",
+     "quantityText": "alguns",
+     "presence": "permanente"
+    }
+   ]
   },
   {
    "id": "tw-hualien-chiashan",
    "name": "Hualien (Chiashan)",
-   "description": "Hangares escavados na montanha, costa leste.",
+   "description": "Base de Taiwan com hangares escavados dentro da montanha.",
+   "relevance": "Os abrigos subterrâneos podem proteger caças nos primeiros ataques chineses.",
    "countries": [
     "TWN"
    ],
    "confidence": "provável",
    "sources": [
     {
-     "name": "Lista base curada de fontes abertas (Fase 1 do Radar)",
+     "name": "IISS The Military Balance 2026",
+     "url": "https://www.iiss.org/publications/the-military-balance/",
+     "checked": "2026-06"
+    },
+    {
+     "name": "Imagens de satélite comerciais e relatos de imprensa (fontes abertas)",
      "checked": "2026-06"
     }
    ],
    "updated": "2026-12-18",
    "position": [
-    121.62,
-    24.02
+    121.617,
+    24.024
    ],
-   "positionAccuracy": "aproximada",
+   "positionAccuracy": "exata",
    "type": "aerea",
    "subtypes": [
     "base-cacas"
    ],
    "operator": "TWN",
    "host": "TWN",
-   "forward": false,
    "status": "ativa",
-   "assets": []
+   "branch": "Força Aérea da República da China (Taiwan)",
+   "assets": [
+    {
+     "category": "esquadrao-aereo",
+     "unit": "5ª Ala Tática",
+     "model": "F-16V Block 20",
+     "quantityText": "cerca de 40",
+     "presence": "permanente"
+    },
+    {
+     "category": "outro",
+     "unit": "Complexo subterrâneo de Chiashan",
+     "model": "abrigos para cerca de 200 aeronaves",
+     "presence": "permanente",
+     "confidence": "estimado"
+    }
+   ]
+  },
+  {
+   "id": "tw-chiayi",
+   "name": "Chiayi",
+   "description": "Base de F-16 no oeste de Taiwan, de frente para o continente.",
+   "relevance": "Uma das bases mais expostas a mísseis chineses.",
+   "countries": [
+    "TWN"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "IISS The Military Balance 2026",
+     "url": "https://www.iiss.org/publications/the-military-balance/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    120.393,
+    23.462
+   ],
+   "positionAccuracy": "exata",
+   "type": "aerea",
+   "subtypes": [
+    "base-cacas"
+   ],
+   "operator": "TWN",
+   "host": "TWN",
+   "status": "ativa",
+   "branch": "Força Aérea da República da China (Taiwan)",
+   "assets": [
+    {
+     "category": "esquadrao-aereo",
+     "unit": "4ª Ala Tática",
+     "model": "F-16V Block 20",
+     "quantityText": "cerca de 40",
+     "presence": "permanente"
+    }
+   ]
+  },
+  {
+   "id": "tw-hsinchu",
+   "name": "Hsinchu",
+   "description": "Base dos Mirage 2000 taiwaneses.",
+   "relevance": "Defesa aérea do norte de Taiwan e de Taipé.",
+   "countries": [
+    "TWN"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "IISS The Military Balance 2026",
+     "url": "https://www.iiss.org/publications/the-military-balance/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    120.939,
+    24.818
+   ],
+   "positionAccuracy": "exata",
+   "type": "aerea",
+   "subtypes": [
+    "base-cacas"
+   ],
+   "operator": "TWN",
+   "host": "TWN",
+   "status": "ativa",
+   "branch": "Força Aérea da República da China (Taiwan)",
+   "assets": [
+    {
+     "category": "esquadrao-aereo",
+     "unit": "2ª Ala Tática",
+     "model": "Mirage 2000-5EI/DI",
+     "quantityText": "cerca de 50",
+     "presence": "permanente"
+    }
+   ]
+  },
+  {
+   "id": "ph-basa",
+   "name": "Basa (Filipinas)",
+   "description": "Base aérea filipina incluída no acordo de cooperação de defesa com os EUA (EDCA).",
+   "relevance": "Uma das nove bases EDCA que os EUA podem usar em uma crise no Mar do Sul da China ou em Taiwan.",
+   "countries": [
+    "PHL",
+    "USA"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "IISS The Military Balance 2026",
+     "url": "https://www.iiss.org/publications/the-military-balance/",
+     "checked": "2026-06"
+    },
+    {
+     "name": "Imagens de satélite comerciais e relatos de imprensa (fontes abertas)",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "keywords": [
+    "EDCA"
+   ],
+   "position": [
+    120.492,
+    14.987
+   ],
+   "positionAccuracy": "exata",
+   "type": "aerea",
+   "subtypes": [
+    "base-cacas"
+   ],
+   "operator": "PHL",
+   "coOperators": [
+    "USA"
+   ],
+   "host": "PHL",
+   "status": "ativa",
+   "branch": "Força Aérea filipina",
+   "assets": [
+    {
+     "category": "esquadrao-aereo",
+     "unit": "5ª Ala de Caça",
+     "model": "FA-50PH",
+     "quantityText": "cerca de 12",
+     "presence": "permanente"
+    },
+    {
+     "category": "outro",
+     "unit": "Instalações americanas EDCA",
+     "model": "depósitos e obras de infraestrutura",
+     "presence": "rotacional"
+    }
+   ]
+  },
+  {
+   "id": "us-soto-cano",
+   "name": "Soto Cano (Honduras)",
+   "aliases": [
+    "Palmerola",
+    "JTF-Bravo"
+   ],
+   "description": "Base hondurenha com a Força-Tarefa Conjunta Bravo americana.",
+   "relevance": "Principal presença militar americana na América Central.",
+   "countries": [
+    "HND",
+    "USA"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Exército dos EUA (army.mil e sites das guarnições)",
+     "url": "https://www.army.mil/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    -87.621,
+    14.382
+   ],
+   "positionAccuracy": "exata",
+   "type": "aerea",
+   "subtypes": [
+    "transporte-estrategico"
+   ],
+   "operator": "USA",
+   "coOperators": [
+    "HND"
+   ],
+   "host": "HND",
+   "forward": true,
+   "status": "ativa",
+   "branch": "Forças Armadas dos EUA",
+   "command": "USSOUTHCOM",
+   "assets": [
+    {
+     "category": "aeronaves",
+     "unit": "1º Batalhão do 228º Regimento de Aviação",
+     "model": "UH-60 e CH-47",
+     "quantityText": "cerca de 18",
+     "presence": "permanente"
+    },
+    {
+     "category": "unidade-terrestre",
+     "unit": "Força-Tarefa Conjunta Bravo",
+     "model": "apoio humanitário e antidrogas",
+     "quantityText": "cerca de 500 militares",
+     "presence": "permanente"
+    }
+   ]
   },
   {
    "id": "br-base-aerea-de-anapolis",
    "name": "Base Aérea de Anápolis",
-   "description": "Caças Gripen da FAB.",
+   "description": "Base dos caças Gripen da FAB e da defesa aérea de Brasília.",
+   "relevance": "Primeira unidade operacional do F-39 Gripen no Brasil.",
    "countries": [
     "BRA"
    ],
    "confidence": "provável",
    "sources": [
     {
-     "name": "Lista base curada de fontes abertas (Fase 1 do Radar)",
+     "name": "Ministério da Defesa do Brasil (gov.br/defesa)",
+     "url": "https://www.gov.br/defesa/",
      "checked": "2026-06"
     }
    ],
    "updated": "2026-12-18",
    "position": [
-    -48.96,
-    -16.23
+    -48.965,
+    -16.229
    ],
-   "positionAccuracy": "aproximada",
+   "positionAccuracy": "exata",
    "type": "aerea",
    "subtypes": [
     "base-cacas"
    ],
    "operator": "BRA",
    "host": "BRA",
-   "forward": false,
    "status": "ativa",
-   "assets": []
+   "branch": "Força Aérea Brasileira",
+   "command": "Comando de Preparo",
+   "assets": [
+    {
+     "category": "esquadrao-aereo",
+     "unit": "1º Grupo de Defesa Aérea (Esquadrão Jaguar)",
+     "model": "F-39E/F Gripen",
+     "quantityText": "cerca de 10",
+     "presence": "permanente",
+     "confidence": "provável"
+    },
+    {
+     "category": "aeronaves",
+     "unit": "2º/6º GAv",
+     "model": "E-99 (alerta antecipado)",
+     "quantityText": "5",
+     "presence": "permanente"
+    }
+   ]
+  },
+  {
+   "id": "br-base-aerea-de-canoas",
+   "name": "Base Aérea de Canoas",
+   "description": "Base de caças F-5 no Rio Grande do Sul.",
+   "relevance": "Defesa aérea do sul do país.",
+   "countries": [
+    "BRA"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Ministério da Defesa do Brasil (gov.br/defesa)",
+     "url": "https://www.gov.br/defesa/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    -51.144,
+    -29.946
+   ],
+   "positionAccuracy": "exata",
+   "type": "aerea",
+   "subtypes": [
+    "base-cacas"
+   ],
+   "operator": "BRA",
+   "host": "BRA",
+   "status": "ativa",
+   "branch": "Força Aérea Brasileira",
+   "assets": [
+    {
+     "category": "esquadrao-aereo",
+     "unit": "1º/14º GAv (Esquadrão Pampa)",
+     "model": "F-5EM",
+     "quantityText": "cerca de 10",
+     "presence": "permanente"
+    }
+   ]
+  },
+  {
+   "id": "br-base-aerea-do-galeao",
+   "name": "Base Aérea do Galeão (KC-390)",
+   "aliases": [
+    "BAGL"
+   ],
+   "description": "Base do Rio de Janeiro com o cargueiro KC-390 Millennium.",
+   "relevance": "Transporte estratégico e reabastecimento da FAB.",
+   "countries": [
+    "BRA"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Ministério da Defesa do Brasil (gov.br/defesa)",
+     "url": "https://www.gov.br/defesa/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    -43.25,
+    -22.809
+   ],
+   "positionAccuracy": "exata",
+   "type": "aerea",
+   "subtypes": [
+    "transporte-estrategico"
+   ],
+   "operator": "BRA",
+   "host": "BRA",
+   "status": "ativa",
+   "branch": "Força Aérea Brasileira",
+   "assets": [
+    {
+     "category": "aeronaves",
+     "unit": "1º/1º GT (Esquadrão Gordo)",
+     "model": "KC-390 Millennium",
+     "quantityText": "cerca de 7",
+     "presence": "permanente"
+    }
+   ]
   }
  ]
 }

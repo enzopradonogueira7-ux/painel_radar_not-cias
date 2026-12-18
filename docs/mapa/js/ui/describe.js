@@ -35,6 +35,22 @@ function satelliteLinks(it) {
   return Array.isArray(p) ? [{ label: "Imagem de satélite", url: `https://www.google.com/maps/@${p[1]},${p[0]},14z/data=!3m1!1e3` }] : [];
 }
 
+const GROUP_KIND = { "grupo-porta-avioes": "Grupo de porta-aviões", "grupo-anfibio": "Grupo anfíbio", frota: "Frota", esquadra: "Esquadra", flotilha: "Flotilha" };
+const MEMBER_ROLE = { "porta-avioes": "porta-aviões", cruzador: "cruzador", destroier: "destróier", fragata: "fragata", corveta: "corveta", submarino: "submarino",
+  anfibio: "anfíbio", "apoio-logistico": "apoio logístico", "ala-aerea": "ala aérea / tropa embarcada" };
+const DOMAIN_LABEL = { terra: "terrestre", mar: "naval", ar: "aéreo", espaco: "espacial", ciber: "cibernético", nuclear: "nuclear" };
+
+/** Situação de um período: previsto, em andamento ou encerrado. @param {{start: string, end?: string}} w @returns {{text: string, color: `#${string}`}} */
+function windowBadge(w) {
+  const now = Date.now();
+  const start = Date.parse(w.start.length === 7 ? `${w.start}-01` : w.start);
+  // fim só com mês = fim daquele mês
+  const end = !w.end ? Infinity : w.end.length === 7 ? Date.parse(`${w.end}-01`) + 31 * 864e5 : Date.parse(w.end) + 864e5;
+  if (now < start) return { text: "previsto", color: "#4ea8ff" };
+  if (now <= end) return { text: w.end ? "em andamento" : "em vigor", color: "#e8452c" };
+  return { text: "encerrado", color: "#868e96" };
+}
+
 /** Campos genéricos conhecidos → rótulo. */
 const GENERIC = [
   ["kind", "Tipo"], ["operator", "Operador"], ["company", "Empresa"], ["country", "País"], ["fuel", "Combustível"], ["capacityMw", "Capacidade (MW)"],
@@ -76,7 +92,7 @@ export function describe(layer, it, ctx = {}) {
     const groups = {};
     for (const a of it.assets || []) (groups[a.category] ||= []).push(a);
     out.sections.push({ title: `Ativos presentes${it.assets?.length ? ` (${it.assets.length})` : ""}`, items: [] });
-    if (!it.assets?.length) out.sections[0].items.push({ primary: "Lista detalhada de ativos chega na Fase 3." });
+    if (!it.assets?.length) out.sections[0].items.push({ primary: "Fontes abertas não detalham os ativos desta instalação." });
     for (const [cat, list] of Object.entries(groups)) {
       out.sections.push({ title: ASSET_CAT[cat] || cat, items: list.map((a) => ({
         primary: [a.unit, a.model].filter(Boolean).join(" · ") || "—",
@@ -96,12 +112,12 @@ export function describe(layer, it, ctx = {}) {
     if (pos) out.facts.push({ label: "Coordenadas", value: pos });
     out.sources = [...out.sources, ...s.sources];
   } else if (layer === "grupos-navais") {
-    out.badges.push({ text: it.kind.replace(/-/g, " "), color: "#1c7ed6" }, { text: `Posição de ${shortDate(it.positionDate)}`, color: "#f0a202" });
+    out.badges.push({ text: GROUP_KIND[it.kind] || it.kind, color: "#1c7ed6" }, { text: `Posição de ${shortDate(it.positionDate)}`, color: "#f0a202" });
     out.facts.push({ label: "Operador", value: countryName(it.operator) }, { label: "Área de atuação", value: it.operatingArea });
     if (it.flagship) out.facts.push({ label: "Navio principal", value: it.flagship });
     if (it.homeport) out.facts.push({ label: "Porto-base", value: it.homeport });
     if (it.mission) out.facts.push({ label: "Missão", value: it.mission });
-    out.sections.push({ title: "Composição do grupo", items: (it.composition || []).map((m) => ({ primary: m.name, secondary: [m.role, m.class, m.hull].filter(Boolean).join(" · ") })) });
+    out.sections.push({ title: "Composição do grupo", items: (it.composition || []).map((m) => ({ primary: m.name, secondary: [MEMBER_ROLE[m.role] || m.role, m.class, m.hull].filter(Boolean).join(" · ") })) });
   } else if (layer === "aeronaves-militares") {
     out.badges.push({ text: ROLE_LABELS[it.role] || it.role, color: ROLE_COLORS[it.role] || "#dee2e6" });
     if (it.country) out.badges.push({ text: it.country, color: "#868e96" });
@@ -143,6 +159,10 @@ export function describe(layer, it, ctx = {}) {
     if (it.claimants?.length) out.facts.push({ label: "Reivindicam", value: it.claimants.map(countryName).join(", ") });
     if (it.participants?.length) out.facts.push({ label: "Participantes", value: it.participants.map(countryName).join(", ") });
     if (it.route?.length) out.facts.push({ label: "Rota", value: it.route.map(countryName).join(" → ") });
+    if (it.window) out.badges.push(windowBadge(it.window));
+    if (it.lead) out.facts.push({ label: "Organizador", value: countryName(it.lead) });
+    if (it.domain?.length) out.facts.push({ label: "Domínios", value: it.domain.map((d) => DOMAIN_LABEL[d] || d).join(", ") });
+    if (it.floorM != null) out.facts.push({ label: "Altitudes afetadas", value: `abaixo de ${nf.format(it.floorM)} m para operadores ocidentais` });
     if (it.window) out.facts.push({ label: "Período", value: `${shortDate(it.window.start)} a ${it.window.end ? shortDate(it.window.end) : "sem data de fim"}` });
     if (it.products?.length) out.sections.push({ title: "Produtos", items: it.products.map((p) => ({ primary: p })) });
     if (it.minerals?.length) out.facts.push({ label: "Minerais", value: it.minerals.join(", ") });

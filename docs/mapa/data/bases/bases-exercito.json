@@ -2,111 +2,716 @@
  "schema": 1,
  "layer": "bases-exercito",
  "updated": "2026-12-18",
- "note": "Lista provisória migrada do mapa anterior; a lista completa com os ativos de cada base entra na Fase 3.",
+ "note": "Bases e quartéis-generais terrestres com as unidades presentes conforme fontes abertas até meados de 2026.",
  "sources": [
   {
-   "name": "Lista base curada de fontes abertas (Fase 1 do Radar)",
+   "name": "IISS The Military Balance 2026",
+   "url": "https://www.iiss.org/publications/the-military-balance/",
+   "checked": "2026-06"
+  },
+  {
+   "name": "Exército dos EUA (army.mil e sites das guarnições)",
+   "url": "https://www.army.mil/",
+   "checked": "2026-06"
+  },
+  {
+   "name": "OTAN (nato.int)",
+   "url": "https://www.nato.int/",
+   "checked": "2026-06"
+  },
+  {
+   "name": "CSIS ChinaPower",
+   "url": "https://chinapower.csis.org/",
+   "checked": "2026-06"
+  },
+  {
+   "name": "Imagens de satélite comerciais e relatos de imprensa (fontes abertas)",
    "checked": "2026-06"
   }
  ],
  "items": [
   {
-   "id": "us-camp-bondsteel",
-   "name": "Camp Bondsteel",
-   "description": "Missão KFOR da OTAN.",
-   "countries": [
-    "USA",
-    "XKX"
+   "id": "us-fort-bragg",
+   "name": "Fort Bragg",
+   "aliases": [
+    "Fort Liberty"
    ],
-   "confidence": "provável",
+   "description": "Maior instalação do Exército americano, na Carolina do Norte; voltou ao nome Fort Bragg em 2025.",
+   "relevance": "Sede da força de resposta global: a 82ª Aerotransportada pode ter uma brigada no ar em 18 horas.",
+   "countries": [
+    "USA"
+   ],
+   "confidence": "confirmado",
    "sources": [
     {
-     "name": "Lista base curada de fontes abertas (Fase 1 do Radar)",
+     "name": "Exército dos EUA (army.mil e sites das guarnições)",
+     "url": "https://www.army.mil/",
      "checked": "2026-06"
     }
    ],
    "updated": "2026-12-18",
    "position": [
-    21.25,
-    42.367
+    -79.006,
+    35.139
    ],
-   "positionAccuracy": "aproximada",
+   "positionAccuracy": "exata",
    "type": "exercito",
    "subtypes": [
-    "guarnicao-blindada"
+    "quartel-general",
+    "comando-divisao",
+    "forcas-especiais"
    ],
    "operator": "USA",
-   "host": "XKX",
-   "forward": true,
+   "host": "USA",
    "status": "ativa",
-   "assets": []
+   "branch": "Exército dos EUA",
+   "command": "FORSCOM / XVIII Corpo Aerotransportado",
+   "personnel": 50000,
+   "assets": [
+    {
+     "category": "comando-controle",
+     "unit": "XVIII Corpo Aerotransportado",
+     "model": "quartel-general de corpo",
+     "presence": "permanente"
+    },
+    {
+     "category": "unidade-terrestre",
+     "unit": "82ª Divisão Aerotransportada",
+     "model": "infantaria paraquedista",
+     "quantityText": "1 divisão (cerca de 18.000 militares)",
+     "presence": "permanente"
+    },
+    {
+     "category": "unidade-terrestre",
+     "unit": "Comando de Operações Especiais do Exército (USASOC) e Força Delta",
+     "model": "forças especiais",
+     "presence": "permanente"
+    },
+    {
+     "category": "unidade-terrestre",
+     "unit": "3º Grupo de Forças Especiais",
+     "model": "Boinas Verdes",
+     "quantityText": "1 grupo",
+     "presence": "permanente"
+    }
+   ]
   },
   {
-   "id": "us-camp-arifjan",
-   "name": "Camp Arifjan",
-   "description": "Logística do Exército dos EUA na região.",
+   "id": "us-fort-hood",
+   "name": "Fort Hood",
+   "aliases": [
+    "Fort Cavazos"
+   ],
+   "description": "Grande base blindada no Texas; voltou ao nome Fort Hood em 2025.",
+   "relevance": "Fornece as divisões blindadas que reforçam a Europa e a Coreia.",
    "countries": [
-    "KWT",
     "USA"
    ],
    "confidence": "provável",
    "sources": [
     {
-     "name": "Lista base curada de fontes abertas (Fase 1 do Radar)",
+     "name": "Exército dos EUA (army.mil e sites das guarnições)",
+     "url": "https://www.army.mil/",
      "checked": "2026-06"
     }
    ],
    "updated": "2026-12-18",
    "position": [
-    48.161,
-    28.876
+    -97.775,
+    31.135
    ],
-   "positionAccuracy": "aproximada",
+   "positionAccuracy": "exata",
    "type": "exercito",
    "subtypes": [
+    "quartel-general",
     "guarnicao-blindada"
    ],
    "operator": "USA",
-   "host": "KWT",
-   "forward": true,
+   "host": "USA",
    "status": "ativa",
-   "assets": []
+   "branch": "Exército dos EUA",
+   "command": "FORSCOM / III Corpo",
+   "personnel": 36000,
+   "assets": [
+    {
+     "category": "comando-controle",
+     "unit": "III Corpo Blindado",
+     "model": "quartel-general de corpo",
+     "presence": "permanente"
+    },
+    {
+     "category": "unidade-terrestre",
+     "unit": "1ª Divisão de Cavalaria",
+     "model": "blindados M1A2 Abrams e M2 Bradley",
+     "quantityText": "1 divisão",
+     "presence": "permanente"
+    },
+    {
+     "category": "aeronaves",
+     "unit": "Brigada de Aviação de Combate",
+     "model": "AH-64 Apache e UH-60",
+     "quantityText": "cerca de 100",
+     "presence": "permanente"
+    }
+   ]
   },
   {
-   "id": "us-camp-lemonnier",
-   "name": "Camp Lemonnier",
-   "description": "Única base permanente dos EUA na África; vigia Bab el-Mandeb.",
+   "id": "us-fort-campbell",
+   "name": "Fort Campbell",
+   "description": "Base da 101ª Divisão Aerotransportada (Assalto Aéreo), na divisa Kentucky-Tennessee.",
+   "relevance": "Única divisão de assalto aéreo por helicópteros do mundo; brigadas em rodízio na Romênia.",
    "countries": [
-    "DJI",
     "USA"
    ],
    "confidence": "provável",
    "sources": [
     {
-     "name": "Lista base curada de fontes abertas (Fase 1 do Radar)",
+     "name": "Exército dos EUA (army.mil e sites das guarnições)",
+     "url": "https://www.army.mil/",
      "checked": "2026-06"
     }
    ],
    "updated": "2026-12-18",
    "position": [
-    43.155,
-    11.547
+    -87.474,
+    36.662
    ],
-   "positionAccuracy": "aproximada",
+   "positionAccuracy": "exata",
+   "type": "exercito",
+   "subtypes": [
+    "comando-divisao"
+   ],
+   "operator": "USA",
+   "host": "USA",
+   "status": "ativa",
+   "branch": "Exército dos EUA",
+   "command": "FORSCOM / XVIII Corpo Aerotransportado",
+   "assets": [
+    {
+     "category": "unidade-terrestre",
+     "unit": "101ª Divisão Aerotransportada (Assalto Aéreo)",
+     "model": "infantaria aeromóvel",
+     "quantityText": "1 divisão",
+     "presence": "permanente"
+    },
+    {
+     "category": "aeronaves",
+     "unit": "101ª Brigada de Aviação de Combate",
+     "model": "UH-60, CH-47 e AH-64",
+     "quantityText": "cerca de 150",
+     "presence": "permanente"
+    },
+    {
+     "category": "unidade-terrestre",
+     "unit": "5º Grupo de Forças Especiais e 160º Regimento de Aviação de Operações Especiais",
+     "model": "forças especiais",
+     "presence": "permanente"
+    }
+   ]
+  },
+  {
+   "id": "us-fort-bliss",
+   "name": "Fort Bliss",
+   "description": "Base no Texas com a 1ª Divisão Blindada e as brigadas de defesa antiaérea Patriot.",
+   "relevance": "Centro de treinamento da defesa antiaérea e antimíssil do Exército americano.",
+   "countries": [
+    "USA"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Exército dos EUA (army.mil e sites das guarnições)",
+     "url": "https://www.army.mil/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    -106.41,
+    31.81
+   ],
+   "positionAccuracy": "exata",
+   "type": "exercito",
+   "subtypes": [
+    "guarnicao-blindada",
+    "artilharia-misseis"
+   ],
+   "operator": "USA",
+   "host": "USA",
+   "status": "ativa",
+   "branch": "Exército dos EUA",
+   "command": "FORSCOM / III Corpo",
+   "assets": [
+    {
+     "category": "unidade-terrestre",
+     "unit": "1ª Divisão Blindada",
+     "model": "M1A2 Abrams e M2 Bradley",
+     "quantityText": "1 divisão",
+     "presence": "permanente"
+    },
+    {
+     "category": "defesa-aerea",
+     "unit": "11ª Brigada de Artilharia Antiaérea",
+     "model": "Patriot PAC-3",
+     "quantityText": "vários batalhões",
+     "presence": "permanente"
+    }
+   ]
+  },
+  {
+   "id": "us-fort-stewart",
+   "name": "Fort Stewart",
+   "description": "Maior base do Exército a leste do Mississippi, na Geórgia.",
+   "relevance": "A 3ª Divisão de Infantaria envia brigadas blindadas para a Europa em rodízio.",
+   "countries": [
+    "USA"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Exército dos EUA (army.mil e sites das guarnições)",
+     "url": "https://www.army.mil/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    -81.613,
+    31.872
+   ],
+   "positionAccuracy": "exata",
    "type": "exercito",
    "subtypes": [
     "guarnicao-blindada"
    ],
    "operator": "USA",
-   "host": "DJI",
+   "host": "USA",
+   "status": "ativa",
+   "branch": "Exército dos EUA",
+   "command": "FORSCOM / XVIII Corpo Aerotransportado",
+   "assets": [
+    {
+     "category": "unidade-terrestre",
+     "unit": "3ª Divisão de Infantaria",
+     "model": "brigadas blindadas",
+     "quantityText": "1 divisão",
+     "presence": "permanente"
+    }
+   ]
+  },
+  {
+   "id": "us-fort-carson",
+   "name": "Fort Carson",
+   "description": "Base da 4ª Divisão de Infantaria no Colorado.",
+   "relevance": "Unidades em rodízio na Polônia e nos países bálticos.",
+   "countries": [
+    "USA"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Exército dos EUA (army.mil e sites das guarnições)",
+     "url": "https://www.army.mil/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    -104.79,
+    38.737
+   ],
+   "positionAccuracy": "exata",
+   "type": "exercito",
+   "subtypes": [
+    "comando-divisao"
+   ],
+   "operator": "USA",
+   "host": "USA",
+   "status": "ativa",
+   "branch": "Exército dos EUA",
+   "command": "FORSCOM / III Corpo",
+   "assets": [
+    {
+     "category": "unidade-terrestre",
+     "unit": "4ª Divisão de Infantaria",
+     "model": "brigadas Stryker e blindadas",
+     "quantityText": "1 divisão",
+     "presence": "permanente"
+    },
+    {
+     "category": "unidade-terrestre",
+     "unit": "10º Grupo de Forças Especiais",
+     "model": "Boinas Verdes, foco na Europa",
+     "quantityText": "1 grupo",
+     "presence": "permanente"
+    }
+   ]
+  },
+  {
+   "id": "us-jblm",
+   "name": "Lewis-McChord (Washington)",
+   "aliases": [
+    "JBLM"
+   ],
+   "description": "Base conjunta Exército-Força Aérea com o I Corpo, voltado para o Indo-Pacífico.",
+   "relevance": "O I Corpo é o principal comando terrestre americano para uma guerra no Pacífico.",
+   "countries": [
+    "USA"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Exército dos EUA (army.mil e sites das guarnições)",
+     "url": "https://www.army.mil/",
+     "checked": "2026-06"
+    },
+    {
+     "name": "Força Aérea dos EUA (af.mil e sites das bases)",
+     "url": "https://www.af.mil/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    -122.58,
+    47.105
+   ],
+   "positionAccuracy": "exata",
+   "type": "exercito",
+   "subtypes": [
+    "quartel-general"
+   ],
+   "operator": "USA",
+   "host": "USA",
+   "status": "ativa",
+   "branch": "Exército e Força Aérea dos EUA",
+   "command": "USARPAC / I Corpo",
+   "assets": [
+    {
+     "category": "comando-controle",
+     "unit": "I Corpo",
+     "model": "quartel-general de corpo",
+     "presence": "permanente"
+    },
+    {
+     "category": "unidade-terrestre",
+     "unit": "Brigadas Stryker",
+     "model": "veículos Stryker",
+     "quantityText": "2 brigadas",
+     "presence": "permanente",
+     "confidence": "provável"
+    },
+    {
+     "category": "aeronaves",
+     "unit": "62ª Ala de Transporte",
+     "model": "C-17A",
+     "quantityText": "cerca de 40",
+     "presence": "permanente"
+    },
+    {
+     "category": "unidade-terrestre",
+     "unit": "1º Grupo de Forças Especiais",
+     "model": "Boinas Verdes, foco no Pacífico",
+     "presence": "permanente"
+    }
+   ]
+  },
+  {
+   "id": "us-schofield",
+   "name": "Schofield Barracks (Havaí)",
+   "description": "Base da 25ª Divisão de Infantaria no Havaí.",
+   "relevance": "Divisão especializada em operações na selva e nas ilhas do Pacífico.",
+   "countries": [
+    "USA"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Exército dos EUA (army.mil e sites das guarnições)",
+     "url": "https://www.army.mil/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    -158.063,
+    21.495
+   ],
+   "positionAccuracy": "exata",
+   "type": "exercito",
+   "subtypes": [
+    "comando-divisao"
+   ],
+   "operator": "USA",
+   "host": "USA",
+   "status": "ativa",
+   "branch": "Exército dos EUA",
+   "command": "USARPAC",
+   "assets": [
+    {
+     "category": "unidade-terrestre",
+     "unit": "25ª Divisão de Infantaria",
+     "model": "infantaria leve",
+     "quantityText": "1 divisão",
+     "presence": "permanente"
+    },
+    {
+     "category": "unidade-terrestre",
+     "unit": "3ª Força-Tarefa Multidomínio",
+     "model": "artilharia de longo alcance e mísseis",
+     "quantityText": "1 força-tarefa",
+     "presence": "permanente",
+     "confidence": "provável"
+    }
+   ]
+  },
+  {
+   "id": "us-fort-drum",
+   "name": "Fort Drum",
+   "description": "Base da 10ª Divisão de Montanha, no estado de Nova York.",
+   "relevance": "Divisão de infantaria leve mais destacada para o exterior nas últimas décadas.",
+   "countries": [
+    "USA"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Exército dos EUA (army.mil e sites das guarnições)",
+     "url": "https://www.army.mil/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    -75.759,
+    44.052
+   ],
+   "positionAccuracy": "exata",
+   "type": "exercito",
+   "subtypes": [
+    "comando-divisao"
+   ],
+   "operator": "USA",
+   "host": "USA",
+   "status": "ativa",
+   "branch": "Exército dos EUA",
+   "command": "FORSCOM / XVIII Corpo Aerotransportado",
+   "assets": [
+    {
+     "category": "unidade-terrestre",
+     "unit": "10ª Divisão de Montanha",
+     "model": "infantaria leve",
+     "quantityText": "1 divisão",
+     "presence": "permanente"
+    }
+   ]
+  },
+  {
+   "id": "us-camp-pendleton",
+   "name": "Camp Pendleton",
+   "description": "Principal base dos fuzileiros navais na costa oeste.",
+   "relevance": "A I Força Expedicionária de Fuzileiros alimenta as unidades anfíbias embarcadas no Pacífico.",
+   "countries": [
+    "USA"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Corpo de Fuzileiros Navais dos EUA (marines.mil)",
+     "url": "https://www.marines.mil/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    -117.4,
+    33.36
+   ],
+   "positionAccuracy": "exata",
+   "type": "exercito",
+   "subtypes": [
+    "quartel-general",
+    "comando-divisao"
+   ],
+   "operator": "USA",
+   "host": "USA",
+   "status": "ativa",
+   "branch": "Corpo de Fuzileiros Navais dos EUA",
+   "command": "MARFORPAC / I MEF",
+   "assets": [
+    {
+     "category": "comando-controle",
+     "unit": "I Força Expedicionária de Fuzileiros (I MEF)",
+     "model": "quartel-general",
+     "presence": "permanente"
+    },
+    {
+     "category": "unidade-terrestre",
+     "unit": "1ª Divisão de Fuzileiros Navais",
+     "model": "infantaria de fuzileiros",
+     "quantityText": "1 divisão",
+     "presence": "permanente"
+    },
+    {
+     "category": "unidade-terrestre",
+     "unit": "11ª e 15ª Unidades Expedicionárias de Fuzileiros",
+     "model": "forças anfíbias",
+     "quantityText": "2 MEU",
+     "presence": "permanente"
+    }
+   ]
+  },
+  {
+   "id": "us-camp-lejeune",
+   "name": "Camp Lejeune",
+   "description": "Principal base dos fuzileiros navais na costa leste.",
+   "relevance": "Fornece as unidades anfíbias que embarcam nos grupos do Atlântico e do Mediterrâneo.",
+   "countries": [
+    "USA"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Corpo de Fuzileiros Navais dos EUA (marines.mil)",
+     "url": "https://www.marines.mil/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    -77.38,
+    34.68
+   ],
+   "positionAccuracy": "exata",
+   "type": "exercito",
+   "subtypes": [
+    "quartel-general",
+    "comando-divisao"
+   ],
+   "operator": "USA",
+   "host": "USA",
+   "status": "ativa",
+   "branch": "Corpo de Fuzileiros Navais dos EUA",
+   "command": "MARFORCOM / II MEF",
+   "assets": [
+    {
+     "category": "comando-controle",
+     "unit": "II Força Expedicionária de Fuzileiros (II MEF)",
+     "model": "quartel-general",
+     "presence": "permanente"
+    },
+    {
+     "category": "unidade-terrestre",
+     "unit": "2ª Divisão de Fuzileiros Navais",
+     "model": "infantaria de fuzileiros",
+     "quantityText": "1 divisão",
+     "presence": "permanente"
+    },
+    {
+     "category": "unidade-terrestre",
+     "unit": "22ª, 24ª e 26ª Unidades Expedicionárias de Fuzileiros",
+     "model": "forças anfíbias",
+     "quantityText": "3 MEU",
+     "presence": "permanente"
+    }
+   ]
+  },
+  {
+   "id": "us-okinawa-iii-mef",
+   "name": "Okinawa (III Força Expedicionária de Fuzileiros)",
+   "aliases": [
+    "Camp Courtney",
+    "Camp Foster",
+    "Camp Schwab"
+   ],
+   "description": "Fuzileiros navais americanos em Okinawa, com o regimento litorâneo criado para uma guerra nas ilhas.",
+   "relevance": "O 12º Regimento Litorâneo pode espalhar mísseis antinavio pelas ilhas entre Japão e Taiwan.",
+   "countries": [
+    "JPN",
+    "USA"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Corpo de Fuzileiros Navais dos EUA (marines.mil)",
+     "url": "https://www.marines.mil/",
+     "checked": "2026-06"
+    },
+    {
+     "name": "Ministério da Defesa do Japão (mod.go.jp)",
+     "url": "https://www.mod.go.jp/en/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "keywords": [
+    "Okinawa"
+   ],
+   "position": [
+    127.86,
+    26.39
+   ],
+   "positionAccuracy": "exata",
+   "type": "exercito",
+   "subtypes": [
+    "quartel-general",
+    "comando-divisao"
+   ],
+   "operator": "USA",
+   "coOperators": [
+    "JPN"
+   ],
+   "host": "JPN",
    "forward": true,
    "status": "ativa",
-   "assets": []
+   "branch": "Corpo de Fuzileiros Navais dos EUA",
+   "command": "USINDOPACOM / III MEF",
+   "assets": [
+    {
+     "category": "comando-controle",
+     "unit": "III MEF (Camp Courtney)",
+     "model": "quartel-general",
+     "presence": "permanente"
+    },
+    {
+     "category": "unidade-terrestre",
+     "unit": "3ª Divisão de Fuzileiros Navais",
+     "model": "infantaria de fuzileiros",
+     "quantityText": "1 divisão",
+     "presence": "permanente"
+    },
+    {
+     "category": "unidade-terrestre",
+     "unit": "12º Regimento Litorâneo de Fuzileiros",
+     "model": "NMESIS (mísseis antinavio NSM)",
+     "quantityText": "1 regimento",
+     "presence": "permanente"
+    },
+    {
+     "category": "unidade-terrestre",
+     "unit": "31ª Unidade Expedicionária de Fuzileiros",
+     "model": "força anfíbia",
+     "quantityText": "1 MEU",
+     "presence": "permanente"
+    },
+    {
+     "category": "aeronaves",
+     "unit": "Estação Aérea de Futenma",
+     "model": "MV-22B Osprey",
+     "quantityText": "cerca de 24",
+     "presence": "permanente"
+    }
+   ]
   },
   {
    "id": "us-camp-humphreys",
-   "name": "Camp Humphreys",
-   "description": "Maior base dos EUA no exterior; Forças dos EUA na Coreia.",
+   "name": "Camp Humphreys (Coreia do Sul)",
+   "aliases": [
+    "USAG Humphreys",
+    "Pyeongtaek"
+   ],
+   "description": "Maior base militar americana no exterior, sede das Forças dos EUA na Coreia.",
+   "relevance": "Cerca de 28.500 militares americanos estão na Coreia do Sul.",
    "countries": [
     "KOR",
     "USA"
@@ -114,7 +719,8 @@
    "confidence": "provável",
    "sources": [
     {
-     "name": "Lista base curada de fontes abertas (Fase 1 do Radar)",
+     "name": "Exército dos EUA (army.mil e sites das guarnições)",
+     "url": "https://www.army.mil/",
      "checked": "2026-06"
     }
    ],
@@ -123,246 +729,442 @@
     127.031,
     36.963
    ],
-   "positionAccuracy": "aproximada",
+   "positionAccuracy": "exata",
    "type": "exercito",
    "subtypes": [
-    "guarnicao-blindada"
+    "quartel-general"
    ],
    "operator": "USA",
+   "coOperators": [
+    "KOR"
+   ],
    "host": "KOR",
    "forward": true,
    "status": "ativa",
-   "assets": []
+   "branch": "Exército dos EUA",
+   "command": "USFK / 8º Exército",
+   "personnel": 36000,
+   "assets": [
+    {
+     "category": "comando-controle",
+     "unit": "Forças dos EUA na Coreia (USFK) e 8º Exército",
+     "model": "quartéis-generais",
+     "presence": "permanente"
+    },
+    {
+     "category": "unidade-terrestre",
+     "unit": "2ª Divisão de Infantaria (combinada EUA-Coreia)",
+     "model": "brigada rotacional",
+     "quantityText": "1 divisão",
+     "presence": "rotacional"
+    },
+    {
+     "category": "aeronaves",
+     "unit": "2ª Brigada de Aviação de Combate",
+     "model": "AH-64 e UH-60",
+     "quantityText": "cerca de 80",
+     "presence": "permanente"
+    },
+    {
+     "category": "defesa-aerea",
+     "unit": "35ª Brigada de Artilharia Antiaérea",
+     "model": "Patriot PAC-3",
+     "quantityText": "vários batalhões",
+     "presence": "permanente"
+    }
+   ]
   },
   {
-   "id": "us-darwin-rotacao-dos-fuzileiros",
-   "name": "Darwin (rotação dos Fuzileiros)",
-   "description": "Rotação de fuzileiros dos EUA e acordo AUKUS.",
+   "id": "us-wiesbaden",
+   "name": "Wiesbaden",
+   "description": "Sede do Exército dos EUA na Europa e África.",
+   "relevance": "Abriga o comando que coordena o treinamento e o envio de armas à Ucrânia (SAG-U), integrado à missão NSATU da OTAN.",
    "countries": [
-    "AUS",
+    "DEU",
     "USA"
    ],
    "confidence": "provável",
    "sources": [
     {
-     "name": "Lista base curada de fontes abertas (Fase 1 do Radar)",
+     "name": "Exército dos EUA (army.mil e sites das guarnições)",
+     "url": "https://www.army.mil/",
+     "checked": "2026-06"
+    },
+    {
+     "name": "OTAN (nato.int)",
+     "url": "https://www.nato.int/",
      "checked": "2026-06"
     }
    ],
    "updated": "2026-12-18",
-   "position": [
-    130.877,
-    -12.414
+   "keywords": [
+    "Ucrânia",
+    "NSATU"
    ],
-   "positionAccuracy": "aproximada",
+   "position": [
+    8.33,
+    50.05
+   ],
+   "positionAccuracy": "exata",
    "type": "exercito",
    "subtypes": [
-    "guarnicao-blindada"
+    "quartel-general"
    ],
    "operator": "USA",
-   "host": "AUS",
+   "host": "DEU",
    "forward": true,
    "status": "ativa",
-   "assets": []
+   "branch": "Exército dos EUA",
+   "command": "USEUCOM / USAREUR-AF",
+   "assets": [
+    {
+     "category": "comando-controle",
+     "unit": "Exército dos EUA na Europa e África (USAREUR-AF)",
+     "model": "quartel-general",
+     "presence": "permanente"
+    },
+    {
+     "category": "comando-controle",
+     "unit": "Assistência de Segurança da OTAN e Treinamento para a Ucrânia (NSATU)",
+     "model": "quartel-general da OTAN",
+     "presence": "permanente"
+    },
+    {
+     "category": "misseis",
+     "unit": "56º Comando de Artilharia",
+     "model": "comando de fogos de longo alcance (Typhon, Dark Eagle a partir de 2026)",
+     "quantityText": "1 comando",
+     "presence": "permanente",
+     "confidence": "provável"
+    }
+   ]
   },
   {
-   "id": "nato-sede-da-otan",
-   "name": "Sede da OTAN",
-   "description": "Sede política da aliança em Bruxelas.",
+   "id": "us-stuttgart",
+   "name": "Stuttgart",
+   "description": "Sede dos Comandos Europeu (EUCOM) e Africano (AFRICOM) dos EUA.",
+   "relevance": "O comandante do EUCOM é também o comandante militar supremo da OTAN.",
    "countries": [
-    "BEL",
+    "DEU",
+    "USA"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Exército dos EUA (army.mil e sites das guarnições)",
+     "url": "https://www.army.mil/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    9.09,
+    48.73
+   ],
+   "positionAccuracy": "exata",
+   "type": "exercito",
+   "subtypes": [
+    "quartel-general"
+   ],
+   "operator": "USA",
+   "host": "DEU",
+   "forward": true,
+   "status": "ativa",
+   "branch": "Forças Armadas dos EUA",
+   "command": "USEUCOM / USAFRICOM",
+   "assets": [
+    {
+     "category": "comando-controle",
+     "unit": "Comando Europeu dos EUA (USEUCOM) - Patch Barracks",
+     "model": "quartel-general de comando combatente",
+     "presence": "permanente"
+    },
+    {
+     "category": "comando-controle",
+     "unit": "Comando Africano dos EUA (USAFRICOM) - Kelley Barracks",
+     "model": "quartel-general de comando combatente",
+     "presence": "permanente"
+    }
+   ]
+  },
+  {
+   "id": "us-grafenwoehr",
+   "name": "Grafenwöhr e Vilseck",
+   "description": "Maior área de treinamento americana na Europa, na Baviera.",
+   "relevance": "O 2º Regimento de Cavalaria (Stryker) e o centro onde se treinaram milhares de soldados ucranianos.",
+   "countries": [
+    "DEU",
+    "USA"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Exército dos EUA (army.mil e sites das guarnições)",
+     "url": "https://www.army.mil/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    11.94,
+    49.7
+   ],
+   "positionAccuracy": "exata",
+   "type": "exercito",
+   "subtypes": [
+    "guarnicao-blindada",
+    "logistica"
+   ],
+   "operator": "USA",
+   "host": "DEU",
+   "forward": true,
+   "status": "ativa",
+   "branch": "Exército dos EUA",
+   "command": "USAREUR-AF",
+   "assets": [
+    {
+     "category": "unidade-terrestre",
+     "unit": "2º Regimento de Cavalaria",
+     "model": "veículos Stryker",
+     "quantityText": "1 regimento",
+     "presence": "permanente"
+    },
+    {
+     "category": "outro",
+     "unit": "7º Comando de Treinamento do Exército",
+     "model": "centro de treinamento",
+     "presence": "permanente"
+    },
+    {
+     "category": "outro",
+     "unit": "Estoques pré-posicionados (APS-2)",
+     "model": "equipamento de brigada blindada",
+     "presence": "permanente"
+    }
+   ]
+  },
+  {
+   "id": "us-poznan-v-corpo",
+   "name": "Poznań (V Corpo, posto avançado)",
+   "description": "Posto de comando avançado permanente do V Corpo americano na Polônia (Camp Kościuszko).",
+   "relevance": "Primeira guarnição permanente do Exército americano no flanco leste da OTAN.",
+   "countries": [
+    "POL",
+    "USA"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Exército dos EUA (army.mil e sites das guarnições)",
+     "url": "https://www.army.mil/",
+     "checked": "2026-06"
+    },
+    {
+     "name": "OTAN (nato.int)",
+     "url": "https://www.nato.int/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    16.92,
+    52.41
+   ],
+   "positionAccuracy": "exata",
+   "type": "exercito",
+   "subtypes": [
+    "quartel-general"
+   ],
+   "operator": "USA",
+   "coOperators": [
+    "POL"
+   ],
+   "host": "POL",
+   "forward": true,
+   "status": "ativa",
+   "branch": "Exército dos EUA",
+   "command": "USAREUR-AF / V Corpo",
+   "assets": [
+    {
+     "category": "comando-controle",
+     "unit": "V Corpo - comando avançado",
+     "model": "quartel-general",
+     "presence": "permanente"
+    },
+    {
+     "category": "unidade-terrestre",
+     "unit": "Brigadas em rodízio na Polônia",
+     "model": "brigadas blindadas e de aviação",
+     "quantityText": "cerca de 10.000 militares em todo o país",
+     "presence": "rotacional",
+     "confidence": "provável"
+    }
+   ]
+  },
+  {
+   "id": "us-powidz",
+   "name": "Powidz (Polônia)",
+   "description": "Depósito de equipamentos americanos pré-posicionados na Polônia.",
+   "relevance": "Guarda o material de uma brigada blindada inteira para reforço rápido.",
+   "countries": [
+    "POL",
+    "USA"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Exército dos EUA (army.mil e sites das guarnições)",
+     "url": "https://www.army.mil/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    17.854,
+    52.379
+   ],
+   "positionAccuracy": "exata",
+   "type": "exercito",
+   "subtypes": [
+    "logistica"
+   ],
+   "operator": "USA",
+   "coOperators": [
+    "POL"
+   ],
+   "host": "POL",
+   "forward": true,
+   "status": "ativa",
+   "branch": "Exército dos EUA",
+   "command": "USAREUR-AF",
+   "assets": [
+    {
+     "category": "outro",
+     "unit": "Estoques pré-posicionados do Exército (APS-2)",
+     "model": "blindados e veículos de uma brigada",
+     "presence": "permanente"
+    },
+    {
+     "category": "aeronaves",
+     "unit": "Brigada de Aviação de Combate em rodízio",
+     "model": "helicópteros",
+     "presence": "rotacional"
+    }
+   ]
+  },
+  {
+   "id": "us-camp-bondsteel",
+   "name": "Camp Bondsteel (Kosovo)",
+   "description": "Base americana da missão KFOR da OTAN no Kosovo.",
+   "relevance": "Mantém a estabilidade entre Kosovo e Sérvia.",
+   "countries": [
+    "XKX",
+    "USA",
     "NATO"
    ],
    "confidence": "provável",
    "sources": [
     {
-     "name": "Lista base curada de fontes abertas (Fase 1 do Radar)",
+     "name": "OTAN (nato.int)",
+     "url": "https://www.nato.int/",
      "checked": "2026-06"
     }
    ],
    "updated": "2026-12-18",
    "position": [
-    4.425,
-    50.877
+    21.25,
+    42.36
    ],
-   "positionAccuracy": "aproximada",
+   "positionAccuracy": "exata",
    "type": "exercito",
    "subtypes": [
-    "quartel-general"
+    "logistica"
    ],
-   "operator": "NATO",
-   "host": "BEL",
-   "forward": false,
-   "status": "ativa",
-   "assets": []
-  },
-  {
-   "id": "nato-shape-comando-militar-da-otan",
-   "name": "SHAPE (comando militar da OTAN)",
-   "description": "Quartel-general militar da OTAN em Mons.",
-   "countries": [
-    "BEL",
+   "operator": "USA",
+   "coOperators": [
     "NATO"
    ],
-   "confidence": "provável",
-   "sources": [
-    {
-     "name": "Lista base curada de fontes abertas (Fase 1 do Radar)",
-     "checked": "2026-06"
-    }
-   ],
-   "updated": "2026-12-18",
-   "position": [
-    3.98,
-    50.5
-   ],
-   "positionAccuracy": "aproximada",
-   "type": "exercito",
-   "subtypes": [
-    "quartel-general"
-   ],
-   "operator": "NATO",
-   "host": "BEL",
-   "forward": false,
-   "status": "ativa",
-   "assets": []
-  },
-  {
-   "id": "ru-102a-base-gyumri",
-   "name": "102ª Base (Gyumri)",
-   "description": "Base russa no Cáucaso.",
-   "countries": [
-    "ARM",
-    "RUS"
-   ],
-   "confidence": "provável",
-   "sources": [
-    {
-     "name": "Lista base curada de fontes abertas (Fase 1 do Radar)",
-     "checked": "2026-06"
-    }
-   ],
-   "updated": "2026-12-18",
-   "position": [
-    43.85,
-    40.79
-   ],
-   "positionAccuracy": "aproximada",
-   "type": "exercito",
-   "subtypes": [
-    "guarnicao-blindada"
-   ],
-   "operator": "RUS",
-   "host": "ARM",
+   "host": "XKX",
    "forward": true,
    "status": "ativa",
-   "assets": []
+   "branch": "Exército dos EUA",
+   "command": "KFOR / OTAN",
+   "assets": [
+    {
+     "category": "unidade-terrestre",
+     "unit": "KFOR Comando Regional Leste",
+     "model": "infantaria",
+     "quantityText": "cerca de 600 militares americanos",
+     "presence": "permanente"
+    }
+   ]
   },
   {
-   "id": "ru-201a-base-dushanbe",
-   "name": "201ª Base (Dushanbe)",
-   "description": "Maior base russa no exterior, fronteira afegã.",
+   "id": "us-camp-arifjan",
+   "name": "Camp Arifjan (Kuwait)",
+   "description": "Sede avançada do Exército dos EUA no Oriente Médio.",
+   "relevance": "Guarda estoques de brigada blindada para o Golfo.",
    "countries": [
-    "RUS",
-    "TJK"
+    "KWT",
+    "USA"
    ],
    "confidence": "provável",
    "sources": [
     {
-     "name": "Lista base curada de fontes abertas (Fase 1 do Radar)",
+     "name": "Exército dos EUA (army.mil e sites das guarnições)",
+     "url": "https://www.army.mil/",
      "checked": "2026-06"
     }
    ],
    "updated": "2026-12-18",
    "position": [
-    68.78,
-    38.56
+    48.05,
+    28.88
    ],
-   "positionAccuracy": "aproximada",
+   "positionAccuracy": "exata",
    "type": "exercito",
    "subtypes": [
-    "guarnicao-blindada"
+    "quartel-general",
+    "logistica"
    ],
-   "operator": "RUS",
-   "host": "TJK",
+   "operator": "USA",
+   "coOperators": [
+    "KWT"
+   ],
+   "host": "KWT",
    "forward": true,
    "status": "ativa",
-   "assets": []
-  },
-  {
-   "id": "ru-tiraspol-transnistria",
-   "name": "Tiraspol (Transnístria)",
-   "description": "Tropas russas na região separatista.",
-   "countries": [
-    "MDA",
-    "RUS"
-   ],
-   "confidence": "provável",
-   "sources": [
+   "branch": "Exército dos EUA",
+   "command": "USCENTCOM / ARCENT",
+   "assets": [
     {
-     "name": "Lista base curada de fontes abertas (Fase 1 do Radar)",
-     "checked": "2026-06"
-    }
-   ],
-   "updated": "2026-12-18",
-   "position": [
-    29.63,
-    46.84
-   ],
-   "positionAccuracy": "aproximada",
-   "type": "exercito",
-   "subtypes": [
-    "guarnicao-blindada"
-   ],
-   "operator": "RUS",
-   "host": "MDA",
-   "forward": true,
-   "status": "ativa",
-   "assets": []
-  },
-  {
-   "id": "ru-gudauta-abecasia",
-   "name": "Gudauta (Abecásia)",
-   "description": "Região separatista ocupada desde 2008.",
-   "countries": [
-    "GEO",
-    "RUS"
-   ],
-   "confidence": "provável",
-   "sources": [
+     "category": "comando-controle",
+     "unit": "Exército Central dos EUA (ARCENT) - comando avançado",
+     "model": "quartel-general",
+     "presence": "permanente"
+    },
     {
-     "name": "Lista base curada de fontes abertas (Fase 1 do Radar)",
-     "checked": "2026-06"
+     "category": "outro",
+     "unit": "Estoques pré-posicionados (APS-5)",
+     "model": "equipamento de brigada blindada",
+     "presence": "permanente"
     }
-   ],
-   "updated": "2026-12-18",
-   "position": [
-    40.62,
-    43.1
-   ],
-   "positionAccuracy": "aproximada",
-   "type": "exercito",
-   "subtypes": [
-    "guarnicao-blindada"
-   ],
-   "operator": "RUS",
-   "host": "GEO",
-   "forward": true,
-   "status": "ativa",
-   "assets": []
+   ]
   },
   {
-   "id": "fr-djibuti-ba-188",
-   "name": "Djibuti (BA 188)",
-   "description": "Maior presença militar francesa na África.",
+   "id": "us-camp-lemonnier",
+   "name": "Camp Lemonnier (Djibuti)",
+   "description": "Única base permanente americana na África.",
+   "relevance": "Apoia operações no Chifre da África, Iêmen e Mar Vermelho.",
    "countries": [
     "DJI",
-    "FRA"
+    "USA"
    ],
    "confidence": "provável",
    "sources": [
     {
-     "name": "Lista base curada de fontes abertas (Fase 1 do Radar)",
+     "name": "Exército dos EUA (army.mil e sites das guarnições)",
+     "url": "https://www.army.mil/",
      "checked": "2026-06"
     }
    ],
@@ -371,21 +1173,1842 @@
     43.15,
     11.55
    ],
+   "positionAccuracy": "exata",
+   "type": "exercito",
+   "subtypes": [
+    "quartel-general"
+   ],
+   "operator": "USA",
+   "coOperators": [
+    "DJI"
+   ],
+   "host": "DJI",
+   "forward": true,
+   "status": "ativa",
+   "branch": "Forças Armadas dos EUA",
+   "command": "USAFRICOM",
+   "assets": [
+    {
+     "category": "comando-controle",
+     "unit": "Força-Tarefa Conjunta Combinada Chifre da África",
+     "model": "quartel-general",
+     "presence": "permanente"
+    },
+    {
+     "category": "aeronaves",
+     "unit": "Drones e helicópteros",
+     "model": "MQ-9 (em Chabelley) e helicópteros",
+     "quantityText": "alguns",
+     "presence": "rotacional"
+    },
+    {
+     "category": "unidade-terrestre",
+     "unit": "Força de reação rápida",
+     "model": "infantaria",
+     "presence": "rotacional"
+    }
+   ]
+  },
+  {
+   "id": "us-al-tanf",
+   "name": "Al-Tanf (Síria)",
+   "description": "Guarnição americana no sul da Síria, junto à fronteira com Iraque e Jordânia.",
+   "relevance": "Os EUA reduziram a presença na Síria a partir de 2025; posto controlava a rota terrestre entre Irã e Líbano.",
+   "countries": [
+    "SYR",
+    "USA"
+   ],
+   "confidence": "incerto",
+   "sources": [
+    {
+     "name": "Imagens de satélite comerciais e relatos de imprensa (fontes abertas)",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    38.65,
+    33.5
+   ],
+   "positionAccuracy": "exata",
+   "type": "exercito",
+   "subtypes": [
+    "forcas-especiais"
+   ],
+   "operator": "USA",
+   "host": "SYR",
+   "forward": true,
+   "status": "reduzida",
+   "branch": "Forças Armadas dos EUA",
+   "command": "CJTF-OIR",
+   "assets": [
+    {
+     "category": "unidade-terrestre",
+     "unit": "Forças especiais e aliados sírios",
+     "model": "assessoria",
+     "quantityText": "reduzida",
+     "presence": "rotacional",
+     "confidence": "incerto"
+    }
+   ]
+  },
+  {
+   "id": "us-darwin-rotacao-dos-fuzileiros",
+   "name": "Darwin (rodízio de fuzileiros)",
+   "description": "Força rotacional de fuzileiros navais americanos no norte da Austrália.",
+   "relevance": "Presença ao sul do Mar do Sul da China; rodízio anual de cerca de 2.000 fuzileiros.",
+   "countries": [
+    "AUS",
+    "USA"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Corpo de Fuzileiros Navais dos EUA (marines.mil)",
+     "url": "https://www.marines.mil/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    130.87,
+    -12.43
+   ],
+   "positionAccuracy": "exata",
+   "type": "exercito",
+   "subtypes": [
+    "forcas-especiais"
+   ],
+   "operator": "USA",
+   "coOperators": [
+    "AUS"
+   ],
+   "host": "AUS",
+   "forward": true,
+   "status": "ativa",
+   "branch": "Corpo de Fuzileiros Navais dos EUA",
+   "assets": [
+    {
+     "category": "unidade-terrestre",
+     "unit": "Força Rotacional de Fuzileiros Darwin",
+     "model": "infantaria, aviação e logística",
+     "quantityText": "cerca de 2.000",
+     "presence": "rotacional"
+    }
+   ]
+  },
+  {
+   "id": "us-typhon-luzon",
+   "name": "Lançador Typhon (norte de Luzon)",
+   "description": "Sistema americano de mísseis de médio alcance levado às Filipinas em 2024.",
+   "relevance": "Lança mísseis Tomahawk e SM-6 capazes de atingir o litoral chinês; a China exige a retirada.",
+   "countries": [
+    "PHL",
+    "USA"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Exército dos EUA (army.mil e sites das guarnições)",
+     "url": "https://www.army.mil/",
+     "checked": "2026-06"
+    },
+    {
+     "name": "Imagens de satélite comerciais e relatos de imprensa (fontes abertas)",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "keywords": [
+    "Typhon",
+    "Tomahawk"
+   ],
+   "position": [
+    120.53,
+    18.18
+   ],
+   "positionAccuracy": "aproximada",
+   "type": "exercito",
+   "subtypes": [
+    "artilharia-misseis"
+   ],
+   "operator": "USA",
+   "coOperators": [
+    "PHL"
+   ],
+   "host": "PHL",
+   "forward": true,
+   "status": "temporária",
+   "branch": "Exército dos EUA",
+   "command": "USARPAC",
+   "assets": [
+    {
+     "category": "misseis",
+     "unit": "1ª Força-Tarefa Multidomínio",
+     "model": "Typhon (Mid-Range Capability) com Tomahawk e SM-6",
+     "quantityText": "1 bateria",
+     "presence": "temporária",
+     "confidence": "provável"
+    }
+   ]
+  },
+  {
+   "id": "ph-edca-cagayan",
+   "name": "Bases EDCA no norte (Cagayan)",
+   "description": "Bases filipinas acessíveis aos EUA pelo acordo EDCA, a cerca de 400 km de Taiwan.",
+   "relevance": "Inclui Camilo Osias (Santa Ana) e o aeroporto de Lal-lo, perto do Estreito de Luzon.",
+   "countries": [
+    "PHL",
+    "USA"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Imagens de satélite comerciais e relatos de imprensa (fontes abertas)",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "keywords": [
+    "EDCA",
+    "Taiwan"
+   ],
+   "position": [
+    122.14,
+    18.45
+   ],
+   "positionAccuracy": "aproximada",
+   "type": "exercito",
+   "subtypes": [
+    "logistica"
+   ],
+   "operator": "PHL",
+   "coOperators": [
+    "USA"
+   ],
+   "host": "PHL",
+   "status": "em expansão",
+   "branch": "Forças Armadas das Filipinas",
+   "assets": [
+    {
+     "category": "outro",
+     "unit": "Instalações EDCA",
+     "model": "depósitos, pistas e cais",
+     "presence": "rotacional"
+    },
+    {
+     "category": "unidade-terrestre",
+     "unit": "Fuzileiros americanos em exercícios",
+     "model": "NMESIS",
+     "presence": "temporária",
+     "confidence": "provável"
+    }
+   ]
+  },
+  {
+   "id": "nato-sede-da-otan",
+   "name": "Sede da OTAN (Bruxelas)",
+   "description": "Sede política da OTAN.",
+   "relevance": "Onde se reúnem os 32 aliados; meta de 5% do PIB em defesa acordada em 2025.",
+   "countries": [
+    "BEL",
+    "NATO"
+   ],
+   "confidence": "confirmado",
+   "sources": [
+    {
+     "name": "OTAN (nato.int)",
+     "url": "https://www.nato.int/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    4.425,
+    50.879
+   ],
+   "positionAccuracy": "exata",
+   "type": "exercito",
+   "subtypes": [
+    "quartel-general"
+   ],
+   "operator": "NATO",
+   "host": "BEL",
+   "forward": true,
+   "status": "ativa",
+   "branch": "OTAN",
+   "assets": [
+    {
+     "category": "comando-controle",
+     "unit": "Conselho do Atlântico Norte e Comitê Militar",
+     "model": "sede política",
+     "presence": "permanente"
+    }
+   ]
+  },
+  {
+   "id": "nato-shape-comando-militar-da-otan",
+   "name": "SHAPE (Mons)",
+   "description": "Quartel-general militar da OTAN.",
+   "relevance": "Planeja a defesa da Aliança e comanda as forças avançadas no flanco leste.",
+   "countries": [
+    "BEL",
+    "NATO"
+   ],
+   "confidence": "confirmado",
+   "sources": [
+    {
+     "name": "OTAN (nato.int)",
+     "url": "https://www.nato.int/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    3.98,
+    50.5
+   ],
+   "positionAccuracy": "exata",
+   "type": "exercito",
+   "subtypes": [
+    "quartel-general"
+   ],
+   "operator": "NATO",
+   "host": "BEL",
+   "forward": true,
+   "status": "ativa",
+   "branch": "OTAN",
+   "assets": [
+    {
+     "category": "comando-controle",
+     "unit": "Comando Aliado de Operações (ACO)",
+     "model": "quartel-general militar",
+     "presence": "permanente"
+    }
+   ]
+  },
+  {
+   "id": "nato-efp-lituania",
+   "name": "Brigada alemã na Lituânia (Rudninkai)",
+   "description": "Panzerbrigade 45, primeira brigada alemã permanente no exterior desde 1945, criada em 2025.",
+   "relevance": "Deve chegar a cerca de 5.000 militares até 2027 para defender o corredor de Suwałki.",
+   "countries": [
+    "LTU",
+    "DEU",
+    "NATO"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "OTAN (nato.int)",
+     "url": "https://www.nato.int/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "keywords": [
+    "Suwałki"
+   ],
+   "position": [
+    25.2,
+    54.37
+   ],
    "positionAccuracy": "aproximada",
    "type": "exercito",
    "subtypes": [
     "guarnicao-blindada"
    ],
+   "operator": "DEU",
+   "coOperators": [
+    "NATO"
+   ],
+   "host": "LTU",
+   "forward": true,
+   "status": "em expansão",
+   "branch": "Exército alemão",
+   "command": "OTAN / Divisão Multinacional Nordeste",
+   "assets": [
+    {
+     "category": "unidade-terrestre",
+     "unit": "Panzerbrigade 45",
+     "model": "Leopard 2A8 e Puma",
+     "quantityText": "1 brigada em formação",
+     "presence": "permanente"
+    },
+    {
+     "category": "unidade-terrestre",
+     "unit": "Grupo de batalha da Presença Avançada da OTAN (Rukla)",
+     "model": "multinacional",
+     "quantityText": "1 batalhão",
+     "presence": "permanente"
+    }
+   ]
+  },
+  {
+   "id": "nato-efp-estonia",
+   "name": "Tapa (Estônia)",
+   "description": "Base do grupo de batalha da OTAN liderado pelo Reino Unido na Estônia.",
+   "relevance": "Fica a cerca de 150 km da fronteira russa.",
+   "countries": [
+    "EST",
+    "GBR",
+    "NATO"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "OTAN (nato.int)",
+     "url": "https://www.nato.int/",
+     "checked": "2026-06"
+    },
+    {
+     "name": "Ministério da Defesa do Reino Unido (gov.uk/mod)",
+     "url": "https://www.gov.uk/government/organisations/ministry-of-defence",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    25.96,
+    59.26
+   ],
+   "positionAccuracy": "exata",
+   "type": "exercito",
+   "subtypes": [
+    "guarnicao-blindada"
+   ],
+   "operator": "GBR",
+   "coOperators": [
+    "NATO"
+   ],
+   "host": "EST",
+   "forward": true,
+   "status": "ativa",
+   "branch": "Exército britânico",
+   "command": "OTAN",
+   "assets": [
+    {
+     "category": "unidade-terrestre",
+     "unit": "Grupo de batalha da Presença Avançada (Reino Unido)",
+     "model": "Challenger 2 e Warrior",
+     "quantityText": "cerca de 900 britânicos",
+     "presence": "rotacional"
+    },
+    {
+     "category": "unidade-terrestre",
+     "unit": "1ª Brigada de Infantaria da Estônia",
+     "model": "infantaria mecanizada",
+     "presence": "permanente"
+    }
+   ]
+  },
+  {
+   "id": "nato-efp-letonia",
+   "name": "Ādaži (Letônia)",
+   "description": "Base da brigada multinacional da OTAN liderada pelo Canadá na Letônia.",
+   "relevance": "Maior destacamento militar canadense no exterior.",
+   "countries": [
+    "LVA",
+    "CAN",
+    "NATO"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "OTAN (nato.int)",
+     "url": "https://www.nato.int/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    24.36,
+    57.1
+   ],
+   "positionAccuracy": "exata",
+   "type": "exercito",
+   "subtypes": [
+    "guarnicao-blindada"
+   ],
+   "operator": "CAN",
+   "coOperators": [
+    "NATO"
+   ],
+   "host": "LVA",
+   "forward": true,
+   "status": "ativa",
+   "branch": "Forças Armadas canadenses",
+   "command": "OTAN / Divisão Multinacional Norte",
+   "assets": [
+    {
+     "category": "unidade-terrestre",
+     "unit": "Brigada Multinacional Letônia",
+     "model": "tropas de 12 países",
+     "quantityText": "1 brigada",
+     "presence": "rotacional"
+    },
+    {
+     "category": "unidade-terrestre",
+     "unit": "Leopard 2A4M canadenses",
+     "model": "carros de combate",
+     "presence": "rotacional"
+    }
+   ]
+  },
+  {
+   "id": "nato-efp-polonia",
+   "name": "Orzysz (Polônia)",
+   "description": "Base do grupo de batalha da OTAN na Polônia, perto do corredor de Suwałki.",
+   "relevance": "Defende a faixa de 65 km entre Kaliningrado e Belarus que liga os países bálticos ao resto da OTAN.",
+   "countries": [
+    "POL",
+    "USA",
+    "NATO"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "OTAN (nato.int)",
+     "url": "https://www.nato.int/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "keywords": [
+    "Suwałki"
+   ],
+   "position": [
+    21.95,
+    53.8
+   ],
+   "positionAccuracy": "exata",
+   "type": "exercito",
+   "subtypes": [
+    "guarnicao-blindada"
+   ],
+   "operator": "USA",
+   "coOperators": [
+    "NATO"
+   ],
+   "host": "POL",
+   "forward": true,
+   "status": "ativa",
+   "branch": "Exército dos EUA / Polônia",
+   "command": "OTAN",
+   "assets": [
+    {
+     "category": "unidade-terrestre",
+     "unit": "Grupo de batalha da Presença Avançada (EUA)",
+     "model": "multinacional",
+     "quantityText": "1 batalhão",
+     "presence": "rotacional"
+    },
+    {
+     "category": "unidade-terrestre",
+     "unit": "15ª Brigada Mecanizada polonesa",
+     "model": "K2 e Rosomak",
+     "presence": "permanente"
+    }
+   ]
+  },
+  {
+   "id": "nato-cincu",
+   "name": "Cincu (Romênia)",
+   "description": "Base do grupo de batalha da OTAN liderado pela França na Romênia.",
+   "relevance": "Flanco sudeste, perto da Moldávia e do Mar Negro.",
+   "countries": [
+    "ROU",
+    "FRA",
+    "NATO"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "OTAN (nato.int)",
+     "url": "https://www.nato.int/",
+     "checked": "2026-06"
+    },
+    {
+     "name": "Ministério das Forças Armadas da França (defense.gouv.fr)",
+     "url": "https://www.defense.gouv.fr/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    24.7,
+    45.84
+   ],
+   "positionAccuracy": "exata",
+   "type": "exercito",
+   "subtypes": [
+    "guarnicao-blindada"
+   ],
    "operator": "FRA",
+   "coOperators": [
+    "NATO"
+   ],
+   "host": "ROU",
+   "forward": true,
+   "status": "ativa",
+   "branch": "Exército francês",
+   "command": "OTAN",
+   "assets": [
+    {
+     "category": "unidade-terrestre",
+     "unit": "Grupo de batalha da Presença Avançada (França)",
+     "model": "Leclerc e VBCI",
+     "quantityText": "1 batalhão",
+     "presence": "rotacional"
+    }
+   ]
+  },
+  {
+   "id": "uk-tidworth-bulford",
+   "name": "Tidworth e Bulford",
+   "description": "Guarnições do Exército britânico na planície de Salisbury.",
+   "relevance": "Sede da 3ª Divisão, a força pesada britânica designada para a OTAN.",
+   "countries": [
+    "GBR"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Ministério da Defesa do Reino Unido (gov.uk/mod)",
+     "url": "https://www.gov.uk/government/organisations/ministry-of-defence",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    -1.66,
+    51.24
+   ],
+   "positionAccuracy": "exata",
+   "type": "exercito",
+   "subtypes": [
+    "comando-divisao",
+    "guarnicao-blindada"
+   ],
+   "operator": "GBR",
+   "host": "GBR",
+   "status": "ativa",
+   "branch": "Exército britânico",
+   "assets": [
+    {
+     "category": "unidade-terrestre",
+     "unit": "3ª Divisão (Reino Unido)",
+     "model": "Challenger 3, Ajax e AS90/Archer",
+     "quantityText": "1 divisão",
+     "presence": "permanente"
+    }
+   ]
+  },
+  {
+   "id": "fr-djibuti-ba-188",
+   "name": "Djibuti (forças francesas)",
+   "description": "Maior base francesa na África após a retirada do Sahel.",
+   "relevance": "Ponto de apoio francês no Mar Vermelho e no Oceano Índico.",
+   "countries": [
+    "DJI",
+    "FRA"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Ministério das Forças Armadas da França (defense.gouv.fr)",
+     "url": "https://www.defense.gouv.fr/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    43.16,
+    11.54
+   ],
+   "positionAccuracy": "exata",
+   "type": "exercito",
+   "subtypes": [
+    "guarnicao-blindada"
+   ],
+   "operator": "FRA",
+   "coOperators": [
+    "DJI"
+   ],
    "host": "DJI",
    "forward": true,
    "status": "ativa",
-   "assets": []
+   "branch": "Forças Armadas francesas",
+   "command": "FFDj",
+   "assets": [
+    {
+     "category": "unidade-terrestre",
+     "unit": "5º Regimento Interarmas Ultramarino",
+     "model": "infantaria e blindados leves",
+     "quantityText": "cerca de 1.500 militares",
+     "presence": "permanente"
+    },
+    {
+     "category": "esquadrao-aereo",
+     "unit": "Base Aérea 188",
+     "model": "Mirage 2000-5",
+     "quantityText": "4",
+     "presence": "permanente"
+    }
+   ]
+  },
+  {
+   "id": "ru-kaliningrado-11-corpo",
+   "name": "Kaliningrado (11º Corpo de Exército)",
+   "aliases": [
+    "Chernyakhovsk"
+   ],
+   "description": "Força terrestre russa no enclave de Kaliningrado, com mísseis Iskander em Chernyakhovsk.",
+   "relevance": "Os Iskander-M podem levar ogivas nucleares e alcançam Berlim e Varsóvia.",
+   "countries": [
+    "RUS"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "IISS The Military Balance 2026",
+     "url": "https://www.iiss.org/publications/the-military-balance/",
+     "checked": "2026-06"
+    },
+    {
+     "name": "FAS Nuclear Notebook / Status of World Nuclear Forces",
+     "url": "https://fas.org/initiative/status-world-nuclear-forces/",
+     "checked": "2026-06"
+    },
+    {
+     "name": "Imagens de satélite comerciais e relatos de imprensa (fontes abertas)",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    21.8,
+    54.63
+   ],
+   "positionAccuracy": "exata",
+   "type": "exercito",
+   "subtypes": [
+    "comando-divisao",
+    "artilharia-misseis"
+   ],
+   "nuclearRole": true,
+   "operator": "RUS",
+   "host": "RUS",
+   "status": "ativa",
+   "branch": "Exército russo",
+   "command": "Distrito Militar de Leningrado",
+   "assets": [
+    {
+     "category": "misseis",
+     "unit": "152ª Brigada de Mísseis (Chernyakhovsk)",
+     "model": "Iskander-M (capaz de ogiva nuclear)",
+     "quantityText": "cerca de 12 lançadores",
+     "presence": "permanente",
+     "confidence": "estimado"
+    },
+    {
+     "category": "unidade-terrestre",
+     "unit": "11º Corpo de Exército",
+     "model": "infantaria motorizada e blindados",
+     "quantityText": "desfalcado por envios à Ucrânia",
+     "presence": "permanente",
+     "confidence": "provável"
+    },
+    {
+     "category": "defesa-aerea",
+     "unit": "Defesa antiaérea",
+     "model": "S-400",
+     "quantityText": "vários batalhões",
+     "presence": "permanente"
+    }
+   ]
+  },
+  {
+   "id": "ru-pskov-76a",
+   "name": "Pskov (76ª Divisão de Assalto Aéreo)",
+   "description": "Base da 76ª Divisão de Assalto Aéreo, a 30 km da Estônia.",
+   "relevance": "Tropas paraquedistas de elite usadas na Ucrânia e no flanco báltico.",
+   "countries": [
+    "RUS"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "IISS The Military Balance 2026",
+     "url": "https://www.iiss.org/publications/the-military-balance/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    28.31,
+    57.81
+   ],
+   "positionAccuracy": "exata",
+   "type": "exercito",
+   "subtypes": [
+    "comando-divisao"
+   ],
+   "operator": "RUS",
+   "host": "RUS",
+   "status": "ativa",
+   "branch": "Tropas Aerotransportadas da Rússia (VDV)",
+   "command": "Distrito Militar de Leningrado",
+   "assets": [
+    {
+     "category": "unidade-terrestre",
+     "unit": "76ª Divisão de Assalto Aéreo da Guarda",
+     "model": "paraquedistas",
+     "quantityText": "1 divisão",
+     "presence": "permanente"
+    }
+   ]
+  },
+  {
+   "id": "ru-naro-fominsk",
+   "name": "Naro-Fominsk (4ª Divisão de Tanques)",
+   "description": "Base da 4ª Divisão de Tanques Kantemirovskaya, perto de Moscou.",
+   "relevance": "Uma das divisões de elite do 1º Exército de Tanques, empregada na Ucrânia.",
+   "countries": [
+    "RUS"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "IISS The Military Balance 2026",
+     "url": "https://www.iiss.org/publications/the-military-balance/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    36.71,
+    55.38
+   ],
+   "positionAccuracy": "exata",
+   "type": "exercito",
+   "subtypes": [
+    "guarnicao-blindada"
+   ],
+   "operator": "RUS",
+   "host": "RUS",
+   "status": "ativa",
+   "branch": "Exército russo",
+   "command": "Distrito Militar de Moscou / 1º Exército de Tanques",
+   "assets": [
+    {
+     "category": "unidade-terrestre",
+     "unit": "4ª Divisão de Tanques da Guarda",
+     "model": "T-80BVM e T-90M",
+     "quantityText": "1 divisão",
+     "presence": "permanente"
+    }
+   ]
+  },
+  {
+   "id": "ru-rostov-distrito-sul",
+   "name": "Rostov-on-Don (Distrito Militar Sul)",
+   "description": "Sede do Distrito Militar Sul e comando da guerra na Ucrânia.",
+   "relevance": "Centro logístico e de comando da invasão russa; tomado brevemente pelo Grupo Wagner em junho de 2023.",
+   "countries": [
+    "RUS"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "IISS The Military Balance 2026",
+     "url": "https://www.iiss.org/publications/the-military-balance/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    39.72,
+    47.23
+   ],
+   "positionAccuracy": "exata",
+   "type": "exercito",
+   "subtypes": [
+    "quartel-general",
+    "logistica"
+   ],
+   "operator": "RUS",
+   "host": "RUS",
+   "status": "ativa",
+   "branch": "Forças Armadas russas",
+   "command": "Distrito Militar Sul",
+   "assets": [
+    {
+     "category": "comando-controle",
+     "unit": "Distrito Militar Sul",
+     "model": "quartel-general",
+     "presence": "permanente"
+    },
+    {
+     "category": "comando-controle",
+     "unit": "Comando do Grupo de Forças na Ucrânia",
+     "model": "posto de comando",
+     "presence": "permanente"
+    }
+   ]
+  },
+  {
+   "id": "ru-alakurtti",
+   "name": "Alakurtti (80ª Brigada Ártica)",
+   "description": "Base russa a 50 km da Finlândia.",
+   "relevance": "A Rússia anunciou o reforço da fronteira finlandesa após a adesão da Finlândia à OTAN.",
+   "countries": [
+    "RUS"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "IISS The Military Balance 2026",
+     "url": "https://www.iiss.org/publications/the-military-balance/",
+     "checked": "2026-06"
+    },
+    {
+     "name": "Imagens de satélite comerciais e relatos de imprensa (fontes abertas)",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    30.33,
+    66.97
+   ],
+   "positionAccuracy": "exata",
+   "type": "exercito",
+   "subtypes": [
+    "guarnicao-blindada"
+   ],
+   "operator": "RUS",
+   "host": "RUS",
+   "status": "em expansão",
+   "branch": "Exército russo",
+   "command": "Distrito Militar de Leningrado",
+   "assets": [
+    {
+     "category": "unidade-terrestre",
+     "unit": "80ª Brigada Motorizada Ártica",
+     "model": "infantaria ártica",
+     "quantityText": "1 brigada (em expansão para divisão)",
+     "presence": "permanente",
+     "confidence": "provável"
+    }
+   ]
+  },
+  {
+   "id": "ru-kurilas",
+   "name": "Ilhas Curilas (Iturup)",
+   "description": "Guarnição russa nas ilhas Curilas, reivindicadas pelo Japão (Territórios do Norte).",
+   "relevance": "Defesa costeira com mísseis Bastion e Bal fecha o acesso ao Mar de Okhotsk.",
+   "countries": [
+    "RUS",
+    "JPN"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "IISS The Military Balance 2026",
+     "url": "https://www.iiss.org/publications/the-military-balance/",
+     "checked": "2026-06"
+    },
+    {
+     "name": "Ministério da Defesa do Japão (mod.go.jp)",
+     "url": "https://www.mod.go.jp/en/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "keywords": [
+    "Territórios do Norte",
+    "Japão"
+   ],
+   "position": [
+    147.87,
+    45.25
+   ],
+   "positionAccuracy": "aproximada",
+   "type": "exercito",
+   "subtypes": [
+    "artilharia-misseis"
+   ],
+   "operator": "RUS",
+   "coOperators": [
+    "JPN"
+   ],
+   "host": "RUS",
+   "status": "ativa",
+   "branch": "Exército russo",
+   "command": "Distrito Militar Leste",
+   "assets": [
+    {
+     "category": "unidade-terrestre",
+     "unit": "18ª Divisão de Metralhadoras e Artilharia",
+     "model": "guarnição de ilhas",
+     "quantityText": "1 divisão",
+     "presence": "permanente"
+    },
+    {
+     "category": "misseis",
+     "unit": "Mísseis antinavio costeiros",
+     "model": "Bastion-P e Bal",
+     "quantityText": "várias baterias",
+     "presence": "permanente"
+    },
+    {
+     "category": "defesa-aerea",
+     "unit": "Defesa antiaérea",
+     "model": "S-300V4 e Tor",
+     "quantityText": "relatada",
+     "presence": "relatada"
+    }
+   ]
+  },
+  {
+   "id": "ru-102a-base-gyumri",
+   "name": "Gyumri (102ª Base, Armênia)",
+   "description": "Base militar russa na Armênia.",
+   "relevance": "A Armênia congelou a participação na OTSC e se aproxima do Ocidente; o futuro da base é incerto.",
+   "countries": [
+    "ARM",
+    "RUS"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "IISS The Military Balance 2026",
+     "url": "https://www.iiss.org/publications/the-military-balance/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    43.85,
+    40.79
+   ],
+   "positionAccuracy": "exata",
+   "type": "exercito",
+   "subtypes": [
+    "guarnicao-blindada"
+   ],
+   "operator": "RUS",
+   "host": "ARM",
+   "forward": true,
+   "status": "ativa",
+   "branch": "Exército russo",
+   "command": "Distrito Militar Sul",
+   "assets": [
+    {
+     "category": "unidade-terrestre",
+     "unit": "102ª Base Militar",
+     "model": "infantaria motorizada e defesa antiaérea",
+     "quantityText": "cerca de 3.000 militares",
+     "presence": "permanente",
+     "confidence": "estimado"
+    }
+   ]
+  },
+  {
+   "id": "ru-201a-base-dushanbe",
+   "name": "Dushanbe (201ª Base, Tajiquistão)",
+   "description": "Maior base militar russa no exterior, no Tajiquistão.",
+   "relevance": "Protege a fronteira com o Afeganistão.",
+   "countries": [
+    "TJK",
+    "RUS"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "IISS The Military Balance 2026",
+     "url": "https://www.iiss.org/publications/the-military-balance/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    68.79,
+    38.56
+   ],
+   "positionAccuracy": "exata",
+   "type": "exercito",
+   "subtypes": [
+    "guarnicao-blindada"
+   ],
+   "operator": "RUS",
+   "host": "TJK",
+   "forward": true,
+   "status": "ativa",
+   "branch": "Exército russo",
+   "command": "Distrito Militar Central",
+   "assets": [
+    {
+     "category": "unidade-terrestre",
+     "unit": "201ª Base Militar",
+     "model": "infantaria motorizada",
+     "quantityText": "cerca de 6.000 militares",
+     "presence": "permanente",
+     "confidence": "estimado"
+    }
+   ]
+  },
+  {
+   "id": "ru-tiraspol-transnistria",
+   "name": "Tiraspol (Transnístria)",
+   "description": "Tropas russas na região separatista da Moldávia.",
+   "relevance": "Guardam o depósito de munições de Cobasna, um dos maiores da Europa.",
+   "countries": [
+    "MDA",
+    "RUS"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "IISS The Military Balance 2026",
+     "url": "https://www.iiss.org/publications/the-military-balance/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "keywords": [
+    "Moldávia",
+    "Cobasna"
+   ],
+   "position": [
+    29.61,
+    46.84
+   ],
+   "positionAccuracy": "exata",
+   "type": "exercito",
+   "subtypes": [
+    "guarnicao-blindada",
+    "logistica"
+   ],
+   "operator": "RUS",
+   "host": "MDA",
+   "forward": true,
+   "status": "reduzida",
+   "branch": "Exército russo",
+   "assets": [
+    {
+     "category": "unidade-terrestre",
+     "unit": "Grupo Operacional de Forças Russas",
+     "model": "infantaria",
+     "quantityText": "cerca de 1.500 militares",
+     "presence": "permanente",
+     "confidence": "estimado"
+    },
+    {
+     "category": "outro",
+     "unit": "Depósito de Cobasna",
+     "model": "cerca de 20.000 toneladas de munição",
+     "presence": "permanente",
+     "confidence": "estimado"
+    }
+   ]
+  },
+  {
+   "id": "ru-gudauta-abecasia",
+   "name": "Gudauta (Abecásia)",
+   "description": "Base russa na região separatista georgiana da Abecásia.",
+   "relevance": "Presença militar desde a guerra de 2008; Rússia também constrói porto naval em Ochamchire.",
+   "countries": [
+    "GEO",
+    "RUS"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "IISS The Military Balance 2026",
+     "url": "https://www.iiss.org/publications/the-military-balance/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    40.62,
+    43.11
+   ],
+   "positionAccuracy": "exata",
+   "type": "exercito",
+   "subtypes": [
+    "guarnicao-blindada"
+   ],
+   "operator": "RUS",
+   "host": "GEO",
+   "forward": true,
+   "status": "ativa",
+   "branch": "Exército russo",
+   "command": "Distrito Militar Sul",
+   "assets": [
+    {
+     "category": "unidade-terrestre",
+     "unit": "7ª Base Militar",
+     "model": "infantaria motorizada",
+     "quantityText": "cerca de 3.500 militares",
+     "presence": "permanente",
+     "confidence": "estimado"
+    }
+   ]
+  },
+  {
+   "id": "cn-comando-teatro-leste",
+   "name": "Nanjing (Comando do Teatro Leste)",
+   "description": "Sede do Comando do Teatro Leste chinês, responsável por Taiwan e Japão.",
+   "relevance": "Comanda os exercícios de cerco a Taiwan (Joint Sword, Strait Thunder, Justice Mission).",
+   "countries": [
+    "CHN"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "CSIS ChinaPower",
+     "url": "https://chinapower.csis.org/",
+     "checked": "2026-06"
+    },
+    {
+     "name": "IISS The Military Balance 2026",
+     "url": "https://www.iiss.org/publications/the-military-balance/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "keywords": [
+    "Taiwan"
+   ],
+   "position": [
+    118.78,
+    32.06
+   ],
+   "positionAccuracy": "exata",
+   "type": "exercito",
+   "subtypes": [
+    "quartel-general"
+   ],
+   "operator": "CHN",
+   "host": "CHN",
+   "status": "ativa",
+   "branch": "Exército de Libertação Popular",
+   "command": "Comando do Teatro Leste",
+   "assets": [
+    {
+     "category": "comando-controle",
+     "unit": "Comando do Teatro Leste",
+     "model": "quartel-general conjunto",
+     "presence": "permanente"
+    },
+    {
+     "category": "unidade-terrestre",
+     "unit": "71º, 72º e 73º Grupos de Exército",
+     "model": "infantaria anfíbia e blindados",
+     "quantityText": "3 grupos de exército",
+     "presence": "permanente"
+    }
+   ]
+  },
+  {
+   "id": "cn-73-grupo-xiamen",
+   "name": "Xiamen (73º Grupo de Exército)",
+   "description": "Grupo de exército chinês de frente para Taiwan e para as ilhas taiwanesas de Kinmen.",
+   "relevance": "Brigadas anfíbias que seriam a primeira onda de uma invasão de Taiwan.",
+   "countries": [
+    "CHN"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "CSIS ChinaPower",
+     "url": "https://chinapower.csis.org/",
+     "checked": "2026-06"
+    },
+    {
+     "name": "IISS The Military Balance 2026",
+     "url": "https://www.iiss.org/publications/the-military-balance/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "keywords": [
+    "Taiwan",
+    "Kinmen"
+   ],
+   "position": [
+    118.09,
+    24.48
+   ],
+   "positionAccuracy": "exata",
+   "type": "exercito",
+   "subtypes": [
+    "comando-divisao"
+   ],
+   "operator": "CHN",
+   "host": "CHN",
+   "status": "ativa",
+   "branch": "Exército de Libertação Popular",
+   "command": "Comando do Teatro Leste",
+   "assets": [
+    {
+     "category": "unidade-terrestre",
+     "unit": "Brigadas anfíbias combinadas",
+     "model": "veículos anfíbios ZBD-05",
+     "quantityText": "2 brigadas",
+     "presence": "permanente",
+     "confidence": "provável"
+    },
+    {
+     "category": "misseis",
+     "unit": "Brigada de artilharia",
+     "model": "lançadores múltiplos PHL-16 (alcance até Taiwan)",
+     "quantityText": "1 brigada",
+     "presence": "permanente",
+     "confidence": "provável"
+    }
+   ]
+  },
+  {
+   "id": "cn-comando-teatro-sul",
+   "name": "Guangzhou (Comando do Teatro Sul)",
+   "description": "Sede do Comando do Teatro Sul, responsável pelo Mar do Sul da China.",
+   "relevance": "Coordena a pressão sobre Filipinas e Vietnã nas ilhas disputadas.",
+   "countries": [
+    "CHN"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "CSIS ChinaPower",
+     "url": "https://chinapower.csis.org/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    113.26,
+    23.13
+   ],
+   "positionAccuracy": "exata",
+   "type": "exercito",
+   "subtypes": [
+    "quartel-general"
+   ],
+   "operator": "CHN",
+   "host": "CHN",
+   "status": "ativa",
+   "branch": "Exército de Libertação Popular",
+   "command": "Comando do Teatro Sul",
+   "assets": [
+    {
+     "category": "comando-controle",
+     "unit": "Comando do Teatro Sul",
+     "model": "quartel-general conjunto",
+     "presence": "permanente"
+    },
+    {
+     "category": "unidade-terrestre",
+     "unit": "74º e 75º Grupos de Exército",
+     "model": "infantaria e brigadas anfíbias",
+     "quantityText": "2 grupos de exército",
+     "presence": "permanente"
+    }
+   ]
+  },
+  {
+   "id": "cn-comando-teatro-oeste",
+   "name": "Chengdu (Comando do Teatro Oeste)",
+   "description": "Sede do Comando do Teatro Oeste, responsável pela fronteira com a Índia.",
+   "relevance": "Maior teatro em área, cobre Tibete e Xinjiang.",
+   "countries": [
+    "CHN"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "CSIS ChinaPower",
+     "url": "https://chinapower.csis.org/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "keywords": [
+    "Índia",
+    "Ladakh"
+   ],
+   "position": [
+    104.07,
+    30.67
+   ],
+   "positionAccuracy": "exata",
+   "type": "exercito",
+   "subtypes": [
+    "quartel-general"
+   ],
+   "operator": "CHN",
+   "host": "CHN",
+   "status": "ativa",
+   "branch": "Exército de Libertação Popular",
+   "command": "Comando do Teatro Oeste",
+   "assets": [
+    {
+     "category": "comando-controle",
+     "unit": "Comando do Teatro Oeste",
+     "model": "quartel-general conjunto",
+     "presence": "permanente"
+    },
+    {
+     "category": "unidade-terrestre",
+     "unit": "76º e 77º Grupos de Exército, distritos militares do Tibete e de Xinjiang",
+     "model": "infantaria de montanha",
+     "quantityText": "vários",
+     "presence": "permanente"
+    }
+   ]
+  },
+  {
+   "id": "cn-comando-teatro-norte",
+   "name": "Shenyang (Comando do Teatro Norte)",
+   "description": "Sede do Comando do Teatro Norte, voltado para a Coreia e a Rússia.",
+   "relevance": "Responsável pela península coreana e pelo Mar Amarelo.",
+   "countries": [
+    "CHN"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "CSIS ChinaPower",
+     "url": "https://chinapower.csis.org/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    123.43,
+    41.8
+   ],
+   "positionAccuracy": "exata",
+   "type": "exercito",
+   "subtypes": [
+    "quartel-general"
+   ],
+   "operator": "CHN",
+   "host": "CHN",
+   "status": "ativa",
+   "branch": "Exército de Libertação Popular",
+   "command": "Comando do Teatro Norte",
+   "assets": [
+    {
+     "category": "comando-controle",
+     "unit": "Comando do Teatro Norte",
+     "model": "quartel-general conjunto",
+     "presence": "permanente"
+    },
+    {
+     "category": "unidade-terrestre",
+     "unit": "78º, 79º e 80º Grupos de Exército",
+     "model": "blindados e infantaria mecanizada",
+     "quantityText": "3 grupos de exército",
+     "presence": "permanente"
+    }
+   ]
+  },
+  {
+   "id": "in-udhampur",
+   "name": "Udhampur (Comando Norte)",
+   "description": "Sede do Comando Norte do Exército indiano, responsável pela Caxemira e Ladakh.",
+   "relevance": "Frente com o Paquistão (Linha de Controle) e com a China (Linha de Controle Real).",
+   "countries": [
+    "IND"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Ministério da Defesa da Índia (mod.gov.in) e imprensa indiana",
+     "url": "https://www.mod.gov.in/",
+     "checked": "2026-06"
+    },
+    {
+     "name": "IISS The Military Balance 2026",
+     "url": "https://www.iiss.org/publications/the-military-balance/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "keywords": [
+    "Caxemira",
+    "Linha de Controle"
+   ],
+   "position": [
+    75.14,
+    32.93
+   ],
+   "positionAccuracy": "exata",
+   "type": "exercito",
+   "subtypes": [
+    "quartel-general"
+   ],
+   "operator": "IND",
+   "host": "IND",
+   "status": "ativa",
+   "branch": "Exército indiano",
+   "command": "Comando Norte",
+   "assets": [
+    {
+     "category": "comando-controle",
+     "unit": "Comando Norte",
+     "model": "quartel-general",
+     "presence": "permanente"
+    },
+    {
+     "category": "unidade-terrestre",
+     "unit": "XIV Corpo 'Fogo e Fúria' (Leh), XV Corpo (Srinagar) e XVI Corpo (Nagrota)",
+     "model": "infantaria de montanha",
+     "quantityText": "3 corpos",
+     "presence": "permanente"
+    }
+   ]
+  },
+  {
+   "id": "in-chandimandir",
+   "name": "Chandimandir (Comando Ocidental)",
+   "description": "Sede do Comando Ocidental, voltado para o Paquistão no Punjab.",
+   "relevance": "Forças blindadas que seriam usadas em uma ofensiva rápida contra o Paquistão.",
+   "countries": [
+    "IND"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Ministério da Defesa da Índia (mod.gov.in) e imprensa indiana",
+     "url": "https://www.mod.gov.in/",
+     "checked": "2026-06"
+    },
+    {
+     "name": "IISS The Military Balance 2026",
+     "url": "https://www.iiss.org/publications/the-military-balance/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    76.88,
+    30.72
+   ],
+   "positionAccuracy": "exata",
+   "type": "exercito",
+   "subtypes": [
+    "quartel-general"
+   ],
+   "operator": "IND",
+   "host": "IND",
+   "status": "ativa",
+   "branch": "Exército indiano",
+   "command": "Comando Ocidental",
+   "assets": [
+    {
+     "category": "comando-controle",
+     "unit": "Comando Ocidental",
+     "model": "quartel-general",
+     "presence": "permanente"
+    },
+    {
+     "category": "unidade-terrestre",
+     "unit": "II Corpo 'Kharga' (de ataque), IX e XI Corpos",
+     "model": "blindados T-90 e infantaria mecanizada",
+     "quantityText": "3 corpos",
+     "presence": "permanente"
+    }
+   ]
+  },
+  {
+   "id": "in-kolkata",
+   "name": "Kolkata (Comando Oriental)",
+   "description": "Sede do Comando Oriental, voltado para a China na fronteira de Sikkim e Arunachal Pradesh.",
+   "relevance": "Inclui o XVII Corpo de Ataque de Montanha, criado para operar contra a China.",
+   "countries": [
+    "IND"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Ministério da Defesa da Índia (mod.gov.in) e imprensa indiana",
+     "url": "https://www.mod.gov.in/",
+     "checked": "2026-06"
+    },
+    {
+     "name": "IISS The Military Balance 2026",
+     "url": "https://www.iiss.org/publications/the-military-balance/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "keywords": [
+    "Arunachal",
+    "Sikkim"
+   ],
+   "position": [
+    88.34,
+    22.56
+   ],
+   "positionAccuracy": "exata",
+   "type": "exercito",
+   "subtypes": [
+    "quartel-general"
+   ],
+   "operator": "IND",
+   "host": "IND",
+   "status": "ativa",
+   "branch": "Exército indiano",
+   "command": "Comando Oriental",
+   "assets": [
+    {
+     "category": "comando-controle",
+     "unit": "Comando Oriental (Fort William)",
+     "model": "quartel-general",
+     "presence": "permanente"
+    },
+    {
+     "category": "unidade-terrestre",
+     "unit": "III Corpo, IV Corpo, XXXIII Corpo e XVII Corpo de Ataque de Montanha",
+     "model": "infantaria de montanha",
+     "quantityText": "4 corpos",
+     "presence": "permanente"
+    }
+   ]
+  },
+  {
+   "id": "pk-ghq-rawalpindi",
+   "name": "Rawalpindi (Quartel-General do Exército)",
+   "description": "Quartel-General do Exército do Paquistão, centro do poder militar e político do país.",
+   "relevance": "Inclui a Divisão de Planos Estratégicos, que administra o arsenal nuclear.",
+   "countries": [
+    "PAK"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "IISS The Military Balance 2026",
+     "url": "https://www.iiss.org/publications/the-military-balance/",
+     "checked": "2026-06"
+    },
+    {
+     "name": "FAS Nuclear Notebook / Status of World Nuclear Forces",
+     "url": "https://fas.org/initiative/status-world-nuclear-forces/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    73.06,
+    33.6
+   ],
+   "positionAccuracy": "exata",
+   "type": "exercito",
+   "subtypes": [
+    "quartel-general"
+   ],
+   "nuclearRole": true,
+   "operator": "PAK",
+   "host": "PAK",
+   "status": "ativa",
+   "branch": "Exército do Paquistão",
+   "assets": [
+    {
+     "category": "comando-controle",
+     "unit": "Quartel-General (GHQ) e X Corpo",
+     "model": "quartel-general",
+     "presence": "permanente"
+    },
+    {
+     "category": "comando-controle",
+     "unit": "Divisão de Planos Estratégicos (SPD)",
+     "model": "secretaria da Autoridade de Comando Nacional",
+     "presence": "permanente",
+     "confidence": "provável"
+    }
+   ]
+  },
+  {
+   "id": "pk-iv-corpo-lahore",
+   "name": "Lahore (IV Corpo)",
+   "description": "Comando do IV Corpo paquistanês, a 25 km da fronteira com a Índia.",
+   "relevance": "Defende a segunda maior cidade do Paquistão.",
+   "countries": [
+    "PAK"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "IISS The Military Balance 2026",
+     "url": "https://www.iiss.org/publications/the-military-balance/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    74.37,
+    31.53
+   ],
+   "positionAccuracy": "exata",
+   "type": "exercito",
+   "subtypes": [
+    "comando-divisao"
+   ],
+   "operator": "PAK",
+   "host": "PAK",
+   "status": "ativa",
+   "branch": "Exército do Paquistão",
+   "assets": [
+    {
+     "category": "unidade-terrestre",
+     "unit": "IV Corpo",
+     "model": "infantaria e blindados",
+     "quantityText": "1 corpo",
+     "presence": "permanente"
+    }
+   ]
+  },
+  {
+   "id": "pk-i-corpo-mangla",
+   "name": "Mangla (I Corpo de Ataque)",
+   "description": "Corpo de ataque blindado paquistanês.",
+   "relevance": "Força de contra-ofensiva contra a Índia.",
+   "countries": [
+    "PAK"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "IISS The Military Balance 2026",
+     "url": "https://www.iiss.org/publications/the-military-balance/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    73.64,
+    33.14
+   ],
+   "positionAccuracy": "exata",
+   "type": "exercito",
+   "subtypes": [
+    "comando-divisao",
+    "guarnicao-blindada"
+   ],
+   "operator": "PAK",
+   "host": "PAK",
+   "status": "ativa",
+   "branch": "Exército do Paquistão",
+   "assets": [
+    {
+     "category": "unidade-terrestre",
+     "unit": "I Corpo",
+     "model": "Al-Khalid e T-80UD",
+     "quantityText": "1 corpo",
+     "presence": "permanente"
+    }
+   ]
+  },
+  {
+   "id": "il-kirya",
+   "name": "Kirya (Tel Aviv)",
+   "description": "Quartel-General das Forças de Defesa de Israel e do Ministério da Defesa.",
+   "relevance": "Centro de comando das guerras em Gaza, Líbano e contra o Irã.",
+   "countries": [
+    "ISR"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "IISS The Military Balance 2026",
+     "url": "https://www.iiss.org/publications/the-military-balance/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    34.79,
+    32.075
+   ],
+   "positionAccuracy": "exata",
+   "type": "exercito",
+   "subtypes": [
+    "quartel-general"
+   ],
+   "operator": "ISR",
+   "host": "ISR",
+   "status": "ativa",
+   "branch": "Forças de Defesa de Israel",
+   "assets": [
+    {
+     "category": "comando-controle",
+     "unit": "Estado-Maior das FDI e Ministério da Defesa",
+     "model": "quartel-general",
+     "presence": "permanente"
+    }
+   ]
+  },
+  {
+   "id": "il-comando-norte",
+   "name": "Safed (Comando Norte)",
+   "description": "Comando Norte de Israel, responsável pelas fronteiras com Líbano e Síria.",
+   "relevance": "Conduziu a ofensiva contra o Hezbollah em 2024 e a ocupação da zona-tampão síria.",
+   "countries": [
+    "ISR"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "IISS The Military Balance 2026",
+     "url": "https://www.iiss.org/publications/the-military-balance/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "keywords": [
+    "Hezbollah",
+    "Líbano"
+   ],
+   "position": [
+    35.5,
+    32.97
+   ],
+   "positionAccuracy": "exata",
+   "type": "exercito",
+   "subtypes": [
+    "quartel-general"
+   ],
+   "operator": "ISR",
+   "host": "ISR",
+   "status": "ativa",
+   "branch": "Forças de Defesa de Israel",
+   "assets": [
+    {
+     "category": "comando-controle",
+     "unit": "Comando Norte",
+     "model": "quartel-general",
+     "presence": "permanente"
+    },
+    {
+     "category": "unidade-terrestre",
+     "unit": "91ª, 36ª e 146ª Divisões",
+     "model": "blindados e infantaria",
+     "quantityText": "3 divisões",
+     "presence": "permanente",
+     "confidence": "provável"
+    }
+   ]
   },
   {
    "id": "tr-tariq-bin-ziyad",
-   "name": "Tariq bin Ziyad",
-   "description": "Base turca no Golfo.",
+   "name": "Tariq bin Ziyad (Catar)",
+   "description": "Base militar turca no Catar.",
+   "relevance": "Primeira base turca no Golfo, aberta após o bloqueio saudita ao Catar em 2017.",
    "countries": [
     "QAT",
     "TUR"
@@ -393,14 +3016,15 @@
    "confidence": "provável",
    "sources": [
     {
-     "name": "Lista base curada de fontes abertas (Fase 1 do Radar)",
+     "name": "IISS The Military Balance 2026",
+     "url": "https://www.iiss.org/publications/the-military-balance/",
      "checked": "2026-06"
     }
    ],
    "updated": "2026-12-18",
    "position": [
-    51.4,
-    25.25
+    51.45,
+    25.2
    ],
    "positionAccuracy": "aproximada",
    "type": "exercito",
@@ -408,15 +3032,29 @@
     "guarnicao-blindada"
    ],
    "operator": "TUR",
+   "coOperators": [
+    "QAT"
+   ],
    "host": "QAT",
    "forward": true,
    "status": "ativa",
-   "assets": []
+   "branch": "Forças Armadas turcas",
+   "assets": [
+    {
+     "category": "unidade-terrestre",
+     "unit": "Comando Combinado Turquia-Catar",
+     "model": "infantaria e blindados",
+     "quantityText": "cerca de 3.000 militares",
+     "presence": "permanente",
+     "confidence": "estimado"
+    }
+   ]
   },
   {
    "id": "tr-turksom",
-   "name": "TURKSOM",
-   "description": "Maior base turca no exterior.",
+   "name": "TURKSOM (Mogadíscio)",
+   "description": "Maior base militar turca no exterior, centro de treinamento do Exército somali.",
+   "relevance": "Projeção turca no Chifre da África.",
    "countries": [
     "SOM",
     "TUR"
@@ -424,7 +3062,8 @@
    "confidence": "provável",
    "sources": [
     {
-     "name": "Lista base curada de fontes abertas (Fase 1 do Radar)",
+     "name": "IISS The Military Balance 2026",
+     "url": "https://www.iiss.org/publications/the-military-balance/",
      "checked": "2026-06"
     }
    ],
@@ -433,16 +3072,561 @@
     45.3,
     2.01
    ],
-   "positionAccuracy": "aproximada",
+   "positionAccuracy": "exata",
+   "type": "exercito",
+   "subtypes": [
+    "forcas-especiais"
+   ],
+   "operator": "TUR",
+   "coOperators": [
+    "SOM"
+   ],
+   "host": "SOM",
+   "forward": true,
+   "status": "ativa",
+   "branch": "Forças Armadas turcas",
+   "assets": [
+    {
+     "category": "unidade-terrestre",
+     "unit": "Força-Tarefa da Turquia na Somália",
+     "model": "instrutores",
+     "quantityText": "cerca de 200 militares turcos",
+     "presence": "permanente",
+     "confidence": "estimado"
+    }
+   ]
+  },
+  {
+   "id": "tr-bashiqa",
+   "name": "Bashiqa (Iraque)",
+   "description": "Base turca no norte do Iraque, perto de Mossul.",
+   "relevance": "Parte da rede de mais de 30 postos turcos no Curdistão iraquiano contra o PKK.",
+   "countries": [
+    "IRQ",
+    "TUR"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Imagens de satélite comerciais e relatos de imprensa (fontes abertas)",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "keywords": [
+    "PKK"
+   ],
+   "position": [
+    43.32,
+    36.45
+   ],
+   "positionAccuracy": "exata",
    "type": "exercito",
    "subtypes": [
     "guarnicao-blindada"
    ],
    "operator": "TUR",
-   "host": "SOM",
+   "coOperators": [
+    "IRQ"
+   ],
+   "host": "IRQ",
    "forward": true,
    "status": "ativa",
-   "assets": []
+   "branch": "Forças Armadas turcas",
+   "assets": [
+    {
+     "category": "unidade-terrestre",
+     "unit": "Forças turcas",
+     "model": "infantaria e artilharia",
+     "quantityText": "cerca de 2.000 militares",
+     "presence": "permanente",
+     "confidence": "estimado"
+    }
+   ]
+  },
+  {
+   "id": "jp-yonaguni",
+   "name": "Yonaguni",
+   "description": "Ilha japonesa a 110 km de Taiwan, com radar e unidade de guerra eletrônica.",
+   "relevance": "Ponto mais a oeste do Japão; vigia o espaço aéreo e marítimo em volta de Taiwan.",
+   "countries": [
+    "JPN"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Ministério da Defesa do Japão (mod.go.jp)",
+     "url": "https://www.mod.go.jp/en/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "keywords": [
+    "Taiwan"
+   ],
+   "position": [
+    122.98,
+    24.45
+   ],
+   "positionAccuracy": "exata",
+   "type": "exercito",
+   "subtypes": [
+    "artilharia-misseis"
+   ],
+   "operator": "JPN",
+   "host": "JPN",
+   "status": "em expansão",
+   "branch": "Força de Autodefesa Terrestre do Japão",
+   "assets": [
+    {
+     "category": "radar-sensores",
+     "unit": "Unidade de Vigilância Costeira",
+     "model": "radar costeiro",
+     "quantityText": "1 unidade",
+     "presence": "permanente"
+    },
+    {
+     "category": "radar-sensores",
+     "unit": "Unidade de Guerra Eletrônica",
+     "model": "guerra eletrônica",
+     "quantityText": "1 unidade",
+     "presence": "permanente"
+    },
+    {
+     "category": "defesa-aerea",
+     "unit": "Unidade de mísseis terra-ar (prevista)",
+     "model": "Type 03 Chu-SAM",
+     "presence": "relatada",
+     "confidence": "provável"
+    }
+   ]
+  },
+  {
+   "id": "jp-ishigaki",
+   "name": "Ishigaki",
+   "description": "Base com mísseis antinavio e antiaéreos aberta em 2023 perto das Senkaku.",
+   "relevance": "Parte da 'muralha' de mísseis japonesa nas ilhas Ryukyu.",
+   "countries": [
+    "JPN"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Ministério da Defesa do Japão (mod.go.jp)",
+     "url": "https://www.mod.go.jp/en/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "keywords": [
+    "Senkaku"
+   ],
+   "position": [
+    124.15,
+    24.37
+   ],
+   "positionAccuracy": "exata",
+   "type": "exercito",
+   "subtypes": [
+    "artilharia-misseis"
+   ],
+   "operator": "JPN",
+   "host": "JPN",
+   "status": "ativa",
+   "branch": "Força de Autodefesa Terrestre do Japão",
+   "assets": [
+    {
+     "category": "misseis",
+     "unit": "Mísseis antinavio",
+     "model": "Type 12 SSM",
+     "quantityText": "1 companhia",
+     "presence": "permanente"
+    },
+    {
+     "category": "defesa-aerea",
+     "unit": "Mísseis terra-ar",
+     "model": "Type 03 Chu-SAM",
+     "quantityText": "1 companhia",
+     "presence": "permanente"
+    }
+   ]
+  },
+  {
+   "id": "jp-miyako",
+   "name": "Miyako",
+   "description": "Guarnição com mísseis no Estreito de Miyako.",
+   "relevance": "O estreito é a principal passagem da Marinha chinesa para o Pacífico.",
+   "countries": [
+    "JPN"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Ministério da Defesa do Japão (mod.go.jp)",
+     "url": "https://www.mod.go.jp/en/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    125.3,
+    24.79
+   ],
+   "positionAccuracy": "exata",
+   "type": "exercito",
+   "subtypes": [
+    "artilharia-misseis"
+   ],
+   "operator": "JPN",
+   "host": "JPN",
+   "status": "ativa",
+   "branch": "Força de Autodefesa Terrestre do Japão",
+   "assets": [
+    {
+     "category": "misseis",
+     "unit": "Mísseis antinavio",
+     "model": "Type 12 SSM",
+     "quantityText": "1 companhia",
+     "presence": "permanente"
+    },
+    {
+     "category": "defesa-aerea",
+     "unit": "Mísseis terra-ar",
+     "model": "Type 03 Chu-SAM",
+     "quantityText": "1 companhia",
+     "presence": "permanente"
+    }
+   ]
+  },
+  {
+   "id": "jp-ainoura",
+   "name": "Ainoura (Sasebo)",
+   "description": "Brigada Anfíbia de Desdobramento Rápido do Japão.",
+   "relevance": "Os 'fuzileiros' japoneses, criados para retomar ilhas remotas.",
+   "countries": [
+    "JPN"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Ministério da Defesa do Japão (mod.go.jp)",
+     "url": "https://www.mod.go.jp/en/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    129.66,
+    33.18
+   ],
+   "positionAccuracy": "exata",
+   "type": "exercito",
+   "subtypes": [
+    "forcas-especiais"
+   ],
+   "operator": "JPN",
+   "host": "JPN",
+   "status": "ativa",
+   "branch": "Força de Autodefesa Terrestre do Japão",
+   "assets": [
+    {
+     "category": "unidade-terrestre",
+     "unit": "Brigada Anfíbia de Desdobramento Rápido",
+     "model": "AAV7 e MV-22",
+     "quantityText": "1 brigada",
+     "presence": "permanente"
+    }
+   ]
+  },
+  {
+   "id": "tw-kinmen",
+   "name": "Kinmen",
+   "description": "Ilhas taiwanesas a menos de 10 km da cidade chinesa de Xiamen.",
+   "relevance": "Linha de frente simbólica do conflito; a guarda costeira chinesa passou a patrulhar as águas em volta desde 2024.",
+   "countries": [
+    "TWN"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "IISS The Military Balance 2026",
+     "url": "https://www.iiss.org/publications/the-military-balance/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "keywords": [
+    "Xiamen"
+   ],
+   "position": [
+    118.32,
+    24.44
+   ],
+   "positionAccuracy": "exata",
+   "type": "exercito",
+   "subtypes": [
+    "guarnicao-blindada",
+    "artilharia-misseis"
+   ],
+   "operator": "TWN",
+   "host": "TWN",
+   "status": "ativa",
+   "branch": "Exército da República da China (Taiwan)",
+   "assets": [
+    {
+     "category": "unidade-terrestre",
+     "unit": "Comando de Defesa de Kinmen",
+     "model": "infantaria e artilharia",
+     "quantityText": "cerca de 3.000 militares",
+     "presence": "permanente",
+     "confidence": "estimado"
+    }
+   ]
+  },
+  {
+   "id": "tw-matsu",
+   "name": "Matsu",
+   "description": "Ilhas taiwanesas junto à costa de Fujian.",
+   "relevance": "Vulneráveis a bloqueio; já tiveram cabos de internet cortados por navios chineses.",
+   "countries": [
+    "TWN"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "IISS The Military Balance 2026",
+     "url": "https://www.iiss.org/publications/the-military-balance/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    119.95,
+    26.16
+   ],
+   "positionAccuracy": "exata",
+   "type": "exercito",
+   "subtypes": [
+    "guarnicao-blindada"
+   ],
+   "operator": "TWN",
+   "host": "TWN",
+   "status": "ativa",
+   "branch": "Exército da República da China (Taiwan)",
+   "assets": [
+    {
+     "category": "unidade-terrestre",
+     "unit": "Comando de Defesa de Matsu",
+     "model": "infantaria",
+     "quantityText": "cerca de 2.500 militares",
+     "presence": "permanente",
+     "confidence": "estimado"
+    }
+   ]
+  },
+  {
+   "id": "tw-penghu",
+   "name": "Penghu",
+   "description": "Arquipélago no meio do Estreito de Taiwan.",
+   "relevance": "Posição-chave para controlar o estreito em uma invasão.",
+   "countries": [
+    "TWN"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "IISS The Military Balance 2026",
+     "url": "https://www.iiss.org/publications/the-military-balance/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    119.57,
+    23.57
+   ],
+   "positionAccuracy": "exata",
+   "type": "exercito",
+   "subtypes": [
+    "guarnicao-blindada",
+    "artilharia-misseis"
+   ],
+   "operator": "TWN",
+   "host": "TWN",
+   "status": "ativa",
+   "branch": "Exército da República da China (Taiwan)",
+   "assets": [
+    {
+     "category": "unidade-terrestre",
+     "unit": "Comando de Defesa de Penghu",
+     "model": "infantaria e blindados",
+     "quantityText": "1 brigada",
+     "presence": "permanente"
+    },
+    {
+     "category": "misseis",
+     "unit": "Mísseis antinavio costeiros",
+     "model": "Hsiung Feng II/III",
+     "quantityText": "relatados",
+     "presence": "relatada"
+    }
+   ]
+  },
+  {
+   "id": "kr-dmz-panmunjom",
+   "name": "Panmunjom (Zona Desmilitarizada)",
+   "description": "Área de Segurança Conjunta na fronteira entre as duas Coreias.",
+   "relevance": "Única fronteira terrestre onde forças americanas e norte-coreanas ficam frente a frente.",
+   "countries": [
+    "KOR",
+    "USA",
+    "PRK",
+    "UN"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "IISS The Military Balance 2026",
+     "url": "https://www.iiss.org/publications/the-military-balance/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "keywords": [
+    "DMZ"
+   ],
+   "position": [
+    126.677,
+    37.956
+   ],
+   "positionAccuracy": "exata",
+   "type": "exercito",
+   "subtypes": [
+    "guarnicao-blindada"
+   ],
+   "operator": "KOR",
+   "coOperators": [
+    "USA",
+    "PRK",
+    "UN"
+   ],
+   "host": "KOR",
+   "status": "ativa",
+   "branch": "Exército da República da Coreia / ONU",
+   "assets": [
+    {
+     "category": "unidade-terrestre",
+     "unit": "Comando das Nações Unidas - Batalhão de Segurança",
+     "model": "guarda conjunta",
+     "quantityText": "1 batalhão",
+     "presence": "permanente"
+    },
+    {
+     "category": "unidade-terrestre",
+     "unit": "Divisões sul-coreanas da linha de frente",
+     "model": "infantaria mecanizada",
+     "quantityText": "várias",
+     "presence": "permanente"
+    }
+   ]
+  },
+  {
+   "id": "br-qg-exercito",
+   "name": "Quartel-General do Exército (Brasília)",
+   "aliases": [
+    "Forte Apache"
+   ],
+   "description": "Sede do Comando do Exército Brasileiro, o 'Forte Apache'.",
+   "relevance": "Centro de comando da Força Terrestre.",
+   "countries": [
+    "BRA"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Ministério da Defesa do Brasil (gov.br/defesa)",
+     "url": "https://www.gov.br/defesa/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    -47.88,
+    -15.8
+   ],
+   "positionAccuracy": "exata",
+   "type": "exercito",
+   "subtypes": [
+    "quartel-general"
+   ],
+   "operator": "BRA",
+   "host": "BRA",
+   "status": "ativa",
+   "branch": "Exército Brasileiro",
+   "assets": [
+    {
+     "category": "comando-controle",
+     "unit": "Comando do Exército e Comando de Operações Terrestres (COTER)",
+     "model": "quartel-general",
+     "presence": "permanente"
+    }
+   ]
+  },
+  {
+   "id": "br-comando-militar-amazonia",
+   "name": "Comando Militar da Amazônia (Manaus)",
+   "description": "Comando do Exército responsável pela Amazônia.",
+   "relevance": "Defende as fronteiras com Venezuela, Colômbia, Peru e Guianas; reforçado durante a crise de Essequibo.",
+   "countries": [
+    "BRA"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Ministério da Defesa do Brasil (gov.br/defesa)",
+     "url": "https://www.gov.br/defesa/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "keywords": [
+    "Venezuela",
+    "Essequibo"
+   ],
+   "position": [
+    -60.02,
+    -3.1
+   ],
+   "positionAccuracy": "exata",
+   "type": "exercito",
+   "subtypes": [
+    "quartel-general"
+   ],
+   "operator": "BRA",
+   "host": "BRA",
+   "status": "ativa",
+   "branch": "Exército Brasileiro",
+   "assets": [
+    {
+     "category": "comando-controle",
+     "unit": "Comando Militar da Amazônia",
+     "model": "quartel-general",
+     "presence": "permanente"
+    },
+    {
+     "category": "unidade-terrestre",
+     "unit": "Brigadas de Infantaria de Selva",
+     "model": "infantaria de selva",
+     "quantityText": "5 brigadas",
+     "presence": "permanente"
+    },
+    {
+     "category": "unidade-terrestre",
+     "unit": "Centro de Instrução de Guerra na Selva (CIGS)",
+     "model": "centro de formação",
+     "presence": "permanente"
+    }
+   ]
   }
  ]
 }

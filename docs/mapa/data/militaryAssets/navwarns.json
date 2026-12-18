@@ -2,10 +2,10 @@
  "schema": 1,
  "layer": "navwarns",
  "updated": "2026-12-18",
- "note": "Dados entram na Fase 3.",
+ "note": "Os avisos de navegação (NAVWARN) mudam todos os dias: serão coletados automaticamente do NGA MSI (EUA) pelo robô da Fase 4.",
  "sources": [
   {
-   "name": "Lista base curada de fontes abertas (Fase 1 do Radar)",
+   "name": "Imagens de satélite comerciais e relatos de imprensa (fontes abertas)",
    "checked": "2026-06"
   }
  ],

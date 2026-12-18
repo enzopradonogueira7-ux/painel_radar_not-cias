@@ -2,211 +2,452 @@
  "schema": 1,
  "layer": "bases-navais",
  "updated": "2026-12-18",
- "note": "Lista provisória migrada do mapa anterior; a lista completa com os ativos de cada base entra na Fase 3.",
+ "note": "Bases navais com os ativos presentes conforme fontes abertas até meados de 2026; posições de porta-aviões dos EUA atualizadas pelo USNI em 14/12/2026. Quantidades são aproximadas quando indicadas em texto.",
  "sources": [
   {
-   "name": "Lista base curada de fontes abertas (Fase 1 do Radar)",
+   "name": "IISS The Military Balance 2026",
+   "url": "https://www.iiss.org/publications/the-military-balance/",
+   "checked": "2026-06"
+  },
+  {
+   "name": "USNI News Fleet and Marine Tracker",
+   "url": "https://news.usni.org/category/fleet-tracker",
+   "checked": "2026-12-14"
+  },
+  {
+   "name": "Marinha dos EUA (navy.mil e cnic.navy.mil)",
+   "url": "https://www.cnic.navy.mil/",
+   "checked": "2026-06"
+  },
+  {
+   "name": "CSIS ChinaPower",
+   "url": "https://chinapower.csis.org/",
+   "checked": "2026-06"
+  },
+  {
+   "name": "Imagens de satélite comerciais e relatos de imprensa (fontes abertas)",
    "checked": "2026-06"
   }
  ],
  "items": [
   {
-   "id": "us-sigonella",
-   "name": "Sigonella",
-   "description": "Patrulha marítima e drones no Mediterrâneo.",
+   "id": "us-norfolk",
+   "name": "Base Naval de Norfolk",
+   "aliases": [
+    "Naval Station Norfolk",
+    "NAVSTA Norfolk"
+   ],
+   "description": "Maior base naval do mundo, sede do Comando de Forças de Frota dos EUA e da 2ª Frota.",
+   "relevance": "Concentra a maior parte dos porta-aviões e grupos anfíbios do Atlântico; ponto de partida dos destacamentos para Europa e Oriente Médio.",
    "countries": [
-    "ITA",
     "USA"
    ],
-   "confidence": "provável",
+   "confidence": "confirmado",
    "sources": [
     {
-     "name": "Lista base curada de fontes abertas (Fase 1 do Radar)",
+     "name": "Marinha dos EUA (navy.mil e cnic.navy.mil)",
+     "url": "https://www.cnic.navy.mil/",
+     "checked": "2026-06"
+    },
+    {
+     "name": "USNI News Fleet and Marine Tracker",
+     "url": "https://news.usni.org/category/fleet-tracker",
+     "checked": "2026-12-14"
+    },
+    {
+     "name": "IISS The Military Balance 2026",
+     "url": "https://www.iiss.org/publications/the-military-balance/",
      "checked": "2026-06"
     }
    ],
    "updated": "2026-12-18",
    "position": [
-    14.922,
-    37.401
+    -76.303,
+    36.946
    ],
-   "positionAccuracy": "aproximada",
+   "positionAccuracy": "exata",
    "type": "naval",
    "subtypes": [
+    "comando-frota",
     "porto-militar"
    ],
    "operator": "USA",
-   "host": "ITA",
-   "forward": true,
+   "host": "USA",
    "status": "ativa",
-   "assets": []
+   "branch": "Marinha dos EUA",
+   "command": "USFLTFORCOM / 2ª Frota",
+   "established": 1917,
+   "personnel": 46000,
+   "assets": [
+    {
+     "category": "navios",
+     "unit": "USS Gerald R. Ford (CVN-78)",
+     "model": "porta-aviões classe Ford",
+     "quantity": 1,
+     "presence": "permanente"
+    },
+    {
+     "category": "navios",
+     "unit": "USS Dwight D. Eisenhower (CVN-69) e USS Harry S. Truman (CVN-75)",
+     "model": "porta-aviões classe Nimitz",
+     "quantity": 2,
+     "presence": "permanente"
+    },
+    {
+     "category": "navios",
+     "unit": "USS George H.W. Bush (CVN-77)",
+     "model": "porta-aviões classe Nimitz",
+     "quantity": 1,
+     "presence": "permanente",
+     "notes": "Destacado no Mar da Arábia em dezembro de 2026."
+    },
+    {
+     "category": "navios",
+     "unit": "USS Nimitz (CVN-68)",
+     "model": "porta-aviões classe Nimitz",
+     "quantity": 1,
+     "presence": "permanente",
+     "notes": "Voltou a Norfolk em dezembro de 2026 para a desativação."
+    },
+    {
+     "category": "navios",
+     "unit": "Grupos anfíbios (USS Wasp, USS Kearsarge, USS Bataan, USS Iwo Jima)",
+     "model": "navios de assalto anfíbio classe Wasp",
+     "quantity": 4,
+     "presence": "permanente"
+    },
+    {
+     "category": "navios",
+     "unit": "Esquadrões de destróieres 2, 22 e 26",
+     "model": "destróieres classe Arleigh Burke",
+     "quantityText": "cerca de 20",
+     "presence": "permanente"
+    },
+    {
+     "category": "submarinos",
+     "unit": "Grupo de Submarinos 2",
+     "model": "submarinos de ataque classes Virginia e Los Angeles",
+     "quantityText": "cerca de 10",
+     "presence": "permanente"
+    },
+    {
+     "category": "comando-controle",
+     "unit": "Comando de Forças de Frota e 2ª Frota",
+     "model": "quartel-general",
+     "presence": "permanente"
+    }
+   ]
   },
   {
-   "id": "us-napoles-6a-frota",
-   "name": "Nápoles (6ª Frota)",
-   "description": "Comando da 6ª Frota e das forças navais dos EUA na Europa e na África.",
+   "id": "us-mayport",
+   "name": "Estação Naval de Mayport",
+   "description": "Base na Flórida que abriga a 4ª Frota, responsável pela América Latina e Caribe.",
+   "relevance": "É o comando naval dos EUA para o Atlântico Sul e o Caribe, incluindo as águas próximas ao Brasil e à Venezuela.",
    "countries": [
-    "ITA",
     "USA"
    ],
    "confidence": "provável",
    "sources": [
     {
-     "name": "Lista base curada de fontes abertas (Fase 1 do Radar)",
+     "name": "Marinha dos EUA (navy.mil e cnic.navy.mil)",
+     "url": "https://www.cnic.navy.mil/",
+     "checked": "2026-06"
+    },
+    {
+     "name": "IISS The Military Balance 2026",
+     "url": "https://www.iiss.org/publications/the-military-balance/",
      "checked": "2026-06"
     }
    ],
    "updated": "2026-12-18",
-   "position": [
-    14.29,
-    40.88
+   "keywords": [
+    "4ª Frota",
+    "Caribe"
    ],
-   "positionAccuracy": "aproximada",
+   "position": [
+    -81.405,
+    30.392
+   ],
+   "positionAccuracy": "exata",
    "type": "naval",
    "subtypes": [
+    "comando-frota",
     "porto-militar"
    ],
    "operator": "USA",
-   "host": "ITA",
-   "forward": true,
+   "host": "USA",
    "status": "ativa",
-   "assets": []
+   "branch": "Marinha dos EUA",
+   "command": "USSOUTHCOM / 4ª Frota",
+   "established": 1942,
+   "assets": [
+    {
+     "category": "comando-controle",
+     "unit": "4ª Frota / Forças Navais do Comando Sul (NAVSOUTH)",
+     "model": "quartel-general",
+     "presence": "permanente"
+    },
+    {
+     "category": "navios",
+     "unit": "Esquadrão de Destróieres 40 e navios da 4ª Frota",
+     "model": "destróieres classe Arleigh Burke",
+     "quantityText": "cerca de 6",
+     "presence": "permanente"
+    },
+    {
+     "category": "navios",
+     "unit": "Navios de combate litorâneo",
+     "model": "LCS classe Freedom",
+     "quantityText": "cerca de 6",
+     "presence": "permanente"
+    },
+    {
+     "category": "aeronaves",
+     "unit": "Esquadrões de helicópteros HSM",
+     "model": "MH-60R Seahawk",
+     "quantityText": "2 esquadrões",
+     "presence": "permanente"
+    }
+   ]
   },
   {
-   "id": "us-rota",
-   "name": "Rota",
-   "description": "Destróieres de defesa antimíssil da OTAN.",
+   "id": "us-groton",
+   "name": "Base de Submarinos de New London (Groton)",
+   "aliases": [
+    "Naval Submarine Base New London",
+    "SUBASE New London"
+   ],
+   "description": "Principal base de submarinos de ataque da costa leste, ao lado do estaleiro Electric Boat.",
+   "relevance": "Sede da força de submarinos do Atlântico; os submarinos classe Virginia daqui patrulham o Atlântico Norte e o Ártico.",
    "countries": [
-    "ESP",
     "USA"
    ],
    "confidence": "provável",
    "sources": [
     {
-     "name": "Lista base curada de fontes abertas (Fase 1 do Radar)",
+     "name": "Marinha dos EUA (navy.mil e cnic.navy.mil)",
+     "url": "https://www.cnic.navy.mil/",
+     "checked": "2026-06"
+    },
+    {
+     "name": "IISS The Military Balance 2026",
+     "url": "https://www.iiss.org/publications/the-military-balance/",
      "checked": "2026-06"
     }
    ],
    "updated": "2026-12-18",
    "position": [
-    -6.349,
-    36.645
+    -72.088,
+    41.394
    ],
-   "positionAccuracy": "aproximada",
+   "positionAccuracy": "exata",
    "type": "naval",
    "subtypes": [
-    "porto-militar"
+    "base-submarinos"
    ],
    "operator": "USA",
-   "host": "ESP",
-   "forward": true,
+   "host": "USA",
    "status": "ativa",
-   "assets": []
+   "branch": "Marinha dos EUA",
+   "command": "Força de Submarinos do Atlântico (SUBLANT)",
+   "established": 1868,
+   "assets": [
+    {
+     "category": "submarinos",
+     "unit": "Esquadrões de Submarinos 4 e 12",
+     "model": "submarinos de ataque classes Virginia, Los Angeles e Seawolf",
+     "quantityText": "cerca de 15",
+     "presence": "permanente"
+    },
+    {
+     "category": "outro",
+     "unit": "Escola de Submarinos da Marinha",
+     "model": "centro de formação",
+     "presence": "permanente"
+    }
+   ]
   },
   {
-   "id": "us-bahrein-5a-frota",
-   "name": "Bahrein (5ª Frota)",
-   "description": "Comando da 5ª Frota; Golfo Pérsico e Ormuz.",
+   "id": "us-san-diego",
+   "name": "San Diego (Base Naval e Estação Aérea Naval North Island)",
+   "aliases": [
+    "Naval Base San Diego",
+    "NAS North Island",
+    "Coronado"
+   ],
+   "description": "Principal porto da Frota do Pacífico, sede da 3ª Frota, com porta-aviões em North Island.",
+   "relevance": "Base dos porta-aviões e grupos anfíbios que se revezam no Indo-Pacífico e no Oriente Médio.",
    "countries": [
-    "BHR",
     "USA"
    ],
-   "confidence": "provável",
+   "confidence": "confirmado",
    "sources": [
     {
-     "name": "Lista base curada de fontes abertas (Fase 1 do Radar)",
+     "name": "Marinha dos EUA (navy.mil e cnic.navy.mil)",
+     "url": "https://www.cnic.navy.mil/",
+     "checked": "2026-06"
+    },
+    {
+     "name": "USNI News Fleet and Marine Tracker",
+     "url": "https://news.usni.org/category/fleet-tracker",
+     "checked": "2026-12-14"
+    },
+    {
+     "name": "IISS The Military Balance 2026",
+     "url": "https://www.iiss.org/publications/the-military-balance/",
      "checked": "2026-06"
     }
    ],
    "updated": "2026-12-18",
    "position": [
-    50.609,
-    26.209
+    -117.123,
+    32.684
    ],
-   "positionAccuracy": "aproximada",
+   "positionAccuracy": "exata",
    "type": "naval",
    "subtypes": [
-    "porto-militar"
+    "comando-frota",
+    "porto-militar",
+    "base-anfibia"
    ],
    "operator": "USA",
-   "host": "BHR",
-   "forward": true,
+   "host": "USA",
    "status": "ativa",
-   "assets": []
+   "branch": "Marinha dos EUA",
+   "command": "USINDOPACOM / Frota do Pacífico / 3ª Frota",
+   "established": 1922,
+   "personnel": 40000,
+   "assets": [
+    {
+     "category": "navios",
+     "unit": "USS Theodore Roosevelt (CVN-71)",
+     "model": "porta-aviões classe Nimitz",
+     "quantity": 1,
+     "presence": "permanente",
+     "notes": "Destacado no Mar da Arábia em dezembro de 2026."
+    },
+    {
+     "category": "navios",
+     "unit": "USS Carl Vinson (CVN-70)",
+     "model": "porta-aviões classe Nimitz",
+     "quantity": 1,
+     "presence": "permanente"
+    },
+    {
+     "category": "navios",
+     "unit": "Grupos anfíbios (USS Makin Island, USS Boxer, USS America, USS Essex)",
+     "model": "navios de assalto anfíbio",
+     "quantity": 4,
+     "presence": "permanente"
+    },
+    {
+     "category": "navios",
+     "unit": "Destróieres e cruzadores da 3ª Frota",
+     "model": "classes Arleigh Burke e Ticonderoga",
+     "quantityText": "cerca de 25",
+     "presence": "permanente"
+    },
+    {
+     "category": "navios",
+     "unit": "Navios de combate litorâneo",
+     "model": "LCS classe Independence",
+     "quantityText": "cerca de 10",
+     "presence": "permanente"
+    },
+    {
+     "category": "comando-controle",
+     "unit": "3ª Frota",
+     "model": "quartel-general",
+     "presence": "permanente"
+    }
+   ]
   },
   {
-   "id": "us-diego-garcia",
-   "name": "Diego Garcia",
-   "description": "Base anglo-americana; bombardeiros de longo alcance.",
+   "id": "us-kitsap-bremerton",
+   "name": "Bremerton (Base Naval Kitsap)",
+   "aliases": [
+    "Puget Sound Naval Shipyard",
+    "Naval Base Kitsap-Bremerton"
+   ],
+   "description": "Porto de porta-aviões e Estaleiro Naval de Puget Sound, no estado de Washington.",
+   "relevance": "Recebeu em dezembro de 2026 o USS Abraham Lincoln como novo porto-base e faz a manutenção pesada de porta-aviões e submarinos do Pacífico.",
    "countries": [
-    "IOT",
     "USA"
    ],
    "confidence": "provável",
    "sources": [
     {
-     "name": "Lista base curada de fontes abertas (Fase 1 do Radar)",
+     "name": "Marinha dos EUA (navy.mil e cnic.navy.mil)",
+     "url": "https://www.cnic.navy.mil/",
      "checked": "2026-06"
-    }
-   ],
-   "updated": "2026-12-18",
-   "position": [
-    72.411,
-    -7.313
-   ],
-   "positionAccuracy": "aproximada",
-   "type": "naval",
-   "subtypes": [
-    "porto-militar"
-   ],
-   "operator": "USA",
-   "host": "IOT",
-   "forward": true,
-   "status": "ativa",
-   "assets": []
-  },
-  {
-   "id": "us-yokosuka-7a-frota",
-   "name": "Yokosuka (7ª Frota)",
-   "description": "Porto do porta-aviões avançado e da 7ª Frota.",
-   "countries": [
-    "JPN",
-    "USA"
-   ],
-   "confidence": "provável",
-   "sources": [
+    },
     {
-     "name": "Lista base curada de fontes abertas (Fase 1 do Radar)",
-     "checked": "2026-06"
+     "name": "USNI News Fleet and Marine Tracker",
+     "url": "https://news.usni.org/category/fleet-tracker",
+     "checked": "2026-12-14"
     }
    ],
    "updated": "2026-12-18",
    "position": [
-    139.667,
-    35.283
+    -122.63,
+    47.56
    ],
-   "positionAccuracy": "aproximada",
+   "positionAccuracy": "exata",
    "type": "naval",
    "subtypes": [
-    "porto-militar"
+    "porto-militar",
+    "estaleiro-naval"
    ],
    "operator": "USA",
-   "host": "JPN",
-   "forward": true,
+   "host": "USA",
    "status": "ativa",
-   "assets": []
+   "branch": "Marinha dos EUA",
+   "command": "Frota do Pacífico",
+   "established": 1891,
+   "assets": [
+    {
+     "category": "navios",
+     "unit": "USS Abraham Lincoln (CVN-72)",
+     "model": "porta-aviões classe Nimitz",
+     "quantity": 1,
+     "presence": "permanente",
+     "notes": "Chegou ao novo porto-base em 12 de dezembro de 2026."
+    },
+    {
+     "category": "outro",
+     "unit": "Estaleiro Naval de Puget Sound",
+     "model": "manutenção de porta-aviões e desmonte de submarinos nucleares",
+     "presence": "permanente"
+    }
+   ]
   },
   {
    "id": "us-pearl-harbor-hickam",
    "name": "Pearl Harbor-Hickam",
-   "description": "Comando do Indo-Pacífico (INDOPACOM).",
+   "aliases": [
+    "Joint Base Pearl Harbor-Hickam",
+    "JBPHH"
+   ],
+   "description": "Base conjunta no Havaí, sede da Frota do Pacífico e vizinha do Comando Indo-Pacífico.",
+   "relevance": "Centro de comando de todas as forças dos EUA no Pacífico e base de cerca de 15 submarinos de ataque.",
    "countries": [
     "USA"
    ],
-   "confidence": "provável",
+   "confidence": "confirmado",
    "sources": [
     {
-     "name": "Lista base curada de fontes abertas (Fase 1 do Radar)",
+     "name": "Marinha dos EUA (navy.mil e cnic.navy.mil)",
+     "url": "https://www.cnic.navy.mil/",
+     "checked": "2026-06"
+    },
+    {
+     "name": "Força Aérea dos EUA (af.mil e sites das bases)",
+     "url": "https://www.af.mil/",
+     "checked": "2026-06"
+    },
+    {
+     "name": "IISS The Military Balance 2026",
+     "url": "https://www.iiss.org/publications/the-military-balance/",
      "checked": "2026-06"
     }
    ],
@@ -215,81 +456,624 @@
     -157.95,
     21.35
    ],
-   "positionAccuracy": "aproximada",
+   "positionAccuracy": "exata",
    "type": "naval",
    "subtypes": [
-    "porto-militar"
+    "comando-frota",
+    "base-submarinos"
    ],
    "operator": "USA",
    "host": "USA",
-   "forward": false,
    "status": "ativa",
-   "assets": []
+   "branch": "Marinha e Força Aérea dos EUA",
+   "command": "USINDOPACOM / PACFLT",
+   "established": 1908,
+   "assets": [
+    {
+     "category": "comando-controle",
+     "unit": "Frota do Pacífico dos EUA (PACFLT)",
+     "model": "quartel-general",
+     "presence": "permanente"
+    },
+    {
+     "category": "submarinos",
+     "unit": "Força de Submarinos do Pacífico",
+     "model": "submarinos de ataque classes Virginia e Los Angeles",
+     "quantityText": "cerca de 15",
+     "presence": "permanente"
+    },
+    {
+     "category": "navios",
+     "unit": "Esquadrão de Destróieres 31",
+     "model": "destróieres classe Arleigh Burke",
+     "quantityText": "cerca de 8",
+     "presence": "permanente"
+    },
+    {
+     "category": "aeronaves",
+     "unit": "15ª Ala (Hickam)",
+     "model": "C-17 Globemaster III e KC-135R",
+     "quantityText": "cerca de 20",
+     "presence": "permanente"
+    },
+    {
+     "category": "esquadrao-aereo",
+     "unit": "Guarda Aérea do Havaí, 154ª Ala",
+     "model": "F-22A Raptor",
+     "quantityText": "cerca de 20",
+     "presence": "permanente"
+    }
+   ]
   },
   {
-   "id": "us-norfolk",
-   "name": "Norfolk",
-   "description": "Maior base naval do mundo; Frota do Atlântico.",
+   "id": "us-apra-guam",
+   "name": "Base Naval de Guam (Apra)",
+   "aliases": [
+    "Naval Base Guam"
+   ],
+   "description": "Porto militar em Guam com submarinos de ataque avançados e navios de apoio.",
+   "relevance": "Guam é a principal base americana da 'segunda cadeia de ilhas', a cerca de 2.700 km de Taiwan.",
    "countries": [
     "USA"
    ],
    "confidence": "provável",
    "sources": [
     {
-     "name": "Lista base curada de fontes abertas (Fase 1 do Radar)",
+     "name": "Marinha dos EUA (navy.mil e cnic.navy.mil)",
+     "url": "https://www.cnic.navy.mil/",
+     "checked": "2026-06"
+    },
+    {
+     "name": "IISS The Military Balance 2026",
+     "url": "https://www.iiss.org/publications/the-military-balance/",
      "checked": "2026-06"
     }
    ],
    "updated": "2026-12-18",
    "position": [
-    -76.313,
-    36.946
+    144.656,
+    13.443
    ],
-   "positionAccuracy": "aproximada",
+   "positionAccuracy": "exata",
    "type": "naval",
    "subtypes": [
+    "base-submarinos",
     "porto-militar"
    ],
    "operator": "USA",
    "host": "USA",
-   "forward": false,
    "status": "ativa",
-   "assets": []
+   "branch": "Marinha dos EUA",
+   "command": "Comando Conjunto da Região das Marianas",
+   "assets": [
+    {
+     "category": "submarinos",
+     "unit": "Esquadrão de Submarinos 15",
+     "model": "submarinos de ataque classes Virginia e Los Angeles",
+     "quantityText": "4 a 5",
+     "presence": "permanente"
+    },
+    {
+     "category": "navios",
+     "unit": "USS Frank Cable (AS-40) e USS Emory S. Land (AS-39)",
+     "model": "navios-tênder de submarinos",
+     "quantity": 2,
+     "presence": "permanente"
+    },
+    {
+     "category": "navios",
+     "unit": "Esquadrão de Pré-posicionamento Marítimo 3",
+     "model": "navios de pré-posicionamento",
+     "quantityText": "cerca de 6",
+     "presence": "permanente"
+    }
+   ]
   },
   {
-   "id": "us-san-diego",
-   "name": "San Diego",
-   "description": "Principal porto da Frota do Pacífico.",
+   "id": "us-yokosuka-7a-frota",
+   "name": "Yokosuka (7ª Frota)",
+   "aliases": [
+    "Fleet Activities Yokosuka"
+   ],
+   "description": "Sede da 7ª Frota e único porta-aviões americano baseado permanentemente no exterior.",
+   "relevance": "Maior concentração de poder naval dos EUA no Pacífico Ocidental, a 2.100 km de Taiwan.",
    "countries": [
+    "JPN",
+    "USA"
+   ],
+   "confidence": "confirmado",
+   "sources": [
+    {
+     "name": "Marinha dos EUA (navy.mil e cnic.navy.mil)",
+     "url": "https://www.cnic.navy.mil/",
+     "checked": "2026-06"
+    },
+    {
+     "name": "USNI News Fleet and Marine Tracker",
+     "url": "https://news.usni.org/category/fleet-tracker",
+     "checked": "2026-12-14"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    139.665,
+    35.293
+   ],
+   "positionAccuracy": "exata",
+   "type": "naval",
+   "subtypes": [
+    "comando-frota",
+    "porto-militar"
+   ],
+   "operator": "USA",
+   "host": "JPN",
+   "forward": true,
+   "status": "ativa",
+   "branch": "Marinha dos EUA",
+   "command": "USINDOPACOM / 7ª Frota",
+   "established": 1945,
+   "personnel": 24000,
+   "assets": [
+    {
+     "category": "navios",
+     "unit": "USS George Washington (CVN-73)",
+     "model": "porta-aviões classe Nimitz",
+     "quantity": 1,
+     "presence": "permanente",
+     "notes": "Em porto desde dezembro de 2026, após patrulha de 7 meses."
+    },
+    {
+     "category": "navios",
+     "unit": "USS Blue Ridge (LCC-19)",
+     "model": "navio de comando da 7ª Frota",
+     "quantity": 1,
+     "presence": "permanente"
+    },
+    {
+     "category": "navios",
+     "unit": "Esquadrão de Destróieres 15 (USS John Finn, USS Milius, USS Higgins e outros)",
+     "model": "destróieres classe Arleigh Burke",
+     "quantityText": "cerca de 10",
+     "presence": "permanente"
+    },
+    {
+     "category": "navios",
+     "unit": "USS Robert Smalls (CG-62)",
+     "model": "cruzador classe Ticonderoga",
+     "quantity": 1,
+     "presence": "permanente"
+    },
+    {
+     "category": "esquadrao-aereo",
+     "unit": "Ala Aérea Embarcada 5 (em Iwakuni quando em porto)",
+     "model": "F/A-18E/F, EA-18G, E-2D",
+     "quantityText": "cerca de 65",
+     "presence": "permanente"
+    }
+   ]
+  },
+  {
+   "id": "us-sasebo",
+   "name": "Sasebo",
+   "aliases": [
+    "Fleet Activities Sasebo"
+   ],
+   "description": "Porto avançado dos navios anfíbios americanos no sul do Japão.",
+   "relevance": "Grupo anfíbio que leva os fuzileiros da 31ª MEU, a força de reação rápida mais próxima de Taiwan e da Coreia.",
+   "countries": [
+    "JPN",
     "USA"
    ],
    "confidence": "provável",
    "sources": [
     {
-     "name": "Lista base curada de fontes abertas (Fase 1 do Radar)",
+     "name": "Marinha dos EUA (navy.mil e cnic.navy.mil)",
+     "url": "https://www.cnic.navy.mil/",
+     "checked": "2026-06"
+    },
+    {
+     "name": "USNI News Fleet and Marine Tracker",
+     "url": "https://news.usni.org/category/fleet-tracker",
+     "checked": "2026-12-14"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    129.719,
+    33.16
+   ],
+   "positionAccuracy": "exata",
+   "type": "naval",
+   "subtypes": [
+    "base-anfibia",
+    "porto-militar"
+   ],
+   "operator": "USA",
+   "host": "JPN",
+   "forward": true,
+   "status": "ativa",
+   "branch": "Marinha dos EUA",
+   "command": "7ª Frota / Grupo Anfíbio Expedicionário 7",
+   "assets": [
+    {
+     "category": "navios",
+     "unit": "USS Tripoli (LHA-7)",
+     "model": "navio de assalto anfíbio classe America",
+     "quantity": 1,
+     "presence": "permanente",
+     "notes": "Em porto em dezembro de 2026."
+    },
+    {
+     "category": "navios",
+     "unit": "USS New Orleans (LPD-18) e USS Green Bay (LPD-20)",
+     "model": "navios de desembarque classe San Antonio",
+     "quantity": 2,
+     "presence": "permanente"
+    },
+    {
+     "category": "navios",
+     "unit": "USS Rushmore (LSD-47)",
+     "model": "navio-doca classe Whidbey Island",
+     "quantity": 1,
+     "presence": "permanente"
+    }
+   ]
+  },
+  {
+   "id": "us-rota",
+   "name": "Rota",
+   "aliases": [
+    "Naval Station Rota",
+    "Base Naval de Rota"
+   ],
+   "description": "Base naval espanhola com destróieres antimísseis americanos baseados permanentemente.",
+   "relevance": "Parte do escudo antimísseis da OTAN: os destróieres Aegis daqui patrulham o Mediterrâneo e o Mar do Norte.",
+   "countries": [
+    "ESP",
+    "USA"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Marinha dos EUA (navy.mil e cnic.navy.mil)",
+     "url": "https://www.cnic.navy.mil/",
+     "checked": "2026-06"
+    },
+    {
+     "name": "USNI News Fleet and Marine Tracker",
+     "url": "https://news.usni.org/category/fleet-tracker",
+     "checked": "2026-12-14"
+    },
+    {
+     "name": "OTAN (nato.int)",
+     "url": "https://www.nato.int/",
      "checked": "2026-06"
     }
    ],
    "updated": "2026-12-18",
    "position": [
-    -117.129,
-    32.684
+    -6.35,
+    36.62
    ],
-   "positionAccuracy": "aproximada",
+   "positionAccuracy": "exata",
    "type": "naval",
    "subtypes": [
     "porto-militar"
    ],
    "operator": "USA",
-   "host": "USA",
-   "forward": false,
+   "coOperators": [
+    "ESP"
+   ],
+   "host": "ESP",
+   "forward": true,
    "status": "ativa",
-   "assets": []
+   "branch": "Marinha dos EUA",
+   "command": "USEUCOM / 6ª Frota",
+   "established": 1953,
+   "assets": [
+    {
+     "category": "navios",
+     "unit": "USS Bulkeley, USS Oscar Austin, USS Paul Ignatius, USS Roosevelt e USS Arleigh Burke",
+     "model": "destróieres classe Arleigh Burke com Aegis BMD",
+     "quantity": 5,
+     "presence": "permanente",
+     "notes": "Sexto destróier previsto; em dezembro de 2026 três deles estavam no Mediterrâneo."
+    },
+    {
+     "category": "aeronaves",
+     "unit": "Destacamentos de patrulha marítima",
+     "model": "P-8A Poseidon",
+     "quantityText": "rotacional",
+     "presence": "rotacional"
+    },
+    {
+     "category": "aeronaves",
+     "unit": "Esquadrão de Transporte VR-55 e escala de transporte estratégico",
+     "model": "C-17 e C-5 em trânsito",
+     "presence": "temporária"
+    }
+   ]
+  },
+  {
+   "id": "us-napoles-6a-frota",
+   "name": "Nápoles (6ª Frota)",
+   "aliases": [
+    "NSA Naples",
+    "Capodichino"
+   ],
+   "description": "Sede das Forças Navais dos EUA na Europa e na África e da 6ª Frota.",
+   "relevance": "Comanda as operações navais americanas no Mediterrâneo, no Mar Negro e no Atlântico africano.",
+   "countries": [
+    "ITA",
+    "USA"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Marinha dos EUA (navy.mil e cnic.navy.mil)",
+     "url": "https://www.cnic.navy.mil/",
+     "checked": "2026-06"
+    },
+    {
+     "name": "OTAN (nato.int)",
+     "url": "https://www.nato.int/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    14.29,
+    40.88
+   ],
+   "positionAccuracy": "exata",
+   "type": "naval",
+   "subtypes": [
+    "comando-frota"
+   ],
+   "operator": "USA",
+   "host": "ITA",
+   "forward": true,
+   "status": "ativa",
+   "branch": "Marinha dos EUA",
+   "command": "USEUCOM / NAVEUR-NAVAF",
+   "assets": [
+    {
+     "category": "comando-controle",
+     "unit": "Forças Navais dos EUA Europa-África (NAVEUR-NAVAF) e 6ª Frota",
+     "model": "quartel-general",
+     "presence": "permanente"
+    },
+    {
+     "category": "comando-controle",
+     "unit": "Comando Conjunto de Forças Aliadas de Nápoles (JFC Naples)",
+     "model": "quartel-general da OTAN",
+     "presence": "permanente"
+    },
+    {
+     "category": "navios",
+     "unit": "USS Mount Whitney (LCC-20)",
+     "model": "navio de comando, baseado em Gaeta",
+     "quantity": 1,
+     "presence": "permanente"
+    }
+   ]
+  },
+  {
+   "id": "us-souda-bay",
+   "name": "Baía de Souda (Creta)",
+   "aliases": [
+    "NSA Souda Bay"
+   ],
+   "description": "Base de apoio naval americana e grega em Creta, único porto profundo do Mediterrâneo oriental que recebe porta-aviões.",
+   "relevance": "Ponto logístico para operações no Mediterrâneo oriental, em Israel, no Líbano e no Mar Vermelho.",
+   "countries": [
+    "GRC",
+    "USA"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Marinha dos EUA (navy.mil e cnic.navy.mil)",
+     "url": "https://www.cnic.navy.mil/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    24.14,
+    35.49
+   ],
+   "positionAccuracy": "exata",
+   "type": "naval",
+   "subtypes": [
+    "porto-militar"
+   ],
+   "operator": "USA",
+   "coOperators": [
+    "GRC"
+   ],
+   "host": "GRC",
+   "forward": true,
+   "status": "ativa",
+   "branch": "Marinha dos EUA",
+   "command": "USEUCOM / 6ª Frota",
+   "assets": [
+    {
+     "category": "navios",
+     "unit": "Cais de águas profundas Marathi",
+     "model": "atracação de porta-aviões e submarinos",
+     "presence": "temporária"
+    },
+    {
+     "category": "aeronaves",
+     "unit": "Destacamentos de patrulha e reconhecimento",
+     "model": "P-8A, MQ-4C e aviões de reconhecimento",
+     "presence": "rotacional"
+    }
+   ]
+  },
+  {
+   "id": "us-bahrein-5a-frota",
+   "name": "Bahrein (5ª Frota)",
+   "aliases": [
+    "NSA Bahrain",
+    "Manama"
+   ],
+   "description": "Sede das Forças Navais do Comando Central e da 5ª Frota.",
+   "relevance": "Controla as operações navais no Golfo Pérsico, Estreito de Ormuz, Mar Vermelho e Mar da Arábia.",
+   "countries": [
+    "BHR",
+    "USA"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Marinha dos EUA (navy.mil e cnic.navy.mil)",
+     "url": "https://www.cnic.navy.mil/",
+     "checked": "2026-06"
+    },
+    {
+     "name": "IISS The Military Balance 2026",
+     "url": "https://www.iiss.org/publications/the-military-balance/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    50.61,
+    26.21
+   ],
+   "positionAccuracy": "exata",
+   "type": "naval",
+   "subtypes": [
+    "comando-frota",
+    "porto-militar"
+   ],
+   "operator": "USA",
+   "host": "BHR",
+   "forward": true,
+   "status": "ativa",
+   "branch": "Marinha dos EUA",
+   "command": "USCENTCOM / NAVCENT / 5ª Frota",
+   "established": 1948,
+   "personnel": 9000,
+   "assets": [
+    {
+     "category": "comando-controle",
+     "unit": "NAVCENT / 5ª Frota e Forças Marítimas Combinadas (CMF)",
+     "model": "quartel-general",
+     "presence": "permanente"
+    },
+    {
+     "category": "navios",
+     "unit": "Navios de combate litorâneo (contraminagem)",
+     "model": "LCS classe Independence",
+     "quantityText": "cerca de 4",
+     "presence": "permanente"
+    },
+    {
+     "category": "navios",
+     "unit": "Patrulha da Guarda Costeira no Sudoeste Asiático",
+     "model": "cúteres classe Sentinel",
+     "quantity": 6,
+     "presence": "permanente"
+    },
+    {
+     "category": "outro",
+     "unit": "Força-Tarefa 59",
+     "model": "drones navais de superfície e submarinos",
+     "presence": "permanente"
+    }
+   ]
+  },
+  {
+   "id": "us-diego-garcia",
+   "name": "Diego Garcia",
+   "aliases": [
+    "Camp Thunder Cove",
+    "Chagos"
+   ],
+   "description": "Base conjunta EUA-Reino Unido no Oceano Índico, com porto e pista para bombardeiros.",
+   "relevance": "Ponto de partida de bombardeiros e navios de pré-posicionamento para o Oriente Médio e a Ásia; acordo de 2025 passa a soberania a Maurício com arrendamento da base por 99 anos.",
+   "countries": [
+    "GBR",
+    "USA"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Marinha dos EUA (navy.mil e cnic.navy.mil)",
+     "url": "https://www.cnic.navy.mil/",
+     "checked": "2026-06"
+    },
+    {
+     "name": "Ministério da Defesa do Reino Unido (gov.uk/mod)",
+     "url": "https://www.gov.uk/government/organisations/ministry-of-defence",
+     "checked": "2026-06"
+    },
+    {
+     "name": "IISS The Military Balance 2026",
+     "url": "https://www.iiss.org/publications/the-military-balance/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "keywords": [
+    "Chagos",
+    "Maurício"
+   ],
+   "position": [
+    72.411,
+    -7.313
+   ],
+   "positionAccuracy": "exata",
+   "type": "naval",
+   "subtypes": [
+    "porto-militar"
+   ],
+   "operator": "USA",
+   "coOperators": [
+    "GBR"
+   ],
+   "host": "GBR",
+   "forward": true,
+   "status": "ativa",
+   "branch": "Marinha dos EUA",
+   "command": "USINDOPACOM",
+   "established": 1971,
+   "assets": [
+    {
+     "category": "navios",
+     "unit": "Esquadrão de Pré-posicionamento Marítimo 2",
+     "model": "navios de pré-posicionamento",
+     "quantityText": "cerca de 6",
+     "presence": "permanente"
+    },
+    {
+     "category": "aeronaves",
+     "unit": "Destacamentos de bombardeiros",
+     "model": "B-2A Spirit e B-52H",
+     "quantityText": "variável",
+     "presence": "rotacional",
+     "notes": "Seis B-2 foram enviados em 2025."
+    },
+    {
+     "category": "aeronaves",
+     "unit": "Patrulha marítima",
+     "model": "P-8A Poseidon",
+     "presence": "rotacional"
+    }
+   ]
   },
   {
    "id": "us-guantanamo",
    "name": "Guantánamo",
-   "description": "Base naval arrendada em Cuba.",
+   "aliases": [
+    "GTMO",
+    "Guantanamo Bay"
+   ],
+   "description": "Base naval americana em Cuba, também usada como centro de detenção.",
+   "relevance": "Única base dos EUA em território de país sem relações militares com Washington; apoio a operações no Caribe.",
    "countries": [
     "CUB",
     "USA"
@@ -297,16 +1081,17 @@
    "confidence": "provável",
    "sources": [
     {
-     "name": "Lista base curada de fontes abertas (Fase 1 do Radar)",
+     "name": "Marinha dos EUA (navy.mil e cnic.navy.mil)",
+     "url": "https://www.cnic.navy.mil/",
      "checked": "2026-06"
     }
    ],
    "updated": "2026-12-18",
    "position": [
     -75.13,
-    19.906
+    19.9
    ],
-   "positionAccuracy": "aproximada",
+   "positionAccuracy": "exata",
    "type": "naval",
    "subtypes": [
     "porto-militar"
@@ -315,415 +1100,281 @@
    "host": "CUB",
    "forward": true,
    "status": "ativa",
-   "assets": []
+   "branch": "Marinha dos EUA",
+   "command": "USSOUTHCOM",
+   "established": 1903,
+   "assets": [
+    {
+     "category": "outro",
+     "unit": "Centro de detenção e centro de operações de migrantes",
+     "model": "instalações de custódia",
+     "presence": "permanente"
+    },
+    {
+     "category": "navios",
+     "unit": "Porto de apoio",
+     "model": "escala de navios da 4ª Frota e da Guarda Costeira",
+     "presence": "temporária"
+    }
+   ]
   },
   {
-   "id": "ru-sebastopol-frota-do-mar-negro",
-   "name": "Sebastopol (Frota do Mar Negro)",
-   "description": "Base histórica da frota; parte dos navios foi transferida para Novorossiisk.",
-   "countries": [
-    "RUS",
-    "UKR"
+   "id": "uk-portsmouth",
+   "name": "HMNB Portsmouth",
+   "aliases": [
+    "Her Majesty's Naval Base Portsmouth"
    ],
-   "confidence": "provável",
+   "description": "Porto dos dois porta-aviões britânicos e dos destróieres Type 45.",
+   "relevance": "Base do núcleo da Marinha Real; os grupos de porta-aviões daqui atuam no Atlântico Norte e no Indo-Pacífico.",
+   "countries": [
+    "GBR"
+   ],
+   "confidence": "confirmado",
    "sources": [
     {
-     "name": "Lista base curada de fontes abertas (Fase 1 do Radar)",
+     "name": "Ministério da Defesa do Reino Unido (gov.uk/mod)",
+     "url": "https://www.gov.uk/government/organisations/ministry-of-defence",
+     "checked": "2026-06"
+    },
+    {
+     "name": "USNI News Fleet and Marine Tracker",
+     "url": "https://news.usni.org/category/fleet-tracker",
+     "checked": "2026-12-14"
+    },
+    {
+     "name": "IISS The Military Balance 2026",
+     "url": "https://www.iiss.org/publications/the-military-balance/",
      "checked": "2026-06"
     }
    ],
    "updated": "2026-12-18",
    "position": [
-    33.525,
-    44.616
+    -1.108,
+    50.8
    ],
-   "positionAccuracy": "aproximada",
+   "positionAccuracy": "exata",
    "type": "naval",
    "subtypes": [
-    "porto-militar"
+    "porto-militar",
+    "comando-frota"
    ],
-   "operator": "RUS",
-   "host": "UKR",
-   "forward": true,
+   "operator": "GBR",
+   "host": "GBR",
    "status": "ativa",
-   "assets": []
+   "branch": "Marinha Real",
+   "command": "Comando da Frota",
+   "assets": [
+    {
+     "category": "navios",
+     "unit": "HMS Queen Elizabeth (R08)",
+     "model": "porta-aviões classe Queen Elizabeth",
+     "quantity": 1,
+     "presence": "permanente",
+     "notes": "Voltou a Portsmouth em 12 de dezembro de 2026."
+    },
+    {
+     "category": "navios",
+     "unit": "HMS Prince of Wales (R09)",
+     "model": "porta-aviões classe Queen Elizabeth",
+     "quantity": 1,
+     "presence": "permanente"
+    },
+    {
+     "category": "navios",
+     "unit": "HMS Daring, Dauntless, Diamond, Dragon, Defender e Duncan",
+     "model": "destróieres Type 45",
+     "quantity": 6,
+     "presence": "permanente"
+    },
+    {
+     "category": "navios",
+     "unit": "Fragatas",
+     "model": "Type 23 (algumas)",
+     "quantityText": "cerca de 3",
+     "presence": "permanente"
+    }
+   ]
   },
   {
-   "id": "ru-novorossiisk",
-   "name": "Novorossiisk",
-   "description": "Principal porto atual da Frota do Mar Negro.",
+   "id": "uk-devonport",
+   "name": "HMNB Devonport",
+   "aliases": [
+    "Plymouth"
+   ],
+   "description": "Maior base naval da Europa Ocidental, com fragatas e o estaleiro de manutenção de submarinos.",
+   "relevance": "Faz a manutenção dos submarinos nucleares britânicos e abriga as fragatas antissubmarino.",
    "countries": [
-    "RUS"
+    "GBR"
    ],
    "confidence": "provável",
    "sources": [
     {
-     "name": "Lista base curada de fontes abertas (Fase 1 do Radar)",
+     "name": "Ministério da Defesa do Reino Unido (gov.uk/mod)",
+     "url": "https://www.gov.uk/government/organisations/ministry-of-defence",
+     "checked": "2026-06"
+    },
+    {
+     "name": "IISS The Military Balance 2026",
+     "url": "https://www.iiss.org/publications/the-military-balance/",
      "checked": "2026-06"
     }
    ],
    "updated": "2026-12-18",
    "position": [
-    37.79,
-    44.72
+    -4.185,
+    50.385
    ],
-   "positionAccuracy": "aproximada",
+   "positionAccuracy": "exata",
    "type": "naval",
    "subtypes": [
-    "porto-militar"
+    "porto-militar",
+    "estaleiro-naval"
    ],
-   "operator": "RUS",
-   "host": "RUS",
-   "forward": false,
+   "operator": "GBR",
+   "host": "GBR",
    "status": "ativa",
-   "assets": []
-  },
-  {
-   "id": "ru-severomorsk-frota-do-norte",
-   "name": "Severomorsk (Frota do Norte)",
-   "description": "Comando da Frota do Norte, península de Kola.",
-   "countries": [
-    "RUS"
-   ],
-   "confidence": "provável",
-   "sources": [
+   "branch": "Marinha Real",
+   "command": "Comando da Frota",
+   "assets": [
     {
-     "name": "Lista base curada de fontes abertas (Fase 1 do Radar)",
-     "checked": "2026-06"
-    }
-   ],
-   "updated": "2026-12-18",
-   "position": [
-    33.42,
-    69.07
-   ],
-   "positionAccuracy": "aproximada",
-   "type": "naval",
-   "subtypes": [
-    "porto-militar"
-   ],
-   "operator": "RUS",
-   "host": "RUS",
-   "forward": false,
-   "status": "ativa",
-   "assets": []
-  },
-  {
-   "id": "ru-baltiisk-frota-do-baltico",
-   "name": "Baltiisk (Frota do Báltico)",
-   "description": "Exclave entre Polônia e Lituânia; mísseis Iskander.",
-   "countries": [
-    "RUS"
-   ],
-   "confidence": "provável",
-   "sources": [
+     "category": "navios",
+     "unit": "Fragatas antissubmarino",
+     "model": "Type 23 Duke",
+     "quantityText": "cerca de 5",
+     "presence": "permanente"
+    },
     {
-     "name": "Lista base curada de fontes abertas (Fase 1 do Radar)",
-     "checked": "2026-06"
-    }
-   ],
-   "updated": "2026-12-18",
-   "position": [
-    19.9,
-    54.65
-   ],
-   "positionAccuracy": "aproximada",
-   "type": "naval",
-   "subtypes": [
-    "porto-militar"
-   ],
-   "operator": "RUS",
-   "host": "RUS",
-   "forward": false,
-   "status": "ativa",
-   "assets": []
-  },
-  {
-   "id": "ru-vladivostok-frota-do-pacifico",
-   "name": "Vladivostok (Frota do Pacífico)",
-   "description": "Comando da Frota do Pacífico.",
-   "countries": [
-    "RUS"
-   ],
-   "confidence": "provável",
-   "sources": [
+     "category": "navios",
+     "unit": "HMS Albion e HMS Bulwark",
+     "model": "navios de desembarque classe Albion (em reserva)",
+     "quantity": 2,
+     "presence": "permanente",
+     "notes": "Retirados de serviço ativo em 2024–2025."
+    },
     {
-     "name": "Lista base curada de fontes abertas (Fase 1 do Radar)",
-     "checked": "2026-06"
+     "category": "outro",
+     "unit": "Estaleiro Babcock",
+     "model": "manutenção de submarinos nucleares",
+     "presence": "permanente"
     }
-   ],
-   "updated": "2026-12-18",
-   "position": [
-    131.88,
-    43.11
-   ],
-   "positionAccuracy": "aproximada",
-   "type": "naval",
-   "subtypes": [
-    "porto-militar"
-   ],
-   "operator": "RUS",
-   "host": "RUS",
-   "forward": false,
-   "status": "ativa",
-   "assets": []
-  },
-  {
-   "id": "ru-tartus",
-   "name": "Tartus",
-   "description": "Situação incerta desde a queda de Assad (dez/2024).",
-   "countries": [
-    "RUS",
-    "SYR"
-   ],
-   "confidence": "provável",
-   "sources": [
-    {
-     "name": "Lista base curada de fontes abertas (Fase 1 do Radar)",
-     "checked": "2026-06"
-    }
-   ],
-   "updated": "2026-12-18",
-   "position": [
-    35.87,
-    34.91
-   ],
-   "positionAccuracy": "aproximada",
-   "type": "naval",
-   "subtypes": [
-    "porto-militar"
-   ],
-   "operator": "RUS",
-   "host": "SYR",
-   "forward": true,
-   "status": "incerta",
-   "assets": []
-  },
-  {
-   "id": "cn-djibuti-base-da-china",
-   "name": "Djibuti (base da China)",
-   "description": "Primeira base militar chinesa no exterior (2017).",
-   "countries": [
-    "CHN",
-    "DJI"
-   ],
-   "confidence": "provável",
-   "sources": [
-    {
-     "name": "Lista base curada de fontes abertas (Fase 1 do Radar)",
-     "checked": "2026-06"
-    }
-   ],
-   "updated": "2026-12-18",
-   "position": [
-    43.06,
-    11.59
-   ],
-   "positionAccuracy": "aproximada",
-   "type": "naval",
-   "subtypes": [
-    "porto-militar"
-   ],
-   "operator": "CHN",
-   "host": "DJI",
-   "forward": true,
-   "status": "ativa",
-   "assets": []
-  },
-  {
-   "id": "cn-ream",
-   "name": "Ream",
-   "description": "Base cambojana reformada pela China; acesso chinês relatado.",
-   "countries": [
-    "CHN",
-    "KHM"
-   ],
-   "confidence": "provável",
-   "sources": [
-    {
-     "name": "Lista base curada de fontes abertas (Fase 1 do Radar)",
-     "checked": "2026-06"
-    }
-   ],
-   "updated": "2026-12-18",
-   "position": [
-    103.61,
-    10.51
-   ],
-   "positionAccuracy": "aproximada",
-   "type": "naval",
-   "subtypes": [
-    "porto-militar"
-   ],
-   "operator": "CHN",
-   "host": "KHM",
-   "forward": true,
-   "status": "ativa",
-   "assets": []
-  },
-  {
-   "id": "cn-yulin-sanya",
-   "name": "Yulin (Sanya)",
-   "description": "Submarinos nucleares e porta-aviões no Mar do Sul da China.",
-   "countries": [
-    "CHN"
-   ],
-   "confidence": "provável",
-   "sources": [
-    {
-     "name": "Lista base curada de fontes abertas (Fase 1 do Radar)",
-     "checked": "2026-06"
-    }
-   ],
-   "updated": "2026-12-18",
-   "position": [
-    109.69,
-    18.22
-   ],
-   "positionAccuracy": "aproximada",
-   "type": "naval",
-   "subtypes": [
-    "base-submarinos"
-   ],
-   "operator": "CHN",
-   "host": "CHN",
-   "forward": false,
-   "status": "ativa",
-   "assets": []
-  },
-  {
-   "id": "cn-qingdao-frota-do-norte",
-   "name": "Qingdao (Frota do Norte)",
-   "description": "Comando do Teatro Norte da Marinha.",
-   "countries": [
-    "CHN"
-   ],
-   "confidence": "provável",
-   "sources": [
-    {
-     "name": "Lista base curada de fontes abertas (Fase 1 do Radar)",
-     "checked": "2026-06"
-    }
-   ],
-   "updated": "2026-12-18",
-   "position": [
-    120.38,
-    36.07
-   ],
-   "positionAccuracy": "aproximada",
-   "type": "naval",
-   "subtypes": [
-    "porto-militar"
-   ],
-   "operator": "CHN",
-   "host": "CHN",
-   "forward": false,
-   "status": "ativa",
-   "assets": []
-  },
-  {
-   "id": "cn-ningbo-frota-do-leste",
-   "name": "Ningbo (Frota do Leste)",
-   "description": "Frota voltada a Taiwan e ao Japão.",
-   "countries": [
-    "CHN"
-   ],
-   "confidence": "provável",
-   "sources": [
-    {
-     "name": "Lista base curada de fontes abertas (Fase 1 do Radar)",
-     "checked": "2026-06"
-    }
-   ],
-   "updated": "2026-12-18",
-   "position": [
-    121.89,
-    29.94
-   ],
-   "positionAccuracy": "aproximada",
-   "type": "naval",
-   "subtypes": [
-    "porto-militar"
-   ],
-   "operator": "CHN",
-   "host": "CHN",
-   "forward": false,
-   "status": "ativa",
-   "assets": []
-  },
-  {
-   "id": "cn-zhanjiang-frota-do-sul",
-   "name": "Zhanjiang (Frota do Sul)",
-   "description": "Comando do Teatro Sul da Marinha.",
-   "countries": [
-    "CHN"
-   ],
-   "confidence": "provável",
-   "sources": [
-    {
-     "name": "Lista base curada de fontes abertas (Fase 1 do Radar)",
-     "checked": "2026-06"
-    }
-   ],
-   "updated": "2026-12-18",
-   "position": [
-    110.4,
-    21.2
-   ],
-   "positionAccuracy": "aproximada",
-   "type": "naval",
-   "subtypes": [
-    "porto-militar"
-   ],
-   "operator": "CHN",
-   "host": "CHN",
-   "forward": false,
-   "status": "ativa",
-   "assets": []
+   ]
   },
   {
    "id": "uk-gibraltar",
    "name": "Gibraltar",
-   "description": "Controla a entrada do Mediterrâneo.",
+   "aliases": [
+    "Gibraltar Naval Base"
+   ],
+   "description": "Base britânica na entrada do Mediterrâneo, usada por submarinos nucleares e navios aliados.",
+   "relevance": "Controla o Estreito de Gibraltar, por onde passa todo o tráfego entre o Atlântico e o Mediterrâneo.",
    "countries": [
-    "GBR",
-    "GIB"
+    "GBR"
    ],
    "confidence": "provável",
    "sources": [
     {
-     "name": "Lista base curada de fontes abertas (Fase 1 do Radar)",
+     "name": "Ministério da Defesa do Reino Unido (gov.uk/mod)",
+     "url": "https://www.gov.uk/government/organisations/ministry-of-defence",
      "checked": "2026-06"
     }
    ],
    "updated": "2026-12-18",
    "position": [
-    -5.35,
-    36.15
+    -5.355,
+    36.14
    ],
-   "positionAccuracy": "aproximada",
+   "positionAccuracy": "exata",
    "type": "naval",
    "subtypes": [
     "porto-militar"
    ],
    "operator": "GBR",
-   "host": "GIB",
-   "forward": true,
+   "host": "GBR",
    "status": "ativa",
-   "assets": []
+   "branch": "Marinha Real",
+   "command": "Forças Britânicas de Gibraltar",
+   "assets": [
+    {
+     "category": "navios",
+     "unit": "Esquadrão de Gibraltar",
+     "model": "lanchas de patrulha",
+     "quantityText": "2",
+     "presence": "permanente"
+    },
+    {
+     "category": "submarinos",
+     "unit": "Escalas de submarinos nucleares britânicos e americanos",
+     "model": "classes Astute e Virginia",
+     "presence": "temporária"
+    }
+   ]
   },
   {
-   "id": "uk-duqm",
-   "name": "Duqm",
-   "description": "Base logística britânica no Mar Arábico.",
+   "id": "uk-bahrein-jufair",
+   "name": "HMS Jufair (Bahrein)",
+   "description": "Base naval permanente britânica no Golfo, reaberta em 2018.",
+   "relevance": "Apoia a presença britânica no Golfo e a segurança do Estreito de Ormuz.",
    "countries": [
-    "GBR",
-    "OMN"
+    "BHR",
+    "GBR"
    ],
    "confidence": "provável",
    "sources": [
     {
-     "name": "Lista base curada de fontes abertas (Fase 1 do Radar)",
+     "name": "Ministério da Defesa do Reino Unido (gov.uk/mod)",
+     "url": "https://www.gov.uk/government/organisations/ministry-of-defence",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    50.62,
+    26.195
+   ],
+   "positionAccuracy": "exata",
+   "type": "naval",
+   "subtypes": [
+    "porto-militar"
+   ],
+   "operator": "GBR",
+   "host": "BHR",
+   "forward": true,
+   "status": "ativa",
+   "branch": "Marinha Real",
+   "command": "Componente Marítimo do Reino Unido (UKMCC)",
+   "assets": [
+    {
+     "category": "navios",
+     "unit": "Navio de patrulha e navio de apoio",
+     "model": "classe River Batch 2 e RFA",
+     "quantityText": "1 a 2",
+     "presence": "rotacional"
+    },
+    {
+     "category": "outro",
+     "unit": "Esquadrão de contraminagem",
+     "model": "sistemas autônomos de caça de minas",
+     "presence": "permanente"
+    }
+   ]
+  },
+  {
+   "id": "uk-duqm",
+   "name": "Duqm (Omã)",
+   "aliases": [
+    "UK Joint Logistics Support Base"
+   ],
+   "description": "Base logística conjunta britânica no porto de Duqm, em Omã.",
+   "relevance": "Único dique seco na região capaz de receber porta-aviões classe Queen Elizabeth, fora do Golfo e do alcance imediato de Ormuz.",
+   "countries": [
+    "OMN",
+    "GBR"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Ministério da Defesa do Reino Unido (gov.uk/mod)",
+     "url": "https://www.gov.uk/government/organisations/ministry-of-defence",
      "checked": "2026-06"
     }
    ],
@@ -732,7 +1383,7 @@
     57.7,
     19.66
    ],
-   "positionAccuracy": "aproximada",
+   "positionAccuracy": "exata",
    "type": "naval",
    "subtypes": [
     "porto-militar"
@@ -741,50 +1392,41 @@
    "host": "OMN",
    "forward": true,
    "status": "ativa",
-   "assets": []
-  },
-  {
-   "id": "fr-abu-dhabi",
-   "name": "Abu Dhabi",
-   "description": "Base francesa no Golfo.",
-   "countries": [
-    "ARE",
-    "FRA"
-   ],
-   "confidence": "provável",
-   "sources": [
+   "branch": "Forças Armadas Britânicas",
+   "command": "Comando Estratégico",
+   "assets": [
     {
-     "name": "Lista base curada de fontes abertas (Fase 1 do Radar)",
-     "checked": "2026-06"
+     "category": "outro",
+     "unit": "Base de Apoio Logístico Conjunta",
+     "model": "dique seco e depósitos",
+     "presence": "permanente"
+    },
+    {
+     "category": "unidade-terrestre",
+     "unit": "Área de treinamento do Exército britânico",
+     "model": "uso rotacional",
+     "presence": "rotacional"
     }
-   ],
-   "updated": "2026-12-18",
-   "position": [
-    54.39,
-    24.52
-   ],
-   "positionAccuracy": "aproximada",
-   "type": "naval",
-   "subtypes": [
-    "porto-militar"
-   ],
-   "operator": "FRA",
-   "host": "ARE",
-   "forward": true,
-   "status": "ativa",
-   "assets": []
+   ]
   },
   {
    "id": "fr-toulon",
    "name": "Toulon",
-   "description": "Porto do porta-aviões Charles de Gaulle.",
+   "description": "Principal base naval francesa, porto do porta-aviões Charles de Gaulle.",
+   "relevance": "Concentra a força de projeção francesa: porta-aviões, porta-helicópteros e submarinos de ataque nucleares.",
    "countries": [
     "FRA"
    ],
-   "confidence": "provável",
+   "confidence": "confirmado",
    "sources": [
     {
-     "name": "Lista base curada de fontes abertas (Fase 1 do Radar)",
+     "name": "Ministério das Forças Armadas da França (defense.gouv.fr)",
+     "url": "https://www.defense.gouv.fr/",
+     "checked": "2026-06"
+    },
+    {
+     "name": "IISS The Military Balance 2026",
+     "url": "https://www.iiss.org/publications/the-military-balance/",
      "checked": "2026-06"
     }
    ],
@@ -793,197 +1435,3016 @@
     5.92,
     43.11
    ],
-   "positionAccuracy": "aproximada",
+   "positionAccuracy": "exata",
+   "type": "naval",
+   "subtypes": [
+    "comando-frota",
+    "porto-militar",
+    "base-submarinos"
+   ],
+   "operator": "FRA",
+   "host": "FRA",
+   "status": "ativa",
+   "branch": "Marinha Nacional francesa",
+   "command": "CECMED",
+   "assets": [
+    {
+     "category": "navios",
+     "unit": "Charles de Gaulle (R91)",
+     "model": "porta-aviões nuclear",
+     "quantity": 1,
+     "presence": "permanente"
+    },
+    {
+     "category": "navios",
+     "unit": "Mistral, Tonnerre e Dixmude",
+     "model": "porta-helicópteros anfíbios classe Mistral",
+     "quantity": 3,
+     "presence": "permanente"
+    },
+    {
+     "category": "navios",
+     "unit": "Forbin e Chevalier Paul",
+     "model": "destróieres de defesa aérea classe Horizon",
+     "quantity": 2,
+     "presence": "permanente"
+    },
+    {
+     "category": "navios",
+     "unit": "Fragatas",
+     "model": "FREMM (Provence, Languedoc, Auvergne e outras)",
+     "quantityText": "cerca de 4",
+     "presence": "permanente"
+    },
+    {
+     "category": "submarinos",
+     "unit": "Suffren, Duguay-Trouin, Tourville e De Grasse",
+     "model": "submarinos nucleares de ataque classe Suffren",
+     "quantity": 4,
+     "presence": "permanente"
+    },
+    {
+     "category": "comando-controle",
+     "unit": "Comando do Mediterrâneo (CECMED)",
+     "model": "quartel-general",
+     "presence": "permanente"
+    }
+   ]
+  },
+  {
+   "id": "fr-brest",
+   "name": "Brest",
+   "description": "Base naval do Atlântico, com fragatas antissubmarino que protegem a saída dos submarinos estratégicos.",
+   "relevance": "Garante a 'bolha' de proteção em torno da Île Longue, onde ficam os submarinos com mísseis nucleares.",
+   "countries": [
+    "FRA"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Ministério das Forças Armadas da França (defense.gouv.fr)",
+     "url": "https://www.defense.gouv.fr/",
+     "checked": "2026-06"
+    },
+    {
+     "name": "IISS The Military Balance 2026",
+     "url": "https://www.iiss.org/publications/the-military-balance/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    -4.49,
+    48.38
+   ],
+   "positionAccuracy": "exata",
+   "type": "naval",
+   "subtypes": [
+    "porto-militar",
+    "comando-frota"
+   ],
+   "operator": "FRA",
+   "host": "FRA",
+   "status": "ativa",
+   "branch": "Marinha Nacional francesa",
+   "command": "CECLANT",
+   "assets": [
+    {
+     "category": "navios",
+     "unit": "Fragatas antissubmarino",
+     "model": "FREMM (Aquitaine, Bretagne, Normandie e outras)",
+     "quantityText": "cerca de 4",
+     "presence": "permanente"
+    },
+    {
+     "category": "navios",
+     "unit": "Amiral Ronarc'h",
+     "model": "fragata de defesa e intervenção (FDI)",
+     "quantity": 1,
+     "presence": "permanente"
+    },
+    {
+     "category": "comando-controle",
+     "unit": "Comando do Atlântico (CECLANT)",
+     "model": "quartel-general",
+     "presence": "permanente"
+    }
+   ]
+  },
+  {
+   "id": "fr-abu-dhabi",
+   "name": "Abu Dhabi (Campo da Paz)",
+   "aliases": [
+    "Camp de la Paix"
+   ],
+   "description": "Base francesa permanente nos Emirados, com instalação naval, aérea e terrestre.",
+   "relevance": "Dá à França presença permanente no Golfo, perto do Estreito de Ormuz.",
+   "countries": [
+    "ARE",
+    "FRA"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Ministério das Forças Armadas da França (defense.gouv.fr)",
+     "url": "https://www.defense.gouv.fr/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    54.39,
+    24.53
+   ],
+   "positionAccuracy": "exata",
+   "type": "naval",
+   "subtypes": [
+    "porto-militar"
+   ],
+   "operator": "FRA",
+   "host": "ARE",
+   "forward": true,
+   "status": "ativa",
+   "branch": "Forças Armadas francesas",
+   "command": "Forças Francesas nos Emirados (FFEAU)",
+   "established": 2009,
+   "assets": [
+    {
+     "category": "outro",
+     "unit": "Base naval",
+     "model": "cais para navios da Marinha francesa",
+     "presence": "permanente"
+    },
+    {
+     "category": "esquadrao-aereo",
+     "unit": "Base Aérea 104 Al Dhafra",
+     "model": "Rafale",
+     "quantityText": "cerca de 6",
+     "presence": "permanente"
+    },
+    {
+     "category": "unidade-terrestre",
+     "unit": "5º Regimento de Couraceiros",
+     "model": "blindados",
+     "quantityText": "1 regimento",
+     "presence": "permanente"
+    }
+   ]
+  },
+  {
+   "id": "fr-noumea",
+   "name": "Nouméa (Nova Caledônia)",
+   "description": "Base das forças francesas no Pacífico Sul.",
+   "relevance": "Mantém a presença militar francesa no Pacífico e a vigilância da zona econômica exclusiva da Nova Caledônia.",
+   "countries": [
+    "FRA"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Ministério das Forças Armadas da França (defense.gouv.fr)",
+     "url": "https://www.defense.gouv.fr/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    166.43,
+    -22.28
+   ],
+   "positionAccuracy": "exata",
    "type": "naval",
    "subtypes": [
     "porto-militar"
    ],
    "operator": "FRA",
    "host": "FRA",
-   "forward": false,
    "status": "ativa",
-   "assets": []
+   "branch": "Forças Armadas francesas",
+   "command": "Forças Armadas da Nova Caledônia (FANC)",
+   "assets": [
+    {
+     "category": "navios",
+     "unit": "Patrulha",
+     "model": "navios de patrulha Ultramar e fragata classe Floréal",
+     "quantityText": "cerca de 3",
+     "presence": "permanente"
+    },
+    {
+     "category": "aeronaves",
+     "unit": "Vigilância marítima",
+     "model": "Falcon 200 Gardian",
+     "quantityText": "cerca de 2",
+     "presence": "permanente"
+    }
+   ]
   },
   {
-   "id": "fr-noumea",
-   "name": "Nouméa",
-   "description": "Presença francesa no Pacífico Sul.",
+   "id": "de-wilhelmshaven",
+   "name": "Wilhelmshaven",
+   "description": "Maior base da Marinha alemã, no Mar do Norte.",
+   "relevance": "Abriga as fragatas alemãs empregadas na OTAN, no Mar Vermelho e no flanco norte.",
    "countries": [
-    "FRA",
-    "NCL"
+    "DEU"
    ],
    "confidence": "provável",
    "sources": [
     {
-     "name": "Lista base curada de fontes abertas (Fase 1 do Radar)",
+     "name": "OTAN (nato.int)",
+     "url": "https://www.nato.int/",
+     "checked": "2026-06"
+    },
+    {
+     "name": "IISS The Military Balance 2026",
+     "url": "https://www.iiss.org/publications/the-military-balance/",
      "checked": "2026-06"
     }
    ],
    "updated": "2026-12-18",
    "position": [
-    166.44,
-    -22.27
+    8.14,
+    53.52
+   ],
+   "positionAccuracy": "exata",
+   "type": "naval",
+   "subtypes": [
+    "porto-militar"
+   ],
+   "operator": "DEU",
+   "host": "DEU",
+   "status": "ativa",
+   "branch": "Marinha alemã",
+   "command": "Flotilha 2",
+   "assets": [
+    {
+     "category": "navios",
+     "unit": "Fragatas de defesa aérea",
+     "model": "F124 classe Sachsen",
+     "quantity": 3,
+     "presence": "permanente"
+    },
+    {
+     "category": "navios",
+     "unit": "Fragatas de estabilização",
+     "model": "F125 classe Baden-Württemberg",
+     "quantity": 4,
+     "presence": "permanente"
+    },
+    {
+     "category": "navios",
+     "unit": "Navios de apoio",
+     "model": "classe Berlin",
+     "quantity": 3,
+     "presence": "permanente"
+    }
+   ]
+  },
+  {
+   "id": "de-eckernfoerde",
+   "name": "Eckernförde",
+   "description": "Base dos submarinos alemães no Báltico.",
+   "relevance": "Submarinos não nucleares de propulsão independente do ar, entre os mais silenciosos da OTAN.",
+   "countries": [
+    "DEU"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "OTAN (nato.int)",
+     "url": "https://www.nato.int/",
+     "checked": "2026-06"
+    },
+    {
+     "name": "IISS The Military Balance 2026",
+     "url": "https://www.iiss.org/publications/the-military-balance/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    9.84,
+    54.47
+   ],
+   "positionAccuracy": "exata",
+   "type": "naval",
+   "subtypes": [
+    "base-submarinos"
+   ],
+   "operator": "DEU",
+   "host": "DEU",
+   "status": "ativa",
+   "branch": "Marinha alemã",
+   "command": "Flotilha 1",
+   "assets": [
+    {
+     "category": "submarinos",
+     "unit": "1º Esquadrão de Submarinos",
+     "model": "Type 212A",
+     "quantity": 6,
+     "presence": "permanente"
+    },
+    {
+     "category": "unidade-terrestre",
+     "unit": "Comando de Forças Especiais da Marinha (KSM)",
+     "model": "forças especiais",
+     "presence": "permanente"
+    }
+   ]
+  },
+  {
+   "id": "nl-den-helder",
+   "name": "Den Helder",
+   "description": "Principal base da Marinha holandesa.",
+   "relevance": "Fragatas de defesa aérea e submarinos Walrus em serviço na OTAN.",
+   "countries": [
+    "NLD"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "OTAN (nato.int)",
+     "url": "https://www.nato.int/",
+     "checked": "2026-06"
+    },
+    {
+     "name": "IISS The Military Balance 2026",
+     "url": "https://www.iiss.org/publications/the-military-balance/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    4.78,
+    52.96
+   ],
+   "positionAccuracy": "exata",
+   "type": "naval",
+   "subtypes": [
+    "porto-militar",
+    "base-submarinos"
+   ],
+   "operator": "NLD",
+   "host": "NLD",
+   "status": "ativa",
+   "branch": "Marinha Real Holandesa",
+   "assets": [
+    {
+     "category": "navios",
+     "unit": "Fragatas de defesa aérea",
+     "model": "classe De Zeven Provinciën",
+     "quantity": 4,
+     "presence": "permanente"
+    },
+    {
+     "category": "submarinos",
+     "unit": "Submarinos",
+     "model": "classe Walrus",
+     "quantityText": "3 a 4",
+     "presence": "permanente"
+    },
+    {
+     "category": "navios",
+     "unit": "Navio de apoio Karel Doorman",
+     "model": "navio de apoio conjunto",
+     "quantity": 1,
+     "presence": "permanente"
+    }
+   ]
+  },
+  {
+   "id": "it-taranto",
+   "name": "Taranto",
+   "description": "Principal base da Marinha italiana, com o porta-aviões Cavour.",
+   "relevance": "Projeção naval italiana no Mediterrâneo central e oriental.",
+   "countries": [
+    "ITA"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "OTAN (nato.int)",
+     "url": "https://www.nato.int/",
+     "checked": "2026-06"
+    },
+    {
+     "name": "IISS The Military Balance 2026",
+     "url": "https://www.iiss.org/publications/the-military-balance/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    17.2,
+    40.47
+   ],
+   "positionAccuracy": "exata",
+   "type": "naval",
+   "subtypes": [
+    "porto-militar",
+    "comando-frota"
+   ],
+   "operator": "ITA",
+   "host": "ITA",
+   "status": "ativa",
+   "branch": "Marinha italiana",
+   "assets": [
+    {
+     "category": "navios",
+     "unit": "Cavour (C550)",
+     "model": "porta-aviões com F-35B",
+     "quantity": 1,
+     "presence": "permanente"
+    },
+    {
+     "category": "navios",
+     "unit": "Trieste (L9890)",
+     "model": "navio de assalto anfíbio",
+     "quantity": 1,
+     "presence": "permanente"
+    },
+    {
+     "category": "navios",
+     "unit": "Fragatas",
+     "model": "FREMM classe Bergamini",
+     "quantityText": "cerca de 5",
+     "presence": "permanente"
+    },
+    {
+     "category": "submarinos",
+     "unit": "Submarinos",
+     "model": "Type 212A Todaro",
+     "quantityText": "4",
+     "presence": "permanente"
+    }
+   ]
+  },
+  {
+   "id": "it-la-spezia",
+   "name": "La Spezia",
+   "description": "Base do norte da Itália, sede do comando de submarinos.",
+   "relevance": "Submarinos e fragatas que patrulham o Mediterrâneo ocidental.",
+   "countries": [
+    "ITA"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "OTAN (nato.int)",
+     "url": "https://www.nato.int/",
+     "checked": "2026-06"
+    },
+    {
+     "name": "IISS The Military Balance 2026",
+     "url": "https://www.iiss.org/publications/the-military-balance/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    9.83,
+    44.1
+   ],
+   "positionAccuracy": "exata",
+   "type": "naval",
+   "subtypes": [
+    "porto-militar",
+    "base-submarinos"
+   ],
+   "operator": "ITA",
+   "host": "ITA",
+   "status": "ativa",
+   "branch": "Marinha italiana",
+   "assets": [
+    {
+     "category": "submarinos",
+     "unit": "Comando de Submarinos (COMSUBIN e flotilha)",
+     "model": "Type 212A e Sauro",
+     "quantityText": "cerca de 4",
+     "presence": "permanente"
+    },
+    {
+     "category": "navios",
+     "unit": "Destróieres",
+     "model": "classe Horizon (Andrea Doria e Caio Duilio)",
+     "quantity": 2,
+     "presence": "permanente"
+    }
+   ]
+  },
+  {
+   "id": "no-haakonsvern",
+   "name": "Haakonsvern (Bergen)",
+   "description": "Principal base da Marinha norueguesa.",
+   "relevance": "Vigia o Mar da Noruega, rota dos submarinos russos da Frota do Norte rumo ao Atlântico.",
+   "countries": [
+    "NOR"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "OTAN (nato.int)",
+     "url": "https://www.nato.int/",
+     "checked": "2026-06"
+    },
+    {
+     "name": "IISS The Military Balance 2026",
+     "url": "https://www.iiss.org/publications/the-military-balance/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    5.24,
+    60.33
+   ],
+   "positionAccuracy": "exata",
+   "type": "naval",
+   "subtypes": [
+    "porto-militar",
+    "base-submarinos"
+   ],
+   "operator": "NOR",
+   "host": "NOR",
+   "status": "ativa",
+   "branch": "Marinha Real Norueguesa",
+   "assets": [
+    {
+     "category": "navios",
+     "unit": "Fragatas",
+     "model": "classe Fridtjof Nansen",
+     "quantity": 4,
+     "presence": "permanente"
+    },
+    {
+     "category": "submarinos",
+     "unit": "Submarinos",
+     "model": "classe Ula",
+     "quantity": 6,
+     "presence": "permanente"
+    },
+    {
+     "category": "navios",
+     "unit": "Maud",
+     "model": "navio logístico",
+     "quantity": 1,
+     "presence": "permanente"
+    }
+   ]
+  },
+  {
+   "id": "pl-gdynia",
+   "name": "Gdynia",
+   "description": "Principal base da Marinha polonesa no Báltico.",
+   "relevance": "Fica a cerca de 150 km do enclave russo de Kaliningrado.",
+   "countries": [
+    "POL"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "OTAN (nato.int)",
+     "url": "https://www.nato.int/",
+     "checked": "2026-06"
+    },
+    {
+     "name": "IISS The Military Balance 2026",
+     "url": "https://www.iiss.org/publications/the-military-balance/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    18.55,
+    54.53
+   ],
+   "positionAccuracy": "exata",
+   "type": "naval",
+   "subtypes": [
+    "porto-militar",
+    "base-submarinos"
+   ],
+   "operator": "POL",
+   "host": "POL",
+   "status": "ativa",
+   "branch": "Marinha polonesa",
+   "assets": [
+    {
+     "category": "navios",
+     "unit": "Fragata",
+     "model": "classe Oliver Hazard Perry (General Kazimierz Pułaski)",
+     "quantity": 1,
+     "presence": "permanente"
+    },
+    {
+     "category": "submarinos",
+     "unit": "ORP Orzeł",
+     "model": "classe Kilo",
+     "quantity": 1,
+     "presence": "permanente"
+    },
+    {
+     "category": "misseis",
+     "unit": "Unidade de Mísseis Costeiros",
+     "model": "NSM (Naval Strike Missile)",
+     "quantityText": "2 esquadrões",
+     "presence": "permanente"
+    }
+   ]
+  },
+  {
+   "id": "gr-salamina",
+   "name": "Salamina",
+   "description": "Principal base da Marinha grega, perto de Atenas.",
+   "relevance": "Frota que vigia o Egeu, onde há disputas de águas e espaço aéreo com a Turquia.",
+   "countries": [
+    "GRC"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "OTAN (nato.int)",
+     "url": "https://www.nato.int/",
+     "checked": "2026-06"
+    },
+    {
+     "name": "IISS The Military Balance 2026",
+     "url": "https://www.iiss.org/publications/the-military-balance/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    23.53,
+    37.96
+   ],
+   "positionAccuracy": "exata",
+   "type": "naval",
+   "subtypes": [
+    "porto-militar",
+    "comando-frota"
+   ],
+   "operator": "GRC",
+   "host": "GRC",
+   "status": "ativa",
+   "branch": "Marinha Helênica",
+   "assets": [
+    {
+     "category": "navios",
+     "unit": "Fragatas",
+     "model": "classes Hydra, Elli e FDI HN (Kimon)",
+     "quantityText": "cerca de 13",
+     "presence": "permanente"
+    },
+    {
+     "category": "submarinos",
+     "unit": "Submarinos",
+     "model": "Type 214 Papanikolis e Type 209",
+     "quantityText": "cerca de 10",
+     "presence": "permanente"
+    }
+   ]
+  },
+  {
+   "id": "tr-golcuk",
+   "name": "Gölcük",
+   "description": "Sede da Frota turca e do principal estaleiro naval do país.",
+   "relevance": "A Turquia controla os estreitos de Bósforo e Dardanelos, únicos acessos ao Mar Negro (Convenção de Montreux).",
+   "countries": [
+    "TUR"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "OTAN (nato.int)",
+     "url": "https://www.nato.int/",
+     "checked": "2026-06"
+    },
+    {
+     "name": "IISS The Military Balance 2026",
+     "url": "https://www.iiss.org/publications/the-military-balance/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    29.82,
+    40.73
+   ],
+   "positionAccuracy": "exata",
+   "type": "naval",
+   "subtypes": [
+    "comando-frota",
+    "base-submarinos",
+    "estaleiro-naval"
+   ],
+   "operator": "TUR",
+   "host": "TUR",
+   "status": "ativa",
+   "branch": "Marinha turca",
+   "command": "Comando da Frota",
+   "assets": [
+    {
+     "category": "navios",
+     "unit": "Fragatas",
+     "model": "classes Barbaros, Gabya e Istanbul",
+     "quantityText": "cerca de 14",
+     "presence": "permanente"
+    },
+    {
+     "category": "submarinos",
+     "unit": "Submarinos",
+     "model": "Type 209 Preveze/Gür e Type 214TN Reis",
+     "quantityText": "cerca de 12",
+     "presence": "permanente"
+    },
+    {
+     "category": "outro",
+     "unit": "Estaleiro Naval de Gölcük",
+     "model": "construção dos submarinos classe Reis",
+     "presence": "permanente"
+    }
+   ]
+  },
+  {
+   "id": "tr-aksaz",
+   "name": "Aksaz",
+   "description": "Base naval turca no Egeu sul, de frente para as ilhas gregas.",
+   "relevance": "Ponto de apoio para operações no Egeu e no Mediterrâneo oriental.",
+   "countries": [
+    "TUR"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "IISS The Military Balance 2026",
+     "url": "https://www.iiss.org/publications/the-military-balance/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    28.41,
+    36.92
+   ],
+   "positionAccuracy": "exata",
+   "type": "naval",
+   "subtypes": [
+    "porto-militar"
+   ],
+   "operator": "TUR",
+   "host": "TUR",
+   "status": "ativa",
+   "branch": "Marinha turca",
+   "assets": [
+    {
+     "category": "navios",
+     "unit": "Navios de patrulha e lanchas de ataque",
+     "model": "classe Kılıç e Doğan",
+     "quantityText": "cerca de 10",
+     "presence": "permanente"
+    },
+    {
+     "category": "submarinos",
+     "unit": "Submarinos",
+     "model": "Type 209",
+     "quantityText": "alguns",
+     "presence": "permanente"
+    }
+   ]
+  },
+  {
+   "id": "ru-severomorsk-frota-do-norte",
+   "name": "Severomorsk (Frota do Norte)",
+   "aliases": [
+    "Severomorsk"
+   ],
+   "description": "Sede da Frota do Norte, a mais poderosa da Rússia, na Península de Kola.",
+   "relevance": "Defende o 'bastião' do Mar de Barents, onde patrulham os submarinos com mísseis nucleares.",
+   "countries": [
+    "RUS"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "IISS The Military Balance 2026",
+     "url": "https://www.iiss.org/publications/the-military-balance/",
+     "checked": "2026-06"
+    },
+    {
+     "name": "Imagens de satélite comerciais e relatos de imprensa (fontes abertas)",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    33.42,
+    69.07
+   ],
+   "positionAccuracy": "exata",
+   "type": "naval",
+   "subtypes": [
+    "comando-frota",
+    "porto-militar"
+   ],
+   "operator": "RUS",
+   "host": "RUS",
+   "status": "ativa",
+   "branch": "Marinha russa",
+   "command": "Frota do Norte",
+   "established": 1933,
+   "assets": [
+    {
+     "category": "navios",
+     "unit": "Admiral Kuznetsov",
+     "model": "porta-aviões",
+     "quantity": 1,
+     "presence": "permanente",
+     "notes": "Em reparo prolongado em Murmansk; futuro incerto.",
+     "confidence": "incerto"
+    },
+    {
+     "category": "navios",
+     "unit": "Pyotr Velikiy",
+     "model": "cruzador nuclear classe Kirov",
+     "quantity": 1,
+     "presence": "permanente",
+     "notes": "Situação operacional incerta.",
+     "confidence": "incerto"
+    },
+    {
+     "category": "navios",
+     "unit": "Marshal Ustinov",
+     "model": "cruzador classe Slava",
+     "quantity": 1,
+     "presence": "permanente"
+    },
+    {
+     "category": "navios",
+     "unit": "Admiral Gorshkov, Admiral Kasatonov e Admiral Golovko",
+     "model": "fragatas Projeto 22350 com mísseis Zircon",
+     "quantity": 3,
+     "presence": "permanente"
+    },
+    {
+     "category": "navios",
+     "unit": "Severomorsk e Vice-Admiral Kulakov",
+     "model": "destróieres classe Udaloy",
+     "quantity": 2,
+     "presence": "permanente"
+    },
+    {
+     "category": "comando-controle",
+     "unit": "Comando Estratégico Conjunto da Frota do Norte",
+     "model": "quartel-general (distrito militar desde 2021)",
+     "presence": "permanente"
+    }
+   ]
+  },
+  {
+   "id": "ru-zaozersk",
+   "name": "Zaozersk (Zapadnaya Litsa)",
+   "aliases": [
+    "Bolshaya Lopatka"
+   ],
+   "description": "Base de submarinos nucleares de ataque e de mísseis de cruzeiro da Frota do Norte.",
+   "relevance": "Os submarinos classe Yasen daqui são os mais modernos da Rússia, armados com Kalibr e Zircon.",
+   "countries": [
+    "RUS"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "IISS The Military Balance 2026",
+     "url": "https://www.iiss.org/publications/the-military-balance/",
+     "checked": "2026-06"
+    },
+    {
+     "name": "Imagens de satélite comerciais e relatos de imprensa (fontes abertas)",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    32.43,
+    69.43
+   ],
+   "positionAccuracy": "exata",
+   "type": "naval",
+   "subtypes": [
+    "base-submarinos"
+   ],
+   "operator": "RUS",
+   "host": "RUS",
+   "status": "ativa",
+   "branch": "Marinha russa",
+   "command": "Frota do Norte",
+   "assets": [
+    {
+     "category": "submarinos",
+     "unit": "Severodvinsk, Kazan e Arkhangelsk",
+     "model": "submarinos nucleares classe Yasen/Yasen-M",
+     "quantity": 3,
+     "presence": "permanente"
+    },
+    {
+     "category": "submarinos",
+     "unit": "Submarinos de ataque",
+     "model": "classes Akula e Sierra",
+     "quantityText": "cerca de 4",
+     "presence": "permanente"
+    },
+    {
+     "category": "submarinos",
+     "unit": "Submarinos de mísseis de cruzeiro",
+     "model": "classe Oscar II",
+     "quantityText": "1 a 2",
+     "presence": "permanente"
+    }
+   ]
+  },
+  {
+   "id": "ru-baltiisk-frota-do-baltico",
+   "name": "Baltiysk (Frota do Báltico)",
+   "aliases": [
+    "Baltiysk",
+    "Pillau"
+   ],
+   "description": "Principal base da Frota do Báltico, no enclave de Kaliningrado.",
+   "relevance": "Cercada por países da OTAN desde a adesão da Finlândia e da Suécia.",
+   "countries": [
+    "RUS"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "IISS The Military Balance 2026",
+     "url": "https://www.iiss.org/publications/the-military-balance/",
+     "checked": "2026-06"
+    },
+    {
+     "name": "Imagens de satélite comerciais e relatos de imprensa (fontes abertas)",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    19.91,
+    54.64
+   ],
+   "positionAccuracy": "exata",
+   "type": "naval",
+   "subtypes": [
+    "comando-frota",
+    "porto-militar"
+   ],
+   "operator": "RUS",
+   "host": "RUS",
+   "status": "ativa",
+   "branch": "Marinha russa",
+   "command": "Frota do Báltico",
+   "assets": [
+    {
+     "category": "navios",
+     "unit": "Steregushchiy, Soobrazitelny, Boikiy e Stoikiy",
+     "model": "corvetas Projeto 20380",
+     "quantity": 4,
+     "presence": "permanente"
+    },
+    {
+     "category": "navios",
+     "unit": "Corvetas de mísseis",
+     "model": "Buyan-M e Karakurt com mísseis Kalibr",
+     "quantityText": "cerca de 6",
+     "presence": "permanente"
+    },
+    {
+     "category": "navios",
+     "unit": "Navios de desembarque",
+     "model": "classe Ropucha",
+     "quantityText": "4",
+     "presence": "permanente"
+    },
+    {
+     "category": "submarinos",
+     "unit": "Dmitrov",
+     "model": "classe Kilo",
+     "quantity": 1,
+     "presence": "permanente"
+    }
+   ]
+  },
+  {
+   "id": "ru-kronstadt",
+   "name": "Kronstadt (São Petersburgo)",
+   "description": "Base naval na entrada de São Petersburgo, com os estaleiros que constroem fragatas e submarinos.",
+   "relevance": "Base de Leningrado da Frota do Báltico e centro de construção naval russa.",
+   "countries": [
+    "RUS"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "IISS The Military Balance 2026",
+     "url": "https://www.iiss.org/publications/the-military-balance/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    29.77,
+    59.99
+   ],
+   "positionAccuracy": "exata",
+   "type": "naval",
+   "subtypes": [
+    "porto-militar",
+    "estaleiro-naval"
+   ],
+   "operator": "RUS",
+   "host": "RUS",
+   "status": "ativa",
+   "branch": "Marinha russa",
+   "command": "Frota do Báltico",
+   "assets": [
+    {
+     "category": "navios",
+     "unit": "Corvetas e navios de patrulha",
+     "model": "Buyan-M, Karakurt e navios de patrulha",
+     "quantityText": "cerca de 8",
+     "presence": "permanente"
+    },
+    {
+     "category": "outro",
+     "unit": "Estaleiros Admiralteiskie e Severnaya Verf",
+     "model": "construção de submarinos Kilo e fragatas 22350",
+     "presence": "permanente"
+    }
+   ]
+  },
+  {
+   "id": "ru-sebastopol-frota-do-mar-negro",
+   "name": "Sebastopol (Frota do Mar Negro)",
+   "aliases": [
+    "Sevastopol"
+   ],
+   "description": "Sede histórica da Frota do Mar Negro, na Crimeia ocupada pela Rússia.",
+   "relevance": "Ataques ucranianos com mísseis e drones navais obrigaram a Rússia a transferir a maior parte da frota para Novorossiysk.",
+   "countries": [
+    "UKR",
+    "RUS"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "IISS The Military Balance 2026",
+     "url": "https://www.iiss.org/publications/the-military-balance/",
+     "checked": "2026-06"
+    },
+    {
+     "name": "Oryx e imprensa especializada (perdas e danos confirmados por imagem)",
+     "url": "https://www.oryxspioenkop.com/",
+     "checked": "2026-06"
+    },
+    {
+     "name": "Imagens de satélite comerciais e relatos de imprensa (fontes abertas)",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "keywords": [
+    "Crimeia"
+   ],
+   "position": [
+    33.53,
+    44.62
+   ],
+   "positionAccuracy": "exata",
+   "type": "naval",
+   "subtypes": [
+    "comando-frota",
+    "porto-militar"
+   ],
+   "operator": "RUS",
+   "host": "UKR",
+   "forward": true,
+   "status": "reduzida",
+   "branch": "Marinha russa",
+   "command": "Frota do Mar Negro",
+   "assets": [
+    {
+     "category": "navios",
+     "unit": "Admiral Essen e Admiral Makarov",
+     "model": "fragatas Projeto 11356",
+     "quantity": 2,
+     "presence": "permanente",
+     "notes": "Muitas vezes deslocadas para Novorossiysk.",
+     "confidence": "provável"
+    },
+    {
+     "category": "navios",
+     "unit": "Navios de patrulha",
+     "model": "Projeto 22160 classe Bykov",
+     "quantityText": "alguns",
+     "presence": "permanente"
+    },
+    {
+     "category": "outro",
+     "unit": "Perdas",
+     "model": "cruzador Moskva afundado em 2022; vários navios de desembarque e submarinos destruídos ou danificados",
+     "presence": "permanente",
+     "notes": "Conforme registros por imagem."
+    }
+   ]
+  },
+  {
+   "id": "ru-novorossiisk",
+   "name": "Novorossiysk",
+   "description": "Base no litoral russo do Mar Negro que recebeu a maior parte da Frota do Mar Negro.",
+   "relevance": "Lançamentos de mísseis Kalibr contra a Ucrânia partem de navios e submarinos baseados aqui; o porto também já foi atacado por drones navais.",
+   "countries": [
+    "RUS"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "IISS The Military Balance 2026",
+     "url": "https://www.iiss.org/publications/the-military-balance/",
+     "checked": "2026-06"
+    },
+    {
+     "name": "Oryx e imprensa especializada (perdas e danos confirmados por imagem)",
+     "url": "https://www.oryxspioenkop.com/",
+     "checked": "2026-06"
+    },
+    {
+     "name": "Imagens de satélite comerciais e relatos de imprensa (fontes abertas)",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    37.8,
+    44.72
+   ],
+   "positionAccuracy": "exata",
+   "type": "naval",
+   "subtypes": [
+    "porto-militar",
+    "base-submarinos"
+   ],
+   "operator": "RUS",
+   "host": "RUS",
+   "status": "ativa",
+   "branch": "Marinha russa",
+   "command": "Frota do Mar Negro",
+   "assets": [
+    {
+     "category": "submarinos",
+     "unit": "Submarinos",
+     "model": "Projeto 636.3 classe Kilo melhorado",
+     "quantityText": "cerca de 4",
+     "presence": "permanente"
+    },
+    {
+     "category": "navios",
+     "unit": "Fragatas",
+     "model": "Projeto 11356 (Admiral Grigorovich e outras)",
+     "quantityText": "cerca de 2",
+     "presence": "permanente"
+    },
+    {
+     "category": "navios",
+     "unit": "Corvetas de mísseis",
+     "model": "Buyan-M e Karakurt com Kalibr",
+     "quantityText": "cerca de 6",
+     "presence": "permanente"
+    }
+   ]
+  },
+  {
+   "id": "ru-kaspiysk",
+   "name": "Kaspiysk (Flotilha do Cáspio)",
+   "description": "Base da Flotilha do Cáspio, transferida de Astracã.",
+   "relevance": "Navios daqui dispararam os primeiros mísseis Kalibr contra a Síria (2015) e alvos na Ucrânia.",
+   "countries": [
+    "RUS"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "IISS The Military Balance 2026",
+     "url": "https://www.iiss.org/publications/the-military-balance/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    47.64,
+    42.89
+   ],
+   "positionAccuracy": "exata",
+   "type": "naval",
+   "subtypes": [
+    "porto-militar"
+   ],
+   "operator": "RUS",
+   "host": "RUS",
+   "status": "ativa",
+   "branch": "Marinha russa",
+   "command": "Flotilha do Cáspio",
+   "assets": [
+    {
+     "category": "navios",
+     "unit": "Tatarstan e Dagestan",
+     "model": "fragatas classe Gepard",
+     "quantity": 2,
+     "presence": "permanente"
+    },
+    {
+     "category": "navios",
+     "unit": "Corvetas de mísseis",
+     "model": "Buyan-M com mísseis Kalibr",
+     "quantityText": "cerca de 6",
+     "presence": "permanente"
+    }
+   ]
+  },
+  {
+   "id": "ru-vladivostok-frota-do-pacifico",
+   "name": "Vladivostok (Frota do Pacífico)",
+   "description": "Sede da Frota do Pacífico russa.",
+   "relevance": "Opera com a Marinha chinesa em patrulhas conjuntas perto do Japão e do Alasca.",
+   "countries": [
+    "RUS"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "IISS The Military Balance 2026",
+     "url": "https://www.iiss.org/publications/the-military-balance/",
+     "checked": "2026-06"
+    },
+    {
+     "name": "Imagens de satélite comerciais e relatos de imprensa (fontes abertas)",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    131.88,
+    43.11
+   ],
+   "positionAccuracy": "exata",
+   "type": "naval",
+   "subtypes": [
+    "comando-frota",
+    "porto-militar"
+   ],
+   "operator": "RUS",
+   "host": "RUS",
+   "status": "ativa",
+   "branch": "Marinha russa",
+   "command": "Frota do Pacífico",
+   "assets": [
+    {
+     "category": "navios",
+     "unit": "Varyag",
+     "model": "cruzador classe Slava",
+     "quantity": 1,
+     "presence": "permanente"
+    },
+    {
+     "category": "navios",
+     "unit": "Admiral Panteleyev, Admiral Vinogradov e Admiral Tributs",
+     "model": "destróieres classe Udaloy",
+     "quantity": 3,
+     "presence": "permanente"
+    },
+    {
+     "category": "navios",
+     "unit": "Corvetas",
+     "model": "Projeto 20380/20385 (Sovershenny, Gromkiy, Gremyashchiy e outras)",
+     "quantityText": "cerca de 6",
+     "presence": "permanente"
+    }
+   ]
+  },
+  {
+   "id": "ru-tartus",
+   "name": "Tartus (Síria)",
+   "description": "Único ponto de apoio naval russo no Mediterrâneo durante décadas.",
+   "relevance": "Após a queda de Assad em dezembro de 2024, a Rússia retirou a maior parte dos navios; o futuro da base depende das negociações com o novo governo sírio.",
+   "countries": [
+    "SYR",
+    "RUS"
+   ],
+   "confidence": "incerto",
+   "sources": [
+    {
+     "name": "Imagens de satélite comerciais e relatos de imprensa (fontes abertas)",
+     "checked": "2026-06"
+    },
+    {
+     "name": "IISS The Military Balance 2026",
+     "url": "https://www.iiss.org/publications/the-military-balance/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    35.87,
+    34.91
+   ],
+   "positionAccuracy": "exata",
+   "type": "naval",
+   "subtypes": [
+    "porto-militar"
+   ],
+   "operator": "RUS",
+   "host": "SYR",
+   "forward": true,
+   "status": "incerta",
+   "branch": "Marinha russa",
+   "assets": [
+    {
+     "category": "navios",
+     "unit": "Presença residual",
+     "model": "navios de apoio",
+     "quantityText": "reduzida",
+     "presence": "relatada",
+     "confidence": "incerto"
+    }
+   ]
+  },
+  {
+   "id": "ru-port-sudan",
+   "name": "Porto Sudão (base planejada)",
+   "aliases": [
+    "Flamingo Bay"
+   ],
+   "description": "Ponto de apoio naval russo previsto em acordo de 2020 com o Sudão.",
+   "relevance": "Daria à Rússia presença no Mar Vermelho; a implantação não foi confirmada por causa da guerra civil sudanesa.",
+   "countries": [
+    "SDN",
+    "RUS"
+   ],
+   "confidence": "incerto",
+   "sources": [
+    {
+     "name": "Imagens de satélite comerciais e relatos de imprensa (fontes abertas)",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    37.22,
+    19.62
    ],
    "positionAccuracy": "aproximada",
    "type": "naval",
    "subtypes": [
     "porto-militar"
    ],
-   "operator": "FRA",
-   "host": "NCL",
+   "operator": "RUS",
+   "host": "SDN",
    "forward": true,
-   "status": "ativa",
-   "assets": []
+   "status": "incerta",
+   "branch": "Marinha russa",
+   "assets": [
+    {
+     "category": "outro",
+     "unit": "Ponto de apoio logístico",
+     "model": "até 4 navios e 300 militares previstos",
+     "presence": "relatada",
+     "confidence": "incerto"
+    }
+   ]
   },
   {
-   "id": "in-karwar-ins-kadamba",
-   "name": "Karwar (INS Kadamba)",
-   "description": "Maior base naval da Índia, em expansão.",
+   "id": "cn-qingdao-frota-do-norte",
+   "name": "Qingdao (Comando Norte da Marinha)",
+   "description": "Sede da Marinha do Comando do Teatro Norte e porto-base do porta-aviões Liaoning.",
+   "relevance": "Protege o Mar Amarelo e a península coreana; os submarinos nucleares de ataque ficam em Jianggezhuang, ao lado.",
+   "countries": [
+    "CHN"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "CSIS ChinaPower",
+     "url": "https://chinapower.csis.org/",
+     "checked": "2026-06"
+    },
+    {
+     "name": "IISS The Military Balance 2026",
+     "url": "https://www.iiss.org/publications/the-military-balance/",
+     "checked": "2026-06"
+    },
+    {
+     "name": "Imagens de satélite comerciais e relatos de imprensa (fontes abertas)",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    120.36,
+    36.08
+   ],
+   "positionAccuracy": "exata",
+   "type": "naval",
+   "subtypes": [
+    "comando-frota",
+    "porto-militar",
+    "base-submarinos"
+   ],
+   "operator": "CHN",
+   "host": "CHN",
+   "status": "ativa",
+   "branch": "Marinha do Exército de Libertação Popular",
+   "command": "Comando do Teatro Norte",
+   "assets": [
+    {
+     "category": "navios",
+     "unit": "Liaoning (16)",
+     "model": "porta-aviões Type 001",
+     "quantity": 1,
+     "presence": "permanente"
+    },
+    {
+     "category": "navios",
+     "unit": "Destróieres",
+     "model": "Type 055 e Type 052D",
+     "quantityText": "cerca de 8",
+     "presence": "permanente"
+    },
+    {
+     "category": "submarinos",
+     "unit": "Submarinos nucleares de ataque (Jianggezhuang)",
+     "model": "Type 093/093A Shang",
+     "quantityText": "cerca de 4",
+     "presence": "permanente"
+    }
+   ]
+  },
+  {
+   "id": "cn-ningbo-frota-do-leste",
+   "name": "Ningbo (Comando Leste da Marinha)",
+   "description": "Sede da Marinha do Comando do Teatro Leste, responsável pelo Estreito de Taiwan e o Mar do Leste da China.",
+   "relevance": "É a frota que participaria de um bloqueio ou invasão de Taiwan.",
+   "countries": [
+    "CHN"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "CSIS ChinaPower",
+     "url": "https://chinapower.csis.org/",
+     "checked": "2026-06"
+    },
+    {
+     "name": "IISS The Military Balance 2026",
+     "url": "https://www.iiss.org/publications/the-military-balance/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "keywords": [
+    "Taiwan"
+   ],
+   "position": [
+    121.72,
+    29.92
+   ],
+   "positionAccuracy": "exata",
+   "type": "naval",
+   "subtypes": [
+    "comando-frota",
+    "porto-militar"
+   ],
+   "operator": "CHN",
+   "host": "CHN",
+   "status": "ativa",
+   "branch": "Marinha do Exército de Libertação Popular",
+   "command": "Comando do Teatro Leste",
+   "assets": [
+    {
+     "category": "navios",
+     "unit": "Destróieres",
+     "model": "Type 052C/052D e Type 055",
+     "quantityText": "cerca de 10",
+     "presence": "permanente"
+    },
+    {
+     "category": "navios",
+     "unit": "Fragatas",
+     "model": "Type 054A",
+     "quantityText": "cerca de 10",
+     "presence": "permanente"
+    },
+    {
+     "category": "navios",
+     "unit": "Anhui (33)",
+     "model": "navio de assalto anfíbio Type 075",
+     "quantity": 1,
+     "presence": "permanente",
+     "confidence": "provável"
+    },
+    {
+     "category": "submarinos",
+     "unit": "Submarinos convencionais",
+     "model": "Type 039A/B Yuan",
+     "quantityText": "cerca de 10",
+     "presence": "permanente"
+    }
+   ]
+  },
+  {
+   "id": "cn-zhanjiang-frota-do-sul",
+   "name": "Zhanjiang (Comando Sul da Marinha)",
+   "description": "Sede da Marinha do Comando do Teatro Sul, responsável pelo Mar do Sul da China.",
+   "relevance": "Força principal nas disputas com Filipinas, Vietnã e Malásia.",
+   "countries": [
+    "CHN"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "CSIS ChinaPower",
+     "url": "https://chinapower.csis.org/",
+     "checked": "2026-06"
+    },
+    {
+     "name": "IISS The Military Balance 2026",
+     "url": "https://www.iiss.org/publications/the-military-balance/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    110.4,
+    21.2
+   ],
+   "positionAccuracy": "exata",
+   "type": "naval",
+   "subtypes": [
+    "comando-frota",
+    "porto-militar",
+    "base-anfibia"
+   ],
+   "operator": "CHN",
+   "host": "CHN",
+   "status": "ativa",
+   "branch": "Marinha do Exército de Libertação Popular",
+   "command": "Comando do Teatro Sul",
+   "assets": [
+    {
+     "category": "navios",
+     "unit": "Destróieres",
+     "model": "Type 055 e Type 052D",
+     "quantityText": "cerca de 10",
+     "presence": "permanente"
+    },
+    {
+     "category": "navios",
+     "unit": "Navios anfíbios",
+     "model": "Type 071 e Type 075",
+     "quantityText": "cerca de 6",
+     "presence": "permanente"
+    },
+    {
+     "category": "navios",
+     "unit": "Fragatas e corvetas",
+     "model": "Type 054A e Type 056A",
+     "quantityText": "cerca de 20",
+     "presence": "permanente"
+    }
+   ]
+  },
+  {
+   "id": "cn-yulin-sanya",
+   "name": "Yulin (Sanya, Hainan)",
+   "aliases": [
+    "Yulin Naval Base",
+    "Sanya"
+   ],
+   "description": "Base no sul de Hainan com os porta-aviões Shandong e Fujian e acesso a túneis de submarinos.",
+   "relevance": "Ponto de saída para o Mar do Sul da China e o Pacífico; o Fujian, com catapultas eletromagnéticas, entrou em serviço aqui em novembro de 2025.",
+   "countries": [
+    "CHN"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "CSIS ChinaPower",
+     "url": "https://chinapower.csis.org/",
+     "checked": "2026-06"
+    },
+    {
+     "name": "CSIS Asia Maritime Transparency Initiative",
+     "url": "https://amti.csis.org/",
+     "checked": "2026-06"
+    },
+    {
+     "name": "Imagens de satélite comerciais e relatos de imprensa (fontes abertas)",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    109.56,
+    18.22
+   ],
+   "positionAccuracy": "exata",
+   "type": "naval",
+   "subtypes": [
+    "porto-militar",
+    "base-submarinos"
+   ],
+   "operator": "CHN",
+   "host": "CHN",
+   "status": "ativa",
+   "branch": "Marinha do Exército de Libertação Popular",
+   "command": "Comando do Teatro Sul",
+   "assets": [
+    {
+     "category": "navios",
+     "unit": "Shandong (17)",
+     "model": "porta-aviões Type 002",
+     "quantity": 1,
+     "presence": "permanente"
+    },
+    {
+     "category": "navios",
+     "unit": "Fujian (18)",
+     "model": "porta-aviões Type 003 com catapultas eletromagnéticas",
+     "quantity": 1,
+     "presence": "permanente"
+    },
+    {
+     "category": "navios",
+     "unit": "Hainan (31) e Guangxi (32)",
+     "model": "navios de assalto anfíbio Type 075",
+     "quantity": 2,
+     "presence": "permanente",
+     "confidence": "provável"
+    },
+    {
+     "category": "submarinos",
+     "unit": "Submarinos de ataque",
+     "model": "Type 093",
+     "quantityText": "alguns",
+     "presence": "permanente"
+    }
+   ]
+  },
+  {
+   "id": "cn-djibuti-base-da-china",
+   "name": "Djibuti (base chinesa)",
+   "description": "Primeira base militar chinesa no exterior, aberta em 2017.",
+   "relevance": "Fica na entrada do Mar Vermelho, a poucos km da base americana Camp Lemonnier; cais recebe porta-aviões.",
+   "countries": [
+    "DJI",
+    "CHN"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "CSIS ChinaPower",
+     "url": "https://chinapower.csis.org/",
+     "checked": "2026-06"
+    },
+    {
+     "name": "Imagens de satélite comerciais e relatos de imprensa (fontes abertas)",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    43.08,
+    11.59
+   ],
+   "positionAccuracy": "exata",
+   "type": "naval",
+   "subtypes": [
+    "porto-militar"
+   ],
+   "operator": "CHN",
+   "host": "DJI",
+   "forward": true,
+   "status": "ativa",
+   "branch": "Marinha do Exército de Libertação Popular",
+   "established": 2017,
+   "assets": [
+    {
+     "category": "navios",
+     "unit": "Força-tarefa antipirataria do Golfo de Áden",
+     "model": "destróier, fragata e navio de apoio",
+     "quantity": 3,
+     "presence": "rotacional"
+    },
+    {
+     "category": "unidade-terrestre",
+     "unit": "Fuzileiros navais chineses",
+     "model": "infantaria de marinha",
+     "quantityText": "cerca de 2.000 militares (estimativa)",
+     "presence": "permanente",
+     "confidence": "estimado"
+    }
+   ]
+  },
+  {
+   "id": "cn-ream",
+   "name": "Ream (Camboja)",
+   "description": "Base naval cambojana ampliada com financiamento chinês.",
+   "relevance": "Navios chineses usam o cais desde 2024; seria a primeira presença militar chinesa no Golfo da Tailândia.",
+   "countries": [
+    "KHM",
+    "CHN"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "CSIS Asia Maritime Transparency Initiative",
+     "url": "https://amti.csis.org/",
+     "checked": "2026-06"
+    },
+    {
+     "name": "Imagens de satélite comerciais e relatos de imprensa (fontes abertas)",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "keywords": [
+    "China",
+    "Camboja"
+   ],
+   "position": [
+    103.5,
+    10.5
+   ],
+   "positionAccuracy": "exata",
+   "type": "naval",
+   "subtypes": [
+    "porto-militar"
+   ],
+   "operator": "KHM",
+   "coOperators": [
+    "CHN"
+   ],
+   "host": "KHM",
+   "status": "ativa",
+   "branch": "Marinha Real do Camboja",
+   "assets": [
+    {
+     "category": "navios",
+     "unit": "Corvetas chinesas",
+     "model": "Type 056A",
+     "quantityText": "2",
+     "presence": "rotacional",
+     "confidence": "provável"
+    },
+    {
+     "category": "outro",
+     "unit": "Cais e dique seco",
+     "model": "obras financiadas pela China",
+     "presence": "permanente"
+    }
+   ]
+  },
+  {
+   "id": "in-mumbai",
+   "name": "Mumbai (Comando Naval Ocidental)",
+   "description": "Sede do Comando Naval Ocidental da Índia.",
+   "relevance": "Frota voltada para o Mar da Arábia e o Paquistão.",
    "countries": [
     "IND"
    ],
    "confidence": "provável",
    "sources": [
     {
-     "name": "Lista base curada de fontes abertas (Fase 1 do Radar)",
+     "name": "Ministério da Defesa da Índia (mod.gov.in) e imprensa indiana",
+     "url": "https://www.mod.gov.in/",
+     "checked": "2026-06"
+    },
+    {
+     "name": "IISS The Military Balance 2026",
+     "url": "https://www.iiss.org/publications/the-military-balance/",
      "checked": "2026-06"
     }
    ],
    "updated": "2026-12-18",
    "position": [
-    74.12,
-    14.81
+    72.84,
+    18.92
    ],
-   "positionAccuracy": "aproximada",
+   "positionAccuracy": "exata",
+   "type": "naval",
+   "subtypes": [
+    "comando-frota",
+    "porto-militar"
+   ],
+   "operator": "IND",
+   "host": "IND",
+   "status": "ativa",
+   "branch": "Marinha indiana",
+   "command": "Comando Naval Ocidental",
+   "assets": [
+    {
+     "category": "navios",
+     "unit": "Destróieres",
+     "model": "classes Visakhapatnam e Kolkata",
+     "quantityText": "cerca de 7",
+     "presence": "permanente"
+    },
+    {
+     "category": "navios",
+     "unit": "Fragatas",
+     "model": "classes Shivalik, Talwar e Nilgiri",
+     "quantityText": "cerca de 8",
+     "presence": "permanente"
+    },
+    {
+     "category": "submarinos",
+     "unit": "Submarinos",
+     "model": "classe Kalvari (Scorpène)",
+     "quantityText": "cerca de 6",
+     "presence": "permanente"
+    }
+   ]
+  },
+  {
+   "id": "in-karwar-ins-kadamba",
+   "name": "Karwar (INS Kadamba)",
+   "description": "Base naval em expansão (Projeto Seabird), uma das maiores da Ásia.",
+   "relevance": "Porto dos porta-aviões indianos, longe do alcance fácil do Paquistão.",
+   "countries": [
+    "IND"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Ministério da Defesa da Índia (mod.gov.in) e imprensa indiana",
+     "url": "https://www.mod.gov.in/",
+     "checked": "2026-06"
+    },
+    {
+     "name": "IISS The Military Balance 2026",
+     "url": "https://www.iiss.org/publications/the-military-balance/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    74.15,
+    14.8
+   ],
+   "positionAccuracy": "exata",
    "type": "naval",
    "subtypes": [
     "porto-militar"
    ],
    "operator": "IND",
    "host": "IND",
-   "forward": false,
+   "status": "em expansão",
+   "branch": "Marinha indiana",
+   "command": "Comando Naval Ocidental",
+   "assets": [
+    {
+     "category": "navios",
+     "unit": "INS Vikramaditya (R33)",
+     "model": "porta-aviões",
+     "quantity": 1,
+     "presence": "permanente"
+    },
+    {
+     "category": "navios",
+     "unit": "INS Vikrant (R11)",
+     "model": "porta-aviões construído na Índia",
+     "quantity": 1,
+     "presence": "relatada",
+     "confidence": "provável"
+    },
+    {
+     "category": "outro",
+     "unit": "Projeto Seabird fase 2",
+     "model": "ampliação para mais de 30 navios",
+     "presence": "permanente"
+    }
+   ]
+  },
+  {
+   "id": "in-visakhapatnam",
+   "name": "Visakhapatnam (Comando Naval Oriental)",
+   "description": "Sede do Comando Naval Oriental, voltado para a Baía de Bengala.",
+   "relevance": "Base dos submarinos nucleares indianos e da frota que vigia a entrada do Estreito de Malaca.",
+   "countries": [
+    "IND"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Ministério da Defesa da Índia (mod.gov.in) e imprensa indiana",
+     "url": "https://www.mod.gov.in/",
+     "checked": "2026-06"
+    },
+    {
+     "name": "FAS Nuclear Notebook / Status of World Nuclear Forces",
+     "url": "https://fas.org/initiative/status-world-nuclear-forces/",
+     "checked": "2026-06"
+    },
+    {
+     "name": "IISS The Military Balance 2026",
+     "url": "https://www.iiss.org/publications/the-military-balance/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    83.29,
+    17.69
+   ],
+   "positionAccuracy": "exata",
+   "type": "naval",
+   "subtypes": [
+    "comando-frota",
+    "porto-militar",
+    "base-submarinos"
+   ],
+   "nuclearRole": true,
+   "operator": "IND",
+   "host": "IND",
    "status": "ativa",
-   "assets": []
+   "branch": "Marinha indiana",
+   "command": "Comando Naval Oriental",
+   "assets": [
+    {
+     "category": "submarinos",
+     "unit": "INS Arihant e INS Arighaat",
+     "model": "submarinos nucleares com mísseis balísticos",
+     "quantity": 2,
+     "presence": "permanente"
+    },
+    {
+     "category": "navios",
+     "unit": "Destróieres e fragatas",
+     "model": "classes Visakhapatnam, Rajput e Shivalik",
+     "quantityText": "cerca de 8",
+     "presence": "permanente"
+    },
+    {
+     "category": "navios",
+     "unit": "INS Jalashwa",
+     "model": "navio anfíbio",
+     "quantity": 1,
+     "presence": "permanente"
+    }
+   ]
+  },
+  {
+   "id": "in-port-blair",
+   "name": "Port Blair (Comando Andamã e Nicobar)",
+   "description": "Único comando conjunto de três forças da Índia, nas ilhas Andamã.",
+   "relevance": "Vigia a entrada ocidental do Estreito de Malaca, por onde passa grande parte do petróleo da China.",
+   "countries": [
+    "IND"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Ministério da Defesa da Índia (mod.gov.in) e imprensa indiana",
+     "url": "https://www.mod.gov.in/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    92.73,
+    11.67
+   ],
+   "positionAccuracy": "exata",
+   "type": "naval",
+   "subtypes": [
+    "comando-frota",
+    "porto-militar"
+   ],
+   "operator": "IND",
+   "host": "IND",
+   "status": "ativa",
+   "branch": "Forças Armadas indianas",
+   "command": "Comando Andamã e Nicobar",
+   "assets": [
+    {
+     "category": "navios",
+     "unit": "Navios de patrulha e corvetas",
+     "model": "classes Car Nicobar e Kamorta",
+     "quantityText": "cerca de 10",
+     "presence": "permanente"
+    },
+    {
+     "category": "aeronaves",
+     "unit": "Patrulha marítima",
+     "model": "Dornier 228 e P-8I em rotação",
+     "presence": "rotacional"
+    }
+   ]
+  },
+  {
+   "id": "pk-karachi",
+   "name": "Karachi",
+   "description": "Principal base da Marinha do Paquistão.",
+   "relevance": "Concentra fragatas e submarinos de origem chinesa e turca; os submarinos Agosta podem levar o míssil de cruzeiro Babur.",
+   "countries": [
+    "PAK"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "IISS The Military Balance 2026",
+     "url": "https://www.iiss.org/publications/the-military-balance/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    66.97,
+    24.83
+   ],
+   "positionAccuracy": "exata",
+   "type": "naval",
+   "subtypes": [
+    "comando-frota",
+    "porto-militar",
+    "base-submarinos"
+   ],
+   "operator": "PAK",
+   "host": "PAK",
+   "status": "ativa",
+   "branch": "Marinha do Paquistão",
+   "command": "Comando da Frota",
+   "assets": [
+    {
+     "category": "navios",
+     "unit": "Fragatas",
+     "model": "Type 054A/P classe Tughril",
+     "quantity": 4,
+     "presence": "permanente"
+    },
+    {
+     "category": "navios",
+     "unit": "Fragatas",
+     "model": "F-22P classe Zulfiquar",
+     "quantity": 4,
+     "presence": "permanente"
+    },
+    {
+     "category": "navios",
+     "unit": "Corvetas",
+     "model": "classe Babur (MILGEM)",
+     "quantityText": "2 a 4",
+     "presence": "permanente"
+    },
+    {
+     "category": "submarinos",
+     "unit": "Submarinos",
+     "model": "Agosta 90B",
+     "quantity": 3,
+     "presence": "permanente"
+    },
+    {
+     "category": "submarinos",
+     "unit": "Submarinos",
+     "model": "classe Hangor (Type 039B)",
+     "quantityText": "primeiras unidades entregues em 2025–2026",
+     "presence": "permanente",
+     "confidence": "provável"
+    }
+   ]
+  },
+  {
+   "id": "pk-ormara",
+   "name": "Ormara (Base Naval Jinnah)",
+   "description": "Base naval no litoral do Baluchistão, com abrigos para submarinos.",
+   "relevance": "Dispersa a frota para longe de Karachi, mais exposta à Índia.",
+   "countries": [
+    "PAK"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "IISS The Military Balance 2026",
+     "url": "https://www.iiss.org/publications/the-military-balance/",
+     "checked": "2026-06"
+    },
+    {
+     "name": "Imagens de satélite comerciais e relatos de imprensa (fontes abertas)",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    64.62,
+    25.21
+   ],
+   "positionAccuracy": "exata",
+   "type": "naval",
+   "subtypes": [
+    "porto-militar",
+    "base-submarinos"
+   ],
+   "operator": "PAK",
+   "host": "PAK",
+   "status": "ativa",
+   "branch": "Marinha do Paquistão",
+   "assets": [
+    {
+     "category": "submarinos",
+     "unit": "Abrigos de submarinos",
+     "model": "instalação para a força de submarinos",
+     "presence": "permanente"
+    },
+    {
+     "category": "navios",
+     "unit": "Navios de patrulha",
+     "model": "patrulha costeira",
+     "quantityText": "alguns",
+     "presence": "permanente"
+    }
+   ]
+  },
+  {
+   "id": "pk-gwadar",
+   "name": "Gwadar",
+   "description": "Porto construído pela China no Corredor Econômico China-Paquistão.",
+   "relevance": "Analistas veem possibilidade de uso futuro pela Marinha chinesa, perto do Estreito de Ormuz.",
+   "countries": [
+    "PAK"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Imagens de satélite comerciais e relatos de imprensa (fontes abertas)",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "keywords": [
+    "China",
+    "CPEC"
+   ],
+   "position": [
+    62.33,
+    25.11
+   ],
+   "positionAccuracy": "exata",
+   "type": "naval",
+   "subtypes": [
+    "porto-militar"
+   ],
+   "operator": "PAK",
+   "host": "PAK",
+   "status": "ativa",
+   "branch": "Marinha do Paquistão",
+   "assets": [
+    {
+     "category": "outro",
+     "unit": "Porto civil com apoio da Marinha do Paquistão",
+     "model": "terminal multiuso",
+     "presence": "permanente"
+    }
+   ]
+  },
+  {
+   "id": "jp-yokosuka-jmsdf",
+   "name": "Yokosuka (Frota de Autodefesa)",
+   "description": "Sede da Frota de Autodefesa Marítima do Japão, ao lado da base americana.",
+   "relevance": "Os destróieres japoneses com Aegis fazem parte da defesa antimíssil contra a Coreia do Norte.",
+   "countries": [
+    "JPN"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Ministério da Defesa do Japão (mod.go.jp)",
+     "url": "https://www.mod.go.jp/en/",
+     "checked": "2026-06"
+    },
+    {
+     "name": "IISS The Military Balance 2026",
+     "url": "https://www.iiss.org/publications/the-military-balance/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    139.66,
+    35.285
+   ],
+   "positionAccuracy": "exata",
+   "type": "naval",
+   "subtypes": [
+    "comando-frota",
+    "porto-militar"
+   ],
+   "operator": "JPN",
+   "host": "JPN",
+   "status": "ativa",
+   "branch": "Força de Autodefesa Marítima do Japão",
+   "command": "Frota de Autodefesa",
+   "assets": [
+    {
+     "category": "navios",
+     "unit": "Izumo (DDH-183)",
+     "model": "porta-aviões leve (adaptado para F-35B)",
+     "quantity": 1,
+     "presence": "permanente"
+    },
+    {
+     "category": "navios",
+     "unit": "Destróieres",
+     "model": "classes Maya e Murasame",
+     "quantityText": "cerca de 6",
+     "presence": "permanente"
+    },
+    {
+     "category": "submarinos",
+     "unit": "Submarinos",
+     "model": "classes Soryu e Taigei",
+     "quantityText": "cerca de 4",
+     "presence": "permanente"
+    }
+   ]
+  },
+  {
+   "id": "jp-kure",
+   "name": "Kure",
+   "description": "Base japonesa no Mar Interior de Seto.",
+   "relevance": "Porto do Kaga, o segundo porta-aviões leve japonês, e de submarinos.",
+   "countries": [
+    "JPN"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Ministério da Defesa do Japão (mod.go.jp)",
+     "url": "https://www.mod.go.jp/en/",
+     "checked": "2026-06"
+    },
+    {
+     "name": "IISS The Military Balance 2026",
+     "url": "https://www.iiss.org/publications/the-military-balance/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    132.56,
+    34.24
+   ],
+   "positionAccuracy": "exata",
+   "type": "naval",
+   "subtypes": [
+    "porto-militar",
+    "base-submarinos"
+   ],
+   "operator": "JPN",
+   "host": "JPN",
+   "status": "ativa",
+   "branch": "Força de Autodefesa Marítima do Japão",
+   "assets": [
+    {
+     "category": "navios",
+     "unit": "Kaga (DDH-184)",
+     "model": "porta-aviões leve (adaptado para F-35B)",
+     "quantity": 1,
+     "presence": "permanente"
+    },
+    {
+     "category": "submarinos",
+     "unit": "1ª Flotilha de Submarinos",
+     "model": "classes Soryu e Taigei",
+     "quantityText": "cerca de 8",
+     "presence": "permanente"
+    }
+   ]
+  },
+  {
+   "id": "kr-busan",
+   "name": "Busan (Comando da Frota)",
+   "description": "Sede do Comando da Frota da República da Coreia e do comando naval americano na Coreia.",
+   "relevance": "Porto de chegada de reforços americanos em uma crise na península.",
+   "countries": [
+    "KOR",
+    "USA"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "IISS The Military Balance 2026",
+     "url": "https://www.iiss.org/publications/the-military-balance/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    129.09,
+    35.1
+   ],
+   "positionAccuracy": "exata",
+   "type": "naval",
+   "subtypes": [
+    "comando-frota",
+    "porto-militar"
+   ],
+   "operator": "KOR",
+   "coOperators": [
+    "USA"
+   ],
+   "host": "KOR",
+   "status": "ativa",
+   "branch": "Marinha da República da Coreia",
+   "assets": [
+    {
+     "category": "navios",
+     "unit": "Destróieres",
+     "model": "classes Sejong o Grande (KDX-III) e Chungmugong Yi Sun-sin",
+     "quantityText": "cerca de 8",
+     "presence": "permanente"
+    },
+    {
+     "category": "comando-controle",
+     "unit": "Forças Navais dos EUA na Coreia (CNFK)",
+     "model": "quartel-general",
+     "presence": "permanente"
+    }
+   ]
+  },
+  {
+   "id": "kr-jeju",
+   "name": "Jeju (Gangjeong)",
+   "description": "Base naval sul-coreana na ilha de Jeju.",
+   "relevance": "Vigia as rotas marítimas do sul e o Mar do Leste da China.",
+   "countries": [
+    "KOR"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "IISS The Military Balance 2026",
+     "url": "https://www.iiss.org/publications/the-military-balance/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    126.53,
+    33.23
+   ],
+   "positionAccuracy": "exata",
+   "type": "naval",
+   "subtypes": [
+    "porto-militar"
+   ],
+   "operator": "KOR",
+   "host": "KOR",
+   "status": "ativa",
+   "branch": "Marinha da República da Coreia",
+   "assets": [
+    {
+     "category": "navios",
+     "unit": "Flotilha 7",
+     "model": "destróieres KDX-II e KDX-III",
+     "quantityText": "alguns",
+     "presence": "permanente"
+    }
+   ]
+  },
+  {
+   "id": "tw-zuoying",
+   "name": "Zuoying (Kaohsiung)",
+   "description": "Principal base da Marinha de Taiwan.",
+   "relevance": "Abriga o primeiro submarino de fabricação taiwanesa (Hai Kun) e a maior parte da frota.",
+   "countries": [
+    "TWN"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "IISS The Military Balance 2026",
+     "url": "https://www.iiss.org/publications/the-military-balance/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    120.28,
+    22.7
+   ],
+   "positionAccuracy": "exata",
+   "type": "naval",
+   "subtypes": [
+    "comando-frota",
+    "porto-militar",
+    "base-submarinos"
+   ],
+   "operator": "TWN",
+   "host": "TWN",
+   "status": "ativa",
+   "branch": "Marinha da República da China (Taiwan)",
+   "command": "Comando da Frota",
+   "assets": [
+    {
+     "category": "navios",
+     "unit": "Destróieres",
+     "model": "classe Kee Lung",
+     "quantity": 4,
+     "presence": "permanente"
+    },
+    {
+     "category": "navios",
+     "unit": "Fragatas",
+     "model": "classes Cheng Kung e Kang Ding",
+     "quantityText": "cerca de 10",
+     "presence": "permanente"
+    },
+    {
+     "category": "submarinos",
+     "unit": "Hai Lung, Hai Hu e Hai Kun",
+     "model": "submarinos (Hai Kun em testes)",
+     "quantity": 3,
+     "presence": "permanente"
+    }
+   ]
+  },
+  {
+   "id": "tw-keelung",
+   "name": "Keelung",
+   "description": "Base naval no norte de Taiwan.",
+   "relevance": "Defende os acessos ao norte da ilha e a Taipé.",
+   "countries": [
+    "TWN"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "IISS The Military Balance 2026",
+     "url": "https://www.iiss.org/publications/the-military-balance/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    121.74,
+    25.14
+   ],
+   "positionAccuracy": "exata",
+   "type": "naval",
+   "subtypes": [
+    "porto-militar"
+   ],
+   "operator": "TWN",
+   "host": "TWN",
+   "status": "ativa",
+   "branch": "Marinha da República da China (Taiwan)",
+   "assets": [
+    {
+     "category": "navios",
+     "unit": "Fragatas e navios de patrulha",
+     "model": "classe Chi Yang e Tuo Chiang",
+     "quantityText": "alguns",
+     "presence": "permanente"
+    }
+   ]
+  },
+  {
+   "id": "au-stirling",
+   "name": "HMAS Stirling",
+   "description": "Base naval na Austrália Ocidental, centro do programa AUKUS.",
+   "relevance": "A partir de 2027 deve receber em rodízio submarinos nucleares americanos e britânicos (Força Rotacional Submarina Oeste).",
+   "countries": [
+    "AUS",
+    "USA",
+    "GBR"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "IISS The Military Balance 2026",
+     "url": "https://www.iiss.org/publications/the-military-balance/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "keywords": [
+    "AUKUS"
+   ],
+   "position": [
+    115.68,
+    -32.24
+   ],
+   "positionAccuracy": "exata",
+   "type": "naval",
+   "subtypes": [
+    "base-submarinos",
+    "porto-militar"
+   ],
+   "operator": "AUS",
+   "coOperators": [
+    "USA",
+    "GBR"
+   ],
+   "host": "AUS",
+   "status": "em expansão",
+   "branch": "Marinha Real Australiana",
+   "assets": [
+    {
+     "category": "submarinos",
+     "unit": "Submarinos",
+     "model": "classe Collins",
+     "quantity": 6,
+     "presence": "permanente"
+    },
+    {
+     "category": "navios",
+     "unit": "Fragatas",
+     "model": "classe Anzac",
+     "quantityText": "alguns",
+     "presence": "permanente"
+    },
+    {
+     "category": "submarinos",
+     "unit": "Visitas de submarinos americanos",
+     "model": "classe Virginia",
+     "presence": "temporária"
+    }
+   ]
+  },
+  {
+   "id": "vn-cam-ranh",
+   "name": "Baía de Cam Ranh",
+   "description": "Principal base naval vietnamita, antiga base soviética e americana.",
+   "relevance": "Vietnã disputa as ilhas Spratly e Paracel com a China.",
+   "countries": [
+    "VNM"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "IISS The Military Balance 2026",
+     "url": "https://www.iiss.org/publications/the-military-balance/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    109.2,
+    11.9
+   ],
+   "positionAccuracy": "exata",
+   "type": "naval",
+   "subtypes": [
+    "porto-militar",
+    "base-submarinos"
+   ],
+   "operator": "VNM",
+   "host": "VNM",
+   "status": "ativa",
+   "branch": "Marinha Popular do Vietnã",
+   "assets": [
+    {
+     "category": "submarinos",
+     "unit": "Submarinos",
+     "model": "classe Kilo",
+     "quantity": 6,
+     "presence": "permanente"
+    },
+    {
+     "category": "navios",
+     "unit": "Fragatas",
+     "model": "classe Gepard",
+     "quantity": 4,
+     "presence": "permanente"
+    }
+   ]
   },
   {
    "id": "ir-bandar-abbas",
    "name": "Bandar Abbas",
-   "description": "Principal base naval iraniana, no Estreito de Ormuz.",
+   "description": "Sede da Marinha iraniana e base principal da Marinha da Guarda Revolucionária, de frente para Ormuz.",
+   "relevance": "Daqui o Irã ameaça fechar o Estreito de Ormuz, por onde passa cerca de 20% do petróleo do mundo.",
    "countries": [
     "IRN"
    ],
    "confidence": "provável",
    "sources": [
     {
-     "name": "Lista base curada de fontes abertas (Fase 1 do Radar)",
+     "name": "IISS The Military Balance 2026",
+     "url": "https://www.iiss.org/publications/the-military-balance/",
+     "checked": "2026-06"
+    },
+    {
+     "name": "Imagens de satélite comerciais e relatos de imprensa (fontes abertas)",
      "checked": "2026-06"
     }
    ],
    "updated": "2026-12-18",
    "position": [
-    56.21,
+    56.22,
     27.14
    ],
-   "positionAccuracy": "aproximada",
+   "positionAccuracy": "exata",
+   "type": "naval",
+   "subtypes": [
+    "comando-frota",
+    "porto-militar",
+    "base-submarinos"
+   ],
+   "operator": "IRN",
+   "host": "IRN",
+   "status": "ativa",
+   "branch": "Marinha iraniana e Marinha da Guarda Revolucionária",
+   "command": "1º Distrito Naval",
+   "assets": [
+    {
+     "category": "submarinos",
+     "unit": "Tareq, Noor e Yunes",
+     "model": "classe Kilo",
+     "quantity": 3,
+     "presence": "permanente"
+    },
+    {
+     "category": "submarinos",
+     "unit": "Submarinos anões",
+     "model": "classe Ghadir",
+     "quantityText": "cerca de 20",
+     "presence": "permanente",
+     "confidence": "estimado"
+    },
+    {
+     "category": "navios",
+     "unit": "Fragatas",
+     "model": "classe Moudge (Jamaran)",
+     "quantityText": "alguns",
+     "presence": "permanente"
+    },
+    {
+     "category": "navios",
+     "unit": "Lanchas de ataque rápido da Guarda Revolucionária",
+     "model": "lanchas com mísseis e torpedos",
+     "quantityText": "centenas",
+     "presence": "permanente",
+     "confidence": "estimado"
+    },
+    {
+     "category": "misseis",
+     "unit": "Mísseis antinavio costeiros",
+     "model": "Noor, Ghader e Khalij Fars",
+     "quantityText": "várias baterias",
+     "presence": "permanente"
+    }
+   ]
+  },
+  {
+   "id": "ir-jask",
+   "name": "Jask",
+   "description": "Base naval iraniana fora do Golfo, no Golfo de Omã.",
+   "relevance": "Permite operar além do Estreito de Ormuz.",
+   "countries": [
+    "IRN"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Imagens de satélite comerciais e relatos de imprensa (fontes abertas)",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    57.77,
+    25.64
+   ],
+   "positionAccuracy": "exata",
    "type": "naval",
    "subtypes": [
     "porto-militar"
    ],
    "operator": "IRN",
    "host": "IRN",
-   "forward": false,
+   "status": "em expansão",
+   "branch": "Marinha iraniana",
+   "assets": [
+    {
+     "category": "navios",
+     "unit": "Navios de patrulha e lanchas",
+     "model": "Marinha iraniana",
+     "quantityText": "alguns",
+     "presence": "permanente"
+    },
+    {
+     "category": "misseis",
+     "unit": "Mísseis antinavio costeiros",
+     "model": "baterias costeiras",
+     "quantityText": "relatadas",
+     "presence": "relatada"
+    }
+   ]
+  },
+  {
+   "id": "il-haifa",
+   "name": "Haifa",
+   "description": "Principal base da Marinha de Israel.",
+   "relevance": "Submarinos Dolphin que, segundo relatos, podem levar mísseis de cruzeiro com ogiva nuclear.",
+   "countries": [
+    "ISR"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "IISS The Military Balance 2026",
+     "url": "https://www.iiss.org/publications/the-military-balance/",
+     "checked": "2026-06"
+    },
+    {
+     "name": "FAS Nuclear Notebook / Status of World Nuclear Forces",
+     "url": "https://fas.org/initiative/status-world-nuclear-forces/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    34.99,
+    32.82
+   ],
+   "positionAccuracy": "exata",
+   "type": "naval",
+   "subtypes": [
+    "comando-frota",
+    "porto-militar",
+    "base-submarinos"
+   ],
+   "nuclearRole": true,
+   "operator": "ISR",
+   "host": "ISR",
    "status": "ativa",
-   "assets": []
+   "branch": "Marinha de Israel",
+   "assets": [
+    {
+     "category": "navios",
+     "unit": "Magen, Oz, Atzmaut e Nitzachon",
+     "model": "corvetas Sa'ar 6",
+     "quantity": 4,
+     "presence": "permanente"
+    },
+    {
+     "category": "navios",
+     "unit": "Corvetas",
+     "model": "Sa'ar 5",
+     "quantity": 3,
+     "presence": "permanente"
+    },
+    {
+     "category": "submarinos",
+     "unit": "Dolphin, Leviathan, Tekuma, Tanin, Rahav",
+     "model": "submarinos classe Dolphin/Dolphin II",
+     "quantity": 5,
+     "presence": "permanente",
+     "notes": "Capacidade nuclear alegada, nunca confirmada.",
+     "confidence": "provável"
+    }
+   ]
+  },
+  {
+   "id": "ua-odesa",
+   "name": "Odesa",
+   "description": "Sede da Marinha da Ucrânia.",
+   "relevance": "Os drones navais ucranianos (Magura e Sea Baby) afastaram a frota russa do oeste do Mar Negro e reabriram o corredor de grãos.",
+   "countries": [
+    "UKR"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "IISS The Military Balance 2026",
+     "url": "https://www.iiss.org/publications/the-military-balance/",
+     "checked": "2026-06"
+    },
+    {
+     "name": "Oryx e imprensa especializada (perdas e danos confirmados por imagem)",
+     "url": "https://www.oryxspioenkop.com/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    30.74,
+    46.49
+   ],
+   "positionAccuracy": "exata",
+   "type": "naval",
+   "subtypes": [
+    "comando-frota",
+    "porto-militar"
+   ],
+   "operator": "UKR",
+   "host": "UKR",
+   "status": "ativa",
+   "branch": "Marinha da Ucrânia",
+   "assets": [
+    {
+     "category": "outro",
+     "unit": "Drones navais de superfície",
+     "model": "Magura V5/V7 e Sea Baby",
+     "quantityText": "muitos",
+     "presence": "permanente",
+     "confidence": "provável"
+    },
+    {
+     "category": "misseis",
+     "unit": "Mísseis antinavio costeiros",
+     "model": "R-360 Neptune",
+     "quantityText": "várias baterias",
+     "presence": "permanente",
+     "confidence": "provável"
+    }
+   ]
   },
   {
    "id": "br-base-naval-do-rio-de-janeiro",
    "name": "Base Naval do Rio de Janeiro",
-   "description": "Principal base da Esquadra brasileira.",
+   "aliases": [
+    "Mocanguê",
+    "BNRJ"
+   ],
+   "description": "Principal base da Esquadra brasileira, na Ilha de Mocanguê.",
+   "relevance": "Concentra os maiores navios da Marinha do Brasil.",
    "countries": [
     "BRA"
    ],
    "confidence": "provável",
    "sources": [
     {
-     "name": "Lista base curada de fontes abertas (Fase 1 do Radar)",
+     "name": "Ministério da Defesa do Brasil (gov.br/defesa)",
+     "url": "https://www.gov.br/defesa/",
+     "checked": "2026-06"
+    },
+    {
+     "name": "IISS The Military Balance 2026",
+     "url": "https://www.iiss.org/publications/the-military-balance/",
      "checked": "2026-06"
     }
    ],
    "updated": "2026-12-18",
    "position": [
     -43.13,
-    -22.89
+    -22.88
    ],
-   "positionAccuracy": "aproximada",
+   "positionAccuracy": "exata",
    "type": "naval",
    "subtypes": [
+    "comando-frota",
     "porto-militar"
    ],
    "operator": "BRA",
    "host": "BRA",
-   "forward": false,
    "status": "ativa",
-   "assets": []
+   "branch": "Marinha do Brasil",
+   "command": "Comando de Operações Navais",
+   "assets": [
+    {
+     "category": "navios",
+     "unit": "NAM Atlântico (A140)",
+     "model": "porta-helicópteros multipropósito",
+     "quantity": 1,
+     "presence": "permanente"
+    },
+    {
+     "category": "navios",
+     "unit": "Fragatas",
+     "model": "classe Niterói e Tamandaré (primeiras unidades)",
+     "quantityText": "cerca de 5",
+     "presence": "permanente"
+    },
+    {
+     "category": "comando-controle",
+     "unit": "Comando em Chefe da Esquadra",
+     "model": "quartel-general",
+     "presence": "permanente"
+    }
+   ]
   },
   {
    "id": "br-itaguai-submarinos",
-   "name": "Itaguaí (submarinos)",
-   "description": "Programa PROSUB e futuro submarino nuclear.",
+   "name": "Itaguaí (Complexo de Submarinos)",
+   "aliases": [
+    "PROSUB",
+    "Estaleiro e Base Naval de Itaguaí"
+   ],
+   "description": "Estaleiro e base do programa de submarinos (PROSUB).",
+   "relevance": "Constrói os submarinos classe Riachuelo e o primeiro submarino nuclear brasileiro, o Álvaro Alberto.",
    "countries": [
     "BRA"
    ],
    "confidence": "provável",
    "sources": [
     {
-     "name": "Lista base curada de fontes abertas (Fase 1 do Radar)",
+     "name": "Ministério da Defesa do Brasil (gov.br/defesa)",
+     "url": "https://www.gov.br/defesa/",
      "checked": "2026-06"
     }
    ],
    "updated": "2026-12-18",
    "position": [
-    -43.84,
+    -43.83,
     -22.93
    ],
-   "positionAccuracy": "aproximada",
+   "positionAccuracy": "exata",
    "type": "naval",
    "subtypes": [
-    "base-submarinos"
+    "base-submarinos",
+    "estaleiro-naval"
    ],
    "operator": "BRA",
    "host": "BRA",
-   "forward": false,
-   "status": "ativa",
-   "assets": []
+   "status": "em expansão",
+   "branch": "Marinha do Brasil",
+   "assets": [
+    {
+     "category": "submarinos",
+     "unit": "Riachuelo, Humaitá, Tonelero e Almirante Karam",
+     "model": "classe Riachuelo (Scorpène)",
+     "quantity": 4,
+     "presence": "permanente"
+    },
+    {
+     "category": "submarinos",
+     "unit": "Álvaro Alberto (SN-10)",
+     "model": "submarino de propulsão nuclear",
+     "quantity": 1,
+     "presence": "relatada",
+     "notes": "Em construção."
+    }
+   ]
   },
   {
    "id": "br-base-naval-de-aratu",
    "name": "Base Naval de Aratu",
-   "description": "Base da Marinha na Bahia.",
+   "description": "Base naval na Bahia, com dique para manutenção de navios.",
+   "relevance": "Apoio às operações no Nordeste e no Atlântico Sul.",
    "countries": [
     "BRA"
    ],
    "confidence": "provável",
    "sources": [
     {
-     "name": "Lista base curada de fontes abertas (Fase 1 do Radar)",
+     "name": "Ministério da Defesa do Brasil (gov.br/defesa)",
+     "url": "https://www.gov.br/defesa/",
      "checked": "2026-06"
     }
    ],
    "updated": "2026-12-18",
    "position": [
     -38.5,
-    -12.8
+    -12.79
    ],
-   "positionAccuracy": "aproximada",
+   "positionAccuracy": "exata",
    "type": "naval",
    "subtypes": [
     "porto-militar"
    ],
    "operator": "BRA",
    "host": "BRA",
-   "forward": false,
    "status": "ativa",
-   "assets": []
+   "branch": "Marinha do Brasil",
+   "command": "2º Distrito Naval",
+   "assets": [
+    {
+     "category": "navios",
+     "unit": "Navios de patrulha e varredores",
+     "model": "classe Macaé e classe Aratu",
+     "quantityText": "alguns",
+     "presence": "permanente"
+    }
+   ]
   }
  ]
 }
