@@ -375,7 +375,7 @@ function indicatorsHtml() {
   const order = ["Ibovespa", "Dólar", "Euro", "S&P 500", "Petróleo Brent", "Juro EUA 10a", "Ouro", "Minério de ferro", "Bitcoin", "Euro Stoxx 50", "Nikkei"];
   const qs = [...q].sort((a, b) => (order.indexOf(a.name) + 99) % 99 - (order.indexOf(b.name) + 99) % 99);
   const tiles = qs.map((x) => `<div><span>${esc(x.name)}</span><b>${x.unit === "R$" || x.unit === "US$" ? esc(x.unit) + " " : ""}${num(x.price, x.price > 1000 ? 0 : 2)}${x.unit === "%" ? "%" : ""}</b><i class="${x.change >= 0 ? "up" : "down"}">${x.change >= 0 ? "▲" : "▼"} ${num(Math.abs(x.change))}%</i></div>`)
-    .concat(ind.map((x) => `<div><span>${esc(x.name)}</span><b>${num(x.value)}${esc(x.unit.startsWith("%") ? x.unit : " " + x.unit)}</b><i class="hint">${esc(x.date)}</i></div>`));
+    .concat(ind.map((x) => `<div><span>${esc(x.name)}</span><b>${num(x.value)}${esc(x.unit.startsWith("%") ? x.unit : " " + x.unit)}</b><i class="hint">${x.name.startsWith("Selic") ? "vigente" : esc(x.date)}</i></div>`));
   return `<p class="hint">Cotações com atraso de ~15 min${markets.generated ? ` · ${hhmm(markets.generated)}` : ""}</p><div class="ind">${tiles.join("")}</div>`;
 }
 
