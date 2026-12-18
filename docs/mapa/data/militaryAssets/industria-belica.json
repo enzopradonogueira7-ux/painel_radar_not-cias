@@ -2,12 +2,1582 @@
  "schema": 1,
  "layer": "industria-belica",
  "updated": "2026-12-18",
- "note": "Dados entram na Fase 3.",
+ "note": "Principais fábricas e estaleiros de armamento do mundo, com produtos atuais. Posições em geral aproximadas (complexo industrial).",
  "sources": [
   {
-   "name": "Lista base curada de fontes abertas (Fase 1 do Radar)",
+   "name": "Sites das empresas e relatórios anuais",
+   "checked": "2026-06"
+  },
+  {
+   "name": "IISS The Military Balance 2026",
+   "url": "https://www.iiss.org/publications/the-military-balance/",
+   "checked": "2026-06"
+  },
+  {
+   "name": "Imagens de satélite comerciais e relatos de imprensa (fontes abertas)",
    "checked": "2026-06"
   }
  ],
- "items": []
+ "items": [
+  {
+   "id": "us-lm-fort-worth",
+   "name": "Lockheed Martin Fort Worth",
+   "description": "Fábrica do F-35, o caça mais vendido do Ocidente.",
+   "relevance": "Produz cerca de 150 F-35 por ano para 20 países.",
+   "countries": [
+    "USA"
+   ],
+   "confidence": "confirmado",
+   "sources": [
+    {
+     "name": "Sites das empresas e relatórios anuais",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    -97.441,
+    32.77
+   ],
+   "positionAccuracy": "aproximada",
+   "company": "Lockheed Martin",
+   "country": "USA",
+   "products": [
+    "F-35 Lightning II (montagem final)",
+    "F-16 Block 70 (projeto)"
+   ],
+   "kind": "aeroespacial"
+  },
+  {
+   "id": "us-lm-greenville",
+   "name": "Lockheed Martin Greenville",
+   "description": "Linha de produção do F-16, transferida do Texas em 2019.",
+   "relevance": "Atende encomendas de Taiwan, Eslováquia, Bulgária e outros.",
+   "countries": [
+    "USA"
+   ],
+   "confidence": "confirmado",
+   "sources": [
+    {
+     "name": "Sites das empresas e relatórios anuais",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    -82.218,
+    34.756
+   ],
+   "positionAccuracy": "aproximada",
+   "company": "Lockheed Martin",
+   "country": "USA",
+   "products": [
+    "F-16 Block 70"
+   ],
+   "kind": "aeroespacial"
+  },
+  {
+   "id": "us-lm-camden",
+   "name": "Lockheed Martin Camden (Arkansas)",
+   "description": "Complexo de mísseis táticos no Arkansas.",
+   "relevance": "Produz os foguetes dos HIMARS usados na Ucrânia.",
+   "countries": [
+    "USA"
+   ],
+   "confidence": "confirmado",
+   "sources": [
+    {
+     "name": "Sites das empresas e relatórios anuais",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    -92.7,
+    33.61
+   ],
+   "positionAccuracy": "aproximada",
+   "company": "Lockheed Martin",
+   "country": "USA",
+   "products": [
+    "GMLRS",
+    "ATACMS",
+    "PrSM",
+    "PAC-3 MSE (motores)"
+   ],
+   "kind": "misseis"
+  },
+  {
+   "id": "us-lm-grand-prairie",
+   "name": "Lockheed Martin Grand Prairie",
+   "description": "Centro de mísseis e lançadores no Texas.",
+   "relevance": "Interceptores Patriot têm grande demanda pela guerra na Ucrânia e no Oriente Médio.",
+   "countries": [
+    "USA"
+   ],
+   "confidence": "confirmado",
+   "sources": [
+    {
+     "name": "Sites das empresas e relatórios anuais",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    -97.02,
+    32.72
+   ],
+   "positionAccuracy": "aproximada",
+   "company": "Lockheed Martin",
+   "country": "USA",
+   "products": [
+    "PAC-3 MSE",
+    "HIMARS"
+   ],
+   "kind": "misseis"
+  },
+  {
+   "id": "us-rtx-tucson",
+   "name": "RTX (Raytheon) Tucson",
+   "description": "Maior fábrica de mísseis do mundo, no Arizona.",
+   "relevance": "Produz grande parte dos mísseis ar-ar e navais dos EUA e aliados.",
+   "countries": [
+    "USA"
+   ],
+   "confidence": "confirmado",
+   "sources": [
+    {
+     "name": "Sites das empresas e relatórios anuais",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    -110.95,
+    32.11
+   ],
+   "positionAccuracy": "aproximada",
+   "company": "RTX",
+   "country": "USA",
+   "products": [
+    "AIM-120 AMRAAM",
+    "AIM-9X",
+    "SM-3",
+    "SM-6",
+    "Tomahawk",
+    "Javelin (com Lockheed)"
+   ],
+   "kind": "misseis"
+  },
+  {
+   "id": "us-northrop-palmdale",
+   "name": "Northrop Grumman Palmdale (Planta 42)",
+   "description": "Fábrica do novo bombardeiro furtivo B-21.",
+   "relevance": "O B-21 substituirá os B-1 e B-2 e terá papel nuclear.",
+   "countries": [
+    "USA"
+   ],
+   "confidence": "confirmado",
+   "sources": [
+    {
+     "name": "Sites das empresas e relatórios anuais",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    -118.1,
+    34.63
+   ],
+   "positionAccuracy": "aproximada",
+   "company": "Northrop Grumman",
+   "country": "USA",
+   "products": [
+    "B-21 Raider"
+   ],
+   "kind": "aeroespacial"
+  },
+  {
+   "id": "us-boeing-st-louis",
+   "name": "Boeing St. Louis",
+   "description": "Unidade de defesa da Boeing em Missouri.",
+   "relevance": "Escolhida em 2025 para o caça de sexta geração F-47.",
+   "countries": [
+    "USA"
+   ],
+   "confidence": "confirmado",
+   "sources": [
+    {
+     "name": "Sites das empresas e relatórios anuais",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    -90.37,
+    38.75
+   ],
+   "positionAccuracy": "aproximada",
+   "company": "Boeing",
+   "country": "USA",
+   "products": [
+    "F-15EX Eagle II",
+    "F/A-18E/F",
+    "MQ-25",
+    "F-47 (caça de 6ª geração)"
+   ],
+   "kind": "aeroespacial"
+  },
+  {
+   "id": "us-electric-boat-groton",
+   "name": "General Dynamics Electric Boat (Groton)",
+   "description": "Estaleiro de submarinos nucleares em Connecticut.",
+   "relevance": "Gargalo da Marinha americana: produção abaixo da meta de 2 Virginia por ano.",
+   "countries": [
+    "USA"
+   ],
+   "confidence": "confirmado",
+   "sources": [
+    {
+     "name": "Sites das empresas e relatórios anuais",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    -72.08,
+    41.34
+   ],
+   "positionAccuracy": "aproximada",
+   "company": "General Dynamics",
+   "country": "USA",
+   "products": [
+    "submarinos classe Virginia",
+    "submarinos classe Columbia"
+   ],
+   "kind": "estaleiro"
+  },
+  {
+   "id": "us-newport-news",
+   "name": "Newport News Shipbuilding",
+   "description": "Único estaleiro dos EUA capaz de construir porta-aviões nucleares.",
+   "relevance": "Constrói o USS John F. Kennedy (CVN-79) e o Enterprise (CVN-80).",
+   "countries": [
+    "USA"
+   ],
+   "confidence": "confirmado",
+   "sources": [
+    {
+     "name": "Sites das empresas e relatórios anuais",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    -76.44,
+    36.99
+   ],
+   "positionAccuracy": "aproximada",
+   "company": "HII",
+   "country": "USA",
+   "products": [
+    "porta-aviões classe Ford",
+    "submarinos classe Virginia"
+   ],
+   "kind": "estaleiro"
+  },
+  {
+   "id": "us-bath-iron-works",
+   "name": "Bath Iron Works",
+   "description": "Estaleiro de destróieres no Maine.",
+   "relevance": "Um dos dois estaleiros dos destróieres Aegis.",
+   "countries": [
+    "USA"
+   ],
+   "confidence": "confirmado",
+   "sources": [
+    {
+     "name": "Sites das empresas e relatórios anuais",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    -69.81,
+    43.91
+   ],
+   "positionAccuracy": "aproximada",
+   "company": "General Dynamics",
+   "country": "USA",
+   "products": [
+    "destróieres classe Arleigh Burke"
+   ],
+   "kind": "estaleiro"
+  },
+  {
+   "id": "us-ingalls",
+   "name": "Ingalls Shipbuilding (Pascagoula)",
+   "description": "Maior estaleiro de navios de superfície dos EUA.",
+   "relevance": "Produz destróieres e navios anfíbios.",
+   "countries": [
+    "USA"
+   ],
+   "confidence": "confirmado",
+   "sources": [
+    {
+     "name": "Sites das empresas e relatórios anuais",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    -88.56,
+    30.35
+   ],
+   "positionAccuracy": "aproximada",
+   "company": "HII",
+   "country": "USA",
+   "products": [
+    "destróieres Arleigh Burke",
+    "navios anfíbios classes America e San Antonio"
+   ],
+   "kind": "estaleiro"
+  },
+  {
+   "id": "us-scranton-aap",
+   "name": "Fábrica de Munições de Scranton",
+   "description": "Fábrica estatal de projéteis de artilharia.",
+   "relevance": "Base da meta americana de 100.000 projéteis de 155 mm por mês.",
+   "countries": [
+    "USA"
+   ],
+   "confidence": "confirmado",
+   "sources": [
+    {
+     "name": "Sites das empresas e relatórios anuais",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    -75.67,
+    41.4
+   ],
+   "positionAccuracy": "aproximada",
+   "company": "General Dynamics OTS (governo)",
+   "country": "USA",
+   "products": [
+    "corpos de projéteis de 155 mm"
+   ],
+   "kind": "municoes"
+  },
+  {
+   "id": "us-lima-tank",
+   "name": "Planta de Tanques de Lima (JSMC)",
+   "description": "Única fábrica de tanques dos EUA, em Ohio.",
+   "relevance": "Moderniza Abrams para os EUA, Polônia e Austrália.",
+   "countries": [
+    "USA"
+   ],
+   "confidence": "confirmado",
+   "sources": [
+    {
+     "name": "Sites das empresas e relatórios anuais",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    -84.13,
+    40.7
+   ],
+   "positionAccuracy": "aproximada",
+   "company": "General Dynamics Land Systems",
+   "country": "USA",
+   "products": [
+    "M1A2 SEPv3 Abrams",
+    "M10 Booker (cancelado)",
+    "Stryker"
+   ],
+   "kind": "fabrica"
+  },
+  {
+   "id": "de-rheinmetall-unterluess",
+   "name": "Rheinmetall Unterlüß",
+   "description": "Maior fábrica de munição de artilharia da Europa, inaugurada em 2025.",
+   "relevance": "Meta de cerca de 350.000 projéteis por ano.",
+   "countries": [
+    "DEU"
+   ],
+   "confidence": "confirmado",
+   "sources": [
+    {
+     "name": "Sites das empresas e relatórios anuais",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    10.29,
+    52.84
+   ],
+   "positionAccuracy": "aproximada",
+   "company": "Rheinmetall",
+   "country": "DEU",
+   "products": [
+    "projéteis de 155 mm",
+    "explosivos",
+    "componentes de foguetes"
+   ],
+   "kind": "municoes",
+   "status": "em expansão"
+  },
+  {
+   "id": "de-knds-munique",
+   "name": "KNDS Deutschland (Munique)",
+   "description": "Fabricante do tanque Leopard 2.",
+   "relevance": "Encomendas de vários países europeus após 2022.",
+   "countries": [
+    "DEU"
+   ],
+   "confidence": "confirmado",
+   "sources": [
+    {
+     "name": "Sites das empresas e relatórios anuais",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    11.48,
+    48.17
+   ],
+   "positionAccuracy": "aproximada",
+   "company": "KNDS",
+   "country": "DEU",
+   "products": [
+    "Leopard 2A8",
+    "PzH 2000",
+    "Boxer (com Rheinmetall)"
+   ],
+   "kind": "fabrica"
+  },
+  {
+   "id": "de-diehl-ueberlingen",
+   "name": "Diehl Defence (Überlingen)",
+   "description": "Fabricante do sistema antiaéreo IRIS-T.",
+   "relevance": "Sistema muito usado pela Ucrânia contra mísseis de cruzeiro.",
+   "countries": [
+    "DEU"
+   ],
+   "confidence": "confirmado",
+   "sources": [
+    {
+     "name": "Sites das empresas e relatórios anuais",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    9.16,
+    47.77
+   ],
+   "positionAccuracy": "aproximada",
+   "company": "Diehl",
+   "country": "DEU",
+   "products": [
+    "IRIS-T SLM",
+    "IRIS-T (míssil ar-ar)"
+   ],
+   "kind": "misseis"
+  },
+  {
+   "id": "fr-knds-bourges",
+   "name": "KNDS France (Bourges)",
+   "description": "Fábrica do canhão CAESAR, que triplicou a produção desde 2022.",
+   "relevance": "CAESAR é um dos sistemas de artilharia mais usados pela Ucrânia.",
+   "countries": [
+    "FRA"
+   ],
+   "confidence": "confirmado",
+   "sources": [
+    {
+     "name": "Sites das empresas e relatórios anuais",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    2.4,
+    47.08
+   ],
+   "positionAccuracy": "aproximada",
+   "company": "KNDS",
+   "country": "FRA",
+   "products": [
+    "canhão autopropulsado CAESAR",
+    "munição de 155 mm"
+   ],
+   "kind": "fabrica"
+  },
+  {
+   "id": "fr-mbda-bourges",
+   "name": "MBDA (Bourges e Selles-Saint-Denis)",
+   "description": "Fábricas de mísseis do consórcio europeu MBDA.",
+   "relevance": "Fornece os Storm Shadow/SCALP usados pela Ucrânia.",
+   "countries": [
+    "FRA"
+   ],
+   "confidence": "confirmado",
+   "sources": [
+    {
+     "name": "Sites das empresas e relatórios anuais",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    2.42,
+    47.05
+   ],
+   "positionAccuracy": "aproximada",
+   "company": "MBDA",
+   "country": "FRA",
+   "products": [
+    "Aster 15/30",
+    "Mistral",
+    "Exocet",
+    "SCALP/Storm Shadow"
+   ],
+   "kind": "misseis"
+  },
+  {
+   "id": "fr-dassault-merignac",
+   "name": "Dassault Aviation (Mérignac)",
+   "description": "Linha de montagem do caça Rafale.",
+   "relevance": "Encomendas de Índia, Emirados, Indonésia, Egito, Grécia e outros; produção subindo para 4 por mês.",
+   "countries": [
+    "FRA"
+   ],
+   "confidence": "confirmado",
+   "sources": [
+    {
+     "name": "Sites das empresas e relatórios anuais",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    -0.715,
+    44.83
+   ],
+   "positionAccuracy": "aproximada",
+   "company": "Dassault Aviation",
+   "country": "FRA",
+   "products": [
+    "Rafale (montagem final)"
+   ],
+   "kind": "aeroespacial"
+  },
+  {
+   "id": "fr-naval-group-cherbourg",
+   "name": "Naval Group Cherbourg",
+   "description": "Estaleiro de submarinos franceses.",
+   "relevance": "Projetou o Scorpène, base dos submarinos brasileiros Riachuelo.",
+   "countries": [
+    "FRA"
+   ],
+   "confidence": "confirmado",
+   "sources": [
+    {
+     "name": "Sites das empresas e relatórios anuais",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    -1.63,
+    49.65
+   ],
+   "positionAccuracy": "aproximada",
+   "company": "Naval Group",
+   "country": "FRA",
+   "products": [
+    "submarinos classe Suffren",
+    "SNLE 3G (futuros submarinos nucleares)",
+    "Scorpène"
+   ],
+   "kind": "estaleiro"
+  },
+  {
+   "id": "uk-bae-barrow",
+   "name": "BAE Systems Barrow-in-Furness",
+   "description": "Único estaleiro de submarinos nucleares britânico.",
+   "relevance": "Constrói os submarinos do acordo AUKUS com EUA e Austrália.",
+   "countries": [
+    "GBR"
+   ],
+   "confidence": "confirmado",
+   "sources": [
+    {
+     "name": "Sites das empresas e relatórios anuais",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    -3.23,
+    54.11
+   ],
+   "positionAccuracy": "aproximada",
+   "company": "BAE Systems",
+   "country": "GBR",
+   "products": [
+    "submarinos classe Astute",
+    "classe Dreadnought (SSBN)",
+    "SSN-AUKUS"
+   ],
+   "kind": "estaleiro"
+  },
+  {
+   "id": "uk-bae-warton",
+   "name": "BAE Systems Warton e Samlesbury",
+   "description": "Centro aeronáutico da BAE.",
+   "relevance": "Lidera o caça de sexta geração GCAP com Itália e Japão.",
+   "countries": [
+    "GBR"
+   ],
+   "confidence": "confirmado",
+   "sources": [
+    {
+     "name": "Sites das empresas e relatórios anuais",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    -2.89,
+    53.74
+   ],
+   "positionAccuracy": "aproximada",
+   "company": "BAE Systems",
+   "country": "GBR",
+   "products": [
+    "Typhoon",
+    "componentes do F-35",
+    "GCAP/Tempest (desenvolvimento)"
+   ],
+   "kind": "aeroespacial"
+  },
+  {
+   "id": "se-saab-linkoping",
+   "name": "Saab Linköping",
+   "description": "Fábrica do caça Gripen.",
+   "relevance": "Fornece o Gripen F-39 ao Brasil; parte é montada em Gavião Peixoto (SP).",
+   "countries": [
+    "SWE"
+   ],
+   "confidence": "confirmado",
+   "sources": [
+    {
+     "name": "Sites das empresas e relatórios anuais",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    15.68,
+    58.4
+   ],
+   "positionAccuracy": "aproximada",
+   "company": "Saab",
+   "country": "SWE",
+   "products": [
+    "JAS 39 Gripen E/F",
+    "GlobalEye"
+   ],
+   "kind": "aeroespacial"
+  },
+  {
+   "id": "it-leonardo-cameri",
+   "name": "Leonardo Cameri (FACO)",
+   "description": "Única linha de montagem do F-35 na Europa.",
+   "relevance": "Monta F-35 para Itália e Holanda.",
+   "countries": [
+    "ITA"
+   ],
+   "confidence": "confirmado",
+   "sources": [
+    {
+     "name": "Sites das empresas e relatórios anuais",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    8.67,
+    45.53
+   ],
+   "positionAccuracy": "aproximada",
+   "company": "Leonardo e Lockheed Martin",
+   "country": "ITA",
+   "products": [
+    "F-35 (montagem final europeia)"
+   ],
+   "kind": "aeroespacial"
+  },
+  {
+   "id": "pl-pgz-stalowa-wola",
+   "name": "Huta Stalowa Wola",
+   "description": "Principal fábrica de armamento terrestre da Polônia.",
+   "relevance": "A Polônia rearma-se rapidamente e gasta mais de 4% do PIB em defesa.",
+   "countries": [
+    "POL"
+   ],
+   "confidence": "confirmado",
+   "sources": [
+    {
+     "name": "Sites das empresas e relatórios anuais",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    22.05,
+    50.58
+   ],
+   "positionAccuracy": "aproximada",
+   "company": "PGZ",
+   "country": "POL",
+   "products": [
+    "obuseiro Krab",
+    "Borsuk"
+   ],
+   "kind": "fabrica"
+  },
+  {
+   "id": "kr-hanwha-changwon",
+   "name": "Hanwha Aerospace (Changwon)",
+   "description": "Fabricante do obuseiro K9, o mais exportado do mundo.",
+   "relevance": "Vendas grandes à Polônia e a outros países europeus.",
+   "countries": [
+    "KOR"
+   ],
+   "confidence": "confirmado",
+   "sources": [
+    {
+     "name": "Sites das empresas e relatórios anuais",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    128.68,
+    35.22
+   ],
+   "positionAccuracy": "aproximada",
+   "company": "Hanwha Aerospace",
+   "country": "KOR",
+   "products": [
+    "obuseiro K9",
+    "Chunmoo",
+    "Redback"
+   ],
+   "kind": "fabrica"
+  },
+  {
+   "id": "kr-hyundai-rotem",
+   "name": "Hyundai Rotem (Changwon)",
+   "description": "Fábrica do tanque K2.",
+   "relevance": "A Polônia encomendou centenas de K2.",
+   "countries": [
+    "KOR"
+   ],
+   "confidence": "confirmado",
+   "sources": [
+    {
+     "name": "Sites das empresas e relatórios anuais",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    128.63,
+    35.24
+   ],
+   "positionAccuracy": "aproximada",
+   "company": "Hyundai Rotem",
+   "country": "KOR",
+   "products": [
+    "tanque K2 Black Panther"
+   ],
+   "kind": "fabrica"
+  },
+  {
+   "id": "jp-mhi-komaki",
+   "name": "Mitsubishi Heavy Industries (Komaki)",
+   "description": "Centro aeroespacial da MHI em Nagoya.",
+   "relevance": "O Japão desenvolve mísseis de contra-ataque com alcance de mais de 1.000 km.",
+   "countries": [
+    "JPN"
+   ],
+   "confidence": "confirmado",
+   "sources": [
+    {
+     "name": "Sites das empresas e relatórios anuais",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    136.93,
+    35.25
+   ],
+   "positionAccuracy": "aproximada",
+   "company": "MHI",
+   "country": "JPN",
+   "products": [
+    "F-35A (montagem)",
+    "Type 12 melhorado (mísseis de longo alcance)"
+   ],
+   "kind": "aeroespacial"
+  },
+  {
+   "id": "ru-uralvagonzavod",
+   "name": "Uralvagonzavod (Nizhny Tagil)",
+   "description": "Maior fábrica de tanques da Rússia.",
+   "relevance": "Grande parte da produção é recuperação de tanques soviéticos em estoque.",
+   "countries": [
+    "RUS"
+   ],
+   "confidence": "confirmado",
+   "sources": [
+    {
+     "name": "Sites das empresas e relatórios anuais",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    59.98,
+    57.91
+   ],
+   "positionAccuracy": "aproximada",
+   "company": "Rostec",
+   "country": "RUS",
+   "products": [
+    "T-90M",
+    "modernização de T-72 e T-80"
+   ],
+   "kind": "fabrica"
+  },
+  {
+   "id": "ru-votkinsk",
+   "name": "Fábrica de Votkinsk",
+   "description": "Fábrica de mísseis balísticos russos.",
+   "relevance": "Produz os mísseis estratégicos e os Iskander usados contra a Ucrânia.",
+   "countries": [
+    "RUS"
+   ],
+   "confidence": "confirmado",
+   "sources": [
+    {
+     "name": "Sites das empresas e relatórios anuais",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    54.11,
+    57.05
+   ],
+   "positionAccuracy": "aproximada",
+   "company": "Rostec",
+   "country": "RUS",
+   "products": [
+    "Iskander-M",
+    "RS-24 Yars",
+    "Bulava",
+    "Oreshnik"
+   ],
+   "kind": "misseis"
+  },
+  {
+   "id": "ru-alabuga",
+   "name": "Zona Econômica Especial de Alabuga",
+   "description": "Fábrica de drones de ataque no Tatarstão.",
+   "relevance": "Produz milhares de Geran por mês, segundo estimativas; atacada por drones ucranianos.",
+   "countries": [
+    "RUS"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Imagens de satélite comerciais e relatos de imprensa (fontes abertas)",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    52.07,
+    55.77
+   ],
+   "positionAccuracy": "aproximada",
+   "company": "Alabuga (Rússia)",
+   "country": "RUS",
+   "products": [
+    "drones Geran-2 (versão russa do Shahed-136)"
+   ],
+   "kind": "fabrica"
+  },
+  {
+   "id": "ru-sevmash",
+   "name": "Sevmash (Severodvinsk)",
+   "description": "Maior estaleiro de submarinos nucleares da Rússia, no Mar Branco.",
+   "relevance": "Constrói os submarinos estratégicos russos.",
+   "countries": [
+    "RUS"
+   ],
+   "confidence": "confirmado",
+   "sources": [
+    {
+     "name": "Sites das empresas e relatórios anuais",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    39.83,
+    64.58
+   ],
+   "positionAccuracy": "aproximada",
+   "company": "OSK",
+   "country": "RUS",
+   "products": [
+    "submarinos Borei-A",
+    "submarinos Yasen-M"
+   ],
+   "kind": "estaleiro"
+  },
+  {
+   "id": "ru-komsomolsk",
+   "name": "Fábrica de Aviões de Komsomolsk-on-Amur",
+   "description": "Fábrica dos caças Su-57 e Su-35.",
+   "relevance": "Linha principal da aviação de combate russa.",
+   "countries": [
+    "RUS"
+   ],
+   "confidence": "confirmado",
+   "sources": [
+    {
+     "name": "Sites das empresas e relatórios anuais",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    136.94,
+    50.55
+   ],
+   "positionAccuracy": "aproximada",
+   "company": "UAC",
+   "country": "RUS",
+   "products": [
+    "Su-57",
+    "Su-35S"
+   ],
+   "kind": "aeroespacial"
+  },
+  {
+   "id": "ru-kazan-tupolev",
+   "name": "Fábrica de Aviões de Kazan",
+   "description": "Fábrica dos bombardeiros estratégicos.",
+   "relevance": "Retomou a produção do Tu-160.",
+   "countries": [
+    "RUS"
+   ],
+   "confidence": "confirmado",
+   "sources": [
+    {
+     "name": "Sites das empresas e relatórios anuais",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    49.13,
+    55.86
+   ],
+   "positionAccuracy": "aproximada",
+   "company": "Tupolev (UAC)",
+   "country": "RUS",
+   "products": [
+    "Tu-160M",
+    "Tu-22M3M (modernização)"
+   ],
+   "kind": "aeroespacial"
+  },
+  {
+   "id": "cn-chengdu-aircraft",
+   "name": "Chengdu Aircraft Corporation",
+   "description": "Fábrica do caça furtivo J-20.",
+   "relevance": "Revelou em dezembro de 2024 um protótipo de caça de sexta geração.",
+   "countries": [
+    "CHN"
+   ],
+   "confidence": "confirmado",
+   "sources": [
+    {
+     "name": "Sites das empresas e relatórios anuais",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    103.95,
+    30.7
+   ],
+   "positionAccuracy": "aproximada",
+   "company": "AVIC",
+   "country": "CHN",
+   "products": [
+    "J-20",
+    "J-10C",
+    "J-36 (protótipo de 6ª geração)"
+   ],
+   "kind": "aeroespacial"
+  },
+  {
+   "id": "cn-shenyang-aircraft",
+   "name": "Shenyang Aircraft Corporation",
+   "description": "Fábrica de caças navais e do J-35 furtivo.",
+   "relevance": "Fornece a aviação dos porta-aviões chineses.",
+   "countries": [
+    "CHN"
+   ],
+   "confidence": "confirmado",
+   "sources": [
+    {
+     "name": "Sites das empresas e relatórios anuais",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    123.41,
+    41.77
+   ],
+   "positionAccuracy": "aproximada",
+   "company": "AVIC",
+   "country": "CHN",
+   "products": [
+    "J-15",
+    "J-16",
+    "J-35"
+   ],
+   "kind": "aeroespacial"
+  },
+  {
+   "id": "cn-jiangnan",
+   "name": "Estaleiro Jiangnan (Xangai)",
+   "description": "Maior estaleiro militar da China.",
+   "relevance": "Construiu o Fujian e, segundo imagens, um quarto porta-aviões possivelmente nuclear.",
+   "countries": [
+    "CHN"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Sites das empresas e relatórios anuais",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    121.77,
+    31.35
+   ],
+   "positionAccuracy": "aproximada",
+   "company": "CSSC",
+   "country": "CHN",
+   "products": [
+    "porta-aviões Fujian (Type 003)",
+    "Type 004 (em construção, relatado)",
+    "destróieres Type 055"
+   ],
+   "kind": "estaleiro"
+  },
+  {
+   "id": "cn-dalian",
+   "name": "Estaleiro de Dalian",
+   "description": "Estaleiro de grandes navios de guerra.",
+   "relevance": "A China tem a maior marinha do mundo em número de navios.",
+   "countries": [
+    "CHN"
+   ],
+   "confidence": "confirmado",
+   "sources": [
+    {
+     "name": "Sites das empresas e relatórios anuais",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    121.65,
+    38.93
+   ],
+   "positionAccuracy": "aproximada",
+   "company": "CSSC",
+   "country": "CHN",
+   "products": [
+    "porta-aviões Shandong",
+    "destróieres Type 055 e 052D"
+   ],
+   "kind": "estaleiro"
+  },
+  {
+   "id": "cn-huludao-bohai",
+   "name": "Estaleiro Bohai (Huludao)",
+   "description": "Estaleiro de submarinos nucleares chineses.",
+   "relevance": "Ampliação recente sugere aumento da produção de submarinos.",
+   "countries": [
+    "CHN"
+   ],
+   "confidence": "confirmado",
+   "sources": [
+    {
+     "name": "Sites das empresas e relatórios anuais",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    120.88,
+    40.71
+   ],
+   "positionAccuracy": "aproximada",
+   "company": "CSSC",
+   "country": "CHN",
+   "products": [
+    "submarinos nucleares Type 093B e Type 094/096"
+   ],
+   "kind": "estaleiro"
+  },
+  {
+   "id": "cn-xian-aircraft",
+   "name": "Xi'an Aircraft Industrial",
+   "description": "Fábrica de bombardeiros e cargueiros pesados.",
+   "relevance": "Desenvolve o bombardeiro furtivo H-20.",
+   "countries": [
+    "CHN"
+   ],
+   "confidence": "confirmado",
+   "sources": [
+    {
+     "name": "Sites das empresas e relatórios anuais",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    109.06,
+    34.64
+   ],
+   "positionAccuracy": "aproximada",
+   "company": "AVIC",
+   "country": "CHN",
+   "products": [
+    "H-6K/N",
+    "Y-20",
+    "H-20 (desenvolvimento)"
+   ],
+   "kind": "aeroespacial"
+  },
+  {
+   "id": "in-hal-bengaluru",
+   "name": "Hindustan Aeronautics (Bengaluru)",
+   "description": "Maior empresa aeroespacial da Índia.",
+   "relevance": "Produz o caça nacional Tejas.",
+   "countries": [
+    "IND"
+   ],
+   "confidence": "confirmado",
+   "sources": [
+    {
+     "name": "Sites das empresas e relatórios anuais",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    77.67,
+    12.95
+   ],
+   "positionAccuracy": "aproximada",
+   "company": "HAL",
+   "country": "IND",
+   "products": [
+    "Tejas Mk1A",
+    "Su-30MKI (montagem em Nashik)",
+    "helicópteros Prachand"
+   ],
+   "kind": "aeroespacial"
+  },
+  {
+   "id": "in-mazagon",
+   "name": "Mazagon Dock (Mumbai)",
+   "description": "Principal estaleiro militar indiano.",
+   "relevance": "Construiu os Scorpène indianos com a Naval Group.",
+   "countries": [
+    "IND"
+   ],
+   "confidence": "confirmado",
+   "sources": [
+    {
+     "name": "Sites das empresas e relatórios anuais",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    72.84,
+    18.96
+   ],
+   "positionAccuracy": "aproximada",
+   "company": "Mazagon Dock",
+   "country": "IND",
+   "products": [
+    "submarinos Kalvari (Scorpène)",
+    "destróieres Visakhapatnam"
+   ],
+   "kind": "estaleiro"
+  },
+  {
+   "id": "in-brahmos-lucknow",
+   "name": "BrahMos Aerospace (Lucknow)",
+   "description": "Nova fábrica de mísseis BrahMos inaugurada em 2025.",
+   "relevance": "O BrahMos foi usado contra bases paquistanesas em maio de 2025 e exportado às Filipinas.",
+   "countries": [
+    "IND"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Sites das empresas e relatórios anuais",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    80.95,
+    26.85
+   ],
+   "positionAccuracy": "aproximada",
+   "company": "BrahMos (Índia e Rússia)",
+   "country": "IND",
+   "products": [
+    "míssil de cruzeiro BrahMos"
+   ],
+   "kind": "misseis"
+  },
+  {
+   "id": "tr-baykar",
+   "name": "Baykar (Istambul)",
+   "description": "Maior fabricante de drones militares da Turquia.",
+   "relevance": "O TB2 foi exportado para mais de 30 países e marcou o início da guerra na Ucrânia.",
+   "countries": [
+    "TUR"
+   ],
+   "confidence": "confirmado",
+   "sources": [
+    {
+     "name": "Sites das empresas e relatórios anuais",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    28.58,
+    41.07
+   ],
+   "positionAccuracy": "aproximada",
+   "company": "Baykar",
+   "country": "TUR",
+   "products": [
+    "Bayraktar TB2",
+    "Akıncı",
+    "Kızılelma"
+   ],
+   "kind": "aeroespacial"
+  },
+  {
+   "id": "tr-tai-ankara",
+   "name": "Turkish Aerospace (Ancara)",
+   "description": "Fabricante do caça turco de quinta geração KAAN.",
+   "relevance": "A Indonésia encomendou 48 KAAN em 2025.",
+   "countries": [
+    "TUR"
+   ],
+   "confidence": "confirmado",
+   "sources": [
+    {
+     "name": "Sites das empresas e relatórios anuais",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    32.7,
+    40.12
+   ],
+   "positionAccuracy": "aproximada",
+   "company": "TUSAŞ",
+   "country": "TUR",
+   "products": [
+    "caça KAAN",
+    "Hürjet",
+    "Anka"
+   ],
+   "kind": "aeroespacial"
+  },
+  {
+   "id": "il-rafael-haifa",
+   "name": "Rafael (Haifa)",
+   "description": "Fabricante dos sistemas de defesa israelenses.",
+   "relevance": "O laser Iron Beam entrou em serviço em 2025.",
+   "countries": [
+    "ISR"
+   ],
+   "confidence": "confirmado",
+   "sources": [
+    {
+     "name": "Sites das empresas e relatórios anuais",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    35.05,
+    32.83
+   ],
+   "positionAccuracy": "aproximada",
+   "company": "Rafael",
+   "country": "ISR",
+   "products": [
+    "Iron Dome (Tamir)",
+    "David's Sling",
+    "Iron Beam (laser)",
+    "Spike"
+   ],
+   "kind": "misseis"
+  },
+  {
+   "id": "il-iai-lod",
+   "name": "Israel Aerospace Industries (Lod)",
+   "description": "Maior empresa de defesa de Israel.",
+   "relevance": "Produz o interceptor Arrow 3, vendido à Alemanha.",
+   "countries": [
+    "ISR"
+   ],
+   "confidence": "confirmado",
+   "sources": [
+    {
+     "name": "Sites das empresas e relatórios anuais",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    34.88,
+    32.0
+   ],
+   "positionAccuracy": "aproximada",
+   "company": "IAI",
+   "country": "ISR",
+   "products": [
+    "Arrow 3",
+    "Barak MX",
+    "drones Heron"
+   ],
+   "kind": "aeroespacial"
+  },
+  {
+   "id": "ir-hesa-isfahan",
+   "name": "HESA (Isfahan)",
+   "description": "Fábrica aeronáutica iraniana ligada à produção de drones.",
+   "relevance": "Alvo de ataques israelenses.",
+   "countries": [
+    "IRN"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Imagens de satélite comerciais e relatos de imprensa (fontes abertas)",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    51.8,
+    32.6
+   ],
+   "positionAccuracy": "aproximada",
+   "company": "HESA (Irã)",
+   "country": "IRN",
+   "products": [
+    "drones Shahed e Mohajer",
+    "aeronaves"
+   ],
+   "kind": "aeroespacial"
+  },
+  {
+   "id": "ir-shahid-hemmat",
+   "name": "Complexo de mísseis Shahid Hemmat e Parchin",
+   "description": "Instalações de produção de mísseis perto de Teerã.",
+   "relevance": "Misturadores de combustível sólido foram destruídos por Israel em outubro de 2024.",
+   "countries": [
+    "IRN"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Imagens de satélite comerciais e relatos de imprensa (fontes abertas)",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    51.77,
+    35.52
+   ],
+   "positionAccuracy": "aproximada",
+   "company": "Indústrias Aeroespaciais do Irã",
+   "country": "IRN",
+   "products": [
+    "combustível sólido para mísseis",
+    "mísseis balísticos"
+   ],
+   "kind": "misseis",
+   "status": "destruída/danificada"
+  },
+  {
+   "id": "kp-chamjin",
+   "name": "Fábricas de mísseis da Coreia do Norte (Pyongyang)",
+   "description": "Complexo de produção de mísseis em Pyongyang.",
+   "relevance": "Mísseis KN-23 norte-coreanos foram usados pela Rússia contra a Ucrânia.",
+   "countries": [
+    "PRK"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "38 North (Stimson Center)",
+     "url": "https://www.38north.org/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    125.7,
+    39.1
+   ],
+   "positionAccuracy": "aproximada",
+   "company": "Academia de Ciências de Defesa (Coreia do Norte)",
+   "country": "PRK",
+   "products": [
+    "Hwasong-18 e Hwasong-19",
+    "KN-23 (exportado à Rússia)"
+   ],
+   "kind": "misseis"
+  },
+  {
+   "id": "ua-fire-point",
+   "name": "Indústria de drones e mísseis da Ucrânia",
+   "description": "Produção dispersa e sigilosa de drones e mísseis ucranianos.",
+   "relevance": "Permite ataques a refinarias e bases a mais de 1.000 km dentro da Rússia; posição simbólica.",
+   "countries": [
+    "UKR"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Imagens de satélite comerciais e relatos de imprensa (fontes abertas)",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    30.52,
+    50.45
+   ],
+   "positionAccuracy": "aproximada",
+   "company": "várias (Fire Point, Ukroboronprom e outras)",
+   "country": "UKR",
+   "products": [
+    "drones de longo alcance FP-1 e Lyutyi",
+    "míssil Flamingo",
+    "Neptune"
+   ],
+   "kind": "fabrica"
+  },
+  {
+   "id": "br-embraer-gaviao-peixoto",
+   "name": "Embraer Gavião Peixoto",
+   "description": "Unidade de defesa da Embraer no interior de São Paulo.",
+   "relevance": "O KC-390 foi comprado por Portugal, Holanda, Áustria, Hungria, Suécia, República Tcheca e outros.",
+   "countries": [
+    "BRA"
+   ],
+   "confidence": "confirmado",
+   "sources": [
+    {
+     "name": "Sites das empresas e relatórios anuais",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    -48.4,
+    -21.84
+   ],
+   "positionAccuracy": "aproximada",
+   "company": "Embraer",
+   "country": "BRA",
+   "products": [
+    "KC-390 Millennium",
+    "F-39 Gripen (montagem)"
+   ],
+   "kind": "aeroespacial"
+  },
+  {
+   "id": "br-avibras",
+   "name": "Avibras (Jacareí)",
+   "description": "Fabricante do lançador de foguetes ASTROS.",
+   "relevance": "Empresa passou por recuperação judicial e negociações de venda.",
+   "countries": [
+    "BRA"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "Sites das empresas e relatórios anuais",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    -45.96,
+    -23.3
+   ],
+   "positionAccuracy": "aproximada",
+   "company": "Avibras",
+   "country": "BRA",
+   "products": [
+    "ASTROS II",
+    "míssil de cruzeiro AV-TM 300"
+   ],
+   "kind": "misseis"
+  }
+ ]
 }

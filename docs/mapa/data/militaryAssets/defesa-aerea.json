@@ -2,10 +2,20 @@
  "schema": 1,
  "layer": "defesa-aerea",
  "updated": "2026-12-18",
- "note": "Provisório; sítios completos de defesa aérea entram na Fase 3.",
+ "note": "Sítios de defesa aérea e antimíssil (bolhas A2/AD) com raios geodésicos pelo alcance máximo divulgado. Posições militares são sigilosas: a maioria é aproximada (cidade ou região defendida).",
  "sources": [
   {
-   "name": "Lista base curada de fontes abertas (Fase 1 do Radar)",
+   "name": "CSIS Missile Defense Project",
+   "url": "https://missilethreat.csis.org/",
+   "checked": "2026-06"
+  },
+  {
+   "name": "IISS The Military Balance 2026",
+   "url": "https://www.iiss.org/publications/the-military-balance/",
+   "checked": "2026-06"
+  },
+  {
+   "name": "Imagens de satélite comerciais e relatos de imprensa (fontes abertas)",
    "checked": "2026-06"
   }
  ],
@@ -13,7 +23,8 @@
   {
    "id": "us-redzikowo-aegis-ashore",
    "name": "Redzikowo (Aegis Ashore)",
-   "description": "Escudo antimísseis da OTAN.",
+   "description": "Segundo sítio Aegis Ashore da OTAN, declarado operacional em 2024.",
+   "relevance": "A Rússia o considera ameaça e citou o local entre possíveis alvos.",
    "countries": [
     "POL",
     "USA"
@@ -21,7 +32,8 @@
    "confidence": "provável",
    "sources": [
     {
-     "name": "Lista base curada de fontes abertas (Fase 1 do Radar)",
+     "name": "CSIS Missile Defense Project",
+     "url": "https://missilethreat.csis.org/",
      "checked": "2026-06"
     }
    ],
@@ -30,7 +42,7 @@
     17.097,
     54.479
    ],
-   "positionAccuracy": "aproximada",
+   "positionAccuracy": "exata",
    "system": "aegis-ashore",
    "operator": "USA",
    "status": "ativa",
@@ -39,7 +51,8 @@
   {
    "id": "us-deveselu-aegis-ashore",
    "name": "Deveselu (Aegis Ashore)",
-   "description": "Escudo antimísseis da OTAN.",
+   "description": "Primeiro sítio Aegis Ashore, na Romênia, em operação desde 2016.",
+   "relevance": "Intercepta mísseis balísticos vindos do Oriente Médio sobre a Europa.",
    "countries": [
     "ROU",
     "USA"
@@ -47,20 +60,1244 @@
    "confidence": "provável",
    "sources": [
     {
-     "name": "Lista base curada de fontes abertas (Fase 1 do Radar)",
+     "name": "CSIS Missile Defense Project",
+     "url": "https://missilethreat.csis.org/",
      "checked": "2026-06"
     }
    ],
    "updated": "2026-12-18",
    "position": [
-    24.399,
-    44.083
+    24.411,
+    44.078
    ],
-   "positionAccuracy": "aproximada",
+   "positionAccuracy": "exata",
    "system": "aegis-ashore",
    "operator": "USA",
    "status": "ativa",
-   "protects": "Europa (escudo antimísseis da OTAN)"
+   "protects": "Sul da Europa (escudo antimísseis da OTAN)"
+  },
+  {
+   "id": "us-kurecik-radar",
+   "name": "Kürecik (radar AN/TPY-2)",
+   "description": "Radar de alerta antecipado do escudo antimísseis da OTAN na Turquia.",
+   "relevance": "Detecta lançamentos de mísseis do Irã.",
+   "countries": [
+    "TUR",
+    "USA"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "CSIS Missile Defense Project",
+     "url": "https://missilethreat.csis.org/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    38.32,
+    38.27
+   ],
+   "positionAccuracy": "aproximada",
+   "system": "outro",
+   "operator": "USA",
+   "status": "ativa",
+   "rangeKmOverride": 1000,
+   "protects": "Europa (alerta antecipado)"
+  },
+  {
+   "id": "us-thaad-guam",
+   "name": "THAAD em Guam",
+   "description": "Bateria THAAD permanente em Guam desde 2013.",
+   "relevance": "Protege a principal base americana da segunda cadeia de ilhas contra mísseis norte-coreanos e chineses.",
+   "countries": [
+    "USA"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "CSIS Missile Defense Project",
+     "url": "https://missilethreat.csis.org/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    144.87,
+    13.58
+   ],
+   "positionAccuracy": "aproximada",
+   "system": "thaad",
+   "operator": "USA",
+   "status": "ativa",
+   "protects": "Guam (bases americanas)"
+  },
+  {
+   "id": "us-thaad-seongju",
+   "name": "THAAD em Seongju",
+   "description": "Bateria THAAD americana na Coreia do Sul.",
+   "relevance": "Motivou sanções econômicas da China contra a Coreia do Sul em 2017.",
+   "countries": [
+    "KOR",
+    "USA"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "CSIS Missile Defense Project",
+     "url": "https://missilethreat.csis.org/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    128.17,
+    35.95
+   ],
+   "positionAccuracy": "aproximada",
+   "system": "thaad",
+   "operator": "USA",
+   "status": "ativa",
+   "protects": "Sul da Coreia do Sul"
+  },
+  {
+   "id": "us-thaad-israel",
+   "name": "THAAD em Israel",
+   "description": "Baterias americanas enviadas a Israel em outubro de 2024.",
+   "relevance": "Usadas para interceptar mísseis balísticos iranianos e houthis; posição exata não divulgada.",
+   "countries": [
+    "ISR",
+    "USA"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "CSIS Missile Defense Project",
+     "url": "https://missilethreat.csis.org/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    34.9,
+    31.0
+   ],
+   "positionAccuracy": "aproximada",
+   "system": "thaad",
+   "operator": "USA",
+   "status": "ativa",
+   "protects": "Israel"
+  },
+  {
+   "id": "il-iron-dome-gaza",
+   "name": "Iron Dome (sul de Israel)",
+   "description": "Baterias Iron Dome que cobrem a área em volta de Gaza.",
+   "relevance": "Interceptaram milhares de foguetes desde 2011.",
+   "countries": [
+    "ISR"
+   ],
+   "confidence": "estimado",
+   "sources": [
+    {
+     "name": "CSIS Missile Defense Project",
+     "url": "https://missilethreat.csis.org/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    34.57,
+    31.4
+   ],
+   "positionAccuracy": "aproximada",
+   "system": "iron-dome",
+   "operator": "ISR",
+   "batteries": 4,
+   "status": "ativa",
+   "protects": "Cidades do sul de Israel"
+  },
+  {
+   "id": "il-iron-dome-norte",
+   "name": "Iron Dome (norte de Israel)",
+   "description": "Baterias Iron Dome que cobrem a fronteira com o Líbano.",
+   "relevance": "Defesa contra foguetes do Hezbollah.",
+   "countries": [
+    "ISR"
+   ],
+   "confidence": "estimado",
+   "sources": [
+    {
+     "name": "CSIS Missile Defense Project",
+     "url": "https://missilethreat.csis.org/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    35.2,
+    32.9
+   ],
+   "positionAccuracy": "aproximada",
+   "system": "iron-dome",
+   "operator": "ISR",
+   "batteries": 4,
+   "status": "ativa",
+   "protects": "Haifa e Galileia"
+  },
+  {
+   "id": "il-davids-sling",
+   "name": "David's Sling (centro de Israel)",
+   "description": "Sistema de médio alcance contra mísseis e foguetes pesados.",
+   "relevance": "Camada intermediária da defesa israelense.",
+   "countries": [
+    "ISR"
+   ],
+   "confidence": "estimado",
+   "sources": [
+    {
+     "name": "CSIS Missile Defense Project",
+     "url": "https://missilethreat.csis.org/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    34.85,
+    31.9
+   ],
+   "positionAccuracy": "aproximada",
+   "system": "davids-sling",
+   "operator": "ISR",
+   "status": "ativa",
+   "protects": "Tel Aviv e centro de Israel"
+  },
+  {
+   "id": "il-arrow-3",
+   "name": "Arrow 3 (Palmachim)",
+   "description": "Interceptor exoatmosférico contra mísseis balísticos.",
+   "relevance": "Usado contra os ataques iranianos de 2024 e 2025; a Alemanha comprou o sistema.",
+   "countries": [
+    "ISR"
+   ],
+   "confidence": "estimado",
+   "sources": [
+    {
+     "name": "CSIS Missile Defense Project",
+     "url": "https://missilethreat.csis.org/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    34.7,
+    31.89
+   ],
+   "positionAccuracy": "aproximada",
+   "system": "arrow-3",
+   "operator": "ISR",
+   "status": "ativa",
+   "protects": "Todo Israel"
+  },
+  {
+   "id": "de-arrow-3",
+   "name": "Arrow 3 (Alemanha)",
+   "description": "Primeira bateria Arrow 3 da Alemanha, declarada operacional em 2025.",
+   "relevance": "Parte da Iniciativa Escudo do Céu Europeu (ESSI).",
+   "countries": [
+    "DEU"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "CSIS Missile Defense Project",
+     "url": "https://missilethreat.csis.org/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    12.88,
+    52.88
+   ],
+   "positionAccuracy": "aproximada",
+   "system": "arrow-3",
+   "operator": "DEU",
+   "status": "ativa",
+   "protects": "Alemanha e vizinhos"
+  },
+  {
+   "id": "ua-patriot-kyiv",
+   "name": "Patriot em Kyiv",
+   "description": "Baterias Patriot doadas pelos aliados que protegem a capital ucraniana.",
+   "relevance": "Únicas capazes de derrubar mísseis balísticos Iskander e Kinzhal; posições exatas são sigilosas.",
+   "countries": [
+    "UKR"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "CSIS Missile Defense Project",
+     "url": "https://missilethreat.csis.org/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    30.52,
+    50.45
+   ],
+   "positionAccuracy": "aproximada",
+   "system": "patriot-pac3",
+   "operator": "UKR",
+   "status": "ativa",
+   "protects": "Kyiv"
+  },
+  {
+   "id": "ua-nasams-kyiv",
+   "name": "NASAMS e IRIS-T em Kyiv",
+   "description": "Sistemas de curto e médio alcance contra mísseis de cruzeiro e drones.",
+   "relevance": "Defesa contra ataques noturnos com Shahed/Geran e mísseis Kh-101.",
+   "countries": [
+    "UKR"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "CSIS Missile Defense Project",
+     "url": "https://missilethreat.csis.org/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    30.4,
+    50.5
+   ],
+   "positionAccuracy": "aproximada",
+   "system": "nasams",
+   "operator": "UKR",
+   "status": "ativa",
+   "protects": "Kyiv"
+  },
+  {
+   "id": "pl-patriot-wisla",
+   "name": "Patriot Wisła (Polônia)",
+   "description": "Programa Wisła de baterias Patriot polonesas.",
+   "relevance": "Base da defesa aérea polonesa no flanco leste.",
+   "countries": [
+    "POL"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "CSIS Missile Defense Project",
+     "url": "https://missilethreat.csis.org/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    21.0,
+    52.23
+   ],
+   "positionAccuracy": "aproximada",
+   "system": "patriot-pac3",
+   "operator": "POL",
+   "batteries": 2,
+   "status": "ativa",
+   "protects": "Varsóvia e centro da Polônia"
+  },
+  {
+   "id": "us-patriot-rzeszow",
+   "name": "Patriot em Rzeszów",
+   "description": "Baterias americanas e aliadas protegem o aeroporto de Rzeszów-Jasionka.",
+   "relevance": "Protegem o principal corredor de armas para a Ucrânia.",
+   "countries": [
+    "POL",
+    "USA"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "CSIS Missile Defense Project",
+     "url": "https://missilethreat.csis.org/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    22.02,
+    50.11
+   ],
+   "positionAccuracy": "aproximada",
+   "system": "patriot-pac3",
+   "operator": "USA",
+   "status": "rotacional",
+   "protects": "Hub logístico de ajuda à Ucrânia"
+  },
+  {
+   "id": "us-nasams-washington",
+   "name": "NASAMS em Washington",
+   "description": "Sistema de defesa aérea que protege a capital americana.",
+   "relevance": "Parte da defesa da Região da Capital Nacional.",
+   "countries": [
+    "USA"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "CSIS Missile Defense Project",
+     "url": "https://missilethreat.csis.org/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    -77.04,
+    38.89
+   ],
+   "positionAccuracy": "aproximada",
+   "system": "nasams",
+   "operator": "USA",
+   "status": "ativa",
+   "protects": "Capital dos EUA"
+  },
+  {
+   "id": "ru-s400-kaliningrado",
+   "name": "S-400 em Kaliningrado",
+   "description": "Regimento de S-400 no enclave.",
+   "relevance": "O alcance de 400 km cobre grande parte da Polônia e da Lituânia (bolha A2/AD).",
+   "countries": [
+    "RUS"
+   ],
+   "confidence": "estimado",
+   "sources": [
+    {
+     "name": "CSIS Missile Defense Project",
+     "url": "https://missilethreat.csis.org/",
+     "checked": "2026-06"
+    },
+    {
+     "name": "IISS The Military Balance 2026",
+     "url": "https://www.iiss.org/publications/the-military-balance/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    20.51,
+    54.71
+   ],
+   "positionAccuracy": "aproximada",
+   "system": "s-400",
+   "operator": "RUS",
+   "batteries": 2,
+   "status": "ativa",
+   "protects": "Kaliningrado e Báltico"
+  },
+  {
+   "id": "ru-s400-moscou",
+   "name": "Anel de defesa de Moscou (S-400 e S-500)",
+   "description": "Moscou é cercada por dezenas de baterias S-400, S-500 e pelo sistema antimíssil A-235.",
+   "relevance": "Defesa mais densa do mundo, mas drones ucranianos já atingiram a cidade.",
+   "countries": [
+    "RUS"
+   ],
+   "confidence": "estimado",
+   "sources": [
+    {
+     "name": "CSIS Missile Defense Project",
+     "url": "https://missilethreat.csis.org/",
+     "checked": "2026-06"
+    },
+    {
+     "name": "IISS The Military Balance 2026",
+     "url": "https://www.iiss.org/publications/the-military-balance/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    37.62,
+    55.75
+   ],
+   "positionAccuracy": "aproximada",
+   "system": "s-400",
+   "operator": "RUS",
+   "batteries": 10,
+   "status": "ativa",
+   "protects": "Moscou"
+  },
+  {
+   "id": "ru-a235-moscou",
+   "name": "Sistema antimíssil A-235 (Moscou)",
+   "description": "Interceptores nucleares e convencionais em silos em volta de Moscou, com radar Don-2N.",
+   "relevance": "Único sistema antimíssil estratégico da Rússia.",
+   "countries": [
+    "RUS"
+   ],
+   "confidence": "estimado",
+   "sources": [
+    {
+     "name": "CSIS Missile Defense Project",
+     "url": "https://missilethreat.csis.org/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    37.3,
+    56.17
+   ],
+   "positionAccuracy": "aproximada",
+   "system": "outro",
+   "operator": "RUS",
+   "status": "ativa",
+   "rangeKmOverride": 350,
+   "protects": "Moscou contra mísseis balísticos"
+  },
+  {
+   "id": "ru-s500-moscou",
+   "name": "S-500 (região de Moscou)",
+   "description": "Primeiros regimentos de S-500 Prometey.",
+   "relevance": "Sistema que a Rússia diz interceptar mísseis hipersônicos e satélites em órbita baixa.",
+   "countries": [
+    "RUS"
+   ],
+   "confidence": "incerto",
+   "sources": [
+    {
+     "name": "CSIS Missile Defense Project",
+     "url": "https://missilethreat.csis.org/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    37.0,
+    55.5
+   ],
+   "positionAccuracy": "aproximada",
+   "system": "s-500",
+   "operator": "RUS",
+   "status": "ativa",
+   "protects": "Moscou e centro da Rússia"
+  },
+  {
+   "id": "ru-s400-sao-petersburgo",
+   "name": "S-400 em São Petersburgo",
+   "description": "Regimentos de S-400 em volta da segunda cidade russa.",
+   "relevance": "Cobre o Golfo da Finlândia e partes da Estônia e Finlândia.",
+   "countries": [
+    "RUS"
+   ],
+   "confidence": "estimado",
+   "sources": [
+    {
+     "name": "CSIS Missile Defense Project",
+     "url": "https://missilethreat.csis.org/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    30.31,
+    59.94
+   ],
+   "positionAccuracy": "aproximada",
+   "system": "s-400",
+   "operator": "RUS",
+   "batteries": 3,
+   "status": "ativa",
+   "protects": "São Petersburgo e Golfo da Finlândia"
+  },
+  {
+   "id": "ru-s400-kola",
+   "name": "S-400 na Península de Kola",
+   "description": "Defesa das bases nucleares da Frota do Norte.",
+   "relevance": "Protege o 'bastião' dos submarinos estratégicos.",
+   "countries": [
+    "RUS"
+   ],
+   "confidence": "estimado",
+   "sources": [
+    {
+     "name": "CSIS Missile Defense Project",
+     "url": "https://missilethreat.csis.org/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    33.1,
+    68.9
+   ],
+   "positionAccuracy": "aproximada",
+   "system": "s-400",
+   "operator": "RUS",
+   "status": "ativa",
+   "protects": "Frota do Norte e bases de submarinos"
+  },
+  {
+   "id": "ru-s400-crimeia",
+   "name": "S-400 na Crimeia",
+   "description": "Baterias S-400 na Crimeia.",
+   "relevance": "Várias foram destruídas por ataques ucranianos com mísseis e drones desde 2023.",
+   "countries": [
+    "UKR",
+    "RUS"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "CSIS Missile Defense Project",
+     "url": "https://missilethreat.csis.org/",
+     "checked": "2026-06"
+    },
+    {
+     "name": "Oryx e imprensa especializada (perdas e danos confirmados por imagem)",
+     "url": "https://www.oryxspioenkop.com/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    33.9,
+    45.1
+   ],
+   "positionAccuracy": "aproximada",
+   "system": "s-400",
+   "operator": "RUS",
+   "status": "destruída/danificada",
+   "protects": "Crimeia ocupada"
+  },
+  {
+   "id": "ru-s400-vladivostok",
+   "name": "S-400 em Vladivostok",
+   "description": "Defesa da sede da Frota do Pacífico.",
+   "relevance": "Cobre o Mar do Japão.",
+   "countries": [
+    "RUS"
+   ],
+   "confidence": "estimado",
+   "sources": [
+    {
+     "name": "CSIS Missile Defense Project",
+     "url": "https://missilethreat.csis.org/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    131.9,
+    43.2
+   ],
+   "positionAccuracy": "aproximada",
+   "system": "s-400",
+   "operator": "RUS",
+   "status": "ativa",
+   "protects": "Frota do Pacífico"
+  },
+  {
+   "id": "ru-s400-kamchatka",
+   "name": "S-400 em Kamchatka",
+   "description": "Defesa da base de submarinos nucleares do Pacífico.",
+   "relevance": "Protege a perna naval da dissuasão russa no Pacífico.",
+   "countries": [
+    "RUS"
+   ],
+   "confidence": "estimado",
+   "sources": [
+    {
+     "name": "CSIS Missile Defense Project",
+     "url": "https://missilethreat.csis.org/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    158.6,
+    53.0
+   ],
+   "positionAccuracy": "aproximada",
+   "system": "s-400",
+   "operator": "RUS",
+   "status": "ativa",
+   "protects": "Base de submarinos de Vilyuchinsk"
+  },
+  {
+   "id": "ru-s400-belarus",
+   "name": "S-400 na Belarus",
+   "description": "Sistemas russos e bielorrussos integrados à defesa aérea comum.",
+   "relevance": "Cobre o leste da Polônia e o corredor de Suwałki.",
+   "countries": [
+    "BLR",
+    "RUS"
+   ],
+   "confidence": "incerto",
+   "sources": [
+    {
+     "name": "CSIS Missile Defense Project",
+     "url": "https://missilethreat.csis.org/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    27.57,
+    53.9
+   ],
+   "positionAccuracy": "aproximada",
+   "system": "s-400",
+   "operator": "RUS",
+   "status": "ativa",
+   "protects": "Minsk e oeste da Belarus"
+  },
+  {
+   "id": "tr-s400-ancara",
+   "name": "S-400 da Turquia",
+   "description": "Sistema russo comprado pela Turquia em 2019.",
+   "relevance": "Levou à expulsão da Turquia do programa F-35; a operação real é incerta.",
+   "countries": [
+    "TUR"
+   ],
+   "confidence": "incerto",
+   "sources": [
+    {
+     "name": "CSIS Missile Defense Project",
+     "url": "https://missilethreat.csis.org/",
+     "checked": "2026-06"
+    },
+    {
+     "name": "IISS The Military Balance 2026",
+     "url": "https://www.iiss.org/publications/the-military-balance/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    32.565,
+    40.079
+   ],
+   "positionAccuracy": "aproximada",
+   "system": "s-400",
+   "operator": "TUR",
+   "status": "ativa",
+   "protects": "Ancara"
+  },
+  {
+   "id": "cn-hq9-woody",
+   "name": "HQ-9 na Ilha Woody",
+   "description": "Mísseis HQ-9 levados à Ilha Woody desde 2016.",
+   "relevance": "Bolha A2/AD sobre o norte do Mar do Sul da China.",
+   "countries": [
+    "CHN"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "CSIS Asia Maritime Transparency Initiative",
+     "url": "https://amti.csis.org/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    112.334,
+    16.834
+   ],
+   "positionAccuracy": "aproximada",
+   "system": "hq-9",
+   "operator": "CHN",
+   "status": "ativa",
+   "protects": "Ilhas Paracel"
+  },
+  {
+   "id": "cn-hq9-spratly",
+   "name": "HQ-9 nas Spratly (Fiery Cross)",
+   "description": "Sistemas de defesa aérea relatados nas ilhas artificiais.",
+   "relevance": "Combinados com mísseis antinavio, criam uma bolha A2/AD sobre rotas comerciais.",
+   "countries": [
+    "CHN"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "CSIS Asia Maritime Transparency Initiative",
+     "url": "https://amti.csis.org/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    112.89,
+    9.549
+   ],
+   "positionAccuracy": "aproximada",
+   "system": "hq-9",
+   "operator": "CHN",
+   "status": "ativa",
+   "protects": "Ilhas Spratly"
+  },
+  {
+   "id": "cn-s400-fujian",
+   "name": "S-400 e HQ-9 em Fujian",
+   "description": "Sistemas chineses de longo alcance na costa em frente a Taiwan.",
+   "relevance": "O alcance de 400 km do S-400 cobre todo o espaço aéreo de Taiwan.",
+   "countries": [
+    "CHN"
+   ],
+   "confidence": "estimado",
+   "sources": [
+    {
+     "name": "CSIS Missile Defense Project",
+     "url": "https://missilethreat.csis.org/",
+     "checked": "2026-06"
+    },
+    {
+     "name": "CSIS ChinaPower",
+     "url": "https://chinapower.csis.org/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    119.3,
+    26.0
+   ],
+   "positionAccuracy": "aproximada",
+   "system": "s-400",
+   "operator": "CHN",
+   "status": "ativa",
+   "protects": "Costa de Fujian e Estreito de Taiwan"
+  },
+  {
+   "id": "cn-hq19",
+   "name": "HQ-19 (Korla)",
+   "description": "Sistema antimíssil chinês em testes desde 2010.",
+   "relevance": "Capacidade comparável ao THAAD/SM-3, ainda pouco conhecida.",
+   "countries": [
+    "CHN"
+   ],
+   "confidence": "incerto",
+   "sources": [
+    {
+     "name": "CSIS Missile Defense Project",
+     "url": "https://missilethreat.csis.org/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    86.15,
+    41.73
+   ],
+   "positionAccuracy": "aproximada",
+   "system": "hq-19",
+   "operator": "CHN",
+   "status": "ativa",
+   "protects": "China contra mísseis balísticos"
+  },
+  {
+   "id": "in-s400-punjab",
+   "name": "S-400 Sudarshan Chakra (Punjab)",
+   "description": "Esquadrões de S-400 comprados da Rússia.",
+   "relevance": "Usados em maio de 2025 para interceptar ataques paquistaneses, segundo a Índia.",
+   "countries": [
+    "IND"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "CSIS Missile Defense Project",
+     "url": "https://missilethreat.csis.org/",
+     "checked": "2026-06"
+    },
+    {
+     "name": "Ministério da Defesa da Índia (mod.gov.in) e imprensa indiana",
+     "url": "https://www.mod.gov.in/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    75.76,
+    31.43
+   ],
+   "positionAccuracy": "aproximada",
+   "system": "s-400",
+   "operator": "IND",
+   "status": "ativa",
+   "protects": "Norte da Índia e fronteira com o Paquistão"
+  },
+  {
+   "id": "in-s400-leste",
+   "name": "S-400 (leste da Índia)",
+   "description": "Esquadrão de S-400 voltado para a China.",
+   "relevance": "Cobre o corredor de Siliguri e o Butão.",
+   "countries": [
+    "IND"
+   ],
+   "confidence": "estimado",
+   "sources": [
+    {
+     "name": "CSIS Missile Defense Project",
+     "url": "https://missilethreat.csis.org/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    89.36,
+    26.68
+   ],
+   "positionAccuracy": "aproximada",
+   "system": "s-400",
+   "operator": "IND",
+   "status": "ativa",
+   "protects": "Fronteira com a China (Siliguri)"
+  },
+  {
+   "id": "in-akash-ladakh",
+   "name": "Akash (Ladakh)",
+   "description": "Mísseis terra-ar indianos na fronteira com a China.",
+   "relevance": "Defesa de bases de alta altitude.",
+   "countries": [
+    "IND"
+   ],
+   "confidence": "estimado",
+   "sources": [
+    {
+     "name": "CSIS Missile Defense Project",
+     "url": "https://missilethreat.csis.org/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    77.58,
+    34.15
+   ],
+   "positionAccuracy": "aproximada",
+   "system": "akash",
+   "operator": "IND",
+   "status": "ativa",
+   "protects": "Ladakh"
+  },
+  {
+   "id": "pk-hq9-islamabad",
+   "name": "HQ-9/P em Islamabad",
+   "description": "Sistema chinês comprado pelo Paquistão.",
+   "relevance": "Defesa da capital e do comando nuclear.",
+   "countries": [
+    "PAK"
+   ],
+   "confidence": "estimado",
+   "sources": [
+    {
+     "name": "CSIS Missile Defense Project",
+     "url": "https://missilethreat.csis.org/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    73.05,
+    33.68
+   ],
+   "positionAccuracy": "aproximada",
+   "system": "hq-9",
+   "operator": "PAK",
+   "status": "ativa",
+   "protects": "Islamabad e Rawalpindi"
+  },
+  {
+   "id": "ir-bavar-teera",
+   "name": "Bavar-373 (Teerã)",
+   "description": "Sistema de longo alcance desenvolvido no Irã.",
+   "relevance": "Grande parte da defesa aérea iraniana foi destruída por Israel em outubro de 2024 e junho de 2025.",
+   "countries": [
+    "IRN"
+   ],
+   "confidence": "incerto",
+   "sources": [
+    {
+     "name": "CSIS Missile Defense Project",
+     "url": "https://missilethreat.csis.org/",
+     "checked": "2026-06"
+    },
+    {
+     "name": "Imagens de satélite comerciais e relatos de imprensa (fontes abertas)",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    51.39,
+    35.69
+   ],
+   "positionAccuracy": "aproximada",
+   "system": "bavar-373",
+   "operator": "IRN",
+   "status": "destruída/danificada",
+   "protects": "Teerã"
+  },
+  {
+   "id": "ir-s300-isfahan",
+   "name": "S-300PMU-2 (Isfahan)",
+   "description": "Baterias russas entregues em 2016.",
+   "relevance": "Atingidas por Israel em 2024 e 2025; capacidade restante incerta.",
+   "countries": [
+    "IRN"
+   ],
+   "confidence": "incerto",
+   "sources": [
+    {
+     "name": "CSIS Missile Defense Project",
+     "url": "https://missilethreat.csis.org/",
+     "checked": "2026-06"
+    },
+    {
+     "name": "Imagens de satélite comerciais e relatos de imprensa (fontes abertas)",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    51.7,
+    32.6
+   ],
+   "positionAccuracy": "aproximada",
+   "system": "s-300",
+   "operator": "IRN",
+   "status": "destruída/danificada",
+   "protects": "Instalações nucleares de Isfahan e Natanz"
+  },
+  {
+   "id": "kp-kn06-pyongyang",
+   "name": "KN-06 (Pyongyang)",
+   "description": "Sistema norte-coreano semelhante ao S-300.",
+   "relevance": "Defesa da capital e do comando do regime.",
+   "countries": [
+    "PRK"
+   ],
+   "confidence": "estimado",
+   "sources": [
+    {
+     "name": "CSIS Missile Defense Project",
+     "url": "https://missilethreat.csis.org/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    125.75,
+    39.03
+   ],
+   "positionAccuracy": "aproximada",
+   "system": "kn-06",
+   "operator": "PRK",
+   "status": "ativa",
+   "protects": "Pyongyang"
+  },
+  {
+   "id": "kr-cheongung-seul",
+   "name": "Cheongung II (Seul)",
+   "description": "Sistema sul-coreano de médio alcance.",
+   "relevance": "Defesa da capital, a 50 km da fronteira norte-coreana.",
+   "countries": [
+    "KOR"
+   ],
+   "confidence": "estimado",
+   "sources": [
+    {
+     "name": "CSIS Missile Defense Project",
+     "url": "https://missilethreat.csis.org/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    126.98,
+    37.57
+   ],
+   "positionAccuracy": "aproximada",
+   "system": "kh-l-sam",
+   "operator": "KOR",
+   "status": "ativa",
+   "protects": "Seul"
+  },
+  {
+   "id": "jp-aegis-navios",
+   "name": "Destróieres Aegis do Japão (Mar do Japão)",
+   "description": "Destróieres japoneses classe Kongo, Atago e Maya com SM-3.",
+   "relevance": "O Japão desistiu do Aegis Ashore em terra e encomendou navios dedicados (ASEV).",
+   "countries": [
+    "JPN"
+   ],
+   "confidence": "estimado",
+   "sources": [
+    {
+     "name": "CSIS Missile Defense Project",
+     "url": "https://missilethreat.csis.org/",
+     "checked": "2026-06"
+    },
+    {
+     "name": "Ministério da Defesa do Japão (mod.go.jp)",
+     "url": "https://www.mod.go.jp/en/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    134.0,
+    38.5
+   ],
+   "positionAccuracy": "aproximada",
+   "system": "aegis-bmd-navio",
+   "operator": "JPN",
+   "status": "ativa",
+   "protects": "Japão contra mísseis norte-coreanos"
+  },
+  {
+   "id": "tw-patriot-taipe",
+   "name": "Patriot e Tien Kung (Taipé)",
+   "description": "Defesa aérea em camadas com Patriot PAC-3 e Tien Kung III.",
+   "relevance": "Primeira linha contra mísseis balísticos chineses.",
+   "countries": [
+    "TWN"
+   ],
+   "confidence": "estimado",
+   "sources": [
+    {
+     "name": "CSIS Missile Defense Project",
+     "url": "https://missilethreat.csis.org/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    121.56,
+    25.04
+   ],
+   "positionAccuracy": "aproximada",
+   "system": "patriot-pac3",
+   "operator": "TWN",
+   "status": "ativa",
+   "protects": "Taipé e norte de Taiwan"
+  },
+  {
+   "id": "sa-thaad-arabia",
+   "name": "THAAD da Arábia Saudita",
+   "description": "Primeira bateria THAAD saudita, ativada em 2025.",
+   "relevance": "Defesa contra mísseis iranianos e houthis.",
+   "countries": [
+    "SAU"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "CSIS Missile Defense Project",
+     "url": "https://missilethreat.csis.org/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    46.7,
+    24.7
+   ],
+   "positionAccuracy": "aproximada",
+   "system": "thaad",
+   "operator": "SAU",
+   "status": "ativa",
+   "protects": "Riad e campos de petróleo"
+  },
+  {
+   "id": "ae-thaad-emirados",
+   "name": "THAAD dos Emirados",
+   "description": "Primeiro país estrangeiro a usar THAAD em combate (2022).",
+   "relevance": "Interceptou míssil houthi contra Abu Dhabi.",
+   "countries": [
+    "ARE"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "CSIS Missile Defense Project",
+     "url": "https://missilethreat.csis.org/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    54.37,
+    24.45
+   ],
+   "positionAccuracy": "aproximada",
+   "system": "thaad",
+   "operator": "ARE",
+   "status": "ativa",
+   "protects": "Abu Dhabi"
+  },
+  {
+   "id": "qa-patriot-doha",
+   "name": "Patriot no Catar",
+   "description": "Baterias que interceptaram os mísseis iranianos contra Al Udeid em junho de 2025.",
+   "relevance": "Proteção da maior base americana no Oriente Médio.",
+   "countries": [
+    "QAT"
+   ],
+   "confidence": "provável",
+   "sources": [
+    {
+     "name": "CSIS Missile Defense Project",
+     "url": "https://missilethreat.csis.org/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    51.3,
+    25.15
+   ],
+   "positionAccuracy": "aproximada",
+   "system": "patriot-pac3",
+   "operator": "QAT",
+   "status": "ativa",
+   "protects": "Doha e Al Udeid"
+  },
+  {
+   "id": "fr-samp-t",
+   "name": "SAMP/T na França",
+   "description": "Sistema franco-italiano de longo alcance.",
+   "relevance": "Também doado à Ucrânia.",
+   "countries": [
+    "FRA"
+   ],
+   "confidence": "estimado",
+   "sources": [
+    {
+     "name": "CSIS Missile Defense Project",
+     "url": "https://missilethreat.csis.org/",
+     "checked": "2026-06"
+    },
+    {
+     "name": "Ministério das Forças Armadas da França (defense.gouv.fr)",
+     "url": "https://www.defense.gouv.fr/",
+     "checked": "2026-06"
+    }
+   ],
+   "updated": "2026-12-18",
+   "position": [
+    2.35,
+    48.86
+   ],
+   "positionAccuracy": "aproximada",
+   "system": "samp-t",
+   "operator": "FRA",
+   "status": "ativa",
+   "protects": "Paris e grandes eventos"
   }
  ]
 }

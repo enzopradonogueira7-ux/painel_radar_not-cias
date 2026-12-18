@@ -27,7 +27,8 @@ export function ago(t) {
 export function shortDate(iso) {
   if (!iso) return "—";
   if (/^\d{4}(-\d{2})?$/.test(iso)) return iso.length === 4 ? iso : `${iso.slice(5, 7)}/${iso.slice(0, 4)}`;
-  const d = new Date(iso);
+  const ymd = /^(\d{4})-(\d{2})-(\d{2})$/.exec(iso);
+  const d = ymd ? new Date(+ymd[1], +ymd[2] - 1, +ymd[3]) : new Date(iso);
   return isNaN(+d) ? iso : d.toLocaleDateString("pt-BR", { day: "2-digit", month: "short", year: "numeric" });
 }
 

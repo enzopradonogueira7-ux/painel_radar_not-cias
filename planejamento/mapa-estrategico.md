@@ -76,3 +76,10 @@ Os arquivos antigos `docs/mapa/mapa.js` e `docs/mapa/data/{bases,aliancas,regioe
 - **Posição de porta-aviões não é ao vivo**: navios de guerra desligam o AIS. A fonte aberta mais usada é o USNI Fleet Tracker, semanal. O mapa mostra a última posição conhecida e a data dela.
 - **"Ativos presentes" vem de fontes abertas**: unidades e modelos publicados oficialmente ou por institutos. Números de ogivas são estimativas (FAS). Cada item traz o grau de confiança.
 - Os dados de referência vão até meados de 2026. O que mudou depois entra pelas notícias do Radar e pelos provedores ao vivo.
+
+## Situação da Fase 3 (18/12/2026)
+
+- Bases: 72 navais, 109 aéreas, 70 do exército e 67 nucleares, cada uma com operador, anfitrião, força, comando, situação e lista de ativos (unidades, modelos, quantidades, presença e grau de confiança).
+- Ativos militares: 18 grupos navais (posições do USNI de 14/12/2026; porta-aviões de outros países no porto-base quando a posição não é pública), 45 sítios de defesa aérea e antimíssil, 16 exercícios, 14 zonas de exclusão aérea e 53 fábricas e estaleiros de armamento.
+- NAVWARNs ficam para o robô do NGA MSI na Fase 4, porque mudam todos os dias.
+- Dados compilados de fontes abertas (IISS, FAS, CSIS, USNI, sites oficiais e imprensa) até meados de 2026. Números em texto são aproximações; ogivas são estimativas da FAS.
