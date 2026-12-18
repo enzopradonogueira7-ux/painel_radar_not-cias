@@ -409,3 +409,4 @@ setInterval(updateFresh, 60000);
 setInterval(async () => {
   try { air = await getJSON("../data/map/air.json"); ships = await getJSON("../data/map/ships.json"); drawAir(); drawShips(); updateFresh(); renderPanel(); } catch {}
 }, 15 * 60000);
+if ("serviceWorker" in navigator) navigator.serviceWorker.register("../sw.js", { scope: "../" }).then((r) => r.update()).catch(() => {});
