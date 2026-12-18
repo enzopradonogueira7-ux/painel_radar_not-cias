@@ -65,6 +65,11 @@ const fold = (s) => (s || "").toLowerCase().normalize("NFKD").replace(/[\u0300-\
 const words = (s) => s.split(",").map((w) => fold(w.trim())).filter(Boolean);
 const textOf = (it) => it._t ?? (it._t = fold([it.title, it.titleEn, it.summary].join(" ")));
 const sourceKey = (it) => it._src ?? (it._src = it.via === "gdelt" ? "Outros sites (GDELT)" : it.source.split(" - ")[0]);
+// veículo (Folha - Mercado e Folha - Poder contam como um só); no GDELT, o domínio
+const outletOf = (it) => it._out ?? (it._out = it.via === "gdelt" ? (hostOf(it.url) || it.source) : it.source.split(" - ")[0]);
+function hostOf(u) { try { return new URL(u).hostname.replace(/^www\./, ""); } catch { return ""; } }
+// veículo brasileiro: fonte marcada como BR, em português, ou domínio .br
+const isBrazilian = (it) => it._br ?? (it._br = it.srcRegion === "BR" || it.lang === "pt" || /\.br$/.test(hostOf(it.url)));
 const msOf = (it) => it._ms ?? (it._ms = Date.parse(it.date));
 const ageH = (it) => (Date.now() - msOf(it)) / 36e5;
 function timeAgo(d) {
@@ -148,10 +153,10 @@ function groups(items = data.items.filter(visible)) {
   for (const it of items) (map.get(it.cluster) || map.set(it.cluster, []).get(it.cluster)).push(it);
   return [...map.values()].map((g) => {
     g.sort((a, b) => (b.via === "rss") - (a.via === "rss") || !!b.image - !!a.image || msOf(b) - msOf(a));
-    const srcs = new Set(g.map((i) => i.source));
+    const srcs = new Set(g.map(outletOf));
     return { id: g[0].cluster, lead: g[0], items: g, size: srcs.size, score: Math.max(...g.map((i) => score(i, srcs.size))),
              newest: Math.max(...g.map(msOf)), regions: new Set(g.flatMap((i) => i.regions)),
-             brSrc: new Set(g.filter((i) => i.srcRegion === "BR" || i.lang === "pt").map((i) => i.source)).size };
+             brSrc: new Set(g.filter(isBrazilian).map(outletOf)).size };
   });
 }
 const byScore = (a, b) => b.score - a.score;
@@ -321,10 +326,10 @@ function reach(g) {
   const h = (Date.now() - g.newest) / 36e5;
   return g.size * (1 + 0.25 * Math.max(0, g.regions.size - 1)) * Math.exp(-h / 18);
 }
-function top10(list) {
+function top10(list, tag = "") {
   return `<ol class="top10">${list.map((g) => {
     const img = safeUrl(g.lead.image);
-    return `<li data-g="${esc(g.id)}" class="${img ? "" : "noimg"}"><div><b>${esc(titleOf(g.lead))}</b><small>${g.size > 1 ? `${g.size} veículos · ` : ""}${esc(g.lead.source)} · ${timeAgo(g.lead.date)}</small></div>${img ? `<img src="${esc(img)}" alt="" loading="lazy" referrerpolicy="no-referrer">` : ""}</li>`;
+    return `<li data-g="${esc(tag + g.id)}" class="${img ? "" : "noimg"}"><div><b>${esc(titleOf(g.lead))}</b><small>${g.size > 1 ? `${g.size} veículos · ` : ""}${esc(g.lead.source)} · ${timeAgo(g.lead.date)}</small></div>${img ? `<img src="${esc(img)}" alt="" loading="lazy" referrerpolicy="no-referrer">` : ""}</li>`;
   }).join("") || '<p class="hint">Ainda sem histórias nas últimas 24 horas.</p>'}</ol>`;
 }
 function mini(g) {
@@ -339,15 +344,16 @@ function leadCard(g) {
 }
 
 function renderHome(main, all) {
-  const day = all.filter((g) => Date.now() - g.newest < DAY);
-  const world = [...day].sort((a, b) => reach(b) - reach(a)).slice(0, 10);
-  // Brasil: o que os veículos brasileiros mais publicaram, com bônus para histórias sobre o Brasil
-  const brReach = (g) => (g.brSrc + (g.regions.has("BR") ? 1 : 0)) * Math.exp(-(Date.now() - g.newest) / 36e5 / 18);
-  const br = day.filter((g) => g.brSrc || g.regions.has("BR")).sort((a, b) => brReach(b) - brReach(a)).slice(0, 10);
+  // Mundo: só veículos estrangeiros. Brasil: só veículos brasileiros. Cada lista conta apenas os veículos do seu lado.
+  const recent = data.items.filter((it) => visible(it) && Date.now() - msOf(it) < DAY);
+  const side = (items, tag) => groups(items).map((g) => { byId.set(tag + g.id, g); return g; });
+  const world = side(recent.filter((it) => !isBrazilian(it)), "w:").sort((a, b) => reach(b) - reach(a)).slice(0, 10);
+  const brReach = (g) => (g.size + (g.regions.has("BR") ? 0.5 : 0)) * Math.exp(-(Date.now() - g.newest) / 36e5 / 18);
+  const br = side(recent.filter(isBrazilian), "br:").sort((a, b) => brReach(b) - brReach(a)).slice(0, 10);
   current = [...world, ...br];
   let html = `<div class="home">
-    <section class="panel"><h2>🌍 Mais repercutidas no mundo</h2><p class="hint">Histórias publicadas pelo maior número de veículos nas últimas 24 h.</p>${top10(world)}</section>
-    <section class="panel"><h2>🇧🇷 Mais repercutidas no Brasil</h2><p class="hint">O que os veículos brasileiros mais publicaram nas últimas 24 h.</p>${top10(br)}</section>
+    <section class="panel"><h2>🌍 Mais repercutidas no mundo</h2><p class="hint">Histórias publicadas pelo maior número de veículos estrangeiros nas últimas 24 h (sem veículos brasileiros).</p>${top10(world, "w:")}</section>
+    <section class="panel"><h2>🇧🇷 Mais repercutidas no Brasil</h2><p class="hint">O que mais veículos brasileiros publicaram nas últimas 24 h (só veículos brasileiros).</p>${top10(br, "br:")}</section>
     <div class="side">
       <section class="panel" id="indPanel"><h2>📈 Indicadores</h2>${indicatorsHtml()}</section>
       <section class="panel" id="wxPanel"><h2>🌤 Clima da semana</h2><div id="wx"><p class="hint">Carregando a previsão…</p></div></section>
@@ -507,7 +513,7 @@ function renderFollows() {
 // ------------------------------------------------------------------ prévia
 function openPreview(id) {
   const g = byId.get(id); if (!g) return;
-  markRead(id);
+  markRead(g.id);
   const it = g.lead, img = safeUrl(it.image);
   const regions = {};
   for (const i of g.items) for (const r of (i.regions.length ? i.regions : ["OUTRA"])) (regions[r] = regions[r] || []).push(i);
