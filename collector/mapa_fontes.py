@@ -286,10 +286,18 @@ def collect_acled() -> dict:
         return dataset("conflitos", [], "ACLED desligado: cadastre-se grátis em acleddata.com e grave ACLED_EMAIL e ACLED_PASSWORD nos segredos do repositório.", src)
     body = urllib.parse.urlencode({"username": email, "password": pwd, "grant_type": "password", "client_id": "acled", "scope": "authenticated"}).encode()
     tok = http("https://acleddata.com/oauth/token", data=body, headers={"Content-Type": "application/x-www-form-urlencoded"})["access_token"]
-    start = (t - timedelta(days=30)).strftime("%Y-%m-%d")
-    q = urllib.parse.urlencode({"_format": "json", "event_date": f"{start}|{t:%Y-%m-%d}", "event_date_where": "BETWEEN", "limit": 5000,
-                                "fields": "event_id_cnty|event_date|event_type|sub_event_type|actor1|actor2|country|iso|location|latitude|longitude|fatalities|notes"})
-    rows = http(f"https://acleddata.com/api/acled/read?{q}", headers={"Authorization": f"Bearer {tok}"}).get("data", [])
+    # O nível Research recebe os eventos com atraso: se os últimos 30 dias vierem vazios,
+    # recua a janela até achar a mais recente com dados.
+    rows, end = [], t
+    for lag_days in (0, 30, 60, 90, 120, 180, 270, 365, 400):
+        end = t - timedelta(days=lag_days)
+        start = (end - timedelta(days=30)).strftime("%Y-%m-%d")
+        q = urllib.parse.urlencode({"_format": "json", "event_date": f"{start}|{end:%Y-%m-%d}", "event_date_where": "BETWEEN", "limit": 5000,
+                                    "fields": "event_id_cnty|event_date|event_type|sub_event_type|actor1|actor2|country|iso|location|latitude|longitude|fatalities|notes"})
+        rows = http(f"https://acleddata.com/api/acled/read?{q}", headers={"Authorization": f"Bearer {tok}"}).get("data", [])
+        if rows:
+            break
+    period = f"{(end - timedelta(days=30)):%d/%m/%Y} a {end:%d/%m/%Y}"
     try:
         iso_map = json.loads(ISO_TABLE.read_text("utf-8"))
     except Exception:
@@ -309,7 +317,7 @@ def collect_acled() -> dict:
             "parties": [p for p in (r.get("actor1"), r.get("actor2")) if p], "started": r.get("event_date"),
             "casualties": f"{fat} mortos (ACLED)" if fat else "sem mortes registradas",
         })
-    return dataset("conflitos", items, f"Eventos de combate, explosões e violência contra civis dos últimos 30 dias (ACLED): {len(items)} pontos.", src)
+    return dataset("conflitos", items, f"Eventos de combate, explosões e violência contra civis de {period} (ACLED; o acesso Research vem com atraso): {len(items)} pontos.", src)
 
 
 # ============================================================================
@@ -413,11 +421,14 @@ def main() -> None:
         if only and name not in only:
             continue
         path = OUT / f"{name}.json"
+        prev: dict = {}
         try:
             prev = json.loads(path.read_text("utf-8"))
             age_h = (now() - datetime.fromisoformat(prev["updated"].replace("Z", "+00:00"))).total_seconds() / 3600
         except Exception:
             age_h = 1e9
+        if "desligad" in str(prev.get("note", "")):
+            age_h = 1e9  # estava sem chave: tenta de novo a cada rodada, para ligar assim que a chave for gravada
         if not force and age_h < hours:
             print(f"{name}: coletado há {age_h:.1f} h; próxima coleta depois de {hours} h")
             continue
