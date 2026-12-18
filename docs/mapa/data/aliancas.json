@@ -1,0 +1,33 @@
+{
+  "nota": "Membros por código ISO numérico do país. 'parceiros' aparecem em tom mais claro. Composição conferida até meados de 2026; edite aqui se mudar.",
+  "aliancas": [
+    {"id":"otan","n":"OTAN","cor":"#2f6fd6","d":"Aliança militar do Atlântico Norte: ataque a um membro é ataque a todos (Art. 5).",
+     "membros":["008","056","100","124","191","203","208","233","246","250","276","300","348","352","380","428","440","442","499","528","807","578","616","620","642","703","705","724","752","792","826","840"]},
+    {"id":"ue","n":"União Europeia","cor":"#1f4fbf","d":"Bloco político e econômico; cláusula de defesa mútua (Art. 42.7).",
+     "membros":["040","056","100","191","196","203","208","233","246","250","276","300","348","372","380","428","440","442","470","528","616","620","642","703","705","724","752"]},
+    {"id":"brics","n":"BRICS","cor":"#d9822b","d":"Bloco econômico de emergentes. Tom claro: países parceiros.",
+     "membros":["076","643","356","156","710","818","231","364","784","360"],
+     "parceiros":["112","068","398","192","458","764","800","860","566","704"]},
+    {"id":"ocx","n":"OCX (Xangai)","cor":"#c0392b","d":"Organização de Cooperação de Xangai: segurança e economia na Eurásia.",
+     "membros":["156","643","356","586","398","417","762","860","364","112"]},
+    {"id":"otsc","n":"OTSC","cor":"#8e2c2c","d":"Tratado de Segurança Coletiva liderado pela Rússia. Armênia congelou a participação em 2024 (tom claro).",
+     "membros":["643","112","398","417","762"],"parceiros":["051"]},
+    {"id":"quad","n":"QUAD","cor":"#16a085","d":"Diálogo de segurança EUA, Japão, Índia e Austrália no Indo-Pacífico.",
+     "membros":["840","392","356","036"]},
+    {"id":"aukus","n":"AUKUS","cor":"#0e7c6b","d":"Pacto Austrália, Reino Unido e EUA (submarinos nucleares).",
+     "membros":["036","826","840"]},
+    {"id":"cinco","n":"Cinco Olhos","cor":"#6c5ce7","d":"Aliança de inteligência de sinais.",
+     "membros":["840","826","124","036","554"]},
+    {"id":"g7","n":"G7","cor":"#34495e","d":"Grupo das 7 economias avançadas (mais a UE como convidada).",
+     "membros":["124","250","276","380","392","826","840"]},
+    {"id":"mercosul","n":"Mercosul","cor":"#27ae60","d":"Bloco do Cone Sul. Bolívia em adesão (tom claro); Venezuela suspensa.",
+     "membros":["032","076","600","858"],"parceiros":["068"]},
+    {"id":"asean","n":"ASEAN","cor":"#e1a100","d":"Associação das Nações do Sudeste Asiático (Timor-Leste entrou em 2025).",
+     "membros":["096","116","360","418","458","104","608","702","764","704","626"]},
+    {"id":"opep","n":"OPEP+","cor":"#7f5a2a","d":"Produtores de petróleo. Tom escuro: OPEP; tom claro: aliados do OPEP+.",
+     "membros":["012","178","226","266","364","368","414","434","566","682","784","862"],
+     "parceiros":["031","048","096","398","458","484","512","643","729","728"]},
+    {"id":"eua","n":"Tratados de defesa dos EUA","cor":"#3d5a80","d":"Países com tratado de defesa com os EUA fora da OTAN (Japão, Coreia do Sul, Filipinas, Austrália).",
+     "membros":["840","392","410","608","036"]}
+  ]
+}

@@ -13,6 +13,18 @@ computador e pode ser instalado na tela inicial.
 Rodar localmente: `python collector/collect.py` e abra `docs/` com um servidor estático
 (`python -m http.server -d docs`).
 
+## Mapa geopolítico (`docs/mapa/`)
+
+Mapa-múndi interativo aberto pelo botão 🌍 do Radar: alianças (OTAN, UE, BRICS, OCX, OTSC, QUAD,
+AUKUS, Cinco Olhos, G7, Mercosul, ASEAN, OPEP+), bases militares, pontos estratégicos (estreitos,
+canais, Santos), zonas de conflito e tensão, aviões militares com rastro de 24 h, navios nos pontos
+estratégicos e notícias militares do Radar por país.
+
+- `collector/mapa.py`: roda junto com o Radar, mas só coleta quando a última coleta tem mais de 55 min.
+  Aviões: ADS-B aberto (adsb.lol, reserva airplanes.live e adsb.fi). Navios: Open Waters AIS
+  (anônimo, sem chave). Grava `docs/data/map/air.json` e `ships.json`.
+- `docs/mapa/data/bases.json`, `aliancas.json`, `regioes.json`: listas editáveis à mão.
+
 ## Funcionalidades do app
 
 Destaques do momento, fotos, prévia com linha do tempo e comparação entre países, modo compacto,

@@ -38,6 +38,16 @@ jobs:
       - name: Coletar
         timeout-minutes: 8
         run: python collector/collect.py
+      - name: Baixar os dados anteriores do mapa
+        run: |
+          mkdir -p docs/data/map
+          for f in air ships; do
+            curl -sfL "${{ steps.pages.outputs.base_url }}/data/map/$f.json" -o "docs/data/map/$f.json" || rm -f "docs/data/map/$f.json"
+          done
+      - name: Mapa (aviões militares e navios, de hora em hora)
+        timeout-minutes: 3
+        continue-on-error: true
+        run: python collector/mapa.py
       - uses: actions/upload-pages-artifact@v5
         with:
           path: docs

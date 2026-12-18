@@ -287,3 +287,5 @@ body.compact .card{grid-template-columns:minmax(0,1fr) auto}
 .top10 li.feat.noimg b{text-shadow:none}
 .top10 li.feat.noimg small{color:var(--mut)}
 .top10 li.feat.noimg::before{top:50%;transform:translateY(-50%)}
+
+.maplink{display:grid;place-items:center;text-decoration:none}
